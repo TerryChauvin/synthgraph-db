@@ -60,9 +60,11 @@ lab = lambda d, k, i: d[k][i] if k in d else str(k).replace("_", " ")
 
 # ------------------------------------------------------------------ mise en forme des nombres
 def n(x, lg, dec=0):
+    """Écrit un nombre avec séparateur de milliers, à la française ou à l'anglaise."""
     s = f"{x:,.{dec}f}"
     return s.replace(",", " ") if lg == 0 else s
 def p(x, lg, dec=1):
+    """Écrit un pourcentage, à la française (12,5 %) ou à l'anglaise (12.5%)."""
     s = f"{x:.{dec}f}"
     return (s.replace(".", ",") + " %") if lg == 0 else s + "%"
 
@@ -75,14 +77,19 @@ STYLE = ("<style>.bg{fill:#f3f6f7;stroke:#d5dde0}.tx{fill:#1d2a30}.mut{fill:#5b6
 STYLE_DARK = (STYLE.replace("#f3f6f7", "#161b22").replace("#d5dde0", "#30363d").replace("#1d2a30", "#e6edf3").replace("#5b6b73", "#9198a1")
               .replace("#17707f", "#3a9fb0").replace("#c27c0e", "#d18f1f").replace("#a8412f", "#c9583f").replace("#3f7d4e", "#4f9a62").replace("#9fb3bb", "#5d7079"))
 
-def esc(s): return html.escape(str(s), quote=False)
+def esc(s):
+    """Protège un texte avant de le mettre dans du HTML ou du SVG."""
+    return html.escape(str(s), quote=False)
 
 def frame(w, h, title, sub, body, standalone):
+    """Cadre commun d'un graphique SVG : taille, titre, sous-titre."""
     head = f'<text class="tx t" x="16" y="26">{esc(title)}</text>' + (f'<text class="mut" x="16" y="44" font-size="12">{esc(sub)}</text>' if sub else "")
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(title)}">'
             f'{STYLE if standalone else ""}<rect class="bg" x=".5" y=".5" width="{w-1}" height="{h-1}" rx="6"/>{head}{body}</svg>')
 
-def trunc(s, k): return s if len(s) <= k else s[:k - 1] + "…"
+def trunc(s, k):
+    """Raccourcit un texte trop long et ajoute « … »."""
+    return s if len(s) <= k else s[:k - 1] + "…"
 
 def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None):
     """items : (libellé, valeur, classe)"""
@@ -120,8 +127,10 @@ def charts(lg, standalone, small=False):
     if small:
         _b, _s = bars, stacked
         def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None):
+            """Version réduite du graphique en barres (8 premières barres, titre court)."""
             return _b(items[:8], SHORT.get(title, title), None, standalone, w=440, labw=min(labw, 175), fmt=fmt, vmax=vmax)
         def stacked(items, series, title, sub, standalone, w=760, labw=230):
+            """Version réduite du graphique en barres empilées."""
             return _s(items[:8], series, SHORT.get(title, title), None, standalone, w=440, labw=min(labw, 150))
         try: return charts(lg, standalone)
         finally: bars, stacked = _b, _s
@@ -286,11 +295,13 @@ def content(lg):
 
 # ------------------------------------------------------------------ rendus
 def inline_md(s):
+    """Convertit un peu de Markdown (gras, code, liens) en HTML."""
     s = html.escape(s, quote=False)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s); s = re.sub(r"`(.+?)`", r"<code>\1</code>", s)
     return re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', s)
 
 def picture(light, dark, alt, width=None):
+    """Image qui change selon le thème clair ou sombre du lecteur."""
     w = f' width="{width}"' if width else ""
     return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{dark}">'
             f'<img src="{light}" alt="{html.escape(alt)}"{w}></picture>')
@@ -320,6 +331,7 @@ def render_md(blocks, lg, svgs, base="###", prefix="docs/img/", fold=False):
     return "\n".join(out)
 
 def render_html(blocks, lg, svgs):
+    """Transforme les blocs de texte de la page en HTML."""
     out = []; ul = None
     for b in blocks:
         t = b[0]
@@ -406,6 +418,7 @@ ACC_DIR = "docs/img/accueil/"
 CARDS = ["familles", "methodes", "essentiels", "trous", "branches", "mecanismes", "limites", "references", "aveugle"]
 
 def captions(lg):
+    """Légendes courtes des graphiques de la page d'accueil, en français et en anglais."""
     T = lambda fr, en: (fr, en)[lg]
     return {"familles": T(f"{n(S['voies_base_materiau'], lg)} voies de base de matériau, {S['familles']} familles", f"{n(S['voies_base_materiau'], lg)} material base routes, {S['familles']} families"),
             "methodes": T(f"8 premières classes sur {S['methodes']} (mots-clés de la méthode)", f"top 8 of {S['methodes']} classes (method keywords)"),
@@ -418,6 +431,7 @@ def captions(lg):
             "aveugle": T("20 publications ré-extraites sans voir la base", "20 papers re-extracted without seeing the database")}
 
 def visual_md(lg, code, small):
+    """Grille des graphiques de la page d'accueil, en Markdown pour le README."""
     T = lambda fr, en: (fr, en)[lg]
     a = lambda name: picture(f"{ACC_DIR}{name}_{code}_light.svg", f"{ACC_DIR}{name}_{code}_dark.svg", re.search(r'aria-label="(.*?)"', open(f"{ACC_DIR}{name}_{code}_light.svg", encoding="utf-8").read()).group(1), "100%")
     cap = captions(lg); cells = []
@@ -441,6 +455,7 @@ def visual_md(lg, code, small):
         "## " + T("Ce que contient la base, en un coup d'œil", "The database at a glance"), "", grid, ""])
 
 def main():
+    """Point d'entrée : génère graphiques, page docs/index.html et blocs « Analyse » des README."""
     os.makedirs(IMG, exist_ok=True)
     import build_visuels
     build_visuels.build(S, KPI)

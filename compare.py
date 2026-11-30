@@ -12,6 +12,7 @@ import db  # noqa: E402
 
 
 def main():
+    """Point d'entrée : liste les voies d'un matériau donné pour comparer leurs conditions et résultats."""
     key = f"%{sys.argv[1]}%"
     con = db.connect()
     # mot entier, casse respectee pour une formule : « Ag » ne doit ramener ni « fragment » ni « AgCl »

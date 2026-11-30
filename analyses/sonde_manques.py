@@ -75,6 +75,7 @@ def sections(txt):
 
 
 def names_by_paper(c):
+    """Tout ce qui a été extrait pour chaque publication (noms de paramètres, actions, techniques…)."""
     N = collections.defaultdict(set)
     q = """SELECT p.pmcid, x FROM (
      SELECT r.paper_id pid, lower(pa.name) x FROM parameters pa JOIN steps s ON pa.step_id=s.id JOIN synthesis_routes r ON s.route_id=r.id
@@ -95,10 +96,12 @@ def names_by_paper(c):
 
 
 def snippet(txt, a, b, w=90):
+    """Extrait le passage du texte autour d'une position."""
     return re.sub(r"\s+", " ", txt[max(0, a - w):b + w]).strip()
 
 
 def probe_paper(pmcid, txt, N, T, Tc, O):
+    """Cherche dans un article les termes de procédé présents dans le texte mais absents de l'extraction."""
     hits = []
     spans = sections(txt)
     for lab, tr, pr in PARAM_PROBES:
@@ -126,6 +129,7 @@ def probe_paper(pmcid, txt, N, T, Tc, O):
 
 
 def run_all(c):
+    """Lance la sonde sur toutes les publications et compte les manques par terme."""
     N, T, Tc, O = names_by_paper(c)
     pm = [r[0] for r in c.execute("SELECT pmcid FROM papers WHERE status='extracted' ORDER BY seq")]
     papers, count = {}, collections.defaultdict(lambda: [0, 0, 0])  # sonde → [articles, absent, not_stated]
@@ -159,6 +163,7 @@ def run_all(c):
 
 
 def md_paper(pmcid, d):
+    """Écrit la liste des manques d'un article en Markdown."""
     L = [f"# Sonde des manques — {pmcid}", "", f"{d['manques']} points à relire (terme présent dans l'article, rien d'extrait sous ce nom).", ""]
     for h in d["sondes"]:
         L.append(f"## {h['sonde']} — {h['etat']} ({h['n']} occurrence(s), positions {', '.join(map(str, h['positions']))})")
@@ -167,6 +172,7 @@ def md_paper(pmcid, d):
 
 
 def main():
+    """Point d'entrée : sonde un article ou toute la base."""
     c = sqlite3.connect("synthese.db")
     if len(sys.argv) > 1:
         x = sys.argv[1]

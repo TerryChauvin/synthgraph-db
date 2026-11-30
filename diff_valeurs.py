@@ -17,6 +17,7 @@ if not Path(GIT).exists():
 
 
 def values(node, out):
+    """Collecte toutes les valeurs chiffrées accompagnées de leur citation dans une extraction."""
     if isinstance(node, dict):
         for k in ("value", "value_num", "amount"):
             if isinstance(node.get(k), (int, float)) and node.get("quote"):
@@ -30,6 +31,7 @@ def values(node, out):
 
 
 def main():
+    """Point d'entrée : compare l'ancienne et la nouvelle version et liste les valeurs disparues."""
     pmcid = sys.argv[1]
     rel = f"extractions/{pmcid}.json"
     # 2e argument : revision de reference (defaut HEAD). Attention : la sauvegarde automatique commite

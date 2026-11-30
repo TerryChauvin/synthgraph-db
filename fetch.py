@@ -30,6 +30,7 @@ DELAY = 0.4
 
 
 def get(url, tries=4):
+    """Télécharge une adresse web ; réessaie plusieurs fois en cas de panne réseau."""
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90) as r:
@@ -78,6 +79,7 @@ def fetch_pdf(con, pmcid):
 
 
 def backfill_pdfs(con):
+    """Télécharge les PDF qui manquent encore pour les articles gardés (utile pour la relecture humaine)."""
     rows = con.execute("SELECT pmcid FROM papers WHERE pdf_path IS NULL AND status != 'rejected'").fetchall()
     ok = 0
     for r in rows:
@@ -87,6 +89,7 @@ def backfill_pdfs(con):
 
 
 def read_queries(only=None):
+    """Lit queries.txt : une requête de recherche par famille de matériaux."""
     out = []
     for line in (db.ROOT / "queries.txt").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
@@ -98,6 +101,7 @@ def read_queries(only=None):
 
 
 def search(query, cursor):
+    """Demande à Europe PMC une page de résultats (articles open access, les plus cités d'abord)."""
     params = {"query": query + FILTER, "format": "json", "pageSize": 100,
               "resultType": "core", "cursorMark": cursor, "sort": "CITED desc"}
     data = json.loads(get(f"{API}/search?{urllib.parse.urlencode(params)}"))
@@ -105,6 +109,7 @@ def search(query, cursor):
 
 
 def main():
+    """Point d'entrée : cherche de nouveaux articles par famille et enregistre leur XML, ou télécharge les PDF (--pdfs)."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--per-family", type=int, default=12)
     ap.add_argument("--family")

@@ -57,6 +57,7 @@ QUOTED = ("synthesis_routes", "route_variations", "reagents", "steps", "paramete
 
 def elements_of(formula):
     # cations organiques des perovskites hybrides : FA = formamidinium, MA = methylammonium
+    """Trouve les éléments chimiques d'une formule (reconnaît aussi FA et MA des pérovskites)."""
     f, extra = formula or "", set()
     if re.search(r"FA|MA(?![a-z])", f):
         f, extra = re.sub(r"FA|MA(?![a-z])", "", f), {"C", "N", "H"}
@@ -64,6 +65,7 @@ def elements_of(formula):
 
 
 def reagent_elements(g):
+    """Trouve les éléments qu'apporte un réactif, par sa formule ou par son nom."""
     els = elements_of(g["formula"])
     name = (g["name"] or "").lower() + " "
     els |= {el for word, el in ELEMENT_NAMES.items() if word in name}
@@ -78,7 +80,9 @@ def reagent_elements(g):
 
 
 class Audit:
+    """Audit d'un palier de 50 publications : lance les contrôles et garde les anomalies trouvées."""
     def __init__(self, con, palier):
+        """Prépare l'audit : sélectionne les publications et les voies du palier."""
         self.con, self.palier, self.findings = con, palier, []
         self.papers = con.execute(
             "SELECT * FROM papers WHERE status='extracted' AND palier=? ORDER BY seq", (palier,)).fetchall()
@@ -89,9 +93,11 @@ class Audit:
         self.by_id = {r["id"]: r for r in self.routes}
 
     def q(self, sql, *args):
+        """Lance une requête SQL limitée aux publications du palier."""
         return self.con.execute(sql.replace("{ids}", ",".join(map(str, self.ids)) or "NULL"), args).fetchall()
 
     def add(self, check, severity, paper_id, target, desc, route_id=None):
+        """Enregistre une anomalie (type de contrôle, gravité, endroit, description)."""
         self.findings.append((check, severity, paper_id, route_id, target, desc))
 
     def inherited(self, route, table):
@@ -114,6 +120,7 @@ class Audit:
 
     # ---- citations -------------------------------------------------------
     def citations(self):
+        """Revérifie en base que chaque citation se trouve bien dans le texte de l'article."""
         n = 0
         joins = {
             "synthesis_routes": "t.paper_id", "annotations": "t.paper_id",
@@ -147,6 +154,7 @@ class Audit:
 
     # ---- physique --------------------------------------------------------
     def physique(self):
+        """Cherche les valeurs physiquement impossibles ou suspectes (température, pH, durée…)."""
         rows = self.q(
             "SELECT pa.*, s.action, s.description, s.quote AS step_quote, s.id AS sid, s.route_id, s.step_order,"
             " r.paper_id FROM parameters pa JOIN steps s ON s.id=pa.step_id"
@@ -198,6 +206,7 @@ class Audit:
 
     # ---- chimie ----------------------------------------------------------
     def chimie(self):
+        """Vérifie que les éléments du produit sont apportés par les réactifs (un Zn dans le produit exige un réactif au Zn)."""
         for r in self.routes:
             mat = self.con.execute("SELECT * FROM materials WHERE id=?", (r["material_id"],)).fetchone()
             target = f"route {r['branch_label']!r}"
@@ -229,6 +238,7 @@ class Audit:
 
     # ---- coherence -------------------------------------------------------
     def coherence(self):
+        """Vérifie la structure : annotations obligatoires, branches qui déclarent ce qu'elles changent."""
         for p in self.papers:
             types = {a["type"] for a in self.con.execute(
                 "SELECT type FROM annotations WHERE paper_id=? AND route_id IS NULL", (p["id"],))}
@@ -275,6 +285,7 @@ class Audit:
 
     # ---- sortie ----------------------------------------------------------
     def save(self):
+        """Écrit les anomalies en base en gardant celles que l'orchestrateur a déjà acceptées."""
         con = self.con
         accepted = {(r["check_type"], r["target"], r["description"]) for r in con.execute(
             "SELECT * FROM audit_findings WHERE palier=? AND status='accepte'", (self.palier,))}
@@ -287,6 +298,7 @@ class Audit:
         con.commit()
 
     def sample(self, n=30):
+        """Tire au hasard 30 valeurs que l'orchestrateur doit relire à la main."""
         rows = self.q(
             "SELECT p.pmcid, r.branch_label, s.step_order, pa.name, pa.value_num, pa.value_text, pa.unit, pa.quote"
             " FROM parameters pa JOIN steps s ON s.id=pa.step_id JOIN synthesis_routes r ON r.id=s.route_id"
@@ -299,6 +311,7 @@ class Audit:
 
 
 def main():
+    """Point d'entrée : audit.py N audite le palier N et écrit audits/palier_NNN.md."""
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
     palier = int(sys.argv[1])

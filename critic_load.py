@@ -19,6 +19,7 @@ SCI_VERDICTS = {"coherente", "douteuse", "incoherente", "invérifiable", "inveri
 
 
 def ensure_tables(con):
+    """Crée les tables des critiques si elles n'existent pas encore."""
     con.executescript("""
     CREATE TABLE IF NOT EXISTS critiques (
         id INTEGER PRIMARY KEY, paper_id INTEGER NOT NULL REFERENCES papers(id) ON DELETE CASCADE,
@@ -46,6 +47,7 @@ def ensure_tables(con):
 
 
 def main():
+    """Point d'entrée : vérifie que chaque passage cité par un critique existe dans l'article, puis charge les critiques."""
     pmcid = sys.argv[1]
     con = db.connect()
     ensure_tables(con)

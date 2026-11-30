@@ -14,6 +14,7 @@ from load import insert, validate  # noqa: E402
 
 
 def main():
+    """Point d'entrée : recharge toutes les extractions, par exemple après une modification de load.py."""
     con = db.connect()
     bad = 0
     for r in con.execute("SELECT pmcid FROM papers WHERE status='extracted' ORDER BY seq").fetchall():

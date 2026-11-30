@@ -30,6 +30,7 @@ MARK_REFS = False   # mis a True par enrich.references() le temps d'ecrire corpu
 
 
 def local(tag):
+    """Donne le nom court d'une balise XML, sans son préfixe technique."""
     return tag.rsplit("}", 1)[-1] if isinstance(tag, str) else ""
 
 
@@ -51,6 +52,7 @@ def flat(el, skip_refs=True):
     parts = []
 
     def walk(e):
+        """Parcourt un morceau de XML et récupère son texte, en sautant les renvois bibliographiques."""
         name = local(e.tag)
         if name == "xref" and skip_refs and e.get("ref-type") == "bibr":
             # enrich.py produit une copie du texte ou les renvois bibliographiques sont marques [[id]]
@@ -71,6 +73,7 @@ def flat(el, skip_refs=True):
 
 
 def table_lines(tw):
+    """Transforme un tableau XML en lignes lisibles : « [TABLE] titre », puis une ligne par rangée (cellules séparées par « | »)."""
     lines = []
     label = tw.find("label")
     caption = tw.find("caption")
@@ -85,6 +88,7 @@ def table_lines(tw):
 
 
 def walk_body(el, lines, depth=0):
+    """Parcourt le corps de l'article : titres de section en « ## », un paragraphe par ligne, tableaux mis à plat."""
     for child in el:
         name = local(child.tag)
         if name == "sec":
@@ -170,6 +174,7 @@ def param_score(text):
 
 
 def rescore(con):
+    """Recalcule le score des articles en attente (sert à choisir lesquels traiter en premier)."""
     for r in con.execute("SELECT pmcid FROM papers WHERE status IN ('queued', 'in_progress')").fetchall():
         path = db.TEXT_DIR / f"{r['pmcid']}.txt"
         if path.exists():
@@ -179,6 +184,7 @@ def rescore(con):
 
 
 def main():
+    """Point d'entrée : convertit tous les XML téléchargés en texte et les met dans la file d'attente."""
     con = db.connect()
     if sys.argv[1:] == ["rescore"]:
         return rescore(con)

@@ -37,6 +37,7 @@ EXP_SEC = re.compile(r"^## .*(experiment|method|synthes|preparation|materials an
 
 
 def norm(x):
+    """Met un nombre en forme comparable (virgule, signe moins typographique)."""
     try:
         v = float(str(x).replace(",", ".").replace("−", "-").replace("–", "-"))
     except ValueError:
@@ -49,6 +50,7 @@ def json_numbers(d):
     out = set()
 
     def walk(o, key=""):
+        """Parcourt l'extraction et collecte ses nombres, sauf ceux des citations et annotations."""
         if isinstance(o, dict):
             for k, v in o.items():
                 if k in ("quote", "supplier_quote", "issue", "text"):  # citations, doutes et annotations
@@ -102,12 +104,14 @@ def text_numbers(txt):
 
 
 def cover(pmcid, d=None):
+    """Pour un article : quels nombres du texte se retrouvent dans l'extraction."""
     txt = open(f"corpus/text/{pmcid}.txt", encoding="utf-8", errors="ignore").read()
     if d is None:
         d = json.load(open(f"extractions/{pmcid}.json", encoding="utf-8"))
     J = json_numbers(d)
     T, R, E = text_numbers(txt)
     def part(L):
+        """Compte les nombres trouvés et manquants d'une catégorie."""
         miss = [(n, p) for n, p in L if n not in J]
         return dict(total=len(L), manquants=len(miss), pct=round(100.0 * (len(L) - len(miss)) / len(L), 1) if L else None), miss
     t, tm = part(T)
@@ -117,6 +121,7 @@ def cover(pmcid, d=None):
 
 
 def main():
+    """Point d'entrée : mesure la couverture d'un article ou de toute la base."""
     if len(sys.argv) > 1:
         x = sys.argv[1]
         d = None
@@ -139,6 +144,7 @@ def main():
         rows.append(dict(pmcid=x, **{f"{k}_{m}": v[m] for k, v in cv.items() for m in ("total", "manquants", "pct")}))
     json.dump(rows, open("docs/audit_contenu/data/couverture_valeurs.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     def agg(k):
+        """Additionne trouvés et manquants sur toutes les publications."""
         tot = sum(r[f"{k}_total"] for r in rows)
         mi = sum(r[f"{k}_manquants"] for r in rows)
         return tot, mi, round(100.0 * (tot - mi) / max(tot, 1), 1)

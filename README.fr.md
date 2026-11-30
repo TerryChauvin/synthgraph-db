@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">English</a> · <b>Français</b> · <a href="#résumé">Résumé</a> · <a href="#analysis">Résultats</a> · <a href="#1-pourquoi-cette-base">Méthodologie</a></p>
+<p align="center"><a href="README.md">English</a> · <b>Français</b> · <a href="#résumé">Résumé</a> · <a href="#analysis">Résultats</a> · <a href="#1-pourquoi-cette-base">Méthodologie</a> · <a href="ARCHITECTURE.md">Architecture (code, agents, pipeline)</a></p>
 
 # Base de voies de synthèse de matériaux — méthodologie d'extraction et de vérification par pipeline multi-agent (v1)
 

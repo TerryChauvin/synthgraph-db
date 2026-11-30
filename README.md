@@ -1,4 +1,4 @@
-<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="#summary">Summary</a> · <a href="#analysis">Results</a> · <a href="#1-why-this-database">Methodology</a></p>
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="#summary">Summary</a> · <a href="#analysis">Results</a> · <a href="#1-why-this-database">Methodology</a> · <a href="ARCHITECTURE.md">Architecture (code, agents, pipeline)</a></p>
 
 # Materials Synthesis Routes Database — methodology of a multi-agent extraction and verification pipeline (v1)
 

@@ -128,6 +128,7 @@ ELEM_RE = re.compile(r"(?<![a-z])(He|Li|Be|Ne|Na|Mg|Al|Si|Cl|Ar|Ca|Sc|Ti|Cr|Mn|F
 
 
 def canon_from(rules, text, default):
+    """Range un texte dans une catégorie selon la première règle (motif) qui lui correspond."""
     if not text:
         return default
     for c, r in rules:
@@ -137,6 +138,7 @@ def canon_from(rules, text, default):
 
 
 def norm_unit(u):
+    """Écrit une unité de façon uniforme (mg mL−1, mg·mL⁻¹ et mg/mL deviennent la même chose)."""
     if not u:
         return ""
     u = u.replace("−", "-").replace("–", "-").replace("⁻", "-").replace("²", "2").replace("³", "3").replace("℃", "°C").replace("μ", "µ")
@@ -148,6 +150,7 @@ def norm_unit(u):
 
 
 def to_hours(v, u):
+    """Convertit une durée en heures."""
     u = (u or "").lower()
     if v is None:
         return None
@@ -165,6 +168,7 @@ def to_hours(v, u):
 
 
 def to_celsius(v, u):
+    """Convertit une température en degrés Celsius."""
     if v is None:
         return None
     if u == "K":
@@ -173,21 +177,25 @@ def to_celsius(v, u):
 
 
 def pct(a, b):
+    """Pourcentage a/b arrondi à une décimale."""
     return round(100.0 * a / b, 1) if b else None
 
 
 def quantiles(xs):
+    """Renvoie le premier quartile, la médiane et le troisième quartile d'une liste."""
     xs = sorted(xs)
     if not xs:
         return (None, None, None)
     n = len(xs)
     def q(p):
+        """Valeur de la liste triée à la position p (entre 0 et 1)."""
         return xs[min(n - 1, int(p * n))]
     return (q(0.1), statistics.median(xs), q(0.9))
 
 
 # ---------------------------------------------------------------- main
 def main():
+    """Point d'entrée : calcule tous les jeux de données de l'audit de contenu (base en lecture seule)."""
     ap = argparse.ArgumentParser()
     ap.add_argument("--db", default="synthese.db")
     ap.add_argument("--out", default="docs/audit_contenu/data")
@@ -211,12 +219,14 @@ def main():
             children[r["parent"]].append(r["id"])
 
     def tree(rid):
+        """Une voie et toutes ses branches, petites-branches comprises."""
         out = [rid]
         for ch in children.get(rid, []):
             out += tree(ch)
         return out
 
     def ancestors(rid):
+        """Une voie et tous ses parents, jusqu'à la voie de base."""
         out = [rid]
         while routes[rid]["parent"]:
             rid = routes[rid]["parent"]
@@ -283,6 +293,7 @@ def main():
 
     # per-route tree props, conditions
     def route_props(rid):
+        """Propriétés mesurées sur une voie et ses branches."""
         s = set()
         for t in tree(rid):
             for o in outcomes[t]:
@@ -290,6 +301,7 @@ def main():
         return s
 
     def route_conditions(rid):
+        """Résume les conditions d'une voie : température maximale, durée, atmosphère, pH, autoclave…"""
         ids = ancestors(rid)
         tmax, tstep, dur, nsteps, atm, autoclave, ph, stir, hr, conc, ratio, vol, press = None, None, 0.0, 0, [], False, None, None, None, 0, 0, None, None
         for r2 in ids:
@@ -337,6 +349,7 @@ def main():
                     atmosphere=atm1, atmospheres=",".join(atmc), autoclave=autoclave, ph=ph, agitation_rpm=stir, rampe_C_min=hr, n_concentrations=conc, n_rapports_molaires=ratio, volume_max_mL=vol, pression=press, solvant=solv1, solvants=",".join(sorted(set(solv))))
 
     def signature(rid):
+        """Devine le type de synthèse d'une voie à partir de ses actions, équipements et conditions."""
         ids = ancestors(rid)
         acts = [a for r2 in ids for _, _, a in steps[r2]]
         eq = [t for r2 in ids for _, sid, _ in steps[r2] for t in equip[sid]]
@@ -650,6 +663,7 @@ def bundle(D, out):
     B["resume"] = D["summary"]
     rep = []
     def add(table, rows, cle, n, pct=None, extra=None):
+        """Ajoute des lignes au tableau récapitulatif."""
         for r in rows:
             rep.append(dict(table=table, cle=str(r[cle]), n=r[n], pct=r.get(pct) if pct else None, extra=(r.get(extra) if extra else None)))
     add("annee", D["by_year"], "annee", "publications"); add("revue", D["by_journal"], "revue", "publications"); add("famille_requete", D["by_family_query"], "famille_requete", "publications")
@@ -665,6 +679,7 @@ def bundle(D, out):
     B["familles"] = D["by_family"]
     cr = []
     def cross(table, rows, a_, b_, n, c=None, flag=None, ordre=None, total=None):
+        """Ajoute des lignes au tableau croisé (deux critères à la fois)."""
         for r in rows:
             cr.append(dict(table=table, a=str(r[a_]), b=str(r[b_]), c=str(r[c]) if c else "", n=r[n], flag=bool(r[flag]) if flag else None, ordre=r.get(ordre) if ordre else None, total=r.get(total) if total else None))
     cross("famille_methode", D["famille_methode"], "famille", "methode", "voies", flag="trou"); cross("concordance", D["concordance"], "methode", "signature", "voies", flag="concordant")

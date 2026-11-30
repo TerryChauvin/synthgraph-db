@@ -35,6 +35,7 @@ ESS = {
 GENERIC = ["temperature", "duration", "atmosphere", "stirring_speed", "heating_rate", "concentration", "volume", "ph", "addition_rate", "pressure", "cooling_rate", "repetitions", "centrifuge_speed", "wash_solvent", "power", "gas_flow", "molar_ratio", "fill_fraction", "speed", "spin_speed", "frequency"]
 
 def main():
+    """Point d'entrée : pour chaque méthode, quels paramètres essentiels sont cités, déclarés absents ou oubliés."""
     c = sqlite3.connect("synthese.db"); q = lambda s, *a: c.execute(s, a).fetchall()
     base = q("select r.id, r.method from synthesis_routes r join papers p on p.id=r.paper_id where p.critic_status='done' and r.parent_route_id is null and r.kind='material'")
     cited, declared = collections.defaultdict(set), collections.defaultdict(set)

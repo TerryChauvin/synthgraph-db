@@ -60,12 +60,14 @@ CARAC = {  # technique → réglages attendus (regex dans conditions et dans le 
 
 
 def main():
+    """Point d'entrée : mesure si les grilles de réglages sont remplies et si les « non cité » sont justes."""
     c = sqlite3.connect("synthese.db")
     q = lambda s, *a: c.execute(s, a).fetchall()
     pids = {r[0]: r[1] for r in q("SELECT id, pmcid FROM papers WHERE status='extracted' AND format_version>=2")}
     texts = {}
 
     def text(p):
+        """Texte d'un article, lu une seule fois puis gardé en mémoire."""
         if p not in texts:
             f = f"corpus/text/{p}.txt"
             texts[p] = open(f, encoding="utf-8", errors="ignore").read() if os.path.exists(f) else ""

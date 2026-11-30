@@ -24,6 +24,7 @@ UA = {"User-Agent": "synthese-materiaux/1.0" + (f" (mailto:{os.environ['CROSSREF
 
 
 def sources(con, where, args):
+    """Rassemble les sources citées par le critique scientifique (sans doublon)."""
     seen = {}
     for pmcid, checks, srcs in con.execute(
             "SELECT p.pmcid, pl.checks_json, pl.sources_json FROM plausibility pl JOIN papers p ON p.id=pl.paper_id "
@@ -48,6 +49,9 @@ def simplify(title):
 
 
 def check(doi):
+    """Titre et annee Crossref. Un 404 est definitif ; une erreur reseau, un 429 ou un 5xx est relance
+    trois fois (2, 8, 30 s) avant de conclure : sinon le DOI tombait a tort sur le repli doi.org.
+    """
     url = f"https://api.crossref.org/works/{urllib.parse.quote(doi)}"
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
         m = json.load(r)["message"]
@@ -69,6 +73,7 @@ def lookup(title):
 
 
 def main():
+    """Point d'entrée : vérifie les DOI d'un article ou d'un échantillon tiré dans un palier (base ouverte en lecture seule)."""
     a = sys.argv[1:]
     con = db.connect()
     if a[:1] == ["--palier"]:

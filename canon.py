@@ -66,6 +66,7 @@ PARAM_GROUPS = {c: g for c, g, _ in PARAM_RULES}
 
 
 def norm_name(n):
+    """Met un nom en forme standard : minuscules, espaces et tirets remplacés par « _ »."""
     return re.sub(r"[\s\-]+", "_", (n or "").strip().lower())
 
 
@@ -198,6 +199,7 @@ def canon_prop(p):
 # ---------------------------------------------------------------- base
 
 def ensure_columns(con):
+    """Ajoute à la base les colonnes des noms canoniques si elles manquent."""
     for table, column, decl in (("parameters", "name_canon", "TEXT"), ("outcomes", "property_canon", "TEXT"),
                                 ("outcomes", "property_group", "TEXT")):
         if column not in [r[1] for r in con.execute(f"PRAGMA table_info({table})")]:
@@ -219,6 +221,7 @@ def apply_paper(con, paper_id):
 
 
 def rebuild_vocabulaire(con):
+    """Reconstruit la table de correspondance nom brut → nom canonique, avec le nombre d'occurrences."""
     con.execute("DELETE FROM vocabulaire")
     con.executemany("INSERT INTO vocabulaire VALUES ('parameter', ?, ?, ?, ?)",
                     [(n, canon_param(n), PARAM_GROUPS.get(canon_param(n), "autre"), k) for n, k in
@@ -229,6 +232,7 @@ def rebuild_vocabulaire(con):
 
 
 def apply_all(con):
+    """Applique les règles de nommage à toute la base."""
     ensure_columns(con)
     con.executemany("UPDATE parameters SET name_canon = ? WHERE name = ?",
                     [(canon_param(n), n) for (n,) in con.execute("SELECT DISTINCT name FROM parameters")])
@@ -239,6 +243,7 @@ def apply_all(con):
 
 
 def coverage(con):
+    """Mesure la part des noms qui n'ont pas encore de nom canonique (classés « autre »)."""
     out = {}
     for kind in ("parameter", "property"):
         tot = con.execute("SELECT SUM(n) FROM vocabulaire WHERE kind=?", (kind,)).fetchone()[0] or 0
@@ -250,6 +255,7 @@ def coverage(con):
 
 
 def export(con):
+    """Exporte les correspondances en fichiers CSV dans docs/vocabulaire/."""
     d = ROOT / "docs" / "vocabulaire"
     d.mkdir(parents=True, exist_ok=True)
     for kind, fn in (("parameter", "parametres.csv"), ("property", "proprietes.csv")):
@@ -279,6 +285,7 @@ def export(con):
 
 
 def main():
+    """Point d'entrée : « apply » met à jour la base, « export » écrit les CSV."""
     sys.path.insert(0, str(ROOT))
     import db
     con = db.connect()

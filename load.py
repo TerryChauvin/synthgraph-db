@@ -42,6 +42,7 @@ EXPECTED_ROUTE = ["yield"]
 
 
 def expected_slots(action):
+    """Dit quels réglages on attend pour une étape (par exemple température et durée pour un chauffage)."""
     for pattern, slots in EXPECTED_STEP:
         if pattern.search(action or ""):
             return slots
@@ -79,6 +80,7 @@ def to_si(name, value, unit):
 
 
 def number_forms(v):
+    """Liste les façons d'écrire un nombre (1000, 1,000, 1 000) pour le retrouver dans la citation."""
     forms = set()
     if float(v).is_integer():
         i = int(v)
@@ -106,16 +108,20 @@ def number_forms(v):
 
 
 class Checker:
+    """Carnet de contrôle d'une extraction : note les erreurs (bloquantes) et les avertissements."""
     def __init__(self, pmcid):
+        """Prépare le contrôle : charge le texte de l'article qui servira de référence pour les citations."""
         self.pmcid = pmcid
         self.flat, self.raw = db.load_text(pmcid)
         self.errors, self.warnings = [], []
         self.n_quotes = 0
 
     def err(self, where, msg):
+        """Note une erreur ; une seule erreur suffit à refuser le chargement."""
         self.errors.append(f"{where}: {msg}")
 
     def warn(self, where, msg):
+        """Note un avertissement : signalé, mais n'empêche pas le chargement."""
         self.warnings.append(f"{where}: {msg}")
 
     def quote(self, where, obj, required=True):
@@ -142,6 +148,7 @@ class Checker:
         return q, db.section_at(self.raw, pos), pos, pos + len(q)
 
     def number(self, where, obj, key="value_num"):
+        """Vérifie qu'une valeur est bien un nombre et qu'on le retrouve écrit dans sa citation."""
         v = obj.get(key)
         if v is None:
             return None
@@ -158,6 +165,11 @@ class Checker:
 
 
 def validate(pmcid, data):
+    """Contrôle complet d'une extraction (formats 1 et 2), environ 70 vérifications.
+
+    Structure des voies et des branches, citations exactes, grille de reproductibilité,
+    valeurs physiquement possibles, annotations obligatoires. Renvoie le carnet et l'ordre des voies.
+    """
     c = Checker(pmcid)
     if data.get("pmcid") != pmcid:
         c.err("pmcid", f"attendu {pmcid}, trouve {data.get('pmcid')!r}")
@@ -190,6 +202,7 @@ def validate(pmcid, data):
             order.append(x)
 
     def source(r, key):
+        """Remonte de branche en parent jusqu'à la voie qui contient l'information demandée."""
         while r is not None and not r.get(key):
             r = by_label.get(r.get("parent")) if r.get("parent") else None
         return r
@@ -408,6 +421,7 @@ _VOCAB = None
 
 
 def vocab_index():
+    """Charge une fois pour toutes la liste officielle des noms (vocabulaire contrôlé, format 3)."""
     global _VOCAB
     if _VOCAB is None:
         import vocab
@@ -432,6 +446,7 @@ def vocab_name(typ, name, prefix_ok=False):
 
 
 def action_slots(action):
+    """Réglages attendus pour une action du vocabulaire officiel (format 3)."""
     name = vocab_name("action", action or "")
     if name is None:
         return []
@@ -558,6 +573,7 @@ def validate_v3(c, data, order, by_label):
 def completeness(route, by_label):
     """Part des informations necessaires a la reproduction qui sont presentes (0-1)."""
     def inherited(key):
+        """Va chercher chez le parent le plus proche une information que la branche ne répète pas."""
         r = route
         while r is not None and not r.get(key):
             r = by_label.get(r.get("parent")) if r.get("parent") else None
@@ -585,6 +601,7 @@ def completeness(route, by_label):
 
 
 def material_id(con, m):
+    """Retrouve le matériau en base (nom, formule, phase, morphologie) ou le crée s'il est nouveau."""
     vals = (m.get("name"), m.get("formula"), m.get("phase"), m.get("morphology"))
     row = con.execute("SELECT id FROM materials WHERE name IS ? AND formula IS ? AND phase IS ?"
                       " AND morphology IS ?", vals).fetchone()
@@ -598,6 +615,10 @@ def material_id(con, m):
 
 
 def insert(con, pmcid, data, order, c):
+    """Écrit l'extraction dans la base : efface l'ancienne version de l'article puis réinsère tout.
+
+    Les doutes déjà tranchés par l'orchestrateur sont conservés.
+    """
     paper = con.execute("SELECT * FROM papers WHERE pmcid = ?", (pmcid,)).fetchone()
     if paper is None:
         raise SystemExit(f"{pmcid} absent de la table papers")
@@ -612,6 +633,7 @@ def insert(con, pmcid, data, order, c):
     char_db = {}   # id de mesure (format 3) -> characterizations.id
 
     def q(obj, required=True):
+        """Raccourci : vérifie une citation pendant l'écriture en base et renvoie sa position."""
         return c.quote("", obj, required)
 
     for r in order:
@@ -734,6 +756,7 @@ def insert(con, pmcid, data, order, c):
 
 
 def main():
+    """Point d'entrée : « check » contrôle sans rien écrire, « load » contrôle puis charge."""
     if len(sys.argv) != 3 or sys.argv[1] not in ("check", "load"):
         raise SystemExit(__doc__)
     mode, pmcid = sys.argv[1], sys.argv[2]

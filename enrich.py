@@ -38,6 +38,7 @@ MARK_CAPTIONS, MARK_FOOT, MARK_SI = "## Figure captions", "## Table footnotes", 
 
 
 def parse(pmcid):
+    """Lit le XML d'un article ; refuse les fichiers qui déclarent des entités (protection contre les XML piégés)."""
     data = (db.XML_DIR / f"{pmcid}.xml").read_bytes()
     if b"<!ENTITY" in data:
         return None
@@ -53,6 +54,7 @@ def flat_all(el):
 
 
 def captions_and_footnotes(root):
+    """Récupère les légendes des figures et les notes sous les tableaux."""
     caps, foots = [], []
     for fig in root.iter("fig"):
         label, cap = fig.find("label"), fig.find("caption")
@@ -72,6 +74,7 @@ def captions_and_footnotes(root):
 
 
 def s3_keys(pmcid):
+    """Liste les fichiers de l'article disponibles sur le dépôt public de PMC (annexes, figures)."""
     keys, token = [], None
     while True:
         params = {"list-type": 2, "prefix": f"{pmcid}."}
@@ -171,6 +174,10 @@ def references(pmcid, root):
 
 
 def enrich(con, pmcid, with_si=True):
+    """Complète le texte d'un article avec légendes, notes et annexes, toujours à la FIN du fichier.
+
+    Ajouter à la fin ne déplace pas les citations déjà enregistrées.
+    """
     path = db.TEXT_DIR / f"{pmcid}.txt"
     root = parse(pmcid)
     if root is None or not path.exists():
@@ -204,6 +211,7 @@ def enrich(con, pmcid, with_si=True):
 
 
 def figures(pmcid):
+    """Télécharge les images des figures dans corpus/fig/<PMCID>/."""
     out = FIG_DIR / pmcid
     out.mkdir(parents=True, exist_ok=True)
     n = 0
@@ -217,6 +225,7 @@ def figures(pmcid):
 
 
 def main():
+    """Point d'entrée : enrichit tous les articles, un seul, ou télécharge ses figures (figs)."""
     args = sys.argv[1:]
     if args[:1] == ["figs"]:
         return [figures(p) for p in args[1:]]

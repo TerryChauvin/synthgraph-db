@@ -25,6 +25,7 @@ PRIX = {"sonnet": dict(modele="Claude Sonnet 5.5", entree=2.0, sortie=10.0, cach
 
 
 def jaccard(groups, min_n=5):
+    """Similarité moyenne (indice de Jaccard) entre les voies d'un même groupe : part des paramètres en commun."""
     tot, w, det = 0.0, 0, []
     for k, sets in sorted(groups.items(), key=lambda x: -len(x[1])):
         sets = [s for s in sets if s]
@@ -37,6 +38,7 @@ def jaccard(groups, min_n=5):
 
 
 def main():
+    """Point d'entrée : calcule les chiffres clés (publications, voies, matériaux, coût)."""
     c = sqlite3.connect(f"file:{os.path.join(ROOT, 'synthese.db')}?mode=ro", uri=True); q = lambda s, *a: c.execute(s, a).fetchall()
     pubs = q("select count(*) from papers where status='extracted'")[0][0]
     voies = q("select count(*) from synthesis_routes r join papers p on p.id=r.paper_id where p.status='extracted'")[0][0]

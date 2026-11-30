@@ -39,6 +39,7 @@ def needs_full_review(pmcid, seq):
 
 
 def status(con):
+    """Fait le point : combien d'articles en attente, en cours, extraits, rejetés ; écrit STATE.json."""
     one = lambda sql: con.execute(sql).fetchone()[0]
     by_status = dict(con.execute("SELECT status, COUNT(*) FROM papers GROUP BY status").fetchall())
     extracted = by_status.get("extracted", 0)
@@ -90,6 +91,7 @@ def status(con):
 
 
 def next_papers(con, n):
+    """Choisit les prochains articles : d'abord ceux interrompus, puis ceux de la famille la moins représentée."""
     rows = [r["pmcid"] for r in con.execute(
         "SELECT pmcid FROM papers WHERE status='in_progress' ORDER BY id LIMIT ?", (n,))]
     while len(rows) < n:
@@ -108,6 +110,7 @@ def next_papers(con, n):
 
 
 def main():
+    """Point d'entrée : status, next, reject, review, critic… (voir la docstring du module)."""
     a = sys.argv[1:]
     if not a:
         raise SystemExit(__doc__)

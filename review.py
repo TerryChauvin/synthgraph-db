@@ -14,11 +14,13 @@ import db  # noqa: E402
 
 
 def val(o, num="value_num", text="value_text"):
+    """Écrit une valeur et son unité en texte court."""
     v = o.get(num) if o.get(num) is not None else o.get(text)
     return f"{v} {o.get('unit') or ''}".strip()
 
 
 def main():
+    """Point d'entrée : affiche une extraction, une ligne par valeur, avec ou sans citations."""
     pmcid = sys.argv[1]
     brief = len(sys.argv) > 2 and sys.argv[2] == "doubts"
     # mode science : les citations sont retirees des lignes affichees (le critique scientifique n'en a pas besoin)

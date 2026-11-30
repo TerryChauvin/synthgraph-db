@@ -13,11 +13,13 @@ NC = "**non cité**"
 
 
 def val(num, text, unit):
+    """Écrit une valeur et son unité en texte court."""
     v = f"{num:g}" if num is not None else (text or "")
     return f"{v} {unit or ''}".strip()
 
 
 def fiche(con, paper):
+    """Rédige la fiche d'une publication : chaque voie, chaque étape, ses réglages et ce que l'article ne dit pas."""
     q = lambda sql, *a: con.execute(sql, a).fetchall()
     out = [f"# {paper['title']}", "",
            f"{paper['authors'] or ''} — *{paper['journal'] or ''}*, {paper['year'] or ''}. "
@@ -92,6 +94,7 @@ def fiche(con, paper):
 
 
 def main():
+    """Point d'entrée : fiche d'une publication, ou de toutes."""
     con = db.connect()
     target = db.ROOT / "fiches"
     target.mkdir(exist_ok=True)

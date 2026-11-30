@@ -14,14 +14,17 @@ TOKRE = re.compile(r"[a-z0-9]+")
 
 
 def toks(*s):
+    """Découpe des textes en mots (pour comparer des noms de voies)."""
     return set(t for x in s if x for t in TOKRE.findall(str(x).lower()) if len(t) > 1)
 
 
 def jac(a, b):
+    """Part de mots en commun entre deux ensembles (indice de Jaccard)."""
     return len(a & b) / len(a | b) if a | b else 0.0
 
 
 def close(a, b):
+    """Dit si deux nombres sont égaux à 2 % près."""
     return abs(a - b) <= max(1e-9, 0.02 * max(abs(a), abs(b)))
 
 
@@ -74,9 +77,11 @@ def compare(pmcid, O=None, B=None):
     O = O or json.load(open(f"extractions/{pmcid}.json")); B = B or json.load(open(f"audits/verification/aveugle/{pmcid}.json"))
     ro, rb = O.get("routes") or [], B.get("routes") or []
     def key(r):
+        """Mots qui identifient une voie (libellé, nom et formule du matériau)."""
         return toks(r.get("label"), (r.get("material") or {}).get("name"), (r.get("material") or {}).get("formula"))
 
     def rkey(r):
+        """Mots qui identifient les réactifs d'une voie."""
         k = set()
         for g in (r.get("reagents") or [])[:8]:
             k |= toks(g.get("name"), g.get("formula"))
@@ -122,6 +127,7 @@ def compare(pmcid, O=None, B=None):
 
 
 def main():
+    """Point d'entrée : compare chaque ré-extraction à l'aveugle avec l'extraction en base."""
     ids = sys.argv[1:] or sorted(os.path.basename(f)[:-5] for f in glob.glob("audits/verification/aveugle/*.json"))
     rows = [compare(p) for p in ids if os.path.exists(f"extractions/{p}.json")]
     out = "docs/audit_contenu/data/verif_reextraction.json"

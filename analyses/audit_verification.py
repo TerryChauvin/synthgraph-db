@@ -58,10 +58,12 @@ def parse_formula(f):
 
 
 def molar_mass(comp):
+    """Masse molaire d'une composition (g/mol)."""
     return sum(MASSES[k] * v for k, v in comp.items())
 
 
 def moles(amount, unit, comp):
+    """Convertit une quantité de réactif (mol, mmol, g, mg) en moles."""
     u = (unit or "").strip().lower().replace("μ", "µ")
     if amount is None:
         return None
@@ -78,6 +80,7 @@ def moles(amount, unit, comp):
 
 
 def num(s):
+    """Extrait le premier nombre d'un texte (accepte la virgule décimale)."""
     if s is None:
         return None
     m = re.search(r"-?\d+(?:[.,]\d+)?", str(s))
@@ -85,6 +88,7 @@ def num(s):
 
 
 def spearman(x, y):
+    """Corrélation de rang de Spearman : les deux séries montent-elles ensemble ?"""
     n = len(x)
     if n < 3:
         return None

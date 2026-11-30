@@ -27,10 +27,15 @@ for _s in (sys.stdout, sys.stderr):
 
 
 def strip_tags(s):
+    """Enlève les balises HTML d'un texte et remet les caractères spéciaux en clair (&amp; devient &)."""
     return _TAG.sub("", html.unescape(s)) if s else s
 
 
 def connect():
+    """Ouvre la base synthese.db (et crée les dossiers et les tables si besoin).
+
+    Active aussi les clés étrangères et ajoute les colonnes apparues depuis la création de la base.
+    """
     for d in (XML_DIR, TEXT_DIR, PDF_DIR, EXTRACT_DIR, AUDIT_DIR):
         d.mkdir(parents=True, exist_ok=True)
     con = sqlite3.connect(DB_PATH, timeout=60)
@@ -64,6 +69,7 @@ def connect():
 
 
 def now():
+    """Renvoie l'heure actuelle (UTC) sous forme de texte, pour dater les enregistrements."""
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 

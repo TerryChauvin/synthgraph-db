@@ -23,15 +23,19 @@ THEMES = {
 FONT = "font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"
 
 
-def esc(s): return html.escape(str(s), quote=False)
+def esc(s):
+    """Protège un texte avant de le mettre dans du SVG."""
+    return html.escape(str(s), quote=False)
 
 
 def nb(x, lg, dec=0):
+    """Écrit un nombre avec séparateur de milliers, à la française ou à l'anglaise."""
     s = f"{x:,.{dec}f}"
     return s.replace(",", " ").replace(".", ",") if lg == 0 else s
 
 
 def svg(w, h, label, body, th):
+    """Enveloppe commune d'un visuel SVG (taille, couleurs du thème, pointe de flèche)."""
     c = THEMES[th]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{esc(label)}">'
             f'<style>text{{{FONT};fill:{c["tx"]}}}.m{{fill:{c["mut"]}}}</style>'
@@ -41,22 +45,26 @@ def svg(w, h, label, body, th):
 
 
 def box(x, y, w, h, kind, c, rx=8):
+    """Dessine un rectangle coloré selon le type (agent, script, donnée)."""
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{c[kind + "_bg"]}" stroke="{c[kind]}" stroke-width="1.5"/>'
 
 
 def txt(x, y, s, size=13, weight=400, cls="", anchor="start", fill=None):
+    """Écrit un texte dans le SVG."""
     f = f' fill="{fill}"' if fill else ""
     k = f' class="{cls}"' if cls else ""
     return f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}"{k}{f}>{esc(s)}</text>'
 
 
 def arrow(x1, y1, x2, y2, c, dash=False):
+    """Dessine une flèche, pleine ou pointillée."""
     d = ' stroke-dasharray="4 3"' if dash else ""
     return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{c["mut"]}" stroke-width="1.6"{d} marker-end="url(#a)"/>'
 
 
 # ------------------------------------------------------------------ 1. pipeline
 def pipeline(lg, th, S):
+    """Dessine le schéma du pipeline (six étapes) de la page d'accueil."""
     c = THEMES[th]; T = lambda fr, en: (fr, en)[lg]
     W, H = 880, 372
     o = [txt(24, 34, T("Chaque publication passe par six étapes ; aucun agent ne contrôle son propre travail",
@@ -106,6 +114,7 @@ def pipeline(lg, th, S):
 
 # ------------------------------------------------------------------ 2. chiffres clés
 def kpis(lg, th, S, K):
+    """Dessine les chiffres clés de la page d'accueil."""
     c = THEMES[th]; T = lambda fr, en: (fr, en)[lg]
     A = json.load(open(os.path.join(ROOT, "docs/audit_contenu/data/chiffres_accueil.json"), encoding="utf-8"))
     pc = lambda v: T(f"{v:.0f} %", f"{v:.0f}%")
@@ -136,12 +145,14 @@ def kpis(lg, th, S, K):
 
 # ------------------------------------------------------------------ 3. modèle de données
 def modele(lg, th):
+    """Dessine le modèle de données : voie de base, branches, valeurs avec citation."""
     c = THEMES[th]; T = lambda fr, en: (fr, en)[lg]
     W, H = 880, 350
     o = [txt(24, 34, T("Modèle de données : voie de base, branches qui changent une variation, une citation par valeur",
                        "Data model: a base route, branches that change one variation, every value with its quote"), 16, 600)]
 
     def ent(x, y, w, h, kind, title, lines, quote=True):
+        """Dessine une boîte du modèle de données avec son titre et ses lignes."""
         r = [box(x, y, w, h, kind, c), txt(x + 12, y + 22, title, 14, 700, fill=c[kind])]
         for i, l in enumerate(lines): r.append(txt(x + 12, y + 42 + i * 17, l, 12, cls="m"))
         if quote:
@@ -181,6 +192,7 @@ def modele(lg, th):
 
 # ------------------------------------------------------------------ 4. exemple dessiné
 def _example():
+    """Lit l'extraction d'exemple (Sb₂S₃) : voie de base, branches et résultats."""
     d = json.load(open(os.path.join(ROOT, "extractions", EXAMPLE + ".json"), encoding="utf-8"))
     routes = {r["label"]: r for r in d["routes"]}
     base = next(r for r in d["routes"] if r.get("is_baseline") and not r.get("parent"))
@@ -191,10 +203,12 @@ def _example():
 
 
 def _pv(p):
+    """Écrit la valeur d'un paramètre avec son unité."""
     v = p.get("value_num"); return (f"{v:g} {p.get('unit') or ''}".strip() if v is not None else (p.get("value_text") or ""))
 
 
 def exemple(lg, th):
+    """Dessine l'exemple Sb₂S₃ : une voie de base et ses deux branches en température."""
     c = THEMES[th]; T = lambda fr, en: (fr, en)[lg]
     d, base, kids, out, ns = _example()
     W, H = 880, 420
@@ -260,6 +274,7 @@ def exemple(lg, th):
 
 # ------------------------------------------------------------------ 5. pipeline détaillé (consignes et règles strictes)
 def pipeline_detail(lg, th):
+    """Dessine le pipeline détaillé : consignes et règles strictes de chaque agent."""
     c = THEMES[th]; T = lambda fr, en: (fr, en)[lg]
     rows = [
         ("agent", T("1 Extraction", "1 Extraction"), T("Sonnet, sans web", "Sonnet, no web"),

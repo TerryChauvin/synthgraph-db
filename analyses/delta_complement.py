@@ -17,6 +17,7 @@ os.chdir(ROOT)
 
 
 def key_param(p):
+    """Identifiant d'un paramètre (nom, valeur, unité) pour comparer deux versions."""
     return (p.get("name"), p.get("value_num"), p.get("value_text"), p.get("unit"))
 
 
@@ -52,6 +53,7 @@ def items(d):
 
 
 def main():
+    """Point d'entrée : liste les ajouts d'une passe de complément et signale toute suppression."""
     pmcid = sys.argv[1]
     path = f"extractions/{pmcid}.json"
     # --base <commit> : comparer à cette version au lieu de HEAD ; --auto : avant-dernier commit touchant le fichier

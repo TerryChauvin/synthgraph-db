@@ -44,6 +44,7 @@ i.onchange=()=>{S[i.name]=i.value;localStorage.setItem(K,JSON.stringify(S));maj(
 
 
 def main():
+    """Point d'entrée : tire des valeurs au hasard et fabrique une page HTML de vérification humaine."""
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 40
     seed = int(sys.argv[2]) if len(sys.argv) > 2 else random.randrange(10 ** 6)
     con = db.connect()
