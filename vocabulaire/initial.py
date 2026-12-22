@@ -3,7 +3,7 @@
 Types : methode, action (avec ses cases de grille), parametre, propriete (avec les techniques
 qui peuvent la mesurer), technique (avec ses réglages attendus), reglage (réglage de mesure).
 Les noms sont en anglais snake_case, comme dans la base ; les définitions en français.
-`python3 -I vocab.py construire` écrit vocabulaire/vocabulaire.json à partir de ce fichier.
+`python3 -I programmes/vocab.py construire` écrit vocabulaire/vocabulaire.json à partir de ce fichier.
 """
 
 # ---------------------------------------------------------------- méthodes de synthèse

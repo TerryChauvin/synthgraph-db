@@ -65,7 +65,7 @@ flowchart TB
     An4 ~~~ An5
   end
   subgraph B["2 · Extraction, un agent par article"]
-    B1[/"RUNBOOK.md, texte, figures,<br/>extraction modèle"/]:::fich
+    B1[/"consignes/RUNBOOK.md, texte, figures,<br/>extraction modèle"/]:::fich
     Bn1["Le contexte donné à l’agent"]:::note
     B2(["Agent extracteur<br/>Sonnet"]):::agent
     Bn2["Note chaque voie, variante et résultat,<br/>avec la phrase exacte de l’article"]:::note
@@ -109,11 +109,11 @@ flowchart TB
   classDef grp fill:#fafaf7,color:#1a1a1a,stroke:#c9c9c2
   subgraph S["4b · Critique scientifique"]
     direction TB
-    S1[/"PLAUSIBILITE.md, l’article,<br/>références"/]:::fich
+    S1[/"consignes/PLAUSIBILITE.md, l’article,<br/>références"/]:::fich
     Sn1["Est-ce que la chimie tient ?"]:::note
     S2(["Agent science<br/>Opus, avec web"]):::agent
     Sn2["Stœchiométrie, oxydoréduction,<br/>pression, littérature"]:::note
-    S3[/"critiques/PMCID_science.json"/]:::fich
+    S3[/"donnees/critiques/PMCID_science.json"/]:::fich
     Sn3["Son jugement sur chaque voie,<br/>calculs et sources"]:::note
     S1 --> S2
     Sn1 ~~~ Sn2
@@ -122,11 +122,11 @@ flowchart TB
   end
   subgraph F["4a · Critique de fidélité"]
     direction TB
-    F1[/"CRITIQUE.md, l’article,<br/>puis l’extraction"/]:::fich
+    F1[/"consignes/CRITIQUE.md, l’article,<br/>puis l’extraction"/]:::fich
     Fn1["Est-ce bien ce que dit l’article ?"]:::note
     F2(["Agent fidélité<br/>Sonnet, sans web"]):::agent
     Fn2["Cherche les valeurs fausses,<br/>mal attribuées ou oubliées"]:::note
-    F3[/"critiques/PMCID.json"/]:::fich
+    F3[/"donnees/critiques/PMCID.json"/]:::fich
     Fn3["Ses constats, chacun avec<br/>le passage de l’article"]:::note
     F1 --> F2
     Fn1 ~~~ Fn2

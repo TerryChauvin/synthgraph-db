@@ -6,7 +6,7 @@
 
 Esta página es la continuación de la [metodología de la v1](../../README.es.md). Explica **por qué** la base necesita plantillas, **cómo** se han construido y estructurado las plantillas de síntesis y de medida, **qué problemas** ha sacado a la luz su construcción y **cómo** se ha resuelto cada uno. Solo se presentan las decisiones estructurantes, las que fijan una regla; cada una tiene un recuadro «Más detalles» que expone el razonamiento.
 
-> **Estado.** Las plantillas están «propuestas»: releídas y arbitradas por el autor del proyecto, todavía no por expertos externos. El formato v2.1 se ha probado en 50 publicaciones (apartado 7). Los archivos citados son los de la [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (plantillas, vocabulario v3, `load.py` formato 4) y su continuación (`methodologie/RUNBOOK_V2_1.md`).
+> **Estado.** Las plantillas están «propuestas»: releídas y arbitradas por el autor del proyecto, todavía no por expertos externos. El formato v2.1 se ha probado en 50 publicaciones (apartado 7). Los archivos citados son los de la [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (plantillas, vocabulario v3, `load.py` formato 4) y su continuación (`consignes/RUNBOOK_V2_1.md`).
 
 ## Índice
 
@@ -246,7 +246,7 @@ El texto completo de las decisiones propuestas y después validadas, con sus jus
 
 ## 6. La extracción v2.1: cómo se rellena una plantilla
 
-Las plantillas son demasiado largas para entregarlas enteras a cada agente (88 plantillas). El procedimiento validado (consigna [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md)) hace que el agente elija las plantillas tras la lectura y después le entrega solo las casillas útiles:
+Las plantillas son demasiado largas para entregarlas enteras a cada agente (88 plantillas). El procedimiento validado (consigna [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md)) hace que el agente elija las plantillas tras la lectura y después le entrega solo las casillas útiles:
 
 ```mermaid
 sequenceDiagram
@@ -323,7 +323,7 @@ Lo que funciona: la ficha de plantillas por artículo (el agente lee ≈ 14 KB e
 | Control automático de las plantillas | [`v2_1/controle_grilles.md`](../v2_1/controle_grilles.md) |
 | Aplicación de las decisiones | `grilles/appliquer_v2_1.py`, `grilles/conditions_v2_1.py` |
 | Vocabulario controlado (versión 3) | `vocabulaire/vocabulaire.json`, `vocab.py` |
-| Consigna de extracción v2.1 | [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md) |
+| Consigna de extracción v2.1 | [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md) |
 | Controles del formato 4 | `load.py` |
 | Prueba de la v2.1 | [`v2_1/rapport_test_v2_1.md`](../v2_1/rapport_test_v2_1.md) |
 | Evaluación de la v2 | [`audits/v2/rapport.md`](../../audits/v2/rapport.md) |

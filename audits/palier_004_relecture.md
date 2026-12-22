@@ -113,7 +113,7 @@ La quatrième est la fiche PubChem du thioacétamide.
 ## Règles et outils modifiés pendant le palier
 
 - Aucune nouvelle règle au RUNBOOK.
-- **Erreur vue une fois :** l'agent de correction avait ajouté un `step_order` à une variation de réactif du parent (PMC9418622), contre la règle existante. Si elle se répète, il faudra la rappeler dans `methodologie/PROMPT_CORRECTION.md`.
+- **Erreur vue une fois :** l'agent de correction avait ajouté un `step_order` à une variation de réactif du parent (PMC9418622), contre la règle existante. Si elle se répète, il faudra la rappeler dans `PROMPT_CORRECTION.md`.
 - **Piste d'amélioration de `audit.py` :** rattacher les solvants sans `step_order` à l'étape où ils apparaissent dans les citations. Cela supprimerait les faux positifs de température. Ce n'est pas fait, parce que cela toucherait un contrôle.
 
 ## Coût en jetons (agents seuls, hors orchestrateur)

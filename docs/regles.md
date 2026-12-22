@@ -254,7 +254,7 @@ Comment les règles, grilles et noms évoluent sans casser la base.
 
 ## Les règles d'extraction
 
-Ce sont les règles que suit l'agent qui lit l'article. Texte complet donné à l'agent : [`methodologie/RUNBOOK_V2_1.md`](../methodologie/RUNBOOK_V2_1.md).
+Ce sont les règles que suit l'agent qui lit l'article. Texte complet donné à l'agent : [`consignes/RUNBOOK_V2_1.md`](../consignes/RUNBOOK_V2_1.md).
 
 La colonne « Contrôle » dit ce qui se passe si la règle n'est pas suivie : **code** = l'extraction est refusée ; **relecture** = une critique indépendante ou l'audit doit le voir.
 

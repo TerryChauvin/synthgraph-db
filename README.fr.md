@@ -4,7 +4,7 @@
 
 ### Vers un atlas des voies de synthèse des matériaux
 
-> **Données.** La base `synthese.db` (SQLite) est jointe à la version publiée [V1.0](https://github.com/TerryChauvin/synthgraph-db/releases/tag/V1.0). Ce dépôt contient les extractions JSON, les critiques, les journaux de décision, les rapports d'audit, le texte des articles (`corpus/`, sous la licence de chaque article) et le code. Depuis cette version, l'écriture des exposants (`10^n`) a été corrigée dans `extractions/` et `corpus/`. Chaque programme est expliqué dans [ARCHITECTURE.md](ARCHITECTURE.md).
+> **Données.** La base `synthese.db` (SQLite) est jointe à la version publiée [V1.0](https://github.com/TerryChauvin/synthgraph-db/releases/tag/V1.0). Ce dépôt contient les extractions JSON, les critiques, les journaux de décision, les rapports d'audit, le texte des articles (`corpus/`, sous la licence de chaque article) et le code. Depuis cette version, l'écriture des exposants (`10^n`) a été corrigée dans `donnees/extractions/` et `corpus/`. Chaque programme est expliqué dans [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## But
 
@@ -105,7 +105,7 @@ Chaque version avec ses exemples annotés : [les versions en détail](docs/versi
 
 ## Contenu de la dernière version
 
-<!-- Bloc à régénérer à chaque version publiée (analyses/chiffres_accueil.py). -->
+<!-- Bloc à régénérer à chaque version publiée (programmes/analyses/chiffres_accueil.py). -->
 
 **La version publiée est la V1.0.** Elle se télécharge ici : [`synthgraph-db`](https://github.com/TerryChauvin/synthgraph-db).
 
@@ -290,10 +290,10 @@ flowchart LR
   classDef prog fill:#dbe6ff,color:#10204a,stroke:#2456d6
   classDef fich fill:#ecebe6,color:#1a1a1a,stroke:#77756c
   C["Consignes<br/>RUNBOOK, CRITIQUE,<br/>PLAUSIBILITE, PROMPT_*"]:::fich --> A
-  X["Contexte<br/>grilles/, vocabulaire/,<br/>references/"]:::fich --> A
+  X["Contexte<br/>grilles/, vocabulaire/,<br/>consignes/references/"]:::fich --> A
   T["Articles<br/>corpus/"]:::fich --> A
   O["Orchestrateur<br/>CLAUDE.md"]:::orch --> A(["Agents"]):::agent
-  A --> J["Données<br/>extractions/, critiques/,<br/>journaux/"]:::fich
+  A --> J["Données<br/>donnees/ : extractions,<br/>critiques, journaux"]:::fich
   J --> P["Programmes<br/>load.py, audit.py…"]:::prog
   P --> B[("synthese.db")]:::fich
   P --> U["Contrôles<br/>audits/"]:::fich

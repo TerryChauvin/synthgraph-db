@@ -30,8 +30,8 @@ Ce fichier garde **ce que l'auteur du projet a décidé**, avec la date, la rais
 | Date | Question | Décision | Effet |
 |---|---|---|---|
 | 12/10/2026 | La cible est-elle 500 voies ou 500 publications ? | 500 publications, auditées par lots de 50. | 10 lots |
-| 13/10/2026 | Faut-il extraire toutes les cultures d'un article qui produit une enzyme ? | Non : seule la voie réutilisée pour le matériau est gardée. | Exception « bioprocédé » dans `methodologie/RUNBOOK.md` |
-| 14/10/2026 | Comment garder la trace des choix des agents ? | Chaque agent écrit un journal court de ses choix non évidents. | Dossier `journaux/` |
+| 13/10/2026 | Faut-il extraire toutes les cultures d'un article qui produit une enzyme ? | Non : seule la voie réutilisée pour le matériau est gardée. | Exception « bioprocédé » dans `consignes/RUNBOOK.md` |
+| 14/10/2026 | Comment garder la trace des choix des agents ? | Chaque agent écrit un journal court de ses choix non évidents. | Dossier `donnees/journaux/` |
 | 28/10/2026 | Que faire d'un réglage absent de l'article ? | Il est toujours marqué : le trou est une information. | État « non cité » |
 | 28/10/2026 | Un agent peut-il créer un nom ? | Oui, s'il n'existe pas déjà dans la liste et s'il écrit sa définition. Les doublons sont fusionnés à l'audit de 50. | Vocabulaire commun, `vocab.py` |
 | 28/10/2026 | Faut-il garder les valeurs de référence, les statistiques, la littérature et les calculs ? | Oui, chacun à sa place. | Table `comparisons`, voies de calcul |

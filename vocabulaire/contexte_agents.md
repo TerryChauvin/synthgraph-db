@@ -1,6 +1,6 @@
 # Vocabulaire contrôlé (version 3, 2026-12-14)
 
-Prends toujours un nom de cette liste. Si aucun ne convient : `python3 -I vocab.py cherche <PMCID> "<termes>" --type <type>`, puis, seulement si rien ne convient, `python3 -I vocab.py ajoute …` avec une définition (voir RUNBOOK_V2.md).
+Prends toujours un nom de cette liste. Si aucun ne convient : `python3 -I programmes/vocab.py cherche <PMCID> "<termes>" --type <type>`, puis, seulement si rien ne convient, `python3 -I programmes/vocab.py ajoute …` avec une définition (voir consignes/RUNBOOK_V2.md).
 
 ## Méthodes de synthèse (`methods` de la voie)
 

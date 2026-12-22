@@ -190,7 +190,7 @@ a4b5a2	Context<br/>grilles/, vocabulaire/,<br/>references/	Contexto<br/>grilles/
 b81991	Articles<br/>corpus/	Artículos<br/>corpus/
 5b7e3b	Orchestrator<br/>CLAUDE.md	Orquestador<br/>CLAUDE.md
 64acf7	Agents	Agentes
-c84654	Data<br/>extractions/, critiques/,<br/>journaux/	Datos<br/>extractions/, critiques/,<br/>journaux/
+418655	Data<br/>donnees/extractions/, donnees/critiques/,<br/>donnees/journaux/	Datos<br/>donnees/extractions/, donnees/critiques/,<br/>donnees/journaux/
 f12857	Programs<br/>load.py, audit.py…	Programas<br/>load.py, audit.py…
 815e2e	synthese.db	synthese.db
 37cc73	Checks<br/>audits/	Controles<br/>audits/

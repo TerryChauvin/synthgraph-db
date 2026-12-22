@@ -30,8 +30,8 @@ This file keeps **what the project author has decided**, with the date, the reas
 | Date | Question | Decision | Effect |
 |---|---|---|---|
 | 2026-10-12 | Is the target 500 routes or 500 publications? | 500 publications, audited in batches of 50. | 10 batches |
-| 2026-10-13 | Should all the cultures of an article that produces an enzyme be extracted? | No: only the route reused for the material is kept. | 'Bioprocess' exception in `methodologie/RUNBOOK.md` |
-| 2026-10-14 | How to keep a trace of the agents' choices? | Each agent writes a short log of its non-obvious choices. | Folder `journaux/` |
+| 2026-10-13 | Should all the cultures of an article that produces an enzyme be extracted? | No: only the route reused for the material is kept. | 'Bioprocess' exception in `consignes/RUNBOOK.md` |
+| 2026-10-14 | How to keep a trace of the agents' choices? | Each agent writes a short log of its non-obvious choices. | Folder `donnees/journaux/` |
 | 2026-10-28 | What to do with a setting absent from the article? | It is always marked: the gap is information. | 'Not stated' state |
 | 2026-10-28 | Can an agent create a name? | Yes, if it does not already exist in the list and if the agent writes its definition. Duplicates are merged at the 50-publication audit. | Common vocabulary, `vocab.py` |
 | 2026-10-28 | Should reference values, statistics, literature and calculations be kept? | Yes, each in its place. | `comparisons` table, calculation routes |

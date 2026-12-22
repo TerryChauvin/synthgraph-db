@@ -2,7 +2,7 @@
 
 # Puntos que debe resolver el usuario
 
-**Todos resueltos el 14/12/2026** por el usuario, en dos rondas, con el artefacto de decisión (36 puntos agrupados, esquema, argumentos a favor y en contra). Decisiones aplicadas a las plantillas con `grilles/appliquer_v2_1.py` (balance: `grilles/journaux/v2_1_application.md`) y al formato v2.1 (`load.py`, `methodologie/RUNBOOK_V2_1.md`). Los códigos T1 a T8 remiten a las decisiones transversales de `audits/v2/decisions_v2_1.md`.
+**Todos resueltos el 14/12/2026** por el usuario, en dos rondas, con el artefacto de decisión (36 puntos agrupados, esquema, argumentos a favor y en contra). Decisiones aplicadas a las plantillas con `grilles/appliquer_v2_1.py` (balance: `grilles/journaux/v2_1_application.md`) y al formato v2.1 (`load.py`, `consignes/RUNBOOK_V2_1.md`). Los códigos T1 a T8 remiten a las decisiones transversales de `audits/v2/decisions_v2_1.md`.
 
 Cuestiones surgidas al redactar las plantillas. Cada punto indica la propuesta del agente; la decisión se anota aquí y después se aplica a las plantillas JSON.
 
@@ -63,7 +63,7 @@ Cuestiones surgidas al redactar las plantillas. Cada punto indica la propuesta d
 34. **Duplicados entre los lotes A y B**: `analysis_area` (EDS, XPS), `background_subtraction` (SAXS, XPS): un solo nombre cada uno. — **Decisión (14/12/2026):** un solo nombre cada uno (T5).
 35. **Propiedades que faltan**: factor g y concentración de espines (RPE), carbono orgánico total; imanación: ¿sufijos `magnetic_Ms`, `magnetic_Hc`, `magnetic_TB` o propiedades propias? — **Decisión (14/12/2026):** g_factor, spin_concentration, total_organic_carbon; saturation_magnetization, remanent_magnetization, coercivity, blocking_temperature (sin sufijos).
 36. **Tipo de referencia «nota técnica»** para las notas de fabricantes (Shimadzu, Quantum Design), hoy clasificadas como `revue` o `norme`. — **Decisión (14/12/2026):** tipo note_technique (con 18).
-37. Propiedades sin fuente de método: `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` y `hopping_attempt_frequency` (RMN), `dissipation_half_life`, `oxidation_state` por valoración. Referencias incompletas (solo primeros autores, títulos de normas reconstruidos) enumeradas en `journaux/lotB_mesures.md`. Recomendaciones IUPAC (Kon 1989, Harris 2001 y 2008) citadas a partir de sus resúmenes, textos no accesibles desde la nube. — **Decisión (14/12/2026):** anotado (T8).
+37. Propiedades sin fuente de método: `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` y `hopping_attempt_frequency` (RMN), `dissipation_half_life`, `oxidation_state` por valoración. Referencias incompletas (solo primeros autores, títulos de normas reconstruidos) enumeradas en `donnees/journaux/lotB_mesures.md`. Recomendaciones IUPAC (Kon 1989, Harris 2001 y 2008) citadas a partir de sus resúmenes, textos no accesibles desde la nube. — **Decisión (14/12/2026):** anotado (T8).
 38. Incidente: un script del agente del lote B renumeró las referencias de las 11 plantillas del lote A; restaurado por el agente, comprobado por el orquestador (idénticas al commit fc260cd9). — **Decisión (14/12/2026):** nada que decidir.
 
 ## Medidas, lote C (textura, térmicas, superficie, transporte, ensayos funcionales, cálculo)

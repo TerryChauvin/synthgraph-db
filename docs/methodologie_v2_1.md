@@ -6,7 +6,7 @@
 
 Cette page fait suite à la [méthodologie de la v1](../README.fr.md). Elle explique **pourquoi** la base a besoin de grilles, **comment** les grilles de synthèse et de mesure ont été construites et structurées, **quels problèmes** leur construction a fait apparaître, et **comment** chacun a été résolu. Seules les décisions structurantes, celles qui fixent une règle, sont présentées ; chacune a un encadré « Plus de détails » qui donne le raisonnement.
 
-> **Statut.** Les grilles sont « proposées » : relues et arbitrées par l'auteur du projet, pas encore par des experts extérieurs. Le format v2.1 a été testé sur 50 publications (§ 7). Les fichiers cités sont ceux de la [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (grilles, vocabulaire v3, `load.py` format 4) et de sa suite (`methodologie/RUNBOOK_V2_1.md`).
+> **Statut.** Les grilles sont « proposées » : relues et arbitrées par l'auteur du projet, pas encore par des experts extérieurs. Le format v2.1 a été testé sur 50 publications (§ 7). Les fichiers cités sont ceux de la [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (grilles, vocabulaire v3, `load.py` format 4) et de sa suite (`consignes/RUNBOOK_V2_1.md`).
 
 ## Sommaire
 
@@ -246,7 +246,7 @@ Le texte complet des décisions proposées puis validées, avec leurs justificat
 
 ## 6. L'extraction v2.1 : comment une grille est remplie
 
-Les grilles sont trop longues pour être données en entier à chaque agent (88 grilles). Le déroulé validé (consigne [`methodologie/RUNBOOK_V2_1.md`](../methodologie/RUNBOOK_V2_1.md)) fait choisir les grilles par l'agent après lecture, puis lui donne seulement les cases utiles :
+Les grilles sont trop longues pour être données en entier à chaque agent (88 grilles). Le déroulé validé (consigne [`consignes/RUNBOOK_V2_1.md`](../consignes/RUNBOOK_V2_1.md)) fait choisir les grilles par l'agent après lecture, puis lui donne seulement les cases utiles :
 
 ```mermaid
 sequenceDiagram
@@ -323,7 +323,7 @@ Ce qui marche : la fiche de grille par article (l'agent lit ≈ 14 Ko au lieu de
 | Contrôle automatique des grilles | [`v2_1/controle_grilles.md`](v2_1/controle_grilles.md) |
 | Application des décisions | `grilles/appliquer_v2_1.py`, `grilles/conditions_v2_1.py` |
 | Vocabulaire contrôlé (version 3) | `vocabulaire/vocabulaire.json`, `vocab.py` |
-| Consigne d'extraction v2.1 | [`methodologie/RUNBOOK_V2_1.md`](../methodologie/RUNBOOK_V2_1.md) |
+| Consigne d'extraction v2.1 | [`consignes/RUNBOOK_V2_1.md`](../consignes/RUNBOOK_V2_1.md) |
 | Contrôles du format 4 | `load.py` |
 | Test de la v2.1 | [`v2_1/rapport_test_v2_1.md`](v2_1/rapport_test_v2_1.md) |
 | Évaluation de la v2 | [`audits/v2/rapport.md`](../audits/v2/rapport.md) |

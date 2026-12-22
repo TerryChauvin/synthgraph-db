@@ -254,7 +254,7 @@ Cómo evolucionan el vocabulario y las plantillas sin romper la base.
 
 ## Las reglas de extracción
 
-Son las reglas que sigue el agente que lee el artículo. Texto completo entregado al agente: [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md).
+Son las reglas que sigue el agente que lee el artículo. Texto completo entregado al agente: [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md).
 
 La columna «Control» indica qué ocurre si no se sigue la regla: **código** = la extracción se rechaza; **relectura** = debe detectarlo una crítica independiente o la auditoría.
 

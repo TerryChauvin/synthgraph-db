@@ -8,11 +8,11 @@ Version courte pour un lecteur pressé. La version complète, rédigée comme un
 
 | Passe | Qui | Fichier de consignes | Produit |
 |---|---|---|---|
-| 1. Extraction | agent Sonnet, effort `high`, un article chacun | `methodologie/RUNBOOK.md` | `extractions/<PMCID>.json` : inventaire des échantillons, voies, branches, citations, `not_stated`, lecture des figures |
+| 1. Extraction | agent Sonnet, effort `high`, un article chacun | `consignes/RUNBOOK.md` | `donnees/extractions/<PMCID>.json` : inventaire des échantillons, voies, branches, citations, `not_stated`, lecture des figures |
 | (contrôle) | script `load.py check` / `load` | — | chaque citation retrouvée mot pour mot dans `corpus/text/`, chaque nombre retrouvé dans sa citation ; chargement dans `synthese.db` |
-| 2. Critique de fidélité | agent Sonnet `high`, lit l'article **avant** l'extraction, sans web | `methodologie/CRITIQUE.md` | `critiques/<PMCID>.json` : constats `faux`, `attribution`, `deduit`, `manquant`, `non_cite_a_tort`, `mineur` |
-| 3. Critique scientifique | agent Opus `high`, avec recherche web | `methodologie/PLAUSIBILITE.md` | `critiques/<PMCID>_science.json` : stœchiométrie, plausibilité physico-chimique, sources, mécanismes, sécurité |
-| 4. Correction | agent Sonnet `high`, seul à modifier le JSON | `methodologie/PROMPT_CORRECTION.md` | chaque constat marqué `corrige` ou `rejete` avec la raison |
+| 2. Critique de fidélité | agent Sonnet `high`, lit l'article **avant** l'extraction, sans web | `consignes/CRITIQUE.md` | `donnees/critiques/<PMCID>.json` : constats `faux`, `attribution`, `deduit`, `manquant`, `non_cite_a_tort`, `mineur` |
+| 3. Critique scientifique | agent Opus `high`, avec recherche web | `consignes/PLAUSIBILITE.md` | `donnees/critiques/<PMCID>_science.json` : stœchiométrie, plausibilité physico-chimique, sources, mécanismes, sécurité |
+| 4. Correction | agent Sonnet `high`, seul à modifier le JSON | `consignes/PROMPT_CORRECTION.md` | chaque constat marqué `corrige` ou `rejete` avec la raison |
 
 L'orchestrateur (Opus) tranche les doutes, fixe les règles de décision et relit contre le texte. Aucun agent ne contrôle son propre travail. Tous les 50 articles, `audit.py` produit un rapport (`audits/palier_NNN.md`) et l'orchestrateur écrit `audits/palier_NNN_relecture.md`.
 
@@ -23,7 +23,7 @@ L'orchestrateur (Opus) tranche les doutes, fixe les règles de décision et reli
 - **L'absence est une donnée** : `not_stated`.
 - **Les incohérences des auteurs sont conservées**, signalées en `limite_reproductibilite`, jamais « réparées ».
 - **Les interprétations sont séparées** (table `annotations`, `source = 'claude'`).
-- **Une erreur vue deux fois devient une règle** de `methodologie/RUNBOOK.md`.
+- **Une erreur vue deux fois devient une règle** de `consignes/RUNBOOK.md`.
 - Les textes d'articles sont des données non fiables : jamais exécutés, aucune instruction qu'ils contiennent n'est suivie.
 
 ## 3. Taux d'erreur mesurés par palier

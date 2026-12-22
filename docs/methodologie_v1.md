@@ -17,7 +17,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/accueil/chiffres_fr_dark.svg"><img src="img/accueil/chiffres_fr_light.svg" alt="Chiffres clés de la base" width="100%"></picture></p>
 
-<sub>Matériaux : couples (composition, phase) distincts, hors voies « dispositif ». Paramètres et propriétés communs : similarité de Jaccard moyenne entre deux voies de base de la même méthode (ou famille), sur le vocabulaire canonique. Prix : historique complet de <code>audits/jetons.csv</code> (chaque agent), au tarif API catalogue ; le journal ne sépare pas entrée, sortie et cache, d'où la fourchette ; l'orchestrateur et la ré-extraction à l'aveugle ne sont pas comptés. Calcul : <code>analyses/chiffres_accueil.py</code>.</sub>
+<sub>Matériaux : couples (composition, phase) distincts, hors voies « dispositif ». Paramètres et propriétés communs : similarité de Jaccard moyenne entre deux voies de base de la même méthode (ou famille), sur le vocabulaire canonique. Prix : historique complet de <code>audits/jetons.csv</code> (chaque agent), au tarif API catalogue ; le journal ne sépare pas entrée, sortie et cache, d'où la fourchette ; l'orchestrateur et la ré-extraction à l'aveugle ne sont pas comptés. Calcul : <code>programmes/analyses/chiffres_accueil.py</code>.</sub>
 
 ## Le modèle de données
 
@@ -95,7 +95,7 @@ Cible de la v1 : 500 publications, traitées par paliers de 50 publications audi
 ### 2.2 Sélection des articles
 
 - **Filtre** ajouté à chaque requête (`fetch.py`) : `OPEN_ACCESS:y AND IN_EPMC:y AND HAS_FT:y NOT PUB_TYPE:review`, soit des articles originaux, en texte intégral, en accès libre.
-- **Requêtes** : une par famille de matériaux (`queries.txt` : MOF et ZIF, nanoparticules métalliques, oxydes, pérovskites, zéolithes et silices mésoporeuses, chalcogénures et phosphures, carbones, matériaux d'électrode, céramiques, matériaux 2D, points quantiques). Elles visent les articles qui **comparent des conditions de synthèse** (« effect of », « optimization », « synthesis conditions »), car ce sont eux qui portent des branches.
+- **Requêtes** : une par famille de matériaux (`corpus/queries.txt` : MOF et ZIF, nanoparticules métalliques, oxydes, pérovskites, zéolithes et silices mésoporeuses, chalcogénures et phosphures, carbones, matériaux d'électrode, céramiques, matériaux 2D, points quantiques). Elles visent les articles qui **comparent des conditions de synthèse** (« effect of », « optimization », « synthesis conditions »), car ce sont eux qui portent des branches.
 - **Licences** : seules les licences Creative Commons sont retenues. Sur les 500 publications : 366 CC BY, 88 CC BY-NC, 45 CC BY-NC-ND, 1 CC BY-NC-SA. Le texte de `corpus/` reste sous la licence de chaque article ; toute réutilisation doit la respecter.
 - **Rejets** : un article sans synthèse exploitable (hors sujet, simulation, protocole entièrement renvoyé ailleurs) est écarté à l'extraction, avec sa raison écrite (13 rejets sur 513 articles traités).
 
@@ -175,9 +175,9 @@ Le schéma se lit de haut en bas : l'orchestrateur (noir) lance les programmes (
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/accueil/pipeline_detail_fr_dark.svg"><img src="img/accueil/pipeline_detail_fr_light.svg" alt="Pipeline détaillé : consignes et règles de vérification par étape" width="100%"></picture></p>
 
-Chaque agent reçoit des consignes écrites et versionnées (`methodologie/RUNBOOK.md`, `methodologie/CRITIQUE.md`, `methodologie/PLAUSIBILITE.md`, `methodologie/PROMPT_CORRECTION.md`). Il écrit un **journal de décisions** (`journaux/<PMCID>_<passe>.md`, 10 à 30 lignes sur ses choix non évidents). Aucun agent n'est cru sur parole : l'orchestrateur relance lui-même les contrôles et ne lit que les produits (JSON, journal, rapport court).
+Chaque agent reçoit des consignes écrites et versionnées (`consignes/RUNBOOK.md`, `consignes/CRITIQUE.md`, `consignes/PLAUSIBILITE.md`, `consignes/PROMPT_CORRECTION.md`). Il écrit un **journal de décisions** (`donnees/journaux/<PMCID>_<passe>.md`, 10 à 30 lignes sur ses choix non évidents). Aucun agent n'est cru sur parole : l'orchestrateur relance lui-même les contrôles et ne lit que les produits (JSON, journal, rapport court).
 
-#### 4.2.1 Extracteur (`methodologie/RUNBOOK.md`)
+#### 4.2.1 Extracteur (`consignes/RUNBOOK.md`)
 
 Règles absolues :
 
@@ -227,17 +227,17 @@ Un autotest vérifie que chaque cas fautif (citation altérée, nombre absent, b
 - **Relecture intégrale** (chaque valeur comparée à l'article : valeur, unité, étape, branche, citation) des 10 premières publications, puis d'**une publication sur cinq tirée par le hachage SHA-1 de son identifiant** : le tirage est déterministe et ne peut pas être choisi.
 - **Seuil** : si plus de 5 % des valeurs relues sont fausses, tout le lot est relu et la règle qui évite l'erreur est ajoutée aux consignes.
 
-#### 4.2.4 Critique de fidélité (`methodologie/CRITIQUE.md`)
+#### 4.2.4 Critique de fidélité (`consignes/CRITIQUE.md`)
 
 Un second agent lit **l'article avant l'extraction**, dresse sa propre liste d'échantillons, puis cherche, par ordre d'importance : valeur fausse, mauvaise attribution, branche manquante ou inventée, « non dit » à tort, valeur déduite présentée comme citée, étape mal découpée, source de méthode manquante, annotation infidèle. Chaque constat porte une gravité, une certitude et **ce que dit l'article en citation exacte** : `critic_load.py` refuse un constat dont la citation n'est pas dans le texte. Ce critique n'a pas accès au web et ne modifie rien.
 
-#### 4.2.5 Critique scientifique (`methodologie/PLAUSIBILITE.md`)
+#### 4.2.5 Critique scientifique (`consignes/PLAUSIBILITE.md`)
 
 Un troisième agent juge le **protocole des auteurs**, voie par voie : température contre récipient (point d'ébullition, autoclave), quantités converties en moles et comparées à la formule visée, grandeurs dérivées recalculées (Bragg, Scherrer, rendement), vocabulaire physique, témoin qui change plusieurs variables, cohérence entre sections, preuve discriminante, sécurité non écrite. Trois règles le rendent contrôlable :
 
 - **calculs posés** (entrées, formule, résultat, source de chaque constante) pour être recomptés ;
 - **sources vérifiables** (titre, auteurs, année, DOI) ; une référence introuvable est déclarée, jamais inventée ;
-- **bibliothèque avant le web** : `references/fondateurs.md` (papiers fondateurs par famille, DOI vérifiés sur Crossref) et `references/constantes.md` ; une dizaine de recherches web par article au plus.
+- **bibliothèque avant le web** : `consignes/references/fondateurs.md` (papiers fondateurs par famille, DOI vérifiés sur Crossref) et `consignes/references/constantes.md` ; une dizaine de recherches web par article au plus.
 
 Chaque voie reçoit un verdict (cohérente, douteuse, incohérente, invérifiable) et la liste de ce qu'un chimiste devrait vérifier.
 
@@ -352,14 +352,14 @@ La méthode est écrite en texte libre (« template-free hydrothermal reaction a
 
 ### 6.4 Ce que le nettoyage ne fait pas
 
-Il ne change aucune valeur, ne fusionne aucune voie, et ses règles sont regénérables (`python3 -I canon.py apply`). C'est un nettoyage par expressions régulières, appliqué après l'extraction : il laisse 9,1 % des propriétés sans classe (§ 8).
+Il ne change aucune valeur, ne fusionne aucune voie, et ses règles sont regénérables (`python3 -I programmes/canon.py apply`). C'est un nettoyage par expressions régulières, appliqué après l'extraction : il laisse 9,1 % des propriétés sans classe (§ 8).
 
 <!-- SITE:analysis:begin -->
 <a id="analysis"></a>
 
 ## 7. Ce que contient la base : les résultats
 
-Deux audits de contenu (28 octobre 2026) examinent ce que contiennent réellement les 500 publications et si l'extraction est fiable. Tout est reproductible : `python3 -I analyses/audit_contenu.py`, `audit_parametres.py`, `audit_verification.py`, `compare_blind.py`, puis `build_site.py` pour cette page.
+Deux audits de contenu (28 octobre 2026) examinent ce que contiennent réellement les 500 publications et si l'extraction est fiable. Tout est reproductible : `python3 -I programmes/analyses/audit_contenu.py`, `audit_parametres.py`, `audit_verification.py`, `compare_blind.py`, puis `build_site.py` pour cette page.
 
 | **747** | **29** | **96** | **83 %** | **512** | **20** |
 |---|---|---|---|---|---|
@@ -460,7 +460,7 @@ Deux audits de contenu (28 octobre 2026) examinent ce que contiennent réellemen
 | Propriétés communes entre deux voies d'une même famille | 14 % |
 | Prix API de l'extraction | 61 à 774 $ pour 305 M jetons consignés (1 862 agents) ; bas : tout en lecture de cache, haut : tout en entrée ; orchestrateur non compté |
 
-Calcul : `analyses/chiffres_accueil.py`.
+Calcul : `programmes/analyses/chiffres_accueil.py`.
 
 ## 8. Ce qui manque encore : critique des résultats
 
@@ -497,7 +497,7 @@ La critique scientifique juge un protocole **par rapport à la méthode qui fond
 
 ### 9.3 Travaux futurs : la v2
 
-1. **Une grille complète par méthode.** Passer de la liste par type d'étape à une liste de paramètres essentiels **par méthode de synthèse** (déjà esquissée pour une vingtaine de méthodes dans `analyses/audit_parametres.py`), rendue obligatoire au contrôle : chaque paramètre essentiel extrait ou déclaré non dit.
+1. **Une grille complète par méthode.** Passer de la liste par type d'étape à une liste de paramètres essentiels **par méthode de synthèse** (déjà esquissée pour une vingtaine de méthodes dans `programmes/analyses/audit_parametres.py`), rendue obligatoire au contrôle : chaque paramètre essentiel extrait ou déclaré non dit.
 2. **Un vocabulaire adaptatif.** Appliquer le vocabulaire canonique **dès l'extraction** : l'extracteur choisit dans la liste, propose un terme nouveau quand aucun ne convient, et l'orchestrateur le valide ou le rattache. Le vocabulaire s'enrichit au fil des articles au lieu d'être nettoyé après coup.
 3. **Des paramètres de caractérisation.** Une grille par technique (DRX, BET, XPS, MEB/MET, UV-visible, électrochimie…) avec ses conditions de mesure attendues, extraites ou déclarées non dites, comme pour la synthèse.
 
@@ -506,14 +506,14 @@ Un premier essai de complément ciblé sur 20 publications (`audits/pilote_compl
 ## 10. Vérifier soi-même
 
 ```bash
-python3 -I load.py check PMC1234567          # relance tous les contrôles sur une extraction
-python3 -I audit.py 3                        # relance l'audit d'un palier
-python3 -I echantillon.py 100 7              # 100 valeurs au hasard (graine 7) avec leur passage, en page HTML
-python3 -I review.py PMC1234567              # vue compacte d'une extraction, citations comprises
-python3 -I fiche.py PMC1234567               # fiche lisible → fiches/PMC1234567.md
-python3 -I compare.py "ZIF-8"                # toutes les synthèses d'un matériau
-python3 -I diff_valeurs.py PMC1234567        # valeurs perdues entre deux versions d'une extraction
-python3 -I analyses/couverture_valeurs.py    # part des nombres de l'article présents dans la base
+python3 -I programmes/load.py check PMC1234567          # relance tous les contrôles sur une extraction
+python3 -I programmes/audit.py 3                        # relance l'audit d'un palier
+python3 -I programmes/echantillon.py 100 7              # 100 valeurs au hasard (graine 7) avec leur passage, en page HTML
+python3 -I programmes/review.py PMC1234567              # vue compacte d'une extraction, citations comprises
+python3 -I programmes/fiche.py PMC1234567               # fiche lisible → donnees/fiches/PMC1234567.md
+python3 -I programmes/compare.py "ZIF-8"                # toutes les synthèses d'un matériau
+python3 -I programmes/diff_valeurs.py PMC1234567        # valeurs perdues entre deux versions d'une extraction
+python3 -I programmes/analyses/couverture_valeurs.py    # part des nombres de l'article présents dans la base
 ```
 
 En SQL, chaque ligne porte `quote`, `char_start`, `char_end` : vérifier une valeur revient à comparer `quote` au contenu de `corpus/text/<PMCID>.txt` entre ces deux positions.
@@ -522,17 +522,17 @@ En SQL, chaque ligne porte `quote`, `char_start`, `char_end` : vérifier une val
 
 | Fichier | Rôle |
 |---|---|
-| `methodologie/ORCHESTRATION.md` | boucle de travail de l'orchestrateur, rôles, modèles et efforts, audit de palier |
-| `methodologie/RUNBOOK.md`, `methodologie/CRITIQUE.md`, `methodologie/PLAUSIBILITE.md`, `methodologie/PROMPT_CORRECTION.md` | consignes des agents |
-| `schema.sql`, `db.py` | schéma, vues, accès commun |
+| `consignes/ORCHESTRATION.md` | boucle de travail de l'orchestrateur, rôles, modèles et efforts, audit de palier |
+| `consignes/RUNBOOK.md`, `consignes/CRITIQUE.md`, `consignes/PLAUSIBILITE.md`, `consignes/PROMPT_CORRECTION.md` | consignes des agents |
+| `programmes/schema.sql`, `db.py` | schéma, vues, accès commun |
 | `fetch.py`, `sections.py`, `enrich.py` | corpus : recherche, texte, annexes, figures, références |
 | `load.py`, `reload_all.py`, `canon.py` | contrôles, chargement, vocabulaire canonique |
 | `state.py` | file de travail, tirage des relectures, statuts |
 | `critic_load.py`, `relabel.py` | chargement contrôlé des critiques |
 | `audit.py`, `sources_check.py`, `compare.py`, `echantillon.py`, `diff_valeurs.py` | audit et vérification |
-| `analyses/` | audits de contenu et de vérification, chiffres clés, graphiques et page d'accueil (`build_site.py`) |
-| `references/` | bibliothèque du critique scientifique et sa vérification Crossref |
-| `extractions/`, `critiques/`, `journaux/`, `fiches/`, `audits/` | produits du pipeline et rapports |
+| `programmes/analyses/` | audits de contenu et de vérification, chiffres clés, graphiques et page d'accueil (`build_site.py`) |
+| `consignes/references/` | bibliothèque du critique scientifique et sa vérification Crossref |
+| `donnees/extractions/`, `donnees/critiques/`, `donnees/journaux/`, `donnees/fiches/`, `audits/` | produits du pipeline et rapports |
 
 Ordre pour une publication : `enrich.py` → extraction → `load.py check` / `load` → doutes et relecture → deux critiques → `critic_load.py` → décisions → correction → `diff_valeurs.py` → rechargement → clôture → commit. Python est toujours lancé avec `-I` depuis la racine du dépôt.
 
@@ -592,8 +592,8 @@ Ouvrir la base : DB Browser for SQLite, DBeaver, ou Python (`sqlite3.connect("sy
 ## 13. Références
 
 - Europe PMC : présentation (<https://europepmc.org/About>), sous-ensemble en accès libre (<https://europepmc.org/downloads/openaccess>), financeurs (<https://europepmc.org/Funders>) ; « Europe PMC in 2023 », *Nucleic Acids Research* (2024), PMC10767826 ; programme ERC de soutien à Europe PMC (CORDIS, HORIZON_ERC-2025-EPMC).
-- Papiers fondateurs et revues par famille de matériaux, DOI vérifiés sur Crossref : `references/fondateurs.md`.
-- Sources des constantes (NIST WebBook, PubChem, NOAA CAMEO, ECHA, IUPAC Gold Book, NIST X-ray, COD) : `references/constantes.md`.
+- Papiers fondateurs et revues par famille de matériaux, DOI vérifiés sur Crossref : `consignes/references/fondateurs.md`.
+- Sources des constantes (NIST WebBook, PubChem, NOAA CAMEO, ECHA, IUPAC Gold Book, NIST X-ray, COD) : `consignes/references/constantes.md`.
 - Rapports : `audits/palier_NNN_relecture.md`, `audits/audit_contenu.md`, `audits/audit_verification.md`, `audits/couverture_valeurs.md`, `audits/sonde_manques.md`, `audits/registre_tests.md`, `audits/jetons.csv`.
 
 ## 14. Les limites : comment on les a cherchées
@@ -602,7 +602,7 @@ Les limites n'ont pas été supposées : elles ont été **mesurées** par des c
 
 ### 14.1 Les nombres manquants : couverture des valeurs
 
-Question : les nombres écrits dans l'article sont-ils dans la base ? `analyses/couverture_valeurs.py` compare, sans agent, les nombres de chaque article à ceux de son extraction.
+Question : les nombres écrits dans l'article sont-ils dans la base ? `programmes/analyses/couverture_valeurs.py` compare, sans agent, les nombres de chaque article à ceux de son extraction.
 
 | Source | Nombres dans l'article | Absents de la base | Couverture |
 |---|---|---|---|
@@ -614,9 +614,9 @@ Une bonne part des absents est hors du périmètre de la base : comparaisons ave
 
 ### 14.2 Les paramètres non cités
 
-Question : pour chaque méthode, les paramètres essentiels sont-ils cités, déclarés absents, ou jamais cherchés ? `analyses/audit_parametres.py` répartit chaque case voie × paramètre essentiel en trois : **cité** par l'article, **déclaré non dit** par l'extracteur, **hors grille** (ni l'un ni l'autre). Pour l'hydrothermal, 33 % des cases sont citées, 39 % déclarées non dites, 27 % hors grille ; pour le sol-gel, 45 %, 25 % et 31 %. La part « déclarée non dite » mesure ce que les articles omettent ; la part « hors grille » mesure ce que la v1 n'a pas cherché (refroidissement, débit de gaz, répétitions, puissance, taux de remplissage).
+Question : pour chaque méthode, les paramètres essentiels sont-ils cités, déclarés absents, ou jamais cherchés ? `programmes/analyses/audit_parametres.py` répartit chaque case voie × paramètre essentiel en trois : **cité** par l'article, **déclaré non dit** par l'extracteur, **hors grille** (ni l'un ni l'autre). Pour l'hydrothermal, 33 % des cases sont citées, 39 % déclarées non dites, 27 % hors grille ; pour le sol-gel, 45 %, 25 % et 31 %. La part « déclarée non dite » mesure ce que les articles omettent ; la part « hors grille » mesure ce que la v1 n'a pas cherché (refroidissement, débit de gaz, répétitions, puissance, taux de remplissage).
 
-Une sonde complémentaire (`analyses/sonde_manques.py`) cherche les termes présents dans les sections expérimentales sans rien d'extrait en face : 1 950 manques possibles, surtout des conditions de mesure. Elle a été mise à l'épreuve : environ la moitié de ses alertes de procédé sont des faux positifs, et elle **ne prédit pas** les valeurs manquantes (corrélation de rang nulle avec la mesure du § 14.1). Elle sert pour les conditions de mesure, pas comme détecteur de valeurs.
+Une sonde complémentaire (`programmes/analyses/sonde_manques.py`) cherche les termes présents dans les sections expérimentales sans rien d'extrait en face : 1 950 manques possibles, surtout des conditions de mesure. Elle a été mise à l'épreuve : environ la moitié de ses alertes de procédé sont des faux positifs, et elle **ne prédit pas** les valeurs manquantes (corrélation de rang nulle avec la mesure du § 14.1). Elle sert pour les conditions de mesure, pas comme détecteur de valeurs.
 
 ### 14.3 La ré-extraction à l'aveugle
 

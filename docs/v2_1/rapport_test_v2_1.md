@@ -11,9 +11,9 @@
 ## 2. Ce qui a été fait
 
 - Grilles corrigées avant le test : 95 conditions « applicable si » posées sur les réglages conditionnels (`grilles/conditions_v2_1.py`), propriété `phase_fraction` ajoutée.
-- Une seule consigne d'extraction, `methodologie/RUNBOOK_V2_1.md`, à la place de trois. L'agent reçoit un index court des grilles, déclare ses méthodes et techniques, puis lit la fiche de grille de l'article (`grille_fiche.py`, ≈ 14 Ko au lieu de 106 Ko de vocabulaire). `load.py check` signale un mot-clé des sections expérimentales sans grille choisie.
+- Une seule consigne d'extraction, `RUNBOOK_V2_1.md`, à la place de trois. L'agent reçoit un index court des grilles, déclare ses méthodes et techniques, puis lit la fiche de grille de l'article (`grille_fiche.py`, ≈ 14 Ko au lieu de 106 Ko de vocabulaire). `load.py check` signale un mot-clé des sections expérimentales sans grille choisie.
 - 50 publications : les mêmes que pour la v2 (`audits/v2/tirage.json`), extraites par Sonnet (effort élevé, 3 agents en parallèle), chargées dans `synthese_v2_1.db`. Les deux premières (PMC5727554, PMC6199062) ont été relues par l'orchestrateur et servent de modèles.
-- 15 publications tirées au hasard (`audits/v2_1/tirage_critique.json`, graine 20261215, modèles exclus) : critique de fidélité (Sonnet, `methodologie/CRITIQUE.md` + points propres au format 4), puis correction (Sonnet, `methodologie/PROMPT_CORRECTION.md`), puis mesure de l'écart avant/après (`analyses/diff_correction.py`).
+- 15 publications tirées au hasard (`audits/v2_1/tirage_critique.json`, graine 20261215, modèles exclus) : critique de fidélité (Sonnet, `CRITIQUE.md` + points propres au format 4), puis correction (Sonnet, `PROMPT_CORRECTION.md`), puis mesure de l'écart avant/après (`analyses/diff_correction.py`).
 - Chiffres : `audits/v2_1/stats.json` (`analyses/stats_v2_1.py`). Les 15 publications critiquées y sont comptées avant correction.
 
 ## 3. Résultats

@@ -3,7 +3,7 @@
 Table de correspondance entre les noms écrits par les extracteurs (conservés tels quels dans la base) et un nom
 canonique qui rend les paramètres et les propriétés comparables d'une publication à l'autre. Règles : `canon.py`
 (première règle qui correspond). Colonnes en base : `parameters.name_canon`, `outcomes.property_canon`,
-`outcomes.property_group`, table `vocabulaire`. Regénérer : `python3 -I canon.py apply && python3 -I canon.py export`.
+`outcomes.property_group`, table `vocabulaire`. Regénérer : `python3 -I programmes/canon.py apply && python3 -I programmes/canon.py export`.
 
 | | Occurrences | Noms bruts | Canoniques | Non classées (« autre ») |
 |---|---|---|---|---|

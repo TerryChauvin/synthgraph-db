@@ -4,7 +4,7 @@
 
 ### Toward an atlas of materials synthesis routes
 
-> **Data.** The `synthese.db` SQLite database is attached to the [V1.0](https://github.com/TerryChauvin/synthgraph-db/releases/tag/V1.0) release. This repository holds the JSON extractions, critiques, decision logs, audit reports, article texts (`corpus/`, under each article's own licence) and the code. Since that release, the notation of exponents (`10^n`) has been corrected in `extractions/` and `corpus/`. Each program is explained in [ARCHITECTURE.md](ARCHITECTURE.md) (in French).
+> **Data.** The `synthese.db` SQLite database is attached to the [V1.0](https://github.com/TerryChauvin/synthgraph-db/releases/tag/V1.0) release. This repository holds the JSON extractions, critiques, decision logs, audit reports, article texts (`corpus/`, under each article's own licence) and the code. Since that release, the notation of exponents (`10^n`) has been corrected in `donnees/extractions/` and `corpus/`. Each program is explained in [ARCHITECTURE.md](ARCHITECTURE.md) (in French).
 
 ## Goal
 
@@ -105,7 +105,7 @@ Each version with its annotated examples: [the versions in detail](docs/en/versi
 
 ## Contents of the latest version
 
-<!-- Bloc à régénérer à chaque version publiée (analyses/chiffres_accueil.py). -->
+<!-- Bloc à régénérer à chaque version publiée (programmes/analyses/chiffres_accueil.py). -->
 
 **The published version is V1.0.** Download it here: [`synthgraph-db`](https://github.com/TerryChauvin/synthgraph-db).
 
@@ -290,10 +290,10 @@ flowchart LR
   classDef prog fill:#dbe6ff,color:#10204a,stroke:#2456d6
   classDef fich fill:#ecebe6,color:#1a1a1a,stroke:#77756c
   C["Instructions<br/>RUNBOOK, CRITIQUE,<br/>PLAUSIBILITE, PROMPT_*"]:::fich --> A
-  X["Context<br/>grilles/, vocabulaire/,<br/>references/"]:::fich --> A
+  X["Context<br/>grilles/, vocabulaire/,<br/>consignes/references/"]:::fich --> A
   T["Articles<br/>corpus/"]:::fich --> A
   O["Orchestrator<br/>CLAUDE.md"]:::orch --> A(["Agents"]):::agent
-  A --> J["Data<br/>extractions/, critiques/,<br/>journaux/"]:::fich
+  A --> J["Data<br/>donnees/: extractions,<br/>reviews, logs"]:::fich
   J --> P["Programs<br/>load.py, audit.py…"]:::prog
   P --> B[("synthese.db")]:::fich
   P --> U["Checks<br/>audits/"]:::fich

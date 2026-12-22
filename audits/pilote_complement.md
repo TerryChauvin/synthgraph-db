@@ -5,7 +5,7 @@ Point 4 du plan d'amélioration validé par l'utilisateur (points 1 et 2 faits l
 ## Protocole
 
 - 20 publications choisies parmi les plus touchées par la sonde (paramètres de procédé d'abord), 9 familles, 1 à 39 voies chacune.
-- Un agent Sonnet (`high`) par publication, consigne `methodologie/PROMPT_COMPLEMENT.md` : lit la liste de la sonde (`audits/pilote_complement/<PMCID>_sonde.md`), les sections expérimentales et les annexes, **ajoute seulement** (paramètres, cases `not_stated`, conditions de mesure, résultats chiffrés, doutes), chaque ajout avec sa citation exacte ; `load.py check` à 0 erreur ; journal `journaux/<PMCID>_complement.md`.
+- Un agent Sonnet (`high`) par publication, consigne `PROMPT_COMPLEMENT.md` : lit la liste de la sonde (`audits/pilote_complement/<PMCID>_sonde.md`), les sections expérimentales et les annexes, **ajoute seulement** (paramètres, cases `not_stated`, conditions de mesure, résultats chiffrés, doutes), chaque ajout avec sa citation exacte ; `load.py check` à 0 erreur ; journal `journaux/<PMCID>_complement.md`.
 - Contrôle de l'orchestrateur à chaque retour : `load.py check`, `analyses/delta_complement.py` (ajouts par catégorie, 0 élément retiré exigé), relecture de 1 à 3 ajouts dans le texte, normalisation des noms de cases hors vocabulaire.
 - Critique de fidélité des ajouts sur 4 publications (1 sur 5, les plus fournies) : `audits/pilote_complement/CRITIQUE_AJOUTS.md`, rapports `<PMCID>_critique.md`.
 - Chargement en base par lot (pas à chaque publication, pour limiter la croissance de `.git`).
@@ -69,4 +69,4 @@ Détail par publication (paramètres / `not_stated` / conditions / résultats / 
 
 ## Fichiers
 
-`methodologie/PROMPT_COMPLEMENT.md`, `analyses/sonde_manques.py`, `analyses/delta_complement.py`, `audits/pilote_complement/` (`<PMCID>_sonde.md`, `<PMCID>_ajouts.md`, `<PMCID>_critique.md`, `CRITIQUE_AJOUTS.md`), `journaux/<PMCID>_complement.md`, `audits/jetons.csv` (passes `complement` et `critique_ajouts`).
+`PROMPT_COMPLEMENT.md`, `analyses/sonde_manques.py`, `analyses/delta_complement.py`, `audits/pilote_complement/` (`<PMCID>_sonde.md`, `<PMCID>_ajouts.md`, `<PMCID>_critique.md`, `CRITIQUE_AJOUTS.md`), `journaux/<PMCID>_complement.md`, `audits/jetons.csv` (passes `complement` et `critique_ajouts`).

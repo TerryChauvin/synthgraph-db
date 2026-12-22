@@ -6,7 +6,7 @@
 
 This page follows on from the [v1 methodology](../../README.md). It explains **why** the database needs grids, **how** the synthesis and measurement grids were built and structured, **what problems** their construction brought to light, and **how** each was solved. Only the structuring decisions, those that set a rule, are presented; each has a 'More details' box giving the reasoning.
 
-> **Status.** The grids are 'proposed': reread and arbitrated by the project author, not yet by outside experts. The v2.1 format has been tested on 50 publications (section 7). The files cited are those of [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (grids, vocabulary v3, `load.py` format 4) and its follow-up (`methodologie/RUNBOOK_V2_1.md`).
+> **Status.** The grids are 'proposed': reread and arbitrated by the project author, not yet by outside experts. The v2.1 format has been tested on 50 publications (section 7). The files cited are those of [PR 29](https://github.com/TerryChauvin/synthgraph-db/pull/29) (grids, vocabulary v3, `load.py` format 4) and its follow-up (`consignes/RUNBOOK_V2_1.md`).
 
 ## Contents
 
@@ -246,7 +246,7 @@ The full text of the decisions proposed and then validated, with their justifica
 
 ## 6. The v2.1 extraction: how a grid is filled in
 
-The grids are too long to be given in full to each agent (88 grids). The validated procedure (instructions [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md)) has the agent choose the grids after reading, then gives it only the relevant cells:
+The grids are too long to be given in full to each agent (88 grids). The validated procedure (instructions [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md)) has the agent choose the grids after reading, then gives it only the relevant cells:
 
 ```mermaid
 sequenceDiagram
@@ -323,7 +323,7 @@ What works: the per-article grid sheet (the agent reads ≈ 14 KB instead of 106
 | Automatic check of the grids | [`v2_1/controle_grilles.md`](../v2_1/controle_grilles.md) |
 | Application of the decisions | `grilles/appliquer_v2_1.py`, `grilles/conditions_v2_1.py` |
 | Controlled vocabulary (version 3) | `vocabulaire/vocabulaire.json`, `vocab.py` |
-| v2.1 extraction instructions | [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md) |
+| v2.1 extraction instructions | [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md) |
 | Format 4 checks | `load.py` |
 | Test of v2.1 | [`v2_1/rapport_test_v2_1.md`](../v2_1/rapport_test_v2_1.md) |
 | Evaluation of v2 | [`audits/v2/rapport.md`](../../audits/v2/rapport.md) |

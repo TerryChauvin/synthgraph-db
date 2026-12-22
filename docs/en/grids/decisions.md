@@ -2,7 +2,7 @@
 
 # Points for the user to settle
 
-**All settled on 2026-12-14** by the user, in two rounds, using the decision artifact (36 grouped points, diagram, arguments for and against). Decisions applied to the grids by `grilles/appliquer_v2_1.py` (report: `grilles/journaux/v2_1_application.md`) and to the v2.1 format (`load.py`, `methodologie/RUNBOOK_V2_1.md`). Codes T1 to T8 refer to the cross-cutting decisions in `audits/v2/decisions_v2_1.md`.
+**All settled on 2026-12-14** by the user, in two rounds, using the decision artifact (36 grouped points, diagram, arguments for and against). Decisions applied to the grids by `grilles/appliquer_v2_1.py` (report: `grilles/journaux/v2_1_application.md`) and to the v2.1 format (`load.py`, `consignes/RUNBOOK_V2_1.md`). Codes T1 to T8 refer to the cross-cutting decisions in `audits/v2/decisions_v2_1.md`.
 
 Questions raised while drafting the grids. Each point gives the agent's proposal; the decision is recorded here, then applied to the JSON grids.
 
@@ -63,7 +63,7 @@ Questions raised while drafting the grids. Each point gives the agent's proposal
 34. **Duplicates between batches A and B**: `analysis_area` (EDS, XPS), `background_subtraction` (SAXS, XPS): a single name each. — **Decision (2026-12-14):** a single name each (T5).
 35. **Missing properties**: g factor and spin concentration (EPR), total organic carbon; magnetization: suffixes `magnetic_Ms`, `magnetic_Hc`, `magnetic_TB` or separate properties? — **Decision (2026-12-14):** g_factor, spin_concentration, total_organic_carbon; saturation_magnetization, remanent_magnetization, coercivity, blocking_temperature (no suffixes).
 36. **Reference type "technical note"** for manufacturers' notes (Shimadzu, Quantum Design), currently typed `revue` or `norme`. — **Decision (2026-12-14):** type note_technique (with 18).
-37. Properties without a method source: `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` and `hopping_attempt_frequency` (NMR), `dissipation_half_life`, `oxidation_state` by titration. Incomplete references (first authors only, reconstructed standard titles) listed in `journaux/lotB_mesures.md`. IUPAC recommendations (Kon 1989, Harris 2001 and 2008) cited from their abstracts, full texts not reachable from the cloud. — **Decision (2026-12-14):** noted (T8).
+37. Properties without a method source: `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` and `hopping_attempt_frequency` (NMR), `dissipation_half_life`, `oxidation_state` by titration. Incomplete references (first authors only, reconstructed standard titles) listed in `donnees/journaux/lotB_mesures.md`. IUPAC recommendations (Kon 1989, Harris 2001 and 2008) cited from their abstracts, full texts not reachable from the cloud. — **Decision (2026-12-14):** noted (T8).
 38. Incident: a script from the batch B agent renumbered the references of the 11 batch A grids; restored by the agent, checked by the orchestrator (identical to commit fc260cd9). — **Decision (2026-12-14):** nothing to decide.
 
 ## Measurements, batch C (texture, thermal, surface, transport, functional tests, calculation)

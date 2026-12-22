@@ -16,7 +16,7 @@ Relecture faite par l'orchestrateur le 2026-10-12, après `audit.py 1`.
 | Calibrage (publications 1 à 10) | 10 | 561 | 9 (1,6 %) |
 | Échantillon 1 sur 5 (publications 11 à 50) | 10 | 746 | 1 (0,13 %) |
 
-Erreurs du calibrage, toutes devenues des règles de `methodologie/RUNBOOK.md` :
+Erreurs du calibrage, toutes devenues des règles de `RUNBOOK.md` :
 - pureté et fournisseur sans citation propre → champ `supplier_quote` et contrôle bloquant ;
 - libellé de variation ajoutant des mots absents de l'article (« more layers ») → `value_text` reprend les mots de la citation ;
 - une branche mêlant deux observations distinctes (température de croissance et température du substrat) → une branche = une condition ;
@@ -89,7 +89,7 @@ Les 50 publications ont été remises au format 2 (grille de reproductibilité, 
 | manquant | 107 |
 | mineur | 229 |
 
-Les erreurs dominantes ne sont pas des chiffres mal recopiés mais des valeurs rangées sur la mauvaise voie, des étapes héritées du parent sans que l'article le dise, des branches ou résultats oubliés, et des références de contexte prises pour des sources de méthode. Chaque type est devenu une règle de `methodologie/PROMPT_MISE_A_NIVEAU.md` et `methodologie/PROMPT_CORRECTION.md`.
+Les erreurs dominantes ne sont pas des chiffres mal recopiés mais des valeurs rangées sur la mauvaise voie, des étapes héritées du parent sans que l'article le dise, des branches ou résultats oubliés, et des références de contexte prises pour des sources de méthode. Chaque type est devenu une règle de `PROMPT_MISE_A_NIVEAU.md` et `PROMPT_CORRECTION.md`.
 
 ## Relectures de l'orchestrateur
 

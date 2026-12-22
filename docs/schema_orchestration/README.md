@@ -10,7 +10,7 @@ Qui lance quel programme, quel contexte reçoit chaque agent, et ce que fait cha
 | Source modifiable | [schema_fr.html](schema_fr.html) | [schema_en.html](schema_en.html) |
 
 Le schéma décrit la **v1** (les 500 publications). Il ne montre pas les étapes de la v2.1 (`grille_fiche.py`, `vocab.py`).
-Sources : `audits/attente/charger.sh`, `clore.sh`, les prompts `T_*.txt` et les programmes à la racine du dépôt.
+Sources : `archives/attente/charger.sh`, `clore.sh`, les prompts `T_*.txt` et les programmes à la racine du dépôt.
 
 ## Français
 

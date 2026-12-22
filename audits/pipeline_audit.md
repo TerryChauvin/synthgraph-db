@@ -33,7 +33,7 @@ Relectures humaines simulées : 17 publications relues intégralement (10 de cal
 ## 3. Risques et limites qui restent
 
 **Fidélité (valeur = article)**
-- Le contrôle automatique garantit que la citation existe et contient le nombre ; il ne garantit pas que la citation parle du bon échantillon. C'est l'erreur dominante observée (attribution de rangées de tableaux, phrases « respectively »). Réponse : agent critique de seconde lecture (`methodologie/CRITIQUE.md`), en cours de test.
+- Le contrôle automatique garantit que la citation existe et contient le nombre ; il ne garantit pas que la citation parle du bon échantillon. C'est l'erreur dominante observée (attribution de rangées de tableaux, phrases « respectively »). Réponse : agent critique de seconde lecture (`CRITIQUE.md`), en cours de test.
 - Les valeurs lues sur figures (format 2, `from_figure`) sont approximatives par nature et marquées comme telles.
 - Le texte des annexes PDF est extrait sans mise en page : les tableaux d'annexe peuvent être difficiles à lire pour l'extracteur. À surveiller sur l'essai.
 
@@ -43,7 +43,7 @@ Relectures humaines simulées : 17 publications relues intégralement (10 de cal
 - Les 50 publications du palier 1 sont au format 1 : à remettre à niveau (`format1_to_upgrade` dans `state.py status`).
 
 **Validité scientifique**
-- Les contrôles physique/chimie de l'audit de palier sont des garde-fous grossiers (plages, bilan d'éléments, atmosphère). Le jugement de cohérence et de faisabilité est confié à l'agent critique scientifique (`methodologie/PLAUSIBILITE.md`), qui doit s'appuyer sur des sources vérifiables ; ses sources seront contrôlées par échantillon (existence de l'URL ou du DOI).
+- Les contrôles physique/chimie de l'audit de palier sont des garde-fous grossiers (plages, bilan d'éléments, atmosphère). Le jugement de cohérence et de faisabilité est confié à l'agent critique scientifique (`PLAUSIBILITE.md`), qui doit s'appuyer sur des sources vérifiables ; ses sources seront contrôlées par échantillon (existence de l'URL ou du DOI).
 - Rien ne remplace une reproduction au laboratoire.
 
 **Exploitation**
