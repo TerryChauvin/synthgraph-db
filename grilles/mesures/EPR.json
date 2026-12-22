@@ -1,0 +1,289 @@
+{
+  "nom": "EPR",
+  "nom_fr": "Résonance paramagnétique électronique (RPE, ESR) en onde continue",
+  "famille": "Spectroscopies de résonance magnétique",
+  "definition": "Un échantillon contenant des espèces à électrons non appariés (ions de métaux de transition et de terres rares, radicaux, électrons piégés, lacunes chargées) est placé dans une cavité résonante soumise à une micro-onde de fréquence fixe (bande X vers 9,4 GHz, Q vers 34 GHz) ; on balaye le champ magnétique et on enregistre, par détection synchrone d'une modulation de champ, la dérivée de l'absorption. La position (facteur g), les structures hyperfines et fines et la forme des raies identifient l'espèce et son environnement ; l'intégrale double, comparée à un étalon, donne le nombre de spins.",
+  "perimetre": "Inclus : RPE en onde continue en bandes X et Q, à température ambiante ou cryogénique, sous irradiation (photo-RPE), avec piégeage de radicaux (DMPO, TEMP), quantification de spins. Exclus : RPE pulsée (ESEEM, HYSCORE, DEER) et double résonance (ENDOR), à traiter comme variantes si elles apparaissent ; RMN (grille NMR) ; magnétométrie (grille magnetometry).",
+  "reglages": [
+    {
+      "nom": "instrument_model",
+      "libelle": "Spectromètre et cavité (type de résonateur, facteur de qualité)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Le résonateur (rectangulaire, cylindrique, à double cavité) fixe la distribution du champ micro-onde B1 et du champ de modulation dans l'échantillon, donc l'intensité par spin : Eaton et coll. en font un facteur majeur de la quantification. La recommandation IUPAC de Kon demande de préciser le type de résonateur.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "microwave_frequency",
+      "libelle": "Fréquence micro-onde mesurée (bande)",
+      "unite": "GHz",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le facteur g se calcule par g = hν/(μB·B) : sans la fréquence mesurée au fréquencemètre, un champ de résonance ne donne pas g. Changer de bande sépare les effets de g (qui varient avec le champ) des couplages hyperfins (qui n'en dépendent pas). Donnée dans les 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "microwave_power",
+      "libelle": "Puissance micro-onde (ou atténuation)",
+      "unite": "mW",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le signal croît comme la racine de la puissance tant que l'espèce n'est pas saturée ; au-delà, il plafonne puis s'élargit, et des espèces à relaxation lente (radicaux, électrons piégés à basse température) disparaissent relativement aux autres. Une quantification ou une comparaison d'intensités demande une puissance sous la saturation, vérifiée par une courbe de saturation (Eaton et coll.). Donnée dans 2 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "modulation_amplitude",
+      "libelle": "Amplitude de modulation du champ",
+      "unite": "G ou mT",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une amplitude de modulation trop grande devant la largeur de raie déforme et élargit la raie et efface les structures hyperfines ; une amplitude trop petite réduit le signal. L'intensité varie avec l'amplitude, si bien que deux spectres ne se comparent qu'à amplitude égale. La recommandation IUPAC demande de la rapporter ; donnée dans 2 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "modulation_frequency",
+      "libelle": "Fréquence de modulation",
+      "unite": "kHz",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "100 kHz est l'usage ; pour des raies très fines, la fréquence de modulation ajoute des bandes latérales et élargit la raie. Elle entre aussi dans la réponse du détecteur, donc dans la quantification.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "field_range",
+      "libelle": "Plage de champ balayée (centre et largeur)",
+      "unite": "G ou mT",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les espèces à grand spin (Fe3+ à g ≈ 4,3, Mn2+ avec ses transitions interdites, centres à structure fine) s'étendent sur des milliers de gauss ; un balayage étroit centré sur g ≈ 2 ne les voit pas et ne permet pas de conclure à leur absence. La double intégration demande des bases de chaque côté du signal. Donnée dans 2 mesures v2 (hors grille).",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "signal_time_constant",
+      "libelle": "Constante de temps, temps de conversion et nombre de balayages",
+      "unite": "ms",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Une constante de temps trop longue devant la durée de balayage d'une raie la déplace et la déforme ; le filtrage fait partie des éléments que la recommandation IUPAC demande de rapporter. Le nombre de balayages fixe le bruit, donc la limite de détection des espèces minoritaires.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure (et mode de régulation)",
+      "unite": "K",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "L'intensité d'un paramagnétique varie en 1/T (loi de Curie) ; beaucoup d'ions (Co2+, Ti3+, Fe2+…) ont une relaxation si rapide qu'ils ne sont visibles qu'à 4–77 K ; la saturation dépend aussi de la température. Un spectre à l'ambiante et un spectre à 77 K ne comparent pas les mêmes espèces. Donnée dans les 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calibration_reference",
+      "libelle": "Étalon de champ et de g (DPPH, Mn2+ dans MgO, gaussmètre)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Le champ affiché par l'électroaimant n'est pas exact à mieux que quelques gauss sans étalonnage ; les signaux de lacunes ou d'électrons piégés près de g = 2,00 se distinguent par des écarts de quelques millièmes, de l'ordre de l'erreur de calage. La recommandation IUPAC demande la méthode de mesure de g et son incertitude.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "spin_quantification_standard",
+      "libelle": "Étalon de concentration de spins (nature, quantité, même géométrie et mêmes réglages)",
+      "unite": "spins",
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Le nombre de spins se déduit du rapport des intégrales doubles de l'échantillon et d'un étalon mesuré dans le même tube, à la même position et avec les mêmes réglages ; Eaton et coll. détaillent le choix de l'étalon, la position dans la cavité et les corrections de spin et de température. Essentiel quand une concentration de spins ou de lacunes est donnée.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation (masse, hauteur dans le tube, dilution, solvant gelé, dégazage)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "La masse et la hauteur d'échantillon dans la cavité conditionnent l'intensité, et une poudre conductrice ou un solvant polaire (eau) absorbent la micro-onde et réduisent le facteur de qualité. Pour comparer des intensités entre échantillons, il faut la masse ; elle est rarement donnée.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_container",
+      "libelle": "Tube ou cellule (quartz, diamètre, cellule plate pour solutions aqueuses)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Un tube en verre ordinaire donne lui-même un signal ; un tube trop large chargé d'eau détruit la résonance de la cavité. Le diamètre fixe aussi le volume actif, donc la sensibilité et la quantification.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "in_situ_irradiation",
+      "libelle": "Irradiation in situ (source, longueur d'onde, puissance, durée) pour la photo-RPE",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "En photocatalyse, les signaux d'électrons piégés (Ti3+) ou de trous apparaissent sous irradiation et décroissent à l'arrêt : leur intensité dépend de la source, de la puissance et du temps d'irradiation avant la mesure. Sans ces réglages, l'effet d'un dopage sur la séparation des charges ne se compare pas.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "RPE sous irradiation (photo-RPE)"
+    },
+    {
+      "nom": "spin_trap",
+      "libelle": "Piège à radicaux (DMPO, TEMP, BMPO) : concentration, solvant, temps avant mesure",
+      "unite": "mmol/L",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Les adduits DMPO–OH ou DMPO–OOH servent à identifier les espèces actives ; leur signal dépend de la concentration de piège, du solvant (eau ou méthanol pour le superoxyde), du temps d'irradiation et de la stabilité de l'adduit. Un signal DMPO–OH peut aussi venir de la décomposition d'autres adduits. Essentiel pour toute conclusion sur les radicaux formés.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Simulation ou ajustement des spectres (hamiltonien de spin, logiciel, paramètres ajustés)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les valeurs de g, des couplages hyperfins et des paramètres de structure fine (D, E) d'une poudre ne se lisent pas directement sur la dérivée : elles viennent d'une simulation, aujourd'hui souvent avec EasySpin. Le modèle (spin, isotopes, largeurs, distribution de paramètres) doit être donné pour que les valeurs soient reproduites.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "epr_zfs_parameter",
+      "libelle": "Paramètres de structure fine (D, E) d'un centre à grand spin",
+      "unite": "MHz ou cm−1",
+      "comment": "Obtenus par simulation du spectre de poudre avec un hamiltonien de spin incluant le terme de structure fine (EasySpin) ; hypothèses : spin et symétrie du centre, distribution de D et E, largeurs. Le signe de D demande souvent une mesure à basse température ou à haute fréquence.",
+      "sources": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "nom": "oxidation_state",
+      "libelle": "État d'oxydation ou de spin d'un ion paramagnétique",
+      "unite": null,
+      "comment": "Déduit de la présence d'un signal caractéristique (Cu2+ à quatre raies hyperfines, Fe3+ à g ≈ 4,3, Mn2+ à six raies, Ti3+ sous g = 2) et de son absence pour les états diamagnétiques ou silencieux en RPE. Hypothèses : température suffisamment basse pour voir l'espèce, pas de saturation ; l'absence de signal ne prouve pas l'absence de l'ion.",
+      "sources": [
+        "R1"
+      ]
+    },
+    {
+      "nom": "oxygen_vacancy_evidence",
+      "libelle": "Signal attribué à des lacunes d'oxygène ou électrons piégés",
+      "unite": null,
+      "comment": "Raie isotrope vers g ≈ 2,00 attribuée à des électrons piégés sur des lacunes ; son intensité relative sert d'indicateur de concentration. Hypothèse d'attribution discutée (radicaux carbonés, O2−, centres de surface donnent des signaux voisins) : il faut g mesuré avec étalon, température et puissance, et idéalement une quantification de spins.",
+      "sources": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "nom": "g_factor",
+      "libelle": "Facteur g",
+      "unite": "sans unité",
+      "sources": []
+    },
+    {
+      "nom": "spin_concentration",
+      "libelle": "Concentration de spins",
+      "unite": "spins/g",
+      "sources": []
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Weil J. A., Bolton J. R., Electron Paramagnetic Resonance: Elementary Theory and Practical Applications, 2e édition, Wiley-Interscience, Hoboken, 2007.",
+      "doi": null,
+      "url": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/electron-paramagnetic-resonance-978-0-471-75496-1",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Manuel de référence : facteur g, couplages hyperfins, structure fine, effets de la température et de la relaxation, applications en chimie. Fond pour toute la grille."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "Stoll S., Schweiger A., EasySpin, a comprehensive software package for spectral simulation and analysis in EPR, Journal of Magnetic Resonance 178 (2006) 42–55.",
+      "doi": "10.1016/j.jmr.2005.08.013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16188474/",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Logiciel de simulation des spectres RPE en solution et à l'état solide, utilisé pour tirer g, A, D et E des spectres de poudre."
+    },
+    {
+      "id": "R3",
+      "type": "handbook",
+      "citation": "Eaton G. R., Eaton S. S., Barr D. P., Weber R. T., Quantitative EPR, Springer, Vienne, 2010.",
+      "doi": "10.1007/978-3-211-92948-3",
+      "url": "https://link.springer.com/book/9783709116814",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage sur la quantification : choix de l'étalon, résonateur (Q, B1, champ de modulation), saturation par la puissance, position de l'échantillon, réglages d'acquisition."
+    },
+    {
+      "id": "R4",
+      "type": "recommandation",
+      "citation": "Kon H., Recommendation for EPR/ESR nomenclature and conventions for presenting experimental data in publications (Recommendations 1989), Pure and Applied Chemistry 61 (1989) 2195–2200.",
+      "doi": "10.1351/pac198961122195",
+      "url": "https://publications.iupac.org/pac/61/12/2195/index.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Recommandation IUPAC sur la terminologie et les données à donner dans une publication RPE : matrice et concentration, température et sa régulation, résonateur, fréquence, puissance et saturation, modulation, méthode de mesure de g et incertitude, filtrage."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

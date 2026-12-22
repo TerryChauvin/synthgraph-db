@@ -571,25 +571,25 @@
     {
      "property": "SERS_LOD_MeB_785nm",
      "value_text": "10−12 M",
-     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10−12, 10−13, and 10−11 M, respectively"
+     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10^−12, 10^−13, and 10^−11 M, respectively"
     },
     {
      "property": "SERS_enhancement_factor_MeB",
      "value_num": 430000000.0,
-     "quote": "The corresponding SERS EFs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs on MeB molecules at Raman shifts of 1617 cm−1 is 4.3 × 108, 1.6 × 107, and 3.0 × 108, respectively."
+     "quote": "The corresponding SERS EFs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs on MeB molecules at Raman shifts of 1617 cm−1 is 4.3 × 10^8, 1.6 × 10^7, and 3.0 × 10^8, respectively."
     },
     {
      "property": "Raman_intensity_MeB_1e-7_M_785nm",
      "value_num": 240000,
      "unit": "a.u.",
      "from_figure": "Fig. 4H",
-     "quote": "(H) Raman Intensity of 10−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
+     "quote": "(H) Raman Intensity of 10^−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
     },
     {
      "property": "SERS_RSD_MeB_1e-9_M",
      "value_num": 5.45,
      "unit": "%",
-     "quote": "The relative standard deviation (RSDs) of SnS2 SNSs and SnS2 MFs for 10−9 M MeB molecules at Raman shifts of 1617 cm−1 is as low as 5.45% and 3.56%, respectively"
+     "quote": "The relative standard deviation (RSDs) of SnS2 SNSs and SnS2 MFs for 10^−9 M MeB molecules at Raman shifts of 1617 cm−1 is as low as 5.45% and 3.56%, respectively"
     },
     {
      "property": "SERS_intensity_loss_after_5_months_MeB_1e-7_M",
@@ -640,17 +640,17 @@
     {
      "property": "SERS_generality_MV_R6G_RhB_1e-7_M",
      "value_text": "weakest SERS enhancement (MSs stronger)",
-     "quote": "In terms of 10−7 M MV, R6G and RhB molecules, SnS2 MSs exhibit stronger SERS enhancement, while SnS2 SNSs show the weakest SERS enhancement."
+     "quote": "In terms of 10^−7 M MV, R6G and RhB molecules, SnS2 MSs exhibit stronger SERS enhancement, while SnS2 SNSs show the weakest SERS enhancement."
     },
     {
      "property": "SERS_enhancement_order_MeB_1e-6_M_785nm",
      "value_text": "highest of the three (SNSs > MSs > MFs)",
-     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
+     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10^−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
     },
     {
      "property": "SERS_best_enhancement_MeB_1e-7_M",
      "value_text": "SnS2 SNSs represent the best SERS enhancement",
-     "quote": "With respect to 10−7 M MeB molecules, SnS2 SNSs represent the best SERS enhancement."
+     "quote": "With respect to 10^−7 M MeB molecules, SnS2 SNSs represent the best SERS enhancement."
     },
     {
      "property": "SERS_stability_5_months_MeB",
@@ -660,12 +660,12 @@
     {
      "property": "SERS_linear_range_MeB",
      "value_text": "10−6 to 10−12 M",
-     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10−6 to 10−12 M and 10−6 to 10−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
+     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10^−6 to 10^−12 M and 10^−6 to 10^−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
     },
     {
      "property": "SERS_linear_correlation_coefficient_MeB",
      "value_num": 0.9508,
-     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10−6 to 10−12 M and 10−6 to 10−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
+     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10^−6 to 10^−12 M and 10^−6 to 10^−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
     }
    ],
    "missing_fields": [
@@ -722,7 +722,7 @@
      "result": "LOD of 10−13 M for MeB under 785 nm excitation; non-linear intensity-concentration relation attributed to capillary enrichment",
      "instrument": "Renishaw in Via Reflex Raman spectrometer",
      "conditions": "0.15 mW for 785 nm laser, accumulation time 20 s, 50× objective",
-     "quote": "While the Raman intensity of MeB molecules on SnS2 MSs no longer decreases linearly with the decrease of molecular concentration of 10−6–10−13 M, which is mainly contributed to the molecular enrichment phenomenon caused by the capillary effect on the surface of microspheres"
+     "quote": "While the Raman intensity of MeB molecules on SnS2 MSs no longer decreases linearly with the decrease of molecular concentration of 10^−6–10^−13 M, which is mainly contributed to the molecular enrichment phenomenon caused by the capillary effect on the surface of microspheres"
     }
    ],
    "outcomes": [
@@ -795,7 +795,7 @@
     {
      "property": "SERS_LOD_MeB_785nm",
      "value_text": "10−13 M",
-     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10−12, 10−13, and 10−11 M, respectively"
+     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10^−12, 10^−13, and 10^−11 M, respectively"
     },
     {
      "property": "SERS_enhancement_factor_MeB",
@@ -807,7 +807,7 @@
      "value_num": 180000,
      "unit": "a.u.",
      "from_figure": "Fig. 4H",
-     "quote": "(H) Raman Intensity of 10−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
+     "quote": "(H) Raman Intensity of 10^−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
     },
     {
      "property": "SERS_intensity_loss_after_5_months_MeB_1e-7_M",
@@ -863,12 +863,12 @@
     {
      "property": "SERS_generality_MV_R6G_RhB_1e-7_M",
      "value_text": "stronger SERS enhancement (MSs stronger, SNSs weakest)",
-     "quote": "In terms of 10−7 M MV, R6G and RhB molecules, SnS2 MSs exhibit stronger SERS enhancement, while SnS2 SNSs show the weakest SERS enhancement."
+     "quote": "In terms of 10^−7 M MV, R6G and RhB molecules, SnS2 MSs exhibit stronger SERS enhancement, while SnS2 SNSs show the weakest SERS enhancement."
     },
     {
      "property": "SERS_enhancement_order_MeB_1e-6_M_785nm",
      "value_text": "intermediate (SNSs > MSs > MFs)",
-     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
+     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10^−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
     },
     {
      "property": "SERS_stability_5_months_MeB",
@@ -878,7 +878,7 @@
     {
      "property": "SERS_linear_range_MeB",
      "value_text": "no longer decreases linearly with the decrease of molecular concentration over 10−6–10−13 M (capillary enrichment)",
-     "quote": "While the Raman intensity of MeB molecules on SnS2 MSs no longer decreases linearly with the decrease of molecular concentration of 10−6–10−13 M"
+     "quote": "While the Raman intensity of MeB molecules on SnS2 MSs no longer decreases linearly with the decrease of molecular concentration of 10^−6–10^−13 M"
     }
    ]
   },
@@ -930,7 +930,7 @@
      "result": "LOD of 10−11 M for MeB under 785 nm excitation",
      "instrument": "Renishaw in Via Reflex Raman spectrometer",
      "conditions": "0.15 mW for 785 nm laser, accumulation time 20 s, 50× objective",
-     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10−12, 10−13, and 10−11 M, respectively"
+     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10^−12, 10^−13, and 10^−11 M, respectively"
     }
    ],
    "outcomes": [
@@ -1003,7 +1003,7 @@
     {
      "property": "SERS_LOD_MeB_785nm",
      "value_text": "10−11 M",
-     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10−12, 10−13, and 10−11 M, respectively"
+     "quote": "The LODs of SnS2 SNSs, SnS2 MSs, and SnS2 MFs substrates for MeB molecules under the excitation laser of 785 nm are as low as 10^−12, 10^−13, and 10^−11 M, respectively"
     },
     {
      "property": "SERS_enhancement_factor_MeB",
@@ -1015,13 +1015,13 @@
      "value_num": 140000,
      "unit": "a.u.",
      "from_figure": "Fig. 4H",
-     "quote": "(H) Raman Intensity of 10−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
+     "quote": "(H) Raman Intensity of 10^−7 M MeB, MV, R6G and RhB on SnS2 SNSs, SnS2 MSs, and SnS2 MFs."
     },
     {
      "property": "SERS_RSD_MeB_1e-9_M",
      "value_num": 3.56,
      "unit": "%",
-     "quote": "The relative standard deviation (RSDs) of SnS2 SNSs and SnS2 MFs for 10−9 M MeB molecules at Raman shifts of 1617 cm−1 is as low as 5.45% and 3.56%, respectively"
+     "quote": "The relative standard deviation (RSDs) of SnS2 SNSs and SnS2 MFs for 10^−9 M MeB molecules at Raman shifts of 1617 cm−1 is as low as 5.45% and 3.56%, respectively"
     },
     {
      "property": "SERS_intensity_loss_after_5_months_MeB_1e-7_M",
@@ -1077,7 +1077,7 @@
     {
      "property": "SERS_enhancement_order_MeB_1e-6_M_785nm",
      "value_text": "lowest of the three (SNSs > MSs > MFs)",
-     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
+     "quote": "the SERS enhancement effect of SnS2 nanostructures with three kinds of morphologies on the high concentration of MeB molecules (10^−6 M) is follows: SnS2 SNSs > SnS2 MSs > SnS2 MFs"
     },
     {
      "property": "SERS_stability_5_months_MeB",
@@ -1087,12 +1087,12 @@
     {
      "property": "SERS_linear_range_MeB",
      "value_text": "10−6 to 10−11 M",
-     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10−6 to 10−12 M and 10−6 to 10−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
+     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10^−6 to 10^−12 M and 10^−6 to 10^−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
     },
     {
      "property": "SERS_linear_correlation_coefficient_MeB",
      "value_num": 0.9304,
-     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10−6 to 10−12 M and 10−6 to 10−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
+     "quote": "the Raman intensity of SnS2 SNSs and SnS2 MFs on MeB molecules exhibits a linear relationship with the molecule concentration in the range of 10^−6 to 10^−12 M and 10^−6 to 10^−11 M with the correlation coefficients of 0.9508 and 0.9304, respectively"
     }
    ]
   },

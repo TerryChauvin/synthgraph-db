@@ -241,7 +241,7 @@
     },
     {
      "property": "sheet_resistance",
-     "quote": "GO | >1012 | —",
+     "quote": "GO | >10^12 | —",
      "value_text": ">1012",
      "unit": "Ω/sq"
     },
@@ -582,13 +582,13 @@
     },
     {
      "property": "sheet_resistance",
-     "quote": "rGO_Br | 1.1*104 | 73",
+     "quote": "rGO_Br | 1.1*10^4 | 73",
      "value_text": "1.1*104",
      "unit": "Ω/sq"
     },
     {
      "property": "electrical_conductivity",
-     "quote": "rGO_Br | 1.1*104 | 73",
+     "quote": "rGO_Br | 1.1*10^4 | 73",
      "value_num": 73,
      "unit": "S/m"
     },
@@ -915,13 +915,13 @@
     },
     {
      "property": "sheet_resistance",
-     "quote": "rGO_Am | 2.1*103 | 271",
+     "quote": "rGO_Am | 2.1*10^3 | 271",
      "value_text": "2.1*103",
      "unit": "Ω/sq"
     },
     {
      "property": "electrical_conductivity",
-     "quote": "rGO_Am | 2.1*103 | 271",
+     "quote": "rGO_Am | 2.1*10^3 | 271",
      "value_num": 271,
      "unit": "S/m"
     },
@@ -1092,13 +1092,13 @@
    "outcomes": [
     {
      "property": "sheet_resistance",
-     "quote": "rGO_HT | 4.3*103 | 134",
+     "quote": "rGO_HT | 4.3*10^3 | 134",
      "value_text": "4.3*103",
      "unit": "Ω/sq"
     },
     {
      "property": "electrical_conductivity",
-     "quote": "rGO_HT | 4.3*103 | 134",
+     "quote": "rGO_HT | 4.3*10^3 | 134",
      "value_num": 134,
      "unit": "S/m"
     },

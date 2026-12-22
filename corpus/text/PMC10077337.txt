@@ -56,11 +56,11 @@ The method possessed good linearity upon plotting ln F0/F over different BTM con
 Parameter | Range/value
 Concentration range (μM) | 1.0–100.0
 Correlation coefficient | 0.9999
-Intercept ± Sa | −0.02 ± 17 × 10−4
-Slope ± Sb | 0.17 ± 3 × 10−4
+Intercept ± Sa | −0.02 ± 17 × 10^−4
+Slope ± Sb | 0.17 ± 3 × 10^−4
 Detection limit | 0.33
 Quantification limit | 0.99
-S y/x | 28 × 10−4
+S y/x | 28 × 10^−4
 RSD (%) | 1.13
 Er (%) | 0.43
 The sensitivity of the method was demonstrated by low values of limits of detection and quantification (LOD and LOQ). The LOD and LOQ values were 0.33 μM and 0.99 μM, respectively as abridged in (Table 1).

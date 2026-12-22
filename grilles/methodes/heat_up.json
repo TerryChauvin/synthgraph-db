@@ -1,0 +1,387 @@
+{
+  "nom": "heat_up",
+  "nom_fr": "Chauffage progressif (synthèse colloïdale « heat-up »)",
+  "famille": "Voies colloïdales en solvant organique chaud",
+  "definition": "Synthèse de nanocristaux colloïdaux dans laquelle tous les réactifs (précurseur métallique, souvent un complexe métal-carboxylate ou un acétylacétonate, ligands et solvant à haut point d'ébullition) sont mélangés à basse température puis chauffés selon un programme contrôlé jusqu'à une température de vieillissement (souvent le reflux, 250–330 °C). Les monomères s'accumulent pendant la montée jusqu'à une nucléation en bouffée, suivie d'une focalisation de taille : le même cadre théorique que l'injection à chaud s'applique. La vitesse de montée, le palier intermédiaire éventuel, la température finale et la durée règlent taille et forme ; la méthode se prête à la production de dizaines de grammes.",
+  "perimetre": "Inclus : chauffage d'un mélange complet depuis l'ambiante (ou après dégazage) avec rampe, paliers et reflux, y compris les variantes « non-injection » des points quantiques. Exclus : injection rapide d'un réactif dans un milieu chaud (hot_injection) ; chauffage en autoclave (solvothermal) ; reflux en solvant polaire sans programme de nucléation contrôlé (solution_reflux, par exemple voie polyol simple) ; préparation séparée du complexe métal-oléate (precursor_preparation, voie à part si les auteurs la détaillent). La voie porte aussi thermal_decomposition quand le précurseur est un complexe qui se décompose (oléate de fer).",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "degas",
+    "heat",
+    "react",
+    "cool",
+    "add",
+    "centrifuge",
+    "wash",
+    "disperse",
+    "store",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Nature du précurseur métallique (oléate, acétylacétonate, carbonyle ; préparé ou commercial)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La température de décomposition du précurseur fixe le moment de la nucléation : le complexe oléate de fer se décompose vers 320 °C, l'acétylacétonate de fer bien plus bas, ce qui donne des programmes et des tailles différents. Un précurseur « oléate de fer » n'est pas une espèce définie : son mode de préparation change la taille et la forme des particules obtenues.",
+      "sources": [
+        "R4",
+        "R9",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "metal_complex_preparation",
+      "libelle": "Préparation du complexe métal-carboxylate (réactifs, solvants, lavage, séchage, vieillissement)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Cinq préparations différentes de l'oléate de fer(III) donnent des magnétites de 10 à 40 nm et de formes cuboctaédrique, octaédrique ou sphérique ; un rapport fer/oléate inférieur ou égal à 3 donne des octaèdres. Le séchage (eau et solvant résiduels, acide libre) et le vieillissement du complexe changent sa composition. C'est la principale source d'irreproductibilité de la méthode et l'étape la plus souvent résumée en une phrase.",
+      "sources": [
+        "R9",
+        "R7",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté et fournisseur des ligands et solvants (acide oléique, oléate de sodium, octadécène)",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Avec un oléate de sodium de basse qualité, la sélectivité de taille et de forme des nanocubes d'oxyde de fer est en partie perdue ; l'acide oléique technique (90 %) et l'octadécène contiennent des isomères et des oxydes qui changent la cinétique.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant à haut point d'ébullition (1-octadécène, éther de dioctyle, docosène) et volume",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Le point d'ébullition du solvant fixe la température de reflux, donc le plafond de la synthèse : changer d'éther de dioctyle à l'octadécène ou à un alcane plus lourd fait varier la taille de plusieurs nanomètres, comme l'exploitent les synthèses à grande échelle de l'oxyde de fer. L'ajout du précurseur élève légèrement la température de reflux.",
+      "sources": [
+        "R1",
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du précurseur métallique",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La concentration en précurseur, avec la quantité de surfactant, la température, la rampe et la durée, fait partie des paramètres ajustés pour obtenir des tailles de 2 à 30 nm ; elle change aussi la quantité de chaleur à fournir et le temps de montée réel à l'échelle du gramme.",
+      "sources": [
+        "R6",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ligand_concentration",
+      "libelle": "Ligand en excès (acide oléique, oléylamine, oléate de sodium) : nature et rapport au métal",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Un grand excès d'acide oléique (jusqu'à 25:1) retarde la nucléation et donne des particules plus grosses et uniformes, avec un compromis entre grande taille et distribution étroite ; le rapport acide oléique/oléate de sodium contrôle la forme (sphères ou cubes). Le rapport à donner est celui des moles de ligand libre par mole de métal.",
+      "sources": [
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Dégazage : température, durée et vide avant la montée",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "degas",
+      "justification": "Un palier sous vide vers 100 °C pendant environ une heure retire l'eau et les solvants légers (hexane) du complexe ; l'eau résiduelle change la décomposition et peut favoriser des hydroxydes ou modifier la forme. Aucune voie heat-up ne figure dans les extractions v2 ; dans les voies par injection, le dégazage est décrit quand il existe.",
+      "sources": [
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère (azote, argon, sous flux ou statique) pendant la montée et le reflux",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "heat",
+      "justification": "Pour les oxydes de fer, l'oxygène disponible détermine la phase (wüstite Fe1−xO, magnétite, cœur-coquille Fe1−xO|Fe3−δO4) et donc les propriétés magnétiques ; la pureté de phase se contrôle en partie par l'atmosphère. Un flux de gaz entraîne aussi les produits volatils de décomposition.",
+      "sources": [
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de montée vers la température de vieillissement",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "etape": "heat",
+      "justification": "C'est le paramètre propre à la méthode : avec l'acétylacétonate de fer, passer de 6,4 à 0,8 °C/min fait passer la taille d'environ 6 à 27 nm ; avec l'oléate de fer, l'effet de la rampe sur la taille est mesuré entre 1 et plusieurs °C/min, et une rampe trop lente (2,2 °C/min) a donné des particules polydisperses. La rampe réelle dépend de la puissance du chauffe-ballon et du volume, et une consigne de rampe non tenue est fréquente.",
+      "sources": [
+        "R10",
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_intermediate",
+      "libelle": "Palier intermédiaire (nucléation ou décomposition) : température et durée",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "heat",
+      "justification": "Beaucoup de protocoles marquent un palier (par exemple vers 200 °C) pour accumuler les monomères ou décomposer le précurseur avant de monter au reflux ; ce palier sépare nucléation et croissance et sa durée change la taille. Son absence doit être distinguée d'un oubli.",
+      "sources": [
+        "R11",
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_final",
+      "libelle": "Température de vieillissement ou de reflux (mesurée dans la solution)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La nucléation en bouffée a lieu près de la température de décomposition du complexe (vers 320 °C pour l'oléate de fer) : quelques degrés en plus ou en moins changent la vitesse de décomposition et la taille. La température de reflux réelle dépend du solvant, du précurseur ajouté et de la perte de composés volatils ; elle doit être mesurée dans la solution par un thermocouple régulé.",
+      "sources": [
+        "R2",
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du palier à la température finale",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "Après la nucléation, la distribution se resserre (focalisation) puis s'élargit si le palier se prolonge (mûrissement) ; la durée au reflux, avec la température et le surfactant, règle la taille et la forme des nanocristaux d'oxyde de fer. Elle doit être comptée à partir de l'atteinte de la température finale.",
+      "sources": [
+        "R2",
+        "R7",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_measurement_method",
+      "libelle": "Mesure et régulation de la température (thermocouple dans la solution, régulateur, chauffe-ballon)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "heat",
+      "justification": "La rampe et la température finale ne sont reproductibles que si elles sont mesurées dans la solution et régulées ; une consigne de chauffe-ballon ou une température de bain ne disent pas la température du mélange. Les protocoles soigneux indiquent le régulateur utilisé.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant la montée et le palier",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "Le mélange homogénéise la température dans un ballon chauffé par le fond ; à grande échelle (dizaines de grammes), le gradient thermique et la qualité du mélange deviennent limitants pour la monodispersité.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement après le palier (retrait du chauffage, air, bain)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Le refroidissement lent depuis 300 °C dure plusieurs minutes pendant lesquelles la croissance continue ; il peut aussi être le moment d'une oxydation si l'atmosphère n'est pas maintenue.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "post_oxidation",
+      "libelle": "Oxydation ou traitement post-synthèse en solution (air, oxydant, recuit doux) pour fixer la phase",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "Les oxydes de fer obtenus par décomposition contiennent souvent un cœur de wüstite ; une oxydation contrôlée après synthèse donne une phase unique et change fortement les propriétés magnétiques. Quand elle existe, elle doit être décrite comme une étape.",
+      "sources": [
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "antisolvent",
+      "libelle": "Purification : anti-solvant, rapport de volume, solvant de redispersion",
+      "unite": "v/v",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Éthanol, acétone ou isopropanol précipitent les particules et retirent l'excès de ligand ; le choix et le nombre de cycles fixent la quantité de ligand résiduel, donc la dispersibilité et l'échange de ligands ultérieur.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Centrifugation (vitesse, durée, nombre de cycles) et sélection de taille",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "Comme pour l'injection à chaud, une centrifugation sélective trie les tailles ; la distribution publiée peut en dépendre. Pour les particules magnétiques, la séparation magnétique remplace parfois la centrifugation et doit alors être décrite.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Park J., An K., Hwang Y., Park J.-G., Noh H.-J., Kim J.-Y., Park J.-H., Hwang N.-M., Hyeon T., Ultra-large-scale syntheses of monodisperse nanocrystals, Nature Materials 3, 891–895, 2004.",
+      "doi": "10.1038/nmat1251",
+      "url": "https://www.nature.com/articles/nmat1251",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de la voie heat-up par décomposition de complexes métal-oléate : jusqu'à 40 g de nanocristaux monodisperses par lot, sans tri de taille ; taille réglée par le solvant (point d'ébullition)."
+    },
+    {
+      "id": "R2",
+      "type": "article_effet",
+      "citation": "Kwon S. G., Piao Y., Park J., Angappane S., Jo Y., Hwang N.-M., Park J.-G., Hyeon T., Kinetics of monodisperse iron oxide nanocrystal formation by « heating-up » process, Journal of the American Chemical Society 129, 12571–12584, 2007.",
+      "doi": "10.1021/ja074633q",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17887758",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Cinétique de la voie heat-up : décomposition du complexe oléate de fer vers 320 °C, intermédiaires servant de monomères, nucléation en bouffée puis focalisation ; modèle montrant que heat-up et injection à chaud relèvent du même cadre de LaMer."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Kwon S. G., Hyeon T., Formation mechanisms of uniform nanocrystals via hot-injection and heat-up methods, Small 7, 2685–2702, 2011.",
+      "doi": "10.1002/smll.201002022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21805623",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des mécanismes de formation dans les deux méthodes ; référence de fond pour la focalisation et le rôle de la vitesse d'apport des monomères."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "van Embden J., Chesman A. S. R., Jasieniak J. J., The heat-up synthesis of colloidal nanocrystals, Chemistry of Materials 27, 2246–2285, 2015.",
+      "doi": "10.1021/cm5028964",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-16-1807-9_13",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue dédiée à la méthode heat-up (mécanismes, choix des précurseurs, contrôle par la rampe et la réactivité) ; tient lieu de handbook. Titre, auteurs, année et DOI relevés dans la bibliographie d'un chapitre Springer, article non ouvert."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Kwon S. G., Hyeon T., Colloidal chemical synthesis and formation kinetics of uniformly sized nanocrystals of metals, oxides, and chalcogenides, Accounts of Chemical Research 41, 1696–1709, 2008.",
+      "doi": "10.1021/ar8000537",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18681462",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Décrit la voie heat-up en trois étapes (accumulation des monomères, nucléation en bouffée au palier, croissance) et ses variantes (décomposition thermique, sol-gel non hydrolytique, réduction thermique de Pd(acac)2). Référence de fond secondaire."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Hufschmid R., Arami H., Ferguson R. M., Gonzales M., Teeman E., Brush L. N., Browning N. D., Krishnan K. M., Synthesis of phase-pure and monodisperse iron oxide nanoparticles by thermal decomposition, Nanoscale 7, 11142–11154, 2015.",
+      "doi": "10.1039/c5nr01651g",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5198837",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Gabarit de synthèse de nanoparticules d'oxyde de fer de 2 à 30 nm : concentration en précurseur, surfactant en excès (jusqu'à 25:1, particules plus grosses), température, rampe et durée réglés pour la taille ; contrôle de la pureté de phase."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Wetterskog E., Agthe M., Mayence A., Grins J., Wang D., Rana S., Ahniyaz A., Salazar-Alvarez G., Bergström L., Precise control over shape and size of iron oxide nanocrystals suitable for assembly into ordered particle arrays, Science and Technology of Advanced Materials 15, 055010, 2014.",
+      "doi": "10.1088/1468-6996/15/5/055010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099683",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Importance relative de la pureté des réactifs (oléate de sodium de basse qualité), du rapport acide oléique/oléate de sodium, de la température de reflux et de la rampe (2,2 contre 2,6–3,3 °C/min) sur la taille (8–27 nm) et la forme ; température régulée par un contrôleur ; l'ajout du précurseur élève le reflux."
+    },
+    {
+      "id": "R8",
+      "type": "article_effet",
+      "citation": "Nader K., Castellanos-Rubio I., Orue I., Iglesias-Rojas D., Barón A., Gil de Muro I., Lezama L., Insausti M., Getting insight into how iron(III) oleate precursors affect the features of magnetite nanoparticles, Journal of Solid State Chemistry 316, 123619, 2022.",
+      "doi": "10.1016/j.jssc.2022.123619",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022459622007447",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Cinq oléates de fer(III) préparés dans des conditions différentes donnent des magnétites de 10 à 40 nm et de formes différentes ; un rapport Fe/oléate inférieur ou égal à 3 donne des octaèdres bien facettés."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Sun S., Zeng H., Size-Controlled Synthesis of Magnetite Nanoparticles, Journal of the American Chemical Society 124, 8204–8205, 2002.",
+      "doi": "10.1021/ja026501x",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Voie de référence par décomposition de Fe(acac)3 en présence d'acide oléique, d'oléylamine et d'un diol, avec paliers intermédiaires et reflux ; titre, année et DOI relevés dans les bibliographies de R6 et R10."
+    },
+    {
+      "id": "R10",
+      "type": "article_effet",
+      "citation": "Ullrich A., Rahman M. M., Azhar A., Kühn M., Albrecht M., Synthesis of iron oxide nanoparticles by decomposition of iron-oleate: influence of the heating rate on the particle size, Journal of Nanoparticle Research 24, 183, 2022.",
+      "doi": "10.1007/s11051-022-05554-9",
+      "url": "https://link.springer.com/article/10.1007/s11051-022-05554-9",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Effet de la vitesse de montée (à partir de 1 °C/min, jusqu'à 318 °C) sur la taille des oxydes de fer issus de l'oléate ; rappelle que pour Fe(acac)3 la taille passe de 6,3 à 27 nm quand la rampe passe de 6,4 à 0,8 °C/min."
+    },
+    {
+      "id": "R11",
+      "type": "revue",
+      "citation": "Park J., Joo J., Kwon S. G., Jang Y., Hyeon T., Synthesis of monodisperse spherical nanocrystals, Angewandte Chemie International Edition 46, 4630–4660, 2007.",
+      "doi": "10.1002/anie.200603148",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17525914",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence couvrant la décomposition de complexes métal-surfactant, les paliers de vieillissement et le mûrissement digestif ; source pour les paliers intermédiaires."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement et masse par lot",
+      "unite": "%",
+      "justification": "La méthode est revendiquée pour produire jusqu'à 40 g de nanocristaux par lot sans tri de taille ; le rendement de cristallisation (suivi au cours de la réaction dans les études cinétiques) et la masse par lot permettent de vérifier la transposition d'échelle. Propriété du vocabulaire, pas paramètre d'étape.",
+      "sources": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

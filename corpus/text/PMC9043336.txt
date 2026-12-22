@@ -63,8 +63,8 @@ The results of fitting the experimental data in pseudo-first-order and pseudo-se
 [TABLE] Kinetic parameters of pseudo-first-order and pseudo-second-order kinetic models for diclofenac adsorption over GO2–CTS5 and AGO2–CTS5
 Hydrogel | Pseudo-first-order model | Pseudo-second-order model
 k 1 (min−1) | q e,1 (mg g−1) | R 2 | k 2 (g mg−1 min−1) | q e,2 (mg g−1) | R 2
-GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45
-AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47
+GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45
+AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47
 Additionally, the intra-particle diffusion model was employed to further study the mechanism of adsorption and discover the actual rate-controlling step because pseudo-first-order and pseudo-second-order models are unable to provide diffusion-related information. The intra-particle diffusion can be mathematically expressed as follows:
 The plots and regressions of qtversus t1/2 are presented in Fig. 13 for both AGO2–CTS5 and GO2–CTS5. In both cases, the adsorption process consists of two sections. The first step with the highest rate can be attributed to film diffusion due to the transfer of diclofenac molecules from the liquid to the external surface of the AGO2–CTS5 and GO2–CTS5 adsorbents. The second stage that showed a gradual adsorption process at a slower rate is attributed to the diffusion of adsorbate molecules from the external surface into the pores of the hydrogels, indicating that the adsorption of diclofenac onto AGO2–CTS5 and GO2–CTS5 is controlled by intra-particle diffusion. Therefore, both intra-particle diffusion and film diffusion have a significant impact on the rate of the adsorption process (Table 3).
 [TABLE] Kinetic parameters of intra-particle diffusion model

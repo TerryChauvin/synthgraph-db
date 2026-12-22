@@ -1118,14 +1118,14 @@
      "result": "décoloration suivie à λmax = 485 nm ; 94 % en 60 min",
      "instrument": "UV-1800 (SHIMADZU, Kyoto, Japan)",
      "conditions": "catalyseur 15 × 10−3 g/ml dans 10 mL de AO7 1,42 × 10−4 M, pH 9,0 (tampon borax/HCl), 40 °C, H2O2 8 × 10−2 M ajouté pour démarrer, aliquotes de 3 mL remises dans le flacon ; plage du spectrophotomètre 200–600 nm (section Instruments), suivi à λmax = 485 nm",
-     "quote": "(15 × 10−3 g/ml) of [Co(II) TPHPP]-Cs/GO nanocomposite was put in a flask with 10 mL of (1.42 × 10−4 M) of AO7 dye aqueous solution with pH was adjusted to 9.0 by using borax and HCl buffer mixture, and the solution was stirred at 40 °C."
+     "quote": "(15 × 10^−3 g/ml) of [Co(II) TPHPP]-Cs/GO nanocomposite was put in a flask with 10 mL of (1.42 × 10^−4 M) of AO7 dye aqueous solution with pH was adjusted to 9.0 by using borax and HCl buffer mixture, and the solution was stirred at 40 °C."
     },
     {
      "technique": "recyclage du catalyseur",
      "result": "filtration, lavage à l'eau distillée, réutilisation directe ; 6 cycles",
      "instrument": null,
      "conditions": "10 mL, AO7 1,42 × 10−4 M, catalyseur 15 × 10−3 g/mL, H2O2 8 × 10−2 M, 40 °C, 60 min par cycle",
-     "quote": "The following parameters were set for the experiment: 10 mL solution volume; initial 1.42 × 10−4 M dye concentration, 15 × 10−3 g/mL of catalyst dosage, 8 × 10−2 M H2O2 concentration at 40 °C and reaction time: 60 min."
+     "quote": "The following parameters were set for the experiment: 10 mL solution volume; initial 1.42 × 10^−4 M dye concentration, 15 × 10^−3 g/mL of catalyst dosage, 8 × 10^−2 M H2O2 concentration at 40 °C and reaction time: 60 min."
     },
     {
      "technique": "GC–MS",
@@ -1153,7 +1153,7 @@
      "result": "50 % d'élimination du COT après 60 min à 40 °C (minéralisation incomplète)",
      "instrument": null,
      "conditions": "AO7 1,42 × 10−4 M, H2O2 8 × 10−2 M, catalyseur 15 × 10−3 g/ml, pH 9, 40 °C ; appareil, méthode de mesure et prélèvement non cités",
-     "quote": "The results of total organic carbon analysis (TOC) showed 50% of dye mineralization under mild reaction conditions of AO7 (1.42 × 10−4M) with H2O2 (8 × 10−2M) in the presence of [Co(II) TPHPP]-Cs/GO nanocomposite (15 × 10−3 g/ml) and pH = 9 at 40 °C."
+     "quote": "The results of total organic carbon analysis (TOC) showed 50% of dye mineralization under mild reaction conditions of AO7 (1.42 × 10^−4M) with H2O2 (8 × 10^−2M) in the presence of [Co(II) TPHPP]-Cs/GO nanocomposite (15 × 10^−3 g/ml) and pH = 9 at 40 °C."
     },
     {
      "technique": "fluorescence (spectres de la sonde NaTA, Fig. 14)",
@@ -1399,13 +1399,13 @@
     },
     {
      "property": "kobs_313_K",
-     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 102",
+     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 10^2",
      "value_num": 0.011,
      "unit": "min−1"
     },
     {
      "property": "deltaG_activation_313_K",
-     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 102",
+     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 10^2",
      "value_num": 88.45,
      "unit": "kJ mol−1"
     },
@@ -1435,19 +1435,19 @@
     },
     {
      "property": "Ea_activation_energy_series",
-     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 102",
+     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 10^2",
      "value_num": 35.5,
      "unit": "kJ mol−1"
     },
     {
      "property": "deltaH_activation_series",
-     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 102",
+     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 10^2",
      "value_num": 35.5,
      "unit": "kJ mol−1"
     },
     {
      "property": "deltaS_activation_series",
-     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 102",
+     "quote": "313 | 0.011 | 88.45 | 35.5 | 35.5 | − 1.77 × 10^2",
      "value_text": "− 1.77 × 102",
      "unit": "J mol−1 K−1"
     },
@@ -1465,42 +1465,42 @@
     },
     {
      "property": "degradation_efficiency_recycle_run_1",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 100,
      "unit": "%",
      "from_figure": "Fig. 15"
     },
     {
      "property": "degradation_efficiency_recycle_run_2",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 100,
      "unit": "%",
      "from_figure": "Fig. 15"
     },
     {
      "property": "degradation_efficiency_recycle_run_3",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 99,
      "unit": "%",
      "from_figure": "Fig. 15"
     },
     {
      "property": "degradation_efficiency_recycle_run_4",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 98,
      "unit": "%",
      "from_figure": "Fig. 15"
     },
     {
      "property": "degradation_efficiency_recycle_run_5",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 97,
      "unit": "%",
      "from_figure": "Fig. 15"
     },
     {
      "property": "degradation_efficiency_recycle_run_6",
-     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10−3 g/mL; [AO7]: 1.42 × 10−4 M, [H2O2]: 8 × 10−2 M, pH: 9 at 40 °C.",
+     "quote": "Effect of [Co(II) TPHPP]-Cs/GO nanocomposite recycling on the degradation of AO7 dye. Catalyst 15 × 10^−3 g/mL; [AO7]: 1.42 × 10^−4 M, [H2O2]: 8 × 10^−2 M, pH: 9 at 40 °C.",
      "value_num": 85,
      "unit": "%",
      "from_figure": "Fig. 15"
@@ -1568,7 +1568,7 @@
     },
     {
      "property": "TOC_mineralization_vs_catalyst_dose",
-     "quote": "the mineralization of AO7 also enhanced with a higher concentration of catalyst up to 15 × 10–3 g/mL",
+     "quote": "the mineralization of AO7 also enhanced with a higher concentration of catalyst up to 15 × 10^–3 g/mL",
      "value_text": "augmentée avec la concentration de catalyseur jusqu'à 15 × 10−3 g/mL (aucune valeur chiffrée)"
     },
     {
@@ -1897,13 +1897,13 @@
    "type": "tendance_observee",
    "route": "Co-TPHPP-Cs-GO",
    "text": "kobs croît avec la dose de catalyseur de 4 à 15 × 10−3 g/mL puis reste constant (palier lu à ≈ 0,012 min−1), ce que les auteurs attribuent au nombre de sites actifs disponibles.",
-   "quote": "After 15 × 10−3 g/mL concentration, adding more catalyst may not have a significant effect on the rate of reaction."
+   "quote": "After 15 × 10^−3 g/mL concentration, adding more catalyst may not have a significant effect on the rate of reaction."
   },
   {
    "type": "tendance_observee",
    "route": "Co-TPHPP-Cs-GO",
    "text": "kobs passe par un maximum vers 8 × 10−2 M de H2O2 puis diminue : excès de H2O2 piégeant HO• (réactions 4 et 5).",
-   "quote": "Increasing H2O2 concentration from 1.6 × 10−2 M to 8.08 × 10−2 M increases the rate of decolorization of the dye AO7 because more •OH radicals are formed."
+   "quote": "Increasing H2O2 concentration from 1.6 × 10^−2 M to 8.08 × 10^−2 M increases the rate of decolorization of the dye AO7 because more •OH radicals are formed."
   },
   {
    "type": "tendance_observee",
@@ -1927,7 +1927,7 @@
    "type": "conclusion_auteurs",
    "route": "Co-TPHPP-Cs-GO",
    "text": "Conditions jugées optimales : AO7 1,42 × 10−4 M, H2O2 8 × 10−2 M, catalyseur 15 × 10−3 g/mL, pH 9 et 40 °C, avec 94 % de décoloration en 60 min et 50 % de TOC éliminé.",
-   "quote": "with the optimum operational parameters of AO7 (1.42 × 10−4 M) with H2O2 (8 × 10−2 M) in the presence of [Co(II) TPHPP]-Cs/GO nanocomposite (15 × 10−3 g/mL) and pH = 9 at 40 °C"
+   "quote": "with the optimum operational parameters of AO7 (1.42 × 10^−4 M) with H2O2 (8 × 10^−2 M) in the presence of [Co(II) TPHPP]-Cs/GO nanocomposite (15 × 10^−3 g/mL) and pH = 9 at 40 °C"
   },
   {
    "type": "limite_reproductibilite",

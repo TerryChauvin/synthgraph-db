@@ -637,7 +637,7 @@
      "result": "BET surface area higher than LSM",
      "instrument": "Micromeritics Tristar II surface area and porosimetry analyzer",
      "conditions": "N2 adsorption-desorption isotherms at 77 K; catalyst (more than 100 mg) degassed under vacuum at 150 °C for 5 h",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47"
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47"
     },
     {
      "technique": "ICP",
@@ -678,49 +678,49 @@
    "outcomes": [
     {
      "property": "bet_surface_area",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 19,
      "unit": "m2·g−1"
     },
     {
      "property": "pd_content_icp",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 1.2,
      "unit": "wt%"
     },
     {
      "property": "h2_tpr_T1_negative_peak_temperature",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 55,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A1_released_h2",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_text": "7.4 × 10−3",
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T2_low_temperature_reduction_peak",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 309,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A2_h2_consumption",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 0.43,
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T3_lattice_oxygen_peak",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 765,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A3_h2_consumption",
-     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47",
+     "quote": "Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47",
      "value_num": 0.47,
      "unit": "mmol/g"
     },
@@ -875,7 +875,7 @@
      "result": "BET surface area higher than LSM",
      "instrument": "Micromeritics Tristar II surface area and porosimetry analyzer",
      "conditions": "N2 adsorption-desorption isotherms at 77 K; catalyst (more than 100 mg) degassed under vacuum at 150 °C for 5 h",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47"
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47"
     },
     {
      "technique": "ICP",
@@ -923,49 +923,49 @@
    "outcomes": [
     {
      "property": "bet_surface_area",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 21,
      "unit": "m2·g−1"
     },
     {
      "property": "pd_content_icp",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 2.6,
      "unit": "wt%"
     },
     {
      "property": "h2_tpr_T1_negative_peak_temperature",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 59,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A1_released_h2",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_text": "3.7 × 10−2",
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T2_low_temperature_reduction_peak",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 305,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A2_h2_consumption",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 0.46,
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T3_lattice_oxygen_peak",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 766,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A3_h2_consumption",
-     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47",
+     "quote": "Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47",
      "value_num": 0.47,
      "unit": "mmol/g"
     },
@@ -1115,7 +1115,7 @@
      "result": "BET surface area higher than LSM",
      "instrument": "Micromeritics Tristar II surface area and porosimetry analyzer",
      "conditions": "N2 adsorption-desorption isotherms at 77 K; catalyst (more than 100 mg) degassed under vacuum at 150 °C for 5 h",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47"
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47"
     },
     {
      "technique": "ICP",
@@ -1156,49 +1156,49 @@
    "outcomes": [
     {
      "property": "bet_surface_area",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 41,
      "unit": "m2·g−1"
     },
     {
      "property": "pd_content_icp",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 4.2,
      "unit": "wt%"
     },
     {
      "property": "h2_tpr_T1_negative_peak_temperature",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 59,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A1_released_h2",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_text": "4.3 × 10−2",
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T2_low_temperature_reduction_peak",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 261,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A2_h2_consumption",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 0.5,
      "unit": "mmol/g"
     },
     {
      "property": "h2_tpr_T3_lattice_oxygen_peak",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 766,
      "unit": "°C"
     },
     {
      "property": "h2_tpr_A3_h2_consumption",
-     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47",
+     "quote": "Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47",
      "value_num": 0.47,
      "unit": "mmol/g"
     },

@@ -1685,7 +1685,7 @@
     {
      "property": "breakdown_current_density_criterion",
      "value_text": "∼10−5 A cm−2",
-     "quote": "A breakdown current density of ∼10−5 A cm−2 is defined, which is just above the noise floor of the measurement system."
+     "quote": "A breakdown current density of ∼10^−5 A cm−2 is defined, which is just above the noise floor of the measurement system."
     },
     {
      "property": "breakdown_electric_field_without_wrinkle",
@@ -2227,24 +2227,24 @@
      "order": 5,
      "action": "anneal",
      "description": "Anneal the devices in vacuum to improve the electrode contact and remove oxygen-related groups from the MoS2 surface.",
-     "quote": "The devices were annealed at 150 °C for 2 h in 10−6 torr to improve the contact between the electrodes and MoS2, and also to remove any oxygen-related functional groups on the MoS2 surface.",
+     "quote": "The devices were annealed at 150 °C for 2 h in 10^−6 torr to improve the contact between the electrodes and MoS2, and also to remove any oxygen-related functional groups on the MoS2 surface.",
      "parameters": [
       {
        "name": "temperature",
        "value_num": 150,
        "unit": "°C",
-       "quote": "The devices were annealed at 150 °C for 2 h in 10−6 torr"
+       "quote": "The devices were annealed at 150 °C for 2 h in 10^−6 torr"
       },
       {
        "name": "duration",
        "value_num": 2,
        "unit": "h",
-       "quote": "The devices were annealed at 150 °C for 2 h in 10−6 torr"
+       "quote": "The devices were annealed at 150 °C for 2 h in 10^−6 torr"
       },
       {
        "name": "atmosphere",
        "value_text": "10−6 torr",
-       "quote": "The devices were annealed at 150 °C for 2 h in 10−6 torr"
+       "quote": "The devices were annealed at 150 °C for 2 h in 10^−6 torr"
       }
      ],
      "equipment": [],

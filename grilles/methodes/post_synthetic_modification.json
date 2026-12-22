@@ -1,0 +1,317 @@
+{
+  "nom": "post_synthetic_modification",
+  "nom_fr": "Modification postsynthèse (MOF, zéolithes, silices, surfaces : greffage, fonctionnalisation, échange de ligand ou de métal)",
+  "famille": "Transformation chimique d'un solide déjà formé, sans le resynthétiser",
+  "definition": "Un matériau déjà synthétisé et en général activé est mis en réaction, le plus souvent en suspension dans un solvant, avec un réactif qui modifie sa chimie tout en conservant sa charpente : réaction covalente sur un groupe du ligand (amine d'un MOF avec un anhydride ou un isocyanate), coordination d'une molécule sur un site métallique ouvert, échange de ligands ou de cations des nœuds (MOF, ZIF), greffage d'organosilanes sur une silice, désalumination ou désilication d'une zéolithe. L'avancement, la conservation de la cristallinité et de la porosité, et l'élimination des réactifs non consommés définissent le produit. Pour les MOF, cette voie donne accès à des matériaux qu'on ne sait pas préparer directement (UiO-66 au titane, ZIF au manganèse).",
+  "perimetre": "Inclus : PSM covalente et dative des MOF et COF, échange de ligands postsynthèse (y compris en solvant, SALE), échange de métal aux nœuds, fonctionnalisation des nœuds en solution, greffage de silanes ou d'amines sur silices et oxydes, échange de ligands de surface de nanoparticules, désalumination et désilication des zéolithes par acide, base ou vapeur, dopage postsynthèse par voie liquide. Exclus : l'échange des cations compensateurs d'une zéolithe ou d'une argile (ion_exchange) ; l'imprégnation d'une phase active sur un support (impregnation) ; le dépôt ALD dans un MOF (atomic_layer_deposition) ; les traitements purement thermiques (thermal_treatment) ou par plasma (plasma_synthesis) ; la carbonisation d'un MOF (pyrolysis_carbonization). L'activation d'un MOF sans modification chimique relève d'une étape activate de la voie de synthèse.",
+  "etapes_types": [
+    "activate",
+    "disperse",
+    "functionalize",
+    "ion_exchange_step",
+    "react",
+    "filter",
+    "centrifuge",
+    "wash",
+    "dry",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "parent_material",
+      "libelle": "Matériau parent : identité, lot, taille des cristaux, défauts, état (solvaté ou activé)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "L'avancement d'une PSM dépend de l'accès du réactif à l'intérieur des cristaux (taille des cristaux et des fenêtres) et de la densité de groupes réactifs ou de défauts (ligands manquants d'UiO-66) ; une même recette appliquée à des cristaux de 100 nm ou de 10 µm donne une modification homogène ou limitée à la surface. Le lot parent doit être caractérisé avant modification pour qu'on puisse attribuer les changements à la PSM.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "parent_activation",
+      "libelle": "Préparation du parent avant modification : échange de solvant, activation thermique ou sous vide",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "L'échange du solvant de synthèse (DMF) par un solvant volatil puis l'activation libèrent les pores et, pour la PSM dative, les sites métalliques ouverts ; un parent encore rempli de DMF ou d'eau coordonnée réagit peu ou mal. Les conditions d'activation (température, vide, durée) doivent être compatibles avec la stabilité de la charpente.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "modifying_reagent",
+      "libelle": "Réactif de modification : nature (anhydride, isocyanate, silane, nouveau ligand, sel métallique, acide ou base), pureté, additifs (base, catalyseur de couplage)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "Le réactif définit la nouvelle fonction et la réaction mise en jeu ; sa taille doit être compatible avec les fenêtres du parent, sans quoi seule la surface est modifiée. Les additifs (triéthylamine, agents de couplage) peuvent attaquer la charpente. Pour la désalumination ou la désilication, l'acide ou la base et leur concentration fixent l'ampleur de l'extraction.",
+      "sources": [
+        "R1",
+        "R2",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Quantité de réactif par site réactif (équivalents par groupe fonctionnel, par ligand ou par métal)",
+      "unite": "équivalents",
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "L'avancement de la PSM covalente et le taux d'échange de ligand ou de métal dépendent de l'excès de réactif par site ; un excès modéré donne une modification partielle et des matériaux mixtes, un grand excès une conversion plus complète. Les articles donnent souvent une masse de réactif sans la rapporter au nombre de sites, ce qui empêche de recalculer.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du réactif dans la solution de modification",
+      "unite": "mol/L",
+      "niveau": "recommande",
+      "etape": "functionalize",
+      "justification": "La concentration fixe la vitesse de réaction et la force motrice de diffusion dans les pores ; pour l'échange de ligand, une solution concentrée du nouveau ligand déplace l'équilibre. Pour les traitements acides ou basiques de zéolithes, la concentration fixe la quantité d'aluminium ou de silicium extraite de la charpente.",
+      "sources": [
+        "R4",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant de la modification",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "Le solvant conditionne la stabilité de la charpente pendant la réaction, la solubilité du réactif et, pour l'échange de ligand dans UiO-66, l'existence même de l'échange : il a été montré qu'il dépend du solvant. Pour le greffage de silanes, un solvant anhydre (toluène sec) évite la polycondensation en phase liquide ; dans l'eau, le silane forme des multicouches. Le solvant de l'échange de métal aux nœuds fixe aussi la solvatation des cations.",
+      "sources": [
+        "R4",
+        "R6",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "liquid_solid_ratio",
+      "libelle": "Rapport volume de solution / masse de solide",
+      "unite": "mL/g",
+      "niveau": "recommande",
+      "etape": "functionalize",
+      "justification": "Le rapport liquide/solide, avec la concentration, fixe le nombre d'équivalents réellement disponibles et la quantité de matière extraite dans les traitements acides ou basiques de zéolithes ; il est nécessaire pour transposer l'échelle.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de la modification",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "La température accélère la réaction et la diffusion, mais peut dégrader la charpente ou provoquer une dissolution-recristallisation au lieu d'un échange ; l'échange de ligand ou de métal dans des MOF dits inertes se fait souvent à température modérée, de l'ambiante à moins de 100 °C, et la cinétique d'inertie des ions (Cr(III)) peut l'empêcher. Elle est absente de toutes les étapes de fonctionnalisation des extractions v2.",
+      "sources": [
+        "R3",
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de la modification",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "functionalize",
+      "justification": "L'avancement croît avec la durée jusqu'à un plateau fixé par l'accessibilité des sites ; l'échange de ligand ou de métal peut demander des jours. Une durée trop longue dans un solvant agressif amorce la dégradation. La durée permet de comparer des taux de conversion publiés.",
+      "sources": [
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère de la modification (air, gaz inerte, conditions anhydres)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "functionalize",
+      "justification": "Les réactifs sensibles à l'eau (anhydrides, isocyanates, chlorosilanes, organométalliques) et les métaux introduits à bas degré d'oxydation exigent des conditions anhydres ou inertes ; sinon le réactif s'hydrolyse avant de réagir avec le solide. Elle est rarement précisée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant la modification (statique, agitation magnétique, rotation) et vitesse",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "functionalize",
+      "justification": "L'agitation magnétique broie les cristaux et peut réduire leur taille ou leur cristallinité ; de nombreux protocoles de PSM des MOF se font en statique. L'échange peut aussi se faire entre deux solides mis en contact, sans solution de ligand libre. Le mode de contact doit être donné.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de cycles de modification avec solution fraîche",
+      "unite": "cycles",
+      "niveau": "recommande",
+      "etape": "functionalize",
+      "justification": "Pour l'échange de ligand ou de métal et pour certaines fonctionnalisations, renouveler la solution déplace l'équilibre et augmente le taux de modification ; plusieurs échanges successifs (métal puis ligand) permettent de modifier les deux constituants d'un ZIF.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "metal_salt",
+      "libelle": "Sel métallique de l'échange aux nœuds (nature, contre-ion, concentration)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "ion_exchange_step",
+      "justification": "Dans l'échange de métal aux unités de construction secondaires d'un MOF, la nature du sel, la concentration et le solvant fixent la thermodynamique et le taux d'échange ; certains ions inertes ne s'échangent pas, d'autres changent de degré d'oxydation. Cet échange permet d'introduire des métaux inaccessibles en synthèse directe, comme Ti(IV) dans UiO-66 ou Mn(II) dans les ZIF.",
+      "sources": [
+        "R6",
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Lavage après modification (solvants, nombre de lavages, extraction Soxhlet)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "wash",
+      "justification": "Le réactif non consommé, les ligands déplacés et les sous-produits restent dans les pores s'ils ne sont pas extraits ; ils faussent le taux de conversion mesuré, la surface spécifique et les performances. Le nombre de lavages et le solvant doivent être donnés, et un contrôle (RMN après digestion, absence du réactif) est souhaitable.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'activation après modification",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "Les groupes greffés sont souvent moins stables thermiquement que la charpente ; la température d'activation finale doit retirer le solvant sans décomposer la fonction introduite ni effondrer la porosité. Elle conditionne la surface spécifique et la capacité d'adsorption mesurées.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Conditions d'activation après modification (vide, flux de gaz, durée)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "activate",
+      "justification": "L'activation sous vide dynamique ou sous flux de gaz, et sa durée, fixent la quantité de solvant restant ; une activation incomplète sous-estime la surface et la capacité. À donner avec la température.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Cohen S. M., Postsynthetic methods for the functionalization of metal-organic frameworks, Chemical Reviews 112(2), 970-1000, 2012.",
+      "doi": "10.1021/cr200179u",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21916418",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de fond des méthodes postsynthèse sur les MOF : modifications covalentes, datives, échanges, conditions de réaction et caractérisation de l'avancement."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Tanabe K. K., Cohen S. M., Postsynthetic modification of metal-organic frameworks - a progress report, Chemical Society Reviews 40, 498-519, 2011.",
+      "doi": "10.1039/C0CS00031K",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2011/cs/c0cs00031k",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue tutorielle de la PSM des MOF : définition (modification hétérogène du réseau), effets sur l'adsorption de gaz, la catalyse, la bioactivité et la robustesse."
+    },
+    {
+      "id": "R3",
+      "type": "article_effet",
+      "citation": "Kim M., Cahill J. F., Fei H., Prather K. A., Cohen S. M., Postsynthetic ligand and cation exchange in robust metal-organic frameworks, Journal of the American Chemical Society 134(43), 18082-18088, 2012.",
+      "doi": "10.1021/ja3079219",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23039827",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre l'échange de ligand et de métal dans des MOF dits inertes (MIL-53, MIL-68, ZIF, UiO-66, dont l'analogue Ti(IV)), entre solides en contact, l'absence d'échange avec MIL-101(Cr) attribuée à l'inertie de Cr(III), et des expériences écartant la dissolution-recristallisation."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Kim M., Cahill J. F., Su Y., Prather K. A., Cohen S. M., Postsynthetic ligand exchange as a route to functionalization of 'inert' metal-organic frameworks, Chemical Science 3(1), 126-130, 2012.",
+      "doi": "10.1039/c1sc00394a",
+      "url": "https://impact.ornl.gov/en/publications/postsynthetic-ligand-exchange-as-a-route-to-functionalization-of-",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre que l'échange de ligands dans UiO-66 dépend du solvant et permet d'obtenir des MOF fonctionnalisés difficiles à préparer par voie solvothermale."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Fei H., Cahill J. F., Prather K. A., Cohen S. M., Tandem postsynthetic metal ion and ligand exchange in zeolitic imidazolate frameworks, Inorganic Chemistry 52(7), 4011-4016, 2013.",
+      "doi": "10.1021/ic400048g",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23516974",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Échange de Mn(II) dans ZIF-71 et ZIF-8 à température ambiante, puis échange successif du métal et du ligand ; caractérisation de la composition par EDX, spectrométrie de masse par particule, XRF et surface BET."
+    },
+    {
+      "id": "R6",
+      "type": "revue",
+      "citation": "Brozek C. K., Dincă M., Cation exchange at the secondary building units of metal-organic frameworks, Chemical Society Reviews, 2014.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de l'échange de cations aux nœuds des MOF (thermodynamique, rôle du solvant, changements d'état d'oxydation). Référence relevée dans une liste OSTI ; DOI et pages non affichés."
+    },
+    {
+      "id": "R7",
+      "type": "revue",
+      "citation": "Pérez-Botella E., et al., Rey F., Zeolites in adsorption processes: state of the art and future prospects, Chemical Reviews 122, 2022.",
+      "doi": "10.1021/acs.chemrev.2c00140",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.2c00140",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Recense les modifications postsynthèse des zéolithes (désilication, fonctionnalisation de surface, traitement à la vapeur, calcination, échange d'ions) ; référence de fond pour la partie zéolithes, sans protocole détaillé de désilication."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "conversion_degree",
+      "libelle": "Taux de modification mesuré (fraction de ligands convertis ou échangés, rapport des métaux) et méthode",
+      "unite": "%",
+      "justification": "La PSM produit souvent des matériaux mixtes dont la composition se mesure par RMN 1H après digestion, par spectrométrie de masse ou par ICP ; l'échange se distingue d'une dissolution-recristallisation ou d'un dépôt de surface par des analyses particule par particule. Sans ce taux, le nom du matériau modifié ne décrit pas l'échantillon.",
+      "sources": [
+        "R3",
+        "R4",
+        "R5"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

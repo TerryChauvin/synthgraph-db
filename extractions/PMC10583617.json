@@ -3582,37 +3582,37 @@
     },
     {
      "property": "CP_free_positive_control_MIC_S_aureus_ATCC_25923",
-     "quote": "CPb(Positive control) | Staphylococcus aureus ATCC 25923 | <0.48 × 10−3 | 0.49",
+     "quote": "CPb(Positive control) | Staphylococcus aureus ATCC 25923 | <0.48 × 10^−3 | 0.49",
      "value_text": "<0.48 × 10−3",
      "unit": "mg mL−1"
     },
     {
      "property": "CP_free_positive_control_MLC_S_aureus_ATCC_25923",
-     "quote": "CPb(Positive control) | Staphylococcus aureus ATCC 25923 | <0.48 × 10−3 | 0.49",
+     "quote": "CPb(Positive control) | Staphylococcus aureus ATCC 25923 | <0.48 × 10^−3 | 0.49",
      "value_num": 0.49,
      "unit": "mg mL−1"
     },
     {
      "property": "CP_free_positive_control_MIC_P_aeruginosa_ATCC_27853",
-     "quote": "Pseudomonas aeruginosa ATCC 27853 | <0.48 × 10−3 | 0.98",
+     "quote": "Pseudomonas aeruginosa ATCC 27853 | <0.48 × 10^−3 | 0.98",
      "value_text": "<0.48 × 10−3",
      "unit": "mg mL−1"
     },
     {
      "property": "CP_free_positive_control_MLC_P_aeruginosa_ATCC_27853",
-     "quote": "Pseudomonas aeruginosa ATCC 27853 | <0.48 × 10−3 | 0.98",
+     "quote": "Pseudomonas aeruginosa ATCC 27853 | <0.48 × 10^−3 | 0.98",
      "value_num": 0.98,
      "unit": "mg mL−1"
     },
     {
      "property": "CP_free_positive_control_MIC_E_coli_ATCC_25922",
-     "quote": "Escherichia coli ATCC 25922 | <0.48 × 10−3 | 0.95 × 10−3",
+     "quote": "Escherichia coli ATCC 25922 | <0.48 × 10^−3 | 0.95 × 10^−3",
      "value_text": "<0.48 × 10−3",
      "unit": "mg mL−1"
     },
     {
      "property": "CP_free_positive_control_MLC_E_coli_ATCC_25922",
-     "quote": "Escherichia coli ATCC 25922 | <0.48 × 10−3 | 0.95 × 10−3",
+     "quote": "Escherichia coli ATCC 25922 | <0.48 × 10^−3 | 0.95 × 10^−3",
      "value_text": "0.95 × 10−3",
      "unit": "mg mL−1"
     }

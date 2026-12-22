@@ -47,7 +47,7 @@ Audit de ce que contient `synthese.db` une fois les 500 publications closes : ty
 
 ## Ce qu'il faudrait faire ensuite
 
-1. **Nommage des propriétés** : imposer dans `RUNBOOK.md` une liste fermée de noms canoniques pour les 30 propriétés les plus fréquentes (avec unité attendue), et distinguer explicitement cristallite / diamètre TEM / taille hydrodynamique / agrégat. C'est le premier obstacle à toute exploitation par apprentissage.
+1. **Nommage des propriétés** : imposer dans `methodologie/RUNBOOK.md` une liste fermée de noms canoniques pour les 30 propriétés les plus fréquentes (avec unité attendue), et distinguer explicitement cristallite / diamètre TEM / taille hydrodynamique / agrégat. C'est le premier obstacle à toute exploitation par apprentissage.
 2. **Conditions** : l'atmosphère (non citée pour 2 voies sur 3), le pH, l'agitation et l'échelle sont rarement extraits alors qu'ils comptent pour la reproduction ; vérifier sur un échantillon si l'article les donne vraiment ou si l'extraction les saute.
 3. **Trous de couverture** : si la base doit s'étendre, cibler les familles sous-représentées (carbures, phosphures, nitrures, matériaux 2D) et les méthodes rares (électrochimie, micelles, auto-assemblage, mécanochimie), et exiger les propriétés attendues manquantes (band gap et PLQY des pérovskites, BET des carbones, rétention des batteries).
 4. **Revérifier** les 25 mécanismes contredits par les conditions et les 7 valeurs hors plage ; corriger les deux températures suspectes si l'article le confirme.

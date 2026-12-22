@@ -1,0 +1,340 @@
+{
+  "nom": "thermal_treatment",
+  "nom_fr": "Traitement thermique (calcination, recuit, frittage, réduction sous gaz)",
+  "famille": "Post-traitements thermiques transverses",
+  "definition": "Chauffage d'un solide déjà formé (gel, précipité, poudre, film, pastille) à une température et sous une atmosphère contrôlées pour en changer la composition (départ d'eau, de nitrates, de gabarit ou d'organiques ; oxydation ; réduction), la phase et la cristallinité (cristallisation d'un amorphe, transition polymorphique comme anatase-rutile), la microstructure (croissance des grains, densification par frittage) ou la dispersion d'une phase active (catalyseurs). C'est une méthode transverse appliquée après une autre voie ; le résultat dépend autant du programme thermique et du gaz que de la température maximale.",
+  "perimetre": "Inclus : calcination à l'air ou sous gaz, recuit de poudres et de films, frittage d'une pastille (y compris pressage à chaud et frittage flash ou SPS), réduction sous H2 ou H2/Ar, nitruration sous NH3, oxydation contrôlée, passivation après réduction. Exclus : séchage sous ≈ 200 °C (étape `dry` de la voie), carbonisation d'un précurseur organique (pyrolysis_carbonization), activation des carbones (chemical_activation), réaction entre poudres qui forme le composé (solid_state_reaction, dont cette grille reprend les réglages communs de four). Le vocabulaire n'a pas d'action pour la réduction sous gaz : l'action `reduce` est proposée (à trancher), à défaut on emploie `anneal` avec l'atmosphère réductrice.",
+  "etapes_types": [
+    "press",
+    "calcine",
+    "anneal",
+    "sinter",
+    "reduce",
+    "cool",
+    "grind"
+  ],
+  "parametres": [
+    {
+      "nom": "temperature",
+      "libelle": "Température de consigne du palier (calcination, recuit, frittage ou réduction)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "La température fixe la phase et la taille des cristallites : la transformation anatase-rutile de TiO2 se produit selon Hanaor et Sorrell sur une large plage de températures qui dépend des dopants, de la taille des grains et de l'atmosphère, si bien qu'une même consigne donne des fractions de phases différentes selon le matériau. Pour le frittage, elle règle densification et croissance des grains. S'applique de la même façon aux actions anneal, sinter et reduce ; chaque palier d'un programme doit être donné.",
+      "sources": [
+        "R3",
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_measurement",
+      "libelle": "Température réelle de l'échantillon (position du thermocouple, étalonnage, écart à la consigne)",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Dans un four tubulaire ou un moufle, l'échantillon peut être à plusieurs dizaines de degrés de la consigne selon sa position dans la zone homogène ; une réaction exothermique (combustion d'organiques, oxydation) dépasse aussi la consigne. Les articles donnent presque toujours la consigne seule ; préciser la mesure rend les transitions de phase comparables entre laboratoires.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du palier",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "La croissance des cristallites, la densification et la conversion d'un précurseur progressent avec le temps à température donnée ; Hanaor et Sorrell rappellent que la transformation anatase-rutile est cinétique, donc dépendante de la durée. La durée de chaque palier est nécessaire, et la durée totale du cycle ne la remplace pas.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de montée",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "Lors de la calcination d'un précurseur (nitrates, organiques, gabarit), la vitesse de montée fixe la concentration des gaz dégagés (NOx, H2O, CO2) autour des grains et donc la dispersion d'une phase supportée, la porosité et la fissuration ; Munnik et al. décrivent ces effets pour les catalyseurs supportés. En frittage, elle règle la compétition entre densification et croissance des grains. L'audit v2 la trouve absente dans près de la moitié des calcinations.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_program",
+      "libelle": "Programme à plusieurs paliers (paliers intermédiaires de séchage, de décomposition, de déliantage)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Un palier intermédiaire (par exemple 300 °C pour décomposer les nitrates ou brûler un liant avant la montée finale) évite les dégagements brutaux et les réactions exothermiques incontrôlées, et change la microstructure finale. Le programme complet est souvent réduit au palier final.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère (air statique ou en flux, O2, N2, Ar, H2/Ar, NH3, vide)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "L'atmosphère fixe l'état d'oxydation, la stœchiométrie en oxygène, les lacunes et parfois la phase (Hanaor et Sorrell montrent que l'atmosphère déplace la transformation anatase-rutile) ; elle conditionne aussi le frittage des métaux supportés, plus rapide sous O2 que sous H2 et accéléré par la vapeur d'eau selon Argyle et Bartholomew. L'audit v2 la trouve absente dans 22 calcinations sur 31.",
+      "sources": [
+        "R3",
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit de gaz (calcination, recuit)",
+      "unite": "mL/min",
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Le débit évacue les gaz de décomposition (H2O, NOx) dont la pression partielle locale favorise l'agrégation des particules supportées ; il renouvelle l'oxydant. Un « air » statique dans un moufle et un balayage d'air à 100 mL/min ne donnent pas la même dispersion. Rarement chiffré.",
+      "sources": [
+        "R4",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_composition",
+      "libelle": "Réduction : composition du gaz réducteur (% H2 dans Ar ou N2, CO, NH3) et humidité",
+      "unite": "% en volume",
+      "niveau": "essentiel",
+      "etape": "reduce",
+      "justification": "La fraction d'hydrogène et la teneur en eau fixent la force réductrice et la vitesse de réduction : 5 % H2/Ar et H2 pur n'atteignent pas le même degré de réduction ni la même taille de particules métalliques, et l'eau formée par la réduction accélère le frittage du métal. Argyle et Bartholomew décrivent l'effet de l'atmosphère et de la vapeur d'eau sur le frittage des métaux supportés.",
+      "sources": [
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Réduction : débit du gaz réducteur rapporté à la masse d'échantillon",
+      "unite": "mL/min",
+      "niveau": "essentiel",
+      "etape": "reduce",
+      "justification": "Le débit évacue l'eau produite par la réduction ; un débit faible pour une masse importante laisse une pression partielle d'eau qui ralentit la réduction et fait grossir les particules métalliques. Le rapport débit/masse (ou vitesse spatiale) est nécessaire pour transposer une réduction.",
+      "sources": [
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Réduction : température et durée du palier de réduction",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "reduce",
+      "justification": "La température de réduction, choisie en général d'après un profil de réduction programmée (TPR), fixe le degré de réduction et la taille des particules métalliques ; au-delà, le métal fritte et peut interagir fortement avec le support. Elle doit être donnée avec la durée du palier.",
+      "sources": [
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "passivation",
+      "libelle": "Passivation après réduction (gaz, % O2, durée) ou transfert sans exposition à l'air",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "cool",
+      "justification": "Les nanoparticules de Ni, Co, Fe ou Cu fraîchement réduites s'oxydent violemment à l'air, parfois jusqu'à l'inflammation ; une passivation sous 1 % O2 dans N2 forme une couche d'oxyde protectrice mais change la surface mesurée ensuite. Si l'échantillon est transféré sans exposition à l'air, il faut le dire. Ce point est presque toujours omis.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement (dans le four, vitesse contrôlée, trempe) et atmosphère pendant le refroidissement",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "etape": "cool",
+      "justification": "Le refroidissement fixe la phase et la stœchiométrie retenues : une trempe conserve une phase ou un désordre de haute température, un refroidissement lent sous O2 réoxyde, un refroidissement rapide fissure les céramiques denses par choc thermique. L'audit v2 trouve le refroidissement absent dans 17 calcinations sur 31 et dans tous les recuits.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "crucible_material",
+      "libelle": "Creuset, nacelle ou support (alumine, quartz, platine, porcelaine) et forme de l'échantillon (lit de poudre, pastille, film)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Le creuset peut réagir (alcalins et lithium avec l'alumine ou la silice) et sa forme règle l'échange gazeux ; une poudre en lit épais, une pastille et un film mince ne voient pas la même atmosphère ni la même température. Indispensable pour les composés réactifs, rarement donné.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass",
+      "libelle": "Masse traitée et hauteur du lit",
+      "unite": "g",
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Avec le débit, la masse et la hauteur du lit déterminent la pression partielle locale des gaz dégagés et la diffusion de l'oxydant ou du réducteur dans le lit : un même programme sur 50 mg ou sur 10 g ne donne pas toujours le même produit. Paramètre utile au passage à l'échelle.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Type de four (moufle, tubulaire, rotatif, recuit rapide RTA, micro-ondes, frittage flash SPS)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Le mode de chauffage change la vitesse de montée réellement subie, l'homogénéité et l'atmosphère : un recuit rapide de film, un frittage SPS (courant pulsé et pression) ou un four à micro-ondes ne se comparent pas à un moufle à consigne égale. Rahaman décrit ces techniques de frittage.",
+      "sources": [
+        "R6",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Frittage : pression de compactage de la pièce crue et densité à cru",
+      "unite": "MPa",
+      "niveau": "essentiel",
+      "etape": "press",
+      "justification": "La densité à cru et l'homogénéité du compact conditionnent la densité finale et les défauts après frittage ; Rahaman montre que les hétérogénéités du compact limitent la densification. La pression est souvent donnée en tonnes sans le diamètre de la matrice, ou le pressage isostatique n'est pas distingué du pressage uniaxial.",
+      "sources": [
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Frittage sous charge ou sous vide : pression appliquée ou niveau de vide pendant le palier",
+      "unite": "MPa",
+      "niveau": "recommande",
+      "etape": "sinter",
+      "justification": "Le pressage à chaud et le SPS densifient à des températures plus basses et en moins de temps, ce qui limite la croissance des grains ; un recuit sous vide change la stœchiométrie en oxygène. Pression et niveau de vide doivent être donnés quand ils s'appliquent.",
+      "sources": [
+        "R6",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sintering_aid",
+      "libelle": "Additif de frittage (nature, teneur) et liant organique",
+      "unite": "% massique",
+      "niveau": "recommande",
+      "etape": "press",
+      "justification": "Un additif (par exemple quelques dixièmes de pour-cent d'oxyde formant une phase liquide) abaisse la température de frittage et change les joints de grains et donc les propriétés ; le liant organique doit être brûlé par un palier de déliantage. Rahaman traite le frittage en phase liquide et ses additifs.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de traitements successifs et broyages intermédiaires",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "grind",
+      "justification": "Plusieurs traitements avec broyage intermédiaire homogénéisent et achèvent la conversion ; un recuit répété change aussi la taille des grains. Le nombre et les conditions de chaque traitement sont nécessaires.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "West A. R., Solid State Chemistry and its Applications, 2e édition, Wiley, 2014.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Manuel de référence : traitements thermiques, atmosphères, récipients, transitions de phase, trempe. Référence relevée dans la bibliographie de Miura et al. (Adv. Mater. 2021) ; page d'éditeur non consultée."
+    },
+    {
+      "id": "R2",
+      "type": "handbook",
+      "citation": "Rahaman M. N., Ceramic Processing and Sintering, 2e édition, CRC Press, 2003.",
+      "doi": "10.1201/9781315274126",
+      "url": "https://www.taylorfrancis.com/books/mono/10.1201/9781315274126/ceramic-processing-sintering-mohamed-rahaman",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence sur le frittage (solide, liquide, sous charge), la croissance des grains, les hétérogénéités du compact et les additifs ; sert de fond pour la partie frittage."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Hanaor D. A. H., Sorrell C. C., Review of the anatase to rutile phase transformation, Journal of Materials Science 46 (2011) 855–874.",
+      "doi": "10.1007/s10853-010-5113-0",
+      "url": "https://link.springer.com/article/10.1007/s10853-010-5113-0",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre, cas d'école de l'effet de la température, de la durée, de l'atmosphère, des dopants et de la taille des grains sur une transition de phase pendant un traitement thermique."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Munnik P., de Jongh P. E., de Jong K. P., Recent developments in the synthesis of supported catalysts, Chemical Reviews 115 (2015) 6687–6718.",
+      "doi": "10.1021/cr500486u",
+      "url": "https://pubs.acs.org/doi/10.1021/cr500486u",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de la préparation des catalyseurs supportés, dont les étapes de séchage, de calcination et de réduction et l'effet de leurs conditions (gaz, vitesse de chauffe, débit) sur la dispersion de la phase active."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Argyle M. D., Bartholomew C. H., Heterogeneous catalyst deactivation and regeneration: a review, Catalysts 5 (2015) 145–269.",
+      "doi": "10.3390/catal5010145",
+      "url": "https://www.mdpi.com/2073-4344/5/1/145",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre ; partie sur la dégradation thermique et le frittage : effet de la température, de l'atmosphère (O2, H2), de la vapeur d'eau et du support sur la croissance des particules métalliques, utile pour les calcinations et réductions."
+    },
+    {
+      "id": "R6",
+      "type": "handbook",
+      "citation": "Rahaman M. N., Ceramic Processing, 2e édition, CRC Press, 2017.",
+      "doi": null,
+      "url": "https://www.routledge.com/Ceramic-Processing/Rahaman/p/book/9781498716413",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Édition récente qui couvre le pressage, les additifs, le frittage sous charge, le frittage flash et le SPS ; complète R2 pour les fours et techniques modernes."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "mass_loss",
+      "libelle": "Perte de masse mesurée au cours du traitement",
+      "unite": "%",
+      "justification": "La perte de masse, comparée à la perte attendue (eau, nitrates, gabarit, organiques), vérifie que la décomposition est complète et signale une perte d'éléments volatils ; elle se mesure simplement par pesée avant et après. Elle peut être enregistrée comme résultat `mass_loss_residue`.",
+      "sources": [
+        "R1"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

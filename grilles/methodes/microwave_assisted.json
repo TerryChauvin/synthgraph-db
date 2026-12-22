@@ -1,0 +1,431 @@
+{
+  "nom": "microwave_assisted",
+  "nom_fr": "Synthèse en solution assistée par micro-ondes",
+  "famille": "Voies liquides en enceinte fermée chauffée",
+  "definition": "Synthèse en solution dont le chauffage est assuré par l'absorption diélectrique d'un rayonnement micro-ondes (le plus souvent 2,45 GHz) par le solvant, les ions ou les précurseurs, en récipient ouvert (reflux) ou fermé (flacon scellé, réacteur sous pression). Le chauffage volumique et rapide (« flash heating ») raccourcit les durées de plusieurs heures à quelques minutes et favorise une nucléation brève ; les études contrôlées attribuent l'essentiel des différences avec le chauffage classique à la température réelle et à son homogénéité, non à un effet non thermique. Domaine : 60–250 °C, jusqu'à 20–30 bar en réacteur dédié. Produits : nanocristaux colloïdaux, oxydes, MOF, zéolithes, points de carbone.",
+  "perimetre": "Inclus : toute voie en phase liquide où les micro-ondes sont la source de chaleur, en four domestique modifié ou en réacteur dédié mono- ou multimode, ouvert ou scellé ; les variantes « micro-ondes hydrothermal » et « micro-ondes solvothermal » relèvent de cette méthode, éventuellement associée à hydrothermal ou solvothermal si l'article insiste sur l'autoclave. Exclus : frittage ou calcination d'un solide aux micro-ondes (thermal_treatment), plasma micro-ondes (plasma_synthesis), combustion amorcée aux micro-ondes (solution_combustion), séchage micro-ondes seul (étape dry d'une autre voie), réacteur continu chauffé par micro-ondes (flow_synthesis avec cette méthode en second).",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "add",
+    "adjust_ph",
+    "stir",
+    "transfer",
+    "microwave_heating",
+    "cool",
+    "centrifuge",
+    "filter",
+    "dialyze",
+    "wash",
+    "dry",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Nature des précurseurs (sel et contre-ion, hydratation, complexe ou ligand)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Les ions et les précurseurs polaires absorbent eux-mêmes les micro-ondes : changer de contre-ion ou de concentration ionique change l'absorption et la vitesse de chauffe, en plus de la chimie. La nature exacte des précurseurs est donc doublement nécessaire.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant (nature et mélange), avec son pouvoir d'absorption (tangente de pertes)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La vitesse de chauffe dépend de la tangente de pertes du milieu : l'éthylène glycol, l'eau ionique ou le DMSO chauffent très vite, l'octadécène ou le toluène presque pas, sauf si un précurseur ou un suscepteur absorbe. Dans les solvants peu absorbants, c'est la paroi qui chauffe et le capteur infrarouge surestime la température de la solution. Le solvant fixe donc à la fois la chimie et la réalité du chauffage.",
+      "sources": [
+        "R3",
+        "R8",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration des précurseurs",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Comme en chauffage classique, la concentration fixe la sursaturation et le nombre de germes ; s'y ajoute qu'une solution plus ionique absorbe davantage et chauffe plus vite. Les comparaisons micro-ondes contre chauffage classique ne sont valides qu'à concentration, volume et profil identiques.",
+      "sources": [
+        "R7",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Rapports molaires des réactifs (cations, ligand, base, agent de surface)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Les rapports fixent la phase et la stœchiométrie comme dans la voie classique correspondante ; dans les durées très courtes du micro-ondes, un écart de rapport peut laisser des intermédiaires non transformés. À donner explicitement, pas seulement en masses.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "capping_agent",
+      "libelle": "Ligand, tensioactif ou polymère stabilisant (nature, quantité)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Les nanocristaux colloïdaux préparés aux micro-ondes reposent sur les mêmes ligands qu'en chauffage classique (oléylamine, acide oléique, PVP) ; leur quantité fixe la taille et la forme, et certains ligands polaires contribuent à l'absorption.",
+      "sources": [
+        "R3",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH initial en milieu aqueux",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "adjust_ph",
+      "justification": "En micro-ondes hydrothermal, le pH contrôle l'hydrolyse et la phase comme en autoclave classique ; il change aussi la force ionique, donc l'absorption. Sans objet en solvant organique.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "microwave_reactor_type",
+      "libelle": "Appareil (réacteur dédié monomode ou multimode, four domestique modifié), marque et modèle",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "Un four domestique ne contrôle ni la température ni l'homogénéité du champ : la puissance est hachée par cycles, la position du récipient compte et la température réelle est inconnue, ce qui rend la synthèse difficilement reproductible. Un réacteur monomode concentre le champ sur un petit volume ; un multimode traite plusieurs récipients avec des points chauds. Le modèle permet de retrouver le mode de mesure de température et la puissance maximale.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Récipient (ouvert à reflux ou scellé ; verre, PTFE, carbure de silicium ; volume)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "En récipient scellé, on dépasse le point d'ébullition sous pression ; en ouvert, la température est plafonnée au reflux. Le matériau compte : un flacon en carbure de silicium absorbe les micro-ondes et chauffe le milieu par conduction, ce qui supprime l'effet propre du champ et les points chauds (méthode de contrôle des effets non thermiques). Le volume du récipient fixe aussi le remplissage et la pression.",
+      "sources": [
+        "R6",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "volume",
+      "libelle": "Volume de mélange réactionnel irradié",
+      "unite": "mL",
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "La profondeur de pénétration des micro-ondes est de l'ordre du centimètre dans les solvants absorbants : un volume plus grand chauffe moins uniformément et plus lentement, ce qui pèse sur la mise à l'échelle. À puissance égale, la vitesse de chauffe dépend directement du volume.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fill_fraction",
+      "libelle": "Taux de remplissage du récipient scellé",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "En flacon scellé, il conditionne la pression atteinte à la température visée et la marge de sécurité ; les réacteurs dédiés imposent un volume minimal et maximal par taille de flacon. Il est rarement donné, mais se déduit du volume de mélange et de celui du flacon.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de palier (consigne atteinte)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "Quand la température interne est correctement mesurée et le mélange agité, micro-ondes et chauffage classique donnent les mêmes nanocristaux de CuInS2 (phase, taille, distribution, propriétés optiques) : la température est donc le paramètre qui porte l'essentiel de l'effet. Une synthèse décrite seulement par une puissance n'est pas reproductible.",
+      "sources": [
+        "R7",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_measurement_method",
+      "libelle": "Mode de mesure de la température (capteur infrarouge extérieur, sonde à fibre optique interne, thermocouple blindé)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "Le capteur infrarouge lit la surface extérieure du flacon : il retarde ou se trompe de plusieurs dizaines de degrés avec les liquides ioniques très absorbants, et surestime la température dans les solvants peu absorbants (oléylamine, octadécène) où le verre chauffe plus que le liquide. La sonde à fibre optique immergée donne la température réelle ; des modèles d'étalonnage IR contre fibre existent. Beaucoup d'effets « micro-ondes » publiés se sont révélés être des erreurs de température.",
+      "sources": [
+        "R5",
+        "R4",
+        "R8",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_control_mode",
+      "libelle": "Mode de régulation (température imposée avec puissance variable, ou puissance constante)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "En régulation de température, la puissance délivrée varie et n'est qu'une donnée secondaire ; en puissance constante, la température dépend du volume, du solvant et de la conductivité. Le lecteur doit savoir laquelle des deux grandeurs était imposée pour interpréter la puissance et la température annoncées.",
+      "sources": [
+        "R1",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "power",
+      "libelle": "Puissance micro-ondes (maximale ou appliquée) et, pour un four domestique, cycles marche/arrêt",
+      "unite": "W",
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "En puissance constante ou en four domestique, la puissance et le rapport cyclique sont les seules données de chauffage : ils doivent être donnés avec le volume pour estimer la vitesse de chauffe. En régulation de température, la puissance maximale autorisée fixe la vitesse de montée. La puissance seule ne fixe pas la température.",
+      "sources": [
+        "R2",
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "frequency",
+      "libelle": "Fréquence du rayonnement",
+      "unite": "GHz",
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "La quasi-totalité des appareils fonctionne à 2,45 GHz ; d'autres fréquences (915 MHz, 5,8 GHz) changent la profondeur de pénétration et l'absorption. À donner seulement si elle n'est pas standard, mais à ne pas confondre avec la puissance.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Temps ou vitesse de montée jusqu'au palier (rampe)",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "La montée de quelques dizaines de secondes est l'atout principal du micro-ondes : elle rapproche la synthèse d'une nucléation en bouffée, comme une injection à chaud. Pour des paliers de quelques minutes, la rampe représente une part importante du temps total et doit être donnée.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du palier à température (et durée totale d'irradiation)",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "Des nanocristaux de CuInS2 sont obtenus en 90 s au total ; à ces échelles de temps, une minute de plus change la taille de quelques nanomètres. Dire si la durée annoncée inclut la rampe.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Pression maximale atteinte ou limite de sécurité du réacteur",
+      "unite": "bar",
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "En récipient scellé, la pression enregistrée par le réacteur confirme la température atteinte et révèle les dégagements gazeux (décomposition de nitrates, d'urée) ; elle est donnée dans une seule des quatre étapes micro-ondes des extractions v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant l'irradiation",
+      "unite": "rpm",
+      "niveau": "essentiel",
+      "etape": "microwave_heating",
+      "justification": "Le champ d'une cavité n'est pas homogène : sans agitation efficace, des gradients de température se forment dans le mélange, et ce sont eux, avec une mesure de température extérieure, qui expliquaient des écarts de conversion attribués à des effets non thermiques. L'agitation est donc une condition de reproductibilité, pas un détail.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère du flacon (air, gaz inerte) et dégazage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "microwave_heating",
+      "justification": "Les synthèses de nanocristaux sensibles à l'oxydation sont conduites sous gaz inerte même en flacon micro-ondes ; l'air enfermé suffit à oxyder des précurseurs à basse valence. Rarement déclaré.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement en fin d'irradiation (air comprimé, refroidissement passif, bain)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Les réacteurs dédiés refroidissent par jet d'air comprimé en une à deux minutes ; un refroidissement passif prolonge la croissance pendant un temps comparable au palier lui-même quand celui-ci ne dure que quelques minutes.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Séparation (centrifugation, filtration, dialyse) et ses conditions",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "Pour les nanocristaux et les points de carbone préparés aux micro-ondes, la purification (centrifugation, filtre, seuil de dialyse) sélectionne la fraction mesurée ensuite ; ses conditions font partie de la définition du produit.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Solvants de lavage et nombre de cycles",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage retire les sels ou l'excès de ligand ; il change la teneur en ligand de surface et donc la dispersibilité et les propriétés optiques.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "drying_mode",
+      "libelle": "Mode et température de séchage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Le séchage d'un produit nanométrique conditionne son agglomération et peut l'oxyder ; il est cité dans environ la moitié des étapes de séchage des extractions v2.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Kappe C. O., Controlled Microwave Heating in Modern Organic Synthesis, Angewandte Chemie International Edition 43, 6250–6284, 2004.",
+      "doi": "10.1002/anie.200400655",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/anie.200400655",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue de référence (en accès gratuit chez l'éditeur) sur le chauffage micro-ondes contrôlé : réacteurs mono- et multimode, récipients scellés, régulation, phénomènes physiques et question des effets micro-ondes. Référence de fond pour l'appareillage et la régulation."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Bilecka I., Niederberger M., Microwave chemistry for inorganic nanomaterials synthesis, Nanoscale 2, 1358–1374, 2010.",
+      "doi": "10.1039/b9nr00377k",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de la synthèse inorganique aux micro-ondes (oxydes, métaux, chalcogénures) : principes du chauffage diélectrique, rôle du solvant et des précurseurs, paramètres de procédé. DOI vu dans la bibliographie de R8."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Baghbanzadeh M., Carbone L., Cozzoli P. D., Kappe C. O., Microwave-assisted synthesis of colloidal inorganic nanocrystals, Angewandte Chemie International Edition 50, 11312–11359, 2011.",
+      "doi": "10.1002/anie.201101274",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22058070",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue critique des nanocristaux colloïdaux aux micro-ondes ; évalue le rôle spécifique de l'irradiation (chauffage flash, absorption sélective par précurseurs et ligands) et les conditions d'une comparaison valable avec le chauffage classique."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Herrero M. A., Kremsner J. M., Kappe C. O., Nonthermal Microwave Effects Revisited: On the Importance of Internal Temperature Monitoring and Agitation in Microwave Chemistry, Journal of Organic Chemistry 73, 36–47, 2008.",
+      "doi": "10.1021/jo7022697",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18062704",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Avec sondes à fibre optique multiples : une agitation insuffisante crée des gradients de température dus aux inhomogénéités du champ, et les capteurs IR extérieurs se trompent ; à température interne égale et sous agitation, aucun effet non thermique."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Obermayer D., Kappe C. O., On the importance of simultaneous infrared/fiber-optic temperature monitoring in the microwave-assisted synthesis of ionic liquids, Organic & Biomolecular Chemistry 8, 114–121, 2010.",
+      "doi": "10.1039/b918407d",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20024141",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Écarts importants entre capteur IR extérieur et sonde fibre optique interne avec un milieu très absorbant ; un récipient en carbure de silicium permet de maîtriser l'exotherme."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Damm M., Kappe C. O., Parallel microwave chemistry in silicon carbide reactor platforms: an in-depth investigation into heating characteristics, Molecular Diversity 13, 529–543, 2009.",
+      "doi": "10.1007/s11030-009-9167-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19548098",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Les plaques en carbure de silicium chauffent de façon rapide et homogène sous micro-ondes et lissent les inhomogénéités du champ ; montre l'effet du matériau du récipient sur le chauffage."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Pein A., Baghbanzadeh M., Rath T., Haas W., Maier E., Amenitsch H., Hofer F., Kappe C. O., Trimmel G., Investigation of the formation of CuInS2 nanoparticles by the oleylamine route: comparison of microwave-assisted and conventional syntheses, Inorganic Chemistry 50, 193–200, 2011.",
+      "doi": "10.1021/ic101651p",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21141832",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "À profil de chauffe, agitation, volume et concentration identiques, micro-ondes et chauffage classique donnent les mêmes nanoparticules (phase, taille, distribution, optique) ; taille 3–10 nm selon la durée, synthèse en 90 s possible."
+    },
+    {
+      "id": "R8",
+      "type": "revue",
+      "citation": "Chikan V., McLaurin E. J., Rapid Nanoparticle Synthesis by Magnetic and Microwave Heating, Nanomaterials 6(5), 85, 2016.",
+      "doi": "10.3390/nano6050085",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302497",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre : dans les solvants à faible tangente de pertes (oléylamine, octadécène), le capteur IR surestime la température de la solution car le verre chauffe davantage ; mesure par sonde fibre optique recommandée pour la reproductibilité."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Rydfjord J., Svensson F., Fagrell M., Sävmarker J., Thulin M., Larhed M., Temperature measurements with two different IR sensors in a continuous-flow microwave heated system, Beilstein Journal of Organic Chemistry 9, 2079–2087, 2013.",
+      "doi": "10.3762/bjoc.9.244",
+      "url": "https://www.beilstein-journals.org/bjoc/articles/9/244",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Comparaison de deux capteurs IR à une sonde fibre optique interne et modèles statistiques d'étalonnage IR contre température réelle ; montre que la température lue dépend du capteur et du solvant."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement",
+      "unite": "%",
+      "justification": "Le rendement permet de vérifier qu'un palier de quelques minutes a bien converti les précurseurs et de comparer avec la voie classique. Propriété du vocabulaire, pas paramètre d'étape.",
+      "sources": []
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

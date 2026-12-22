@@ -28,7 +28,7 @@ The NFM-Mg was prepared using the sol–gel method using corresponding metal nit
 Crystal System | Hexagonal
 Space Group | P63/mmc
 Lattice Parameter | a = b = 2.91062 Å, c = 11.19962 Åα = 90°, β = 90°, γ = 120°
-Atom | x | y | z | Occupancy | Biso (Å3 × 102)
+Atom | x | y | z | Occupancy | Biso (Å3 × 10^2)
 Na1 | 0.00000 | 0.00000 | 0.25000 | 0.119 | 6.380
 Na2 | 0.33333 | 0.66667 | 0.75000 | 0.216 | 6.380
 Fe | 0.00000 | 0.00000 | 0.00000 | 0.110 | 1.215

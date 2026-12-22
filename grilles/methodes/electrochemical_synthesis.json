@@ -1,0 +1,391 @@
+{
+  "nom": "electrochemical_synthesis",
+  "nom_fr": "Synthèse électrochimique (électrodépôt, anodisation, électrosynthèse)",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Formation d'un matériau par transfert d'électrons à une électrode sous potentiel ou courant imposé : réduction cathodique de cations en métal ou alliage (électrodépôt), précipitation d'un hydroxyde ou d'un oxyde par génération électrochimique de base à la cathode (réduction des nitrates, de l'eau ou de O2), oxydation anodique d'un métal en oxyde compact ou poreux (anodisation de l'aluminium ou du titane), dépôt anodique d'oxydes, électropolymérisation. La quantité formée suit la loi de Faraday au rendement près ; la morphologie dépend du surpotentiel, de la densité de courant, du transport de matière et de la chimie du bain. Domaine usuel : 0–90 °C, pression atmosphérique, électrolytes aqueux, organiques ou liquides ioniques.",
+  "perimetre": "Inclus : électrodépôt potentiostatique, galvanostatique, pulsé ou par voltampérométrie cyclique ; électrogénération de base ; anodisation en une ou deux étapes ; électropolymérisation (pyrrole, aniline, EDOT) sur électrode ; électrosynthèse en solution (particules formées par dissolution anodique). Exclus : dépôt sans courant par réduction chimique (chemical_reduction ou chemical_bath_deposition), dépôt électrophorétique de particules déjà formées (à signaler, voir journal), activation ou cyclage d'une électrode déjà formée avant mesure (action electrochemical_conditioning), polymérisation chimique oxydante (polymerization), recuit ultérieur (action anneal, méthode thermal_treatment), fabrication de l'électrode de test (device_fabrication).",
+  "etapes_types": [
+    "polish",
+    "etch",
+    "wash",
+    "dissolve",
+    "degas",
+    "electrodeposit",
+    "dry"
+  ],
+  "parametres": [
+    {
+      "nom": "cell_configuration",
+      "libelle": "Configuration de la cellule (2 ou 3 électrodes, compartiment séparé ou non, volume)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "En montage à trois électrodes, le potentiel de l'électrode de travail est connu ; en montage à deux électrodes (anodisation, électrodépôt galvanostatique), seule la tension totale l'est, qui inclut la chute ohmique et le potentiel de la contre-électrode. Un compartiment séparé évite que les produits de la contre-électrode (O2, Cl2, protons) contaminent le dépôt. Les articles omettent souvent le nombre d'électrodes en anodisation.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Électrode de travail ou substrat (nature, état cristallin, épaisseur)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "La nature du substrat fixe la nucléation (surtension de nucléation, épitaxie, adhérence) et, en anodisation, c'est le métal lui-même qui est converti : la pureté de l'aluminium ou du titane (99,99 % contre alliage) change l'ordre des pores et la composition de l'oxyde. Le substrat est presque toujours nommé, sa pureté moins souvent.",
+      "sources": [
+        "R1",
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "electrode_area",
+      "libelle": "Surface géométrique exposée de l'électrode de travail",
+      "unite": "cm²",
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "Sans surface, un courant imposé ne se convertit pas en densité de courant, qui est la grandeur qui gouverne la morphologie, et une masse déposée ne se convertit pas en charge surfacique. La partie masquée (ruban, résine) doit être exclue. Souvent absente quand l'auteur donne un courant en mA.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_cleaning",
+      "libelle": "Préparation de surface (polissage, dégraissage, décapage, électropolissage, activation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "polish",
+      "justification": "Une couche d'oxyde natif ou une contamination organique bloque la nucléation, donne un dépôt non adhérent ou des îlots ; en anodisation de l'aluminium, l'électropolissage préalable conditionne l'ordre des pores. Les étapes (papier SiC, pâte diamant, acétone, HCl dilué, électropolissage dans HClO4/éthanol) sont souvent données mais sans durées ni concentrations.",
+      "sources": [
+        "R1",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "counter_electrode",
+      "libelle": "Contre-électrode (nature, surface)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "Une contre-électrode soluble (anode du métal déposé) maintient la concentration du bain, une contre-électrode inerte (Pt, graphite) y produit O2 ou Cl2 et acidifie la solution ; une contre-électrode trop petite limite le courant et déforme la distribution de potentiel. Le terme existe comme réglage de mesure dans le vocabulaire, pas comme paramètre de synthèse.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reference_electrode",
+      "libelle": "Électrode de référence (nature, remplissage, pont)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "Un potentiel imposé n'a de sens que rapporté à sa référence (ECS, Ag/AgCl dans KCl 3 mol/L ou saturé, ERH) ; deux références Ag/AgCl de remplissages différents diffèrent de plusieurs dizaines de millivolts, assez pour changer la composition d'un alliage ou la phase d'un oxyde. Sans objet en mode galvanostatique à deux électrodes.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "electrolyte_composition",
+      "libelle": "Composition du bain (sels, concentrations, électrolyte support, complexants)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La concentration en ions électroactifs fixe le courant limite de diffusion et la vitesse de dépôt ; les complexants (citrate, ammoniaque, cyanure) rapprochent les potentiels de dépôt de deux métaux et rendent possibles les alliages ; l'électrolyte support assure la conductivité. Pour l'électrogénération de base, la concentration en nitrate commande la vitesse de production d'OH⁻. Les concentrations sont en général données, l'électrolyte support moins souvent.",
+      "sources": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "bath_additive",
+      "libelle": "Additifs du bain (brillanteur, niveleur, tensioactif, fluorure, eau en milieu organique)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Les additifs organiques (saccharine, thiourée) s'adsorbent et affinent le grain des dépôts métalliques jusqu'à l'échelle nanométrique ; en anodisation du titane, la teneur en fluorure et en eau d'un électrolyte à l'éthylène glycol décide de la formation de nanotubes, de leur diamètre et de leur longueur. Essentiel quand présent ; la teneur en eau est souvent omise.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH du bain",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le pH fixe la spéciation des cations, la concurrence du dégagement d'hydrogène (donc le rendement faradique) et, près de la cathode, la précipitation d'hydroxydes inclus dans un dépôt métallique ; en électrogénération de base, c'est la montée locale du pH qui forme l'hydroxyde. Le pH dérive pendant un dépôt long sans tampon ; sa valeur initiale est souvent seule donnée.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du bain",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "La température accélère la diffusion et les cinétiques de transfert, change la conductivité et la solubilité ; en anodisation de l'aluminium, une température plus élevée accélère la dissolution de l'oxyde et élargit les pores, d'où le travail à 0–10 °C pour les films ordonnés. Souvent donnée comme « ambiante ».",
+      "sources": [
+        "R1",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "electrical_control_mode",
+      "libelle": "Mode de commande (potentiostatique, galvanostatique, pulsé, voltampérométrie cyclique, tension constante)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "À potentiel imposé, le courant décroît à mesure que le dépôt change la surface ; à courant imposé, le potentiel dérive et peut atteindre la réduction d'autres espèces ; en courant pulsé, les temps d'arrêt laissent la couche de diffusion se reconstituer et favorisent des grains fins. Le mode change donc la composition et la microstructure à charge égale. Il est en général déductible du texte.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "potential_current",
+      "libelle": "Potentiel, tension, courant ou densité de courant imposés (avec la référence)",
+      "unite": "V ou mA/cm²",
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "Le surpotentiel ou la densité de courant fixent le rapport entre nucléation et croissance (fort surpotentiel : nombreux germes, grains fins ; faible : gros cristaux), la composition des alliages et des oxydes ; en anodisation, la tension fixe la distance entre pores de l'alumine, qui lui est à peu près proportionnelle, ou le diamètre des nanotubes de TiO2. La valeur est presque toujours donnée, la référence moins souvent.",
+      "sources": [
+        "R1",
+        "R3",
+        "R4",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pulse_parameters",
+      "libelle": "Paramètres de pulsation (durées de marche et d'arrêt, rapport cyclique, courant de crête)",
+      "unite": "ms",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "En électrodépôt pulsé, la durée de marche fixe la densité de courant de crête et la nucléation, la durée d'arrêt la relaxation de la couche de diffusion ; le rapport cyclique décide de la densité de courant moyenne. La taille de grain des dépôts nanocristallins en dépend. Sans objet en courant continu.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "potential_sweep_rate",
+      "libelle": "Vitesse de balayage ou de montée en tension (dépôt par voltampérométrie, rampe d'anodisation)",
+      "unite": "mV/s",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "Pour un dépôt par voltampérométrie cyclique ou une électropolymérisation, la vitesse de balayage et le nombre de cycles fixent la quantité déposée et sa structure ; en anodisation, une rampe de tension au démarrage évite le claquage diélectrique et la croissance désordonnée. Souvent donnée pour la voltampérométrie, rarement pour l'anodisation.",
+      "sources": [
+        "R6",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du dépôt ou de l'anodisation (ou nombre de cycles)",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "electrodeposit",
+      "justification": "La durée fixe, avec le courant, la charge passée et donc l'épaisseur ou la masse du dépôt ; en anodisation, elle fixe la longueur des pores ou des tubes jusqu'à l'équilibre entre croissance et dissolution chimique. Presque toujours donnée.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "charge_density",
+      "libelle": "Charge passée par unité de surface",
+      "unite": "C/cm²",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "La charge surfacique, lue sur le coulomètre ou intégrée du chronoampérogramme, est la mesure la plus directe de la quantité déposée en mode potentiostatique, où le courant varie ; avec la loi de Faraday et le rendement faradique, elle donne la masse et l'épaisseur. Rarement donnée, alors que certains auteurs arrêtent le dépôt à charge fixe.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Hydrodynamique (agitation, électrode tournante, circulation) ou bain immobile",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "L'agitation amincit la couche de diffusion et relève le courant limite, ce qui change la morphologie (dendrites en régime de diffusion pure, dépôts compacts sous agitation) et la composition des alliages ; elle évacue les bulles d'hydrogène qui créent des piqûres. Un bain immobile est souvent sous-entendu sans être dit.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Désaération du bain (N2, Ar) ou travail à l'air",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "degas",
+      "justification": "L'oxygène dissous se réduit à la cathode en concurrence avec le dépôt, élève le pH local et oxyde les métaux non nobles ; en électrogénération de base, sa réduction peut au contraire servir de source d'OH⁻. Le dégazage (durée, gaz) est rarement indiqué.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "distance",
+      "libelle": "Distance entre électrodes",
+      "unite": "cm",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "La distance fixe la résistance de l'électrolyte entre électrodes, donc la chute ohmique en montage à deux électrodes et l'uniformité du dépôt ; en anodisation à tension constante, elle change la tension réellement vue par l'interface. Souvent absente.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "first_layer_removal",
+      "libelle": "Anodisation en deux étapes : retrait de la première couche (solution, température, durée)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "etch",
+      "justification": "Dans l'anodisation en deux étapes, la première couche d'alumine est dissoute (par exemple dans un mélange H3PO4/CrO3 à chaud) pour laisser une empreinte ordonnée qui guide la seconde anodisation : c'est ce qui donne les réseaux de pores hexagonaux réguliers. Sans objet en une étape ; essentiel pour reproduire un réseau ordonné.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "faradaic_efficiency",
+      "libelle": "Rendement faradique ou masse déposée mesurée",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "Le rendement faradique (masse pesée sur masse calculée par la loi de Faraday) dit quelle part de la charge a servi au dépôt et quelle part au dégagement d'hydrogène ou à des réactions parasites ; sans lui, la charge ne donne pas l'épaisseur. Il est rarement mesuré.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Rinçage après dépôt",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Un rinçage immédiat à l'eau déionisée retire l'électrolyte qui sinon cristallise ou attaque le dépôt au séchage ; les films d'hydroxyde ou de polymère fragiles peuvent se décoller sous un rinçage vigoureux. Souvent mentionné sans détail.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de séchage du dépôt",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Les hydroxydes électrodéposés perdent de l'eau et les oxydes amorphes peuvent cristalliser au séchage ; un séchage sous azote limite l'oxydation des dépôts métalliques. Un recuit ultérieur à plus haute température relève de l'action anneal.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "areal_density",
+      "libelle": "Masse déposée par unité de surface (ou épaisseur)",
+      "unite": "mg/cm²",
+      "niveau": "recommande",
+      "etape": "electrodeposit",
+      "justification": "La masse surfacique (pesée avant et après) ou l'épaisseur mesurée caractérise le produit et sert à normaliser les performances (capacité spécifique, activité catalytique) ; elle est indispensable pour transposer un dépôt à une autre surface. Souvent donnée dans la partie électrochimie plutôt que dans la synthèse.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "M. Paunovic, M. Schlesinger, Fundamentals of Electrochemical Deposition, 2e édition, John Wiley & Sons, 2006 (ISBN 978-0-471-71221-3).",
+      "doi": null,
+      "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471712213,descCd-authorInfo.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence de l'électrodépôt : cellule et électrodes, cinétique de nucléation et de croissance, transport de matière, loi de Faraday, additifs, alliages. Fond de la grille ; contenu non consulté au-delà des notices."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "G. H. A. Therese, P. V. Kamath, Electrochemical synthesis of metal oxides and hydroxides, Chemistry of Materials 12(5), 1195–1204, 2000.",
+      "doi": "10.1021/cm990447a",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de l'électrosynthèse d'oxydes et d'hydroxydes : électrogénération de base, oxydation anodique, synthèse en courant alternatif. Source pour le pH, le bain et l'atmosphère."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "I. Gurrappa, L. Binder, Electrodeposition of nanostructured coatings and their characterization — a review, Science and Technology of Advanced Materials 9(4), 043001, 2008.",
+      "doi": "10.1088/1468-6996/9/4/043001",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099627",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre des dépôts nanostructurés : rôle de la densité de courant, du courant pulsé et des additifs sur la taille de grain."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "P. Roy, S. Berger, P. Schmuki, TiO2 nanotubes: synthesis and applications, Angewandte Chemie International Edition, 2011.",
+      "doi": null,
+      "url": "https://www.sigmaaldrich.com/CZ/en/tech-docs/paper/473880",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de l'anodisation du titane en nanotubes de TiO2 (électrolyte fluoré, tension, durée) ; source pour les paramètres d'anodisation. DOI, volume et pages non vus."
+    },
+    {
+      "id": "R5",
+      "type": "fondateur",
+      "citation": "H. Masuda, K. Fukuda, Ordered metal nanohole arrays made by a two-step replication of honeycomb structures of anodic alumina, Science 268, 1466, 1995.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de l'anodisation en deux étapes de l'aluminium donnant des réseaux de pores ordonnés ; source pour le retrait de la première couche. DOI non vu."
+    },
+    {
+      "id": "R6",
+      "type": "revue",
+      "citation": "J. Heinze, B. A. Frontana-Uribe, S. Ludwigs, Electrochemistry of conducting polymers — persistent models and new concepts, Chemical Reviews 110(8), 4724–4771, 2010.",
+      "doi": "10.1021/cr900226k",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de l'électrochimie des polymères conducteurs, dont l'électropolymérisation ; source pour la vitesse de balayage et le nombre de cycles. Seule la notice a été vue."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

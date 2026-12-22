@@ -1069,37 +1069,37 @@
     },
     {
      "property": "EIS_Rs_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_num": 0.01,
      "unit": "Ω"
     },
     {
      "property": "EIS_R1_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_num": 81.23,
      "unit": "Ω"
     },
     {
      "property": "EIS_R2_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_num": 220.1,
      "unit": "Ω"
     },
     {
      "property": "EIS_C1_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_text": "1.386 × 10−7",
      "unit": "F"
     },
     {
      "property": "EIS_C2_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_num": 0.0003752,
      "unit": "F"
     },
     {
      "property": "EIS_W_after_30_cycles",
-     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10−7 | 0.0003752 | 0.004852",
+     "quote": "Poly-CoPc | 0.01 | 81.23 | 220.1 | 1.386 × 10^−7 | 0.0003752 | 0.004852",
      "value_num": 0.004852,
      "unit": "Ω"
     }
@@ -1269,37 +1269,37 @@
     },
     {
      "property": "EIS_Rs_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_num": 0.1,
      "unit": "Ω"
     },
     {
      "property": "EIS_R1_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_num": 15.55,
      "unit": "Ω"
     },
     {
      "property": "EIS_R2_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_num": 124.2,
      "unit": "Ω"
     },
     {
      "property": "EIS_C1_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_num": 0.0001755,
      "unit": "F"
     },
     {
      "property": "EIS_C2_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_text": "8.892 × 10−8",
      "unit": "F"
     },
     {
      "property": "EIS_W_after_30_cycles",
-     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10−8 | 0.001018",
+     "quote": "Poly-CoPc/SWCNT | 0.1 | 15.55 | 124.2 | 0.0001755 | 8.892 × 10^−8 | 0.001018",
      "value_num": 0.001018,
      "unit": "Ω"
     },

@@ -548,13 +548,13 @@
     },
     {
      "property": "strain",
-     "quote": "strain ε (× 10–3) (∼±0.01%) | 2.1 | 2.0",
+     "quote": "strain ε (× 10^–3) (∼±0.01%) | 2.1 | 2.0",
      "value_num": 2.1,
      "unit": "× 10–3"
     },
     {
      "property": "dislocation_density",
-     "quote": "dislocation density δ (× 1014) (cm–2) (∼±0.01%) | 2.78 | 3.13",
+     "quote": "dislocation density δ (× 10^14) (cm–2) (∼±0.01%) | 2.78 | 3.13",
      "value_num": 2.78,
      "unit": "× 10^14 cm–2"
     },
@@ -1098,13 +1098,13 @@
     },
     {
      "property": "strain",
-     "quote": "strain ε (× 10–3) (∼±0.01%) | 2.1 | 2.0",
+     "quote": "strain ε (× 10^–3) (∼±0.01%) | 2.1 | 2.0",
      "value_num": 2.0,
      "unit": "× 10–3"
     },
     {
      "property": "dislocation_density",
-     "quote": "dislocation density δ (× 1014) (cm–2) (∼±0.01%) | 2.78 | 3.13",
+     "quote": "dislocation density δ (× 10^14) (cm–2) (∼±0.01%) | 2.78 | 3.13",
      "value_num": 3.13,
      "unit": "× 10^14 cm–2"
     },

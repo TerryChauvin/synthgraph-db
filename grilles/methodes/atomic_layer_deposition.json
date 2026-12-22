@@ -1,0 +1,315 @@
+{
+  "nom": "atomic_layer_deposition",
+  "nom_fr": "Dépôt de couches atomiques (ALD, thermique ou assisté par plasma)",
+  "famille": "Voies gazeuses : réactions de surface séquentielles et autolimitées",
+  "definition": "Le substrat est exposé alternativement à deux réactifs gazeux (ou plus), séparés par des purges de gaz inerte ; chaque demi-réaction de surface s'arrête d'elle-même quand les sites réactifs sont saturés, si bien qu'un cycle dépose une quantité fixe de matière (croissance par cycle, souvent 0,5 à 2 Å). L'épaisseur se règle par le nombre de cycles, avec une conformité exceptionnelle sur des surfaces tridimensionnelles et des poudres. Le procédé type est Al2O3 à partir de triméthylaluminium et d'eau, entre environ 100 et 300 °C ; l'ALD assistée par plasma remplace un coréactif par des espèces de plasma (O2, N2, H2).",
+  "perimetre": "Inclus : ALD thermique, ALD assistée par plasma (PEALD), ALD spatiale, ALD sur poudres ou en lit fluidisé, superscycles pour films dopés ou mixtes, dépôt de couches moléculaires (MLD) quand il suit le même principe d'impulsions autolimitées, et le recuit post-dépôt qui fait partie de la recette. Exclus : la CVD, où les réactifs sont présents en même temps dans le réacteur (chemical_vapor_deposition) ; une ALD dont les purges sont trop courtes ou la température hors fenêtre produit en partie une croissance de type CVD, ce que la grille doit permettre de repérer ; l'imprégnation en solution de précurseurs sur un support (impregnation) ; la PVD (physical_vapor_deposition). Le greffage en solution couche par couche (SILAR, couche par couche de polyélectrolytes) relève de self_assembly ou de solution_film_deposition.",
+  "etapes_types": [
+    "wash",
+    "etch",
+    "ald_cycles",
+    "anneal"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Précurseur métallique ou du premier élément : nature, pureté, fournisseur",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Le précurseur (triméthylaluminium, TDMAT, TTIP, diéthylzinc, amidinates, cyclopentadiényles) fixe la fenêtre de température, l'encombrement stérique des ligands et donc la croissance par cycle, ainsi que les impuretés résiduelles (C, N, Cl). Deux précurseurs du même métal donnent des films de densité et de cristallinité différentes. La nature est presque toujours donnée, la pureté et le fournisseur plus rarement.",
+      "sources": [
+        "R1",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "co_reactant",
+      "libelle": "Coréactif : nature (H2O, O3, plasma O2, NH3, H2S) et pureté",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Le coréactif détermine la chimie de la seconde demi-réaction, la teneur en hydrogène et en carbone du film, la croissance par cycle et la cristallinité : l'ozone et le plasma O2 oxydent plus complètement que l'eau, au prix d'une possible oxydation du substrat. Un changement de coréactif équivaut à un autre procédé.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_source_temperature",
+      "libelle": "Température de la source de précurseur (bulleur, réservoir) et de la ligne",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Les précurseurs peu volatils (TTIP, amidinates, β-dicétonates) sont chauffés pour fournir une dose suffisante en un temps d'impulsion raisonnable ; la dose délivrée suit la pression de vapeur, donc la température du réservoir. Une ligne plus froide que le réservoir fait condenser le précurseur. Sans cette température, un temps d'impulsion ne correspond à aucune dose.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du substrat ou du réacteur pendant les cycles",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Les réactions ne sont autolimitées que dans une plage de température, la fenêtre ALD : en dessous, condensation du précurseur ou réaction incomplète ; au-dessus, décomposition thermique (composante CVD) ou désorption. Dans la fenêtre même, la croissance par cycle peut varier avec la densité d'hydroxyles de surface. La température fixe aussi la cristallinité (TiO2 amorphe ou anatase).",
+      "sources": [
+        "R2",
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pulse_time",
+      "libelle": "Durée d'impulsion de chaque réactif",
+      "unite": "s",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "L'impulsion doit apporter une dose suffisante pour saturer toute la surface ; la preuve est la courbe de saturation, croissance par cycle en fonction du temps d'impulsion. Les durées usuelles vont de quelques dizaines de millisecondes sur plaquette à plusieurs secondes ou minutes sur poudre ou structures à fort rapport d'aspect. Une impulsion sous-saturante rend la croissance dépendante du réacteur.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "purge_time",
+      "libelle": "Durée de purge après chaque impulsion",
+      "unite": "s",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Une purge insuffisante laisse le réactif précédent dans la phase gazeuse ou adsorbé physiquement ; les deux réactifs se rencontrent alors et une composante CVD s'ajoute, avec des gradients d'épaisseur le long du réacteur. La croissance par cycle doit être indépendante de la durée de purge. Une croissance linéaire avec le nombre de cycles ne prouve pas à elle seule que la purge est suffisante.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "exposure_time",
+      "libelle": "Temps d'exposition en mode statique (vanne de pompage fermée)",
+      "unite": "s",
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "Pour les poudres, les membranes et les structures à fort rapport d'aspect, on ferme le pompage pendant l'impulsion pour laisser diffuser le précurseur au fond des pores ; le temps d'exposition fixe la profondeur de pénétration et l'uniformité dans le volume. Il remplace alors la durée d'impulsion comme paramètre de dose.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de cycles",
+      "unite": "cycles",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Le nombre de cycles est la consigne d'épaisseur ; mais la croissance n'est linéaire qu'après une période de nucléation qui dépend du substrat (retard de croissance sur surfaces peu réactives, croissance en îlots au début). Pour les dépôts de nanoparticules ou de quelques cycles sur catalyseur, c'est le nombre de cycles et non l'épaisseur qui décrit l'échantillon.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "supercycle_ratio",
+      "libelle": "Rapport des sous-cycles dans un supercycle (films dopés, mixtes ou nanolaminés)",
+      "unite": "sans unité",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "Pour un oxyde dopé (ZnO:Al) ou ternaire, la composition est réglée par le rapport des sous-cycles (par exemple 1 cycle Al pour 20 cycles Zn) et par leur ordre ; la composition obtenue ne suit pas linéairement ce rapport, car la croissance d'un sous-cycle dépend de la surface laissée par l'autre. Sans ce rapport, la composition n'est pas reproductible.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Pression du réacteur pendant le procédé",
+      "unite": "Pa ou Torr",
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "La pression (typiquement 0,1 à 10 Torr en réacteur à flux visqueux) fixe la diffusion des précurseurs, la durée nécessaire aux purges et la dose réelle par impulsion. Elle aide à transposer une recette d'un réacteur à un autre.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit du gaz vecteur et de purge",
+      "unite": "sccm",
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "Le débit de gaz inerte transporte le précurseur et balaie le réacteur ; il fixe, avec la pression, le temps de séjour et l'efficacité des purges. En réacteur à flux transverse, il conditionne les profils d'épaisseur le long du substrat.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Type de réacteur (flux transverse, douche, lit fluidisé, spatial, thermique ou plasma)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "La géométrie du réacteur règle le transport des précurseurs et la compétition entre ligands, ce qui produit des profils de saturation différents ; une recette optimisée dans un réacteur à flux transverse ne sature pas forcément dans un autre. L'ALD spatiale atteint la saturation par la vitesse de défilement plutôt que par le temps d'impulsion.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Substrat : nature, terminaison de surface, géométrie (plaquette, poudre, membrane)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "La croissance initiale dépend de la densité et de la nature des sites réactifs (OH, Si-H) : le nom chimique du substrat ne suffit presque jamais, sa terminaison et son orientation modulent la nucléation. Pour une poudre, la surface spécifique fixe la dose nécessaire.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_cleaning",
+      "libelle": "Prétraitement du substrat (attaque HF, plasma, recuit, exposition préalable)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "etch",
+      "justification": "Le prétraitement (attaque humide, plasma, recuit, exposition préalable à un gaz) fixe la terminaison de surface et donc la nucléation : un silicium désoxydé à HF (Si-H) retarde la croissance d'Al2O3 par rapport à un oxyde hydroxylé. Le conditionnement du réacteur par les dépôts précédents agit aussi. Ce point est rarement décrit.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "power",
+      "libelle": "Puissance et durée de l'étape plasma (PEALD)",
+      "unite": "W, s",
+      "niveau": "essentiel",
+      "etape": "ald_cycles",
+      "justification": "En PEALD, la puissance et la durée de l'exposition au plasma fixent la quantité d'espèces réactives (radicaux O, N, H) et le bombardement ionique : elles permettent de déposer à basse température, mais peuvent endommager ou oxyder le substrat. La source (couplage inductif, plasma déporté) doit être précisée.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass",
+      "libelle": "Masse de poudre ou surface traitée (ALD sur poudres)",
+      "unite": "g ou m2",
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "Sur une poudre ou un support poreux, la dose nécessaire à la saturation est proportionnelle à la surface totale, produit de la masse par la surface spécifique ; une même recette sur 0,1 g ou 10 g ne sature pas de la même façon. La masse traitée permet aussi d'estimer la charge en métal déposée.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "thickness",
+      "libelle": "Épaisseur obtenue et méthode de mesure",
+      "unite": "nm",
+      "niveau": "recommande",
+      "etape": "ald_cycles",
+      "justification": "L'épaisseur mesurée (ellipsométrie, réflectivité X, MET en coupe) confirme la croissance par cycle et la conformité ; pour les films très minces, la méthode et le modèle optique changent la valeur de plusieurs ångströms. Elle doit être donnée avec la méthode.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du recuit post-dépôt",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "anneal",
+      "justification": "Beaucoup d'oxydes déposés par ALD à basse température sont amorphes et ne cristallisent qu'au recuit, avec une phase qui dépend de l'épaisseur et du substrat ; le recuit réduit aussi les impuretés de ligand. Donner la température, la durée et l'atmosphère.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère du recuit post-dépôt",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "anneal",
+      "justification": "Un recuit sous air ou O2 complète l'oxydation et élimine le carbone résiduel, un recuit sous forming gas réduit les métaux ou passive les interfaces ; l'atmosphère change la stœchiométrie et les défauts du film final.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "George S. M., Atomic layer deposition: an overview, Chemical Reviews 110(1), 111-131, 2010.",
+      "doi": "10.1021/cr900056b",
+      "url": "https://pubs.acs.org/doi/10.1021/cr900056b",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de fond de l'ALD (plus de 5 000 citations) : principe des réactions séquentielles autolimitées, procédé TMA/H2O, ALD assistée par plasma, ALD sur poudres et polymères, procédés métalliques et nitrures."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Puurunen R. L., Surface chemistry of atomic layer deposition: a case study for the trimethylaluminum/water process, Journal of Applied Physics 97(12), 121301, 2005.",
+      "doi": "10.1063/1.1940727",
+      "url": "https://publications.vtt.fi/julkaisut/muut/2010/Puurunen.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue de la chimie de surface de l'ALD : conditions des réactions autolimitées, mécanismes de chimisorption, causes de la saturation et d'une croissance inférieure à une monocouche par cycle, effet de la température et du nombre de cycles sur la croissance par cycle, mode de croissance."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Sønsteby H. H., Yanguas-Gil A., Elam J. W., Consistency and reproducibility in atomic layer deposition, Journal of Vacuum Science & Technology A 38(2), 020804, 2020.",
+      "doi": "10.1116/1.5140603",
+      "url": "https://pubs.aip.org/avs/jva/article/38/2/020804/247669/Consistency-and-reproducibility-in-atomic-layer",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue consacrée à la reproductibilité de l'ALD : dispersion des croissances par cycle publiées pour TMA/H2O (environ 1 à 3 Å), effet des purges insuffisantes (composante CVD), courbes de saturation, rôle du substrat, du prétraitement et du conditionnement du réacteur, supercycles ; recommandations de description des procédés."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Li J., Chai G., Wang X., Atomic layer deposition of thin films: from a chemistry perspective, International Journal of Extreme Manufacturing 5, 032003, 2023.",
+      "doi": "10.1088/2631-7990/acd88e",
+      "url": "https://iopscience.iop.org/article/10.1088/2631-7990/acd88e",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue récente en libre accès centrée sur la chimie des précurseurs et des coréactifs, la saturation de la chimisorption, la fenêtre ALD et la dépendance en température de la croissance par cycle."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "growth_per_cycle",
+      "libelle": "Croissance par cycle mesurée",
+      "unite": "Å/cycle",
+      "justification": "La croissance par cycle est la signature du procédé et le premier contrôle de reproductibilité : pour TMA/H2O, les valeurs publiées vont d'environ 1 à presque 3 Å par cycle dans des conditions annoncées identiques, ce qui révèle des différences de saturation, de purge ou de mesure. Elle doit être donnée avec la méthode de mesure de l'épaisseur.",
+      "sources": [
+        "R3",
+        "R2"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

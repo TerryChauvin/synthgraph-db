@@ -1,0 +1,212 @@
+# Application des décisions v2.1 (2026-12-14)
+
+Produit par `grilles/appliquer_v2_1.py`.
+
+- `atomic_layer_deposition` : deposition_rate (Å/cycle) -> growth_per_cycle (T7)
+- `atomic_layer_deposition` : growth_per_cycle déplacé en résultat attendu (T3)
+- `biomineralization` : vessel_type -> reactor_type (T6/21)
+- `chemical_activation` : concentration (mol/L) -> molar_concentration (T7)
+- `chemical_activation` : yield déplacé en résultat attendu (T3)
+- `chemical_bath_deposition` : concentration (mol/L) -> molar_concentration (T7)
+- `chemical_bath_deposition` : vessel_type -> reactor_type (T6/21)
+- `chemical_reduction` : concentration (mmol/L) -> molar_concentration (T7)
+- `chemical_reduction` : yield déplacé en résultat attendu (T3)
+- `coprecipitation` : concentration (mol/L) -> molar_concentration (T7)
+- `coprecipitation` : concentration (mol/L) -> molar_concentration (T7)
+- `coprecipitation` : yield déplacé en résultat attendu (T3)
+- `deep_eutectic_solvent_synthesis` : concentration (mol/kg) -> molar_concentration (T7)
+- `deep_eutectic_solvent_synthesis` : template_or_additive -> structure_directing_agent (T6/21)
+- `deep_eutectic_solvent_synthesis` : vessel_type -> reactor_type (T6/21)
+- `deep_eutectic_solvent_synthesis` : yield déplacé en résultat attendu (T3)
+- `deep_eutectic_solvent_synthesis` : cooling : marqué sans source
+- `electrospinning` : concentration (% massique ou g/mL) -> mass_concentration (T7)
+- `electrospinning` : collector_rotation_speed : applicable si « collecteur tournant » (T1)
+- `electrospinning` : référence orpheline R5 retirée (Li D., Xia Y., Electrospinning of nanofibers: reinventing th…)
+- `exfoliation` : concentration (mg/mL) -> mass_concentration (T7)
+- `exfoliation` : dispersant : unité 'mg/mL' retirée (paramètre qualitatif, T7)
+- `exfoliation` : centrifuge_speed (g) -> centrifuge_rcf (T7)
+- `exfoliation` : yield déplacé en résultat attendu (T3)
+- `flow_synthesis` : flow_reactor_type -> reactor_type (T6/21)
+- `flow_synthesis` : segmentation_fluid : applicable si « écoulement segmenté (gouttes ou bouchons) » (T1)
+- `flow_synthesis` : concentration (mol/L) -> molar_concentration (T7)
+- `flow_synthesis` : base_concentration -> precipitant_concentration (T6/21)
+- `flow_synthesis` : yield déplacé en résultat attendu (T3)
+- `flow_synthesis` : wash_solvent : marqué sans source
+- `graphite_oxidation` : dimension : applicable si « purification par dialyse » (T1)
+- `graphite_oxidation` : concentration (mg/mL) -> mass_concentration (T7)
+- `graphite_oxidation` : yield déplacé en résultat attendu (T3)
+- `green_synthesis` : concentration (mmol/L) -> molar_concentration (T7)
+- `green_synthesis` : yield déplacé en résultat attendu (T3)
+- `heat_up` : concentration (mol/L) -> molar_concentration (T7)
+- `heat_up` : yield déplacé en résultat attendu (T3)
+- `hot_injection` : concentration (mol/L) -> molar_concentration (T7)
+- `hot_injection` : temperature_growth : applicable si « si différente de la température d'injection » (T1)
+- `hot_injection` : yield déplacé en résultat attendu (T3)
+- `hydrothermal` : concentration (mol/L) -> molar_concentration (T7)
+- `hydrothermal` : yield déplacé en résultat attendu (T3)
+- `hydrothermal` : centrifuge_speed : marqué sans source
+- `hydrothermal` : repetitions : marqué sans source
+- `hydrothermal` : drying_mode : marqué sans source
+- `hydrothermal` : temperature : marqué sans source
+- `impregnation` : concentration (mol/L) -> molar_concentration (T7)
+- `impregnation` : volume_ratio -> pore_volume_ratio (22)
+- `impregnation` : precipitant_agent : unité 'mol/L' retirée (paramètre qualitatif, T7)
+- `impregnation` : actual_metal_loading déplacé en résultat attendu (T3)
+- `ion_exchange` : concentration (mol/L) -> molar_concentration (T7)
+- `ion_exchange` : exchange_degree déplacé en résultat attendu (T3)
+- `laser_ablation` : concentration (µmol/L ou mmol/L) -> molar_concentration (T7)
+- `laser_ablation` : irradiation : unité 'nm, fs/ps/ns' retirée (paramètre qualitatif, T7)
+- `laser_ablation` : irradiation : unité 'nm, mJ/cm2, min' retirée (paramètre qualitatif, T7)
+- `mechanochemical` : yield déplacé en résultat attendu (T3)
+- `microwave_assisted` : concentration (mol/L) -> molar_concentration (T7)
+- `microwave_assisted` : capping_agent : unité 'mol/mol' retirée (paramètre qualitatif, T7)
+- `microwave_assisted` : vessel_type -> reactor_type (T6/21)
+- `microwave_assisted` : yield déplacé en résultat attendu (T3)
+- `microwave_assisted` : centrifuge_speed : marqué sans source
+- `microwave_assisted` : wash_solvent : marqué sans source
+- `microwave_assisted` : drying_mode : marqué sans source
+- `physical_vapor_deposition` : irradiation : unité 'nm, ns' retirée (paramètre qualitatif, T7)
+- `plasma_synthesis` : precursor_identity : unité '% ou sccm' retirée (paramètre qualitatif, T7)
+- `plasma_synthesis` : concentration (mmol/L) -> molar_concentration (T7)
+- `polymerization` : concentration (mol/L) -> molar_concentration (T7)
+- `polymerization` : yield déplacé en résultat attendu (T3)
+- `polymerization` : référence R1 : type norme -> recommandation
+- `post_synthetic_modification` : concentration (mol/L) -> molar_concentration (T7)
+- `post_synthetic_modification` : conversion_degree déplacé en résultat attendu (T3)
+- `precipitation` : concentration (mol/L) -> molar_concentration (T7)
+- `precipitation` : concentration (mol/L) -> molar_concentration (T7)
+- `precipitation` : yield déplacé en résultat attendu (T3)
+- `pyrolysis_carbonization` : furnace_type -> reactor_type (T6/21)
+- `pyrolysis_carbonization` : concentration (mol/L) -> molar_concentration (T7)
+- `pyrolysis_carbonization` : yield déplacé en résultat attendu (T3)
+- `reverse_microemulsion` : cosurfactant : applicable si « microémulsion à quatre constituants » (T1)
+- `reverse_microemulsion` : concentration (mol/L) -> molar_concentration (T7)
+- `reverse_microemulsion` : yield déplacé en résultat attendu (T3)
+- `reverse_microemulsion` : stirring_speed : marqué sans source
+- `reverse_microemulsion` : centrifuge_speed : marqué sans source
+- `reverse_microemulsion` : drying_mode : marqué sans source
+- `self_assembly` : concentration (mol/L) -> molar_concentration (T7)
+- `self_assembly` : vessel_type -> reactor_type (T6/21)
+- `sol_gel` : concentration (mol/L) -> molar_concentration (T7)
+- `sol_gel` : solvent : unité 'mol/mol' retirée (paramètre qualitatif, T7)
+- `sol_gel` : vessel_type -> reactor_type (T6/21)
+- `sol_gel` : yield déplacé en résultat attendu (T3)
+- `solid_state_reaction` : yield déplacé en résultat attendu (T3)
+- `solution_combustion` : concentration (mol/L) -> molar_concentration (T7)
+- `solution_combustion` : vessel_type -> reactor_type (T6/21)
+- `solution_combustion` : yield déplacé en résultat attendu (T3)
+- `solution_film_deposition` : mass_ratio : marqué sans source
+- `solution_film_deposition` : volume : marqué sans source
+- `solution_film_deposition` : areal_density : marqué sans source
+- `solution_film_deposition` : addition_mode : marqué sans source
+- `solution_reflux` : concentration (mol/L) -> molar_concentration (T7)
+- `solution_reflux` : capping_agent : unité 'mol/mol' retirée (paramètre qualitatif, T7)
+- `solution_reflux` : yield déplacé en résultat attendu (T3)
+- `solution_reflux` : stirring_speed : marqué sans source
+- `solution_reflux` : cooling : marqué sans source
+- `solvothermal` : concentration (mol/L) -> molar_concentration (T7)
+- `solvothermal` : capping_agent : unité 'mol/mol' retirée (paramètre qualitatif, T7)
+- `solvothermal` : vessel_type -> reactor_type (T6/21)
+- `solvothermal` : yield déplacé en résultat attendu (T3)
+- `sonochemical` : concentration (mol/L) -> molar_concentration (T7)
+- `sonochemical` : yield déplacé en résultat attendu (T3)
+- `sonochemical` : référence R4 : type norme -> recommandation
+- `spray_pyrolysis` : concentration (mol/L) -> molar_concentration (T7)
+- `spray_pyrolysis` : yield déplacé en résultat attendu (T3)
+- `templating` : concentration (% massique) -> mass_concentration (T7)
+- `templating` : concentration (mol/L) -> molar_concentration (T7)
+- `thermal_decomposition` : crucible_type : applicable si « régime à l'état solide » (T1)
+- `thermal_decomposition` : concentration (mol/L) -> molar_concentration (T7)
+- `thermal_decomposition` : mass_loss déplacé en résultat attendu (T3)
+- `thermal_decomposition` : yield déplacé en résultat attendu (T3)
+- `thermal_decomposition` : decomposition_regime ajouté (11)
+- `thermal_decomposition` : référence R5 : type norme -> recommandation
+- `thermal_treatment` : furnace_type -> reactor_type (T6/21)
+- `thermal_treatment` : mass_loss déplacé en résultat attendu (T3)
+- `AFM` : atmosphere (% HR) -> relative_humidity (T7)
+- `BET` : calculation_constant -> molecular_cross_section (T5/40)
+- `BET` : référence R1 : type norme -> recommandation
+- `BET` : référence R2 : type norme -> recommandation
+- `DLS_zeta` : concentration (mg/mL) -> mass_concentration (T7)
+- `DLS_zeta` : method -> scattering_mode (T5/40)
+- `DLS_zeta` : référence R2 : type norme -> recommandation
+- `EDS` : host_microscope retiré (30 : champ linked_measurement vers la mesure MEB/MET)
+- `EDS` : detector : unité 'mm² ; eV' retirée (paramètre qualitatif, T7)
+- `EDS` : référence orpheline D5 retirée (Williams D. B., Carter C. B., Transmission Electron Microsco…)
+- `EPR` : sample_preparation : unité 'mg' retirée (paramètre qualitatif, T7)
+- `EPR` : sample_container : unité 'mm' retirée (paramètre qualitatif, T7)
+- `EPR` : light_source -> in_situ_irradiation (T5/40)
+- `EPR` : in_situ_irradiation : applicable si « RPE sous irradiation (photo-RPE) » (T1)
+- `EPR` : g_factor et spin_concentration ajoutés (35)
+- `EPR` : référence R4 : type norme -> recommandation
+- `FTIR` : sample_preparation : unité '% massique' retirée (paramètre qualitatif, T7)
+- `FTIR` : pretreatment : unité '°C, h' retirée (paramètre qualitatif, T7)
+- `NMR` : mas_spinning_rate : applicable si « RMN du solide en rotation à l'angle magique » (T1)
+- `NMR` : internal_standard : unité 'mg' retirée (paramètre qualitatif, T7)
+- `NMR` : spectral_processing : unité 'Hz' retirée (paramètre qualitatif, T7)
+- `NMR` : référence R1 : type norme -> recommandation
+- `NMR` : référence R2 : type norme -> recommandation
+- `PL` : light_source -> excitation_source (T5/40)
+- `PL` : référence R2 : type norme -> recommandation
+- `PL` : référence R7 : type norme -> recommandation
+- `Raman` : magnification -> objective_magnification (T5/40)
+- `Raman` : instrument_standard : unité 'cm⁻¹' retirée (paramètre qualitatif, T7)
+- `SAXS` : sample_container : unité 'mm' retirée (paramètre qualitatif, T7)
+- `SAXS` : référence S5 : type norme -> recommandation
+- `SBF_immersion` : analysis_method -> apatite_detection (T5/40)
+- `SEM` : référence M4 : type norme -> handbook
+- `TGA` : technique renommée thermal_analysis ; ATD et DSC incluses (42)
+- `thermal_analysis` : référence R1 : type norme -> recommandation
+- `thermal_analysis` : référence R4 : type norme -> recommandation
+- `TOC_analysis` : calibration : unité 'mg/L' retirée (paramètre qualitatif, T7)
+- `TOC_analysis` : blank_reference : unité 'mg/L' retirée (paramètre qualitatif, T7)
+- `UV_vis` : référence R9 : type norme -> recommandation
+- `XAS` : référence R4 : type norme -> recommandation
+- `XAS` : référence R5 : type norme -> recommandation
+- `XPS` : instrument_standard : unité 'eV' retirée (paramètre qualitatif, T7)
+- `XRD` : calculation_constant -> scherrer_constant (T5/40)
+- `XRD` : propriété rietveld_fit -> structure_fit (28)
+- `XRD` : particle_size retiré : toute taille de Scherrer va en crystallite_size (26)
+- `XRD` : référence R7 : type norme -> recommandation
+- `XRD` : référence R10 : type norme -> recommandation
+- `XRD` : référence R11 : type norme -> handbook
+- `adsorption_test` : analysis_method -> concentration_assay (T5/40)
+- `adsorption_test` : flow_rate : applicable si « essai en colonne (lit fixe) » (T1)
+- `biological_test` : référence R1 : type norme -> recommandation
+- `calculation` : hubbard_u : applicable si « calcul DFT+U » (T1)
+- `catalytic_test` : light_source (mW/cm²) -> light_intensity (T7)
+- `catalytic_test` : light_intensity : applicable si « essai photocatalytique (sous lumière) » (T1)
+- `catalytic_test` : analysis_method -> concentration_assay (T5/40)
+- `chromatography_ms` : mobile_phase : applicable si « chromatographie liquide » (T1)
+- `chromatography_ms` : carrier_gas ajouté, mobile_phase réservé à la chromatographie liquide (T5)
+- `chromatography_ms` : référence R5 : type norme -> recommandation
+- `density_porosimetry` : method -> density_principle (T5/40)
+- `device_test` : référence R3 : type norme -> recommandation
+- `device_test` : analyte_exposure_protocol : marqué sans source
+- `device_test` : applied_potential : marqué sans source
+- `electrical_measurement` : method -> probe_configuration (T5/40)
+- `electrical_measurement` : magnetic_field : applicable si « mesure d'effet Hall » (T1)
+- `electrochemistry` : rotation_rate : applicable si « électrode tournante (RDE, RRDE) » (T1)
+- `elemental_analysis` : pretreatment : unité '°C, h' retirée (paramètre qualitatif, T7)
+- `elemental_analysis` : référence R7 : type norme -> recommandation
+- `magnetometry` : magnetic remplacé par saturation_magnetization, remanent_magnetization, coercivity, blocking_temperature (35)
+- `magnetometry` : référence R5 : type norme -> note_technique
+- `magnetometry` : référence R6 : type norme -> recommandation
+- `membrane_filtration` : analysis_method -> concentration_assay (T5/40)
+- `membrane_filtration` : référence R1 : type norme -> recommandation
+- `neutron_diffraction` : sample_container : unité 'mm' retirée (paramètre qualitatif, T7)
+- `neutron_diffraction` : propriété rietveld_fit -> structure_fit (28)
+- `neutron_diffraction` : référence N3 : type norme -> handbook
+- `neutron_diffraction` : référence N4 : type norme -> recommandation
+- `neutron_diffraction` : référence N6 : type norme -> recommandation
+- `optical_microscopy` : substrate : unité 'nm' retirée (paramètre qualitatif, T7)
+- `profilometry` : method -> profilometer_principle (T5/40)
+- `release_test` : membrane_cutoff : applicable si « libération à travers un sac de dialyse » (T1)
+- `release_test` : analysis_method -> concentration_assay (T5/40)
+- `rheometry` : concentration (% massique) -> mass_concentration (T7)
+- `total_scattering_pdf` : sample_container : unité 'mm' retirée (paramètre qualitatif, T7)
+- `total_scattering_pdf` : propriété rietveld_fit -> structure_fit (28)
+- `vapor_adsorption_test` : analysis_method -> uptake_detection (T5/40)
+- `vapor_adsorption_test` : référence R1 : type norme -> recommandation
+- `room_temperature_crystallization` : nouvelle grille (squelette à rédiger et sourcer, 2 et 3)
+- `physical_activation` : nouvelle grille (squelette à rédiger et sourcer, 2 et 3)

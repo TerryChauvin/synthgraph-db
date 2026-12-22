@@ -1239,7 +1239,7 @@
      "property": "zr_diffusion_coefficient",
      "value_num": 3.8e-16,
      "unit": "cm2 s−1",
-     "quote": "The diffusion coefficient (700 °C) was estimated at D ≈ 3.8 × 10−16 cm2 s−1 from the corresponding STEM‐EDS data"
+     "quote": "The diffusion coefficient (700 °C) was estimated at D ≈ 3.8 × 10^−16 cm2 s−1 from the corresponding STEM‐EDS data"
     },
     {
      "property": "o_k_prepeak_suppression_depth",

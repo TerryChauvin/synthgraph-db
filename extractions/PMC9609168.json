@@ -918,7 +918,7 @@
     "morphology": "hexagonal (dominant), quasi-spherical, rectangular and triangular"
    },
    "method": "green synthesis: reduction of AgNO3 by aqueous microalgal extract under fluorescent light at room temperature",
-   "quote": "Ag-NPs were synthesized by mixing 90 mL of 10−3 M silver nitrate (AgNO3) with 10 mL aqueous algal extract.",
+   "quote": "Ag-NPs were synthesized by mixing 90 mL of 10^−3 M silver nitrate (AgNO3) with 10 mL aqueous algal extract.",
    "scale": "100 mL",
    "yield": null,
    "not_stated": [
@@ -938,7 +938,7 @@
      "not_stated": [
       "purity"
      ],
-     "quote": "mixing 90 mL of 10−3 M silver nitrate (AgNO3)"
+     "quote": "mixing 90 mL of 10^−3 M silver nitrate (AgNO3)"
     },
     {
      "name": "Algal_extract",
@@ -960,11 +960,11 @@
      "order": 1,
      "action": "mix",
      "description": "Mix the silver nitrate solution with the aqueous algal extract.",
-     "quote": "Ag-NPs were synthesized by mixing 90 mL of 10−3 M silver nitrate (AgNO3) with 10 mL aqueous algal extract.",
+     "quote": "Ag-NPs were synthesized by mixing 90 mL of 10^−3 M silver nitrate (AgNO3) with 10 mL aqueous algal extract.",
      "parameters": [
       {
        "name": "concentration",
-       "quote": "90 mL of 10−3 M silver nitrate",
+       "quote": "90 mL of 10^−3 M silver nitrate",
        "value_text": "10−3 M AgNO3"
       }
      ],
@@ -1645,7 +1645,7 @@
    "route": "C@Ag-NPs",
    "ref_id": "B22-pharmaceutics-14-02002",
    "role": "protocole_complet",
-   "quote": "seeded into 96-well plates at a density of 5 × 104 cells/well, and incubated in a 5% CO2 incubator for 24 h at 37 °C"
+   "quote": "seeded into 96-well plates at a density of 5 × 10^4 cells/well, and incubated in a 5% CO2 incubator for 24 h at 37 °C"
   },
   {
    "route": "C@Ag-NPs",

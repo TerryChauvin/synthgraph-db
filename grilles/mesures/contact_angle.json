@@ -1,0 +1,203 @@
+{
+  "nom": "contact_angle",
+  "nom_fr": "Angle de contact (goutte posée, angles d'avancée et de recul, énergie de surface)",
+  "famille": "Mouillabilité et énergie de surface",
+  "definition": "On dépose une goutte d'un liquide sonde sur une surface plane et on mesure l'angle entre la tangente au profil de la goutte et la surface au point triple, par analyse d'image (goniomètre). L'angle statique dépend de l'histoire de la goutte ; les angles d'avancée (goutte qui grossit) et de recul (goutte qui se rétracte) bornent l'hystérésis et caractérisent mieux la surface. Avec plusieurs liquides de tensions connues, on calcule l'énergie de surface (Owens-Wendt, van Oss). Rugosité, hétérogénéité chimique, contamination et évaporation modifient fortement les valeurs.",
+  "perimetre": "Inclus : goutte posée statique et dynamique (avancée, recul, plan incliné, angle de glissement), bulle captive, méthode de Wilhelmy, angles sur poudres compactées, calcul de l'énergie de surface. Exclus : la sorption de vapeur d'eau (vapor_adsorption_test), la tension de surface d'un liquide seul.",
+  "reglages": [
+    {
+      "nom": "probe_liquid",
+      "libelle": "Liquide sonde (eau ultrapure, diiodométhane, formamide…) et sa pureté",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "L'angle dépend de la tension de surface du liquide ; l'eau est sensible aux contaminants tensioactifs qui l'abaissent ; un calcul d'énergie de surface exige au moins deux liquides de composantes polaire et dispersive connues. Cité dans les 3 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "drop_volume",
+      "libelle": "Volume de goutte",
+      "unite": "µL",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une goutte trop grosse s'aplatit sous la gravité (au-delà de la longueur capillaire ≈ 2,7 mm pour l'eau) et l'ajustement de profil devient faux ; une goutte trop petite s'évapore vite et l'angle dérive. Les volumes usuels vont de 2 à 10 µL ; le protocole de Huhtamäki fait varier le volume pour mesurer avancée et recul. Cité dans les 3 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "contact_angle_mode",
+      "libelle": "Mode de mesure (statique, avancée-recul par variation de volume, plan incliné, Wilhelmy)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Un angle statique peut prendre n'importe quelle valeur entre l'angle de recul et l'angle d'avancée selon la manière de déposer la goutte ; Huhtamäki et al. recommandent de mesurer les deux angles, et Law propose de définir l'hydrophobie par l'angle de recul. Sans le mode, une valeur de 95° ne dit pas si la surface est hydrophobe.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "measurement_time",
+      "libelle": "Instant de lecture après dépôt et durée de suivi",
+      "unite": "s",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Sur une surface poreuse ou hydrophile, la goutte s'étale ou est absorbée en quelques secondes ; l'évaporation réduit l'angle sur une minute. L'instant de lecture doit être fixé et donné. Vu hors grille (cadence d'enregistrement) dans 1 mesure v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "recording_rate",
+      "libelle": "Cadence et durée d'enregistrement des images",
+      "unite": "images/s",
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Pour les mesures dynamiques ou sur surfaces absorbantes, la cadence limite la résolution temporelle de l'étalement ; elle conditionne l'angle « initial » publié.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Méthode d'ajustement du profil (Young-Laplace, polynôme, tangente, ellipse) et logiciel",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Près de 0° et au-delà de 150°, les méthodes d'ajustement divergent et la position de la ligne de base devient critique ; le protocole de référence insiste sur la ligne de base et l'ajustement pour réduire l'erreur systématique.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation de la surface (nettoyage, séchage, pastillage d'une poudre, film déposé) et rugosité",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Une poudre pressée en pastille a une rugosité et une porosité qui changent l'angle apparent (régimes de Wenzel et de Cassie-Baxter) ; une contamination organique de l'air rend hydrophobe un oxyde en quelques heures. Vu hors grille dans 1 mesure v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température et humidité de l'enceinte",
+      "unite": "°C",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "La tension de surface de l'eau baisse avec la température et l'évaporation dépend de l'humidité ; une enceinte saturée en vapeur limite l'évaporation pendant les mesures dynamiques. Vue hors grille dans 2 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère de mesure (air, gaz, liquide environnant pour la bulle captive)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "En bulle captive ou en milieu huileux, l'angle mesuré est celui d'un système à trois phases différent ; l'atmosphère conditionne aussi l'adsorption de contaminants. Vue hors grille dans 2 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre de gouttes et de positions mesurées",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La surface est rarement homogène : le protocole de référence prévoit plusieurs gouttes en plusieurs endroits et un écart-type. Vu hors grille dans les 3 mesures v2, c'est un réglage que les auteurs donnent volontiers et que la grille doit demander.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "surface_energy_model",
+      "libelle": "Modèle de calcul de l'énergie de surface (Owens-Wendt, Wu, van Oss-Chaudhury-Good) et liquides utilisés",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les modèles découpent différemment l'énergie de surface en composantes et donnent des valeurs différentes pour les mêmes angles ; le choix des liquides et de leurs composantes de référence doit accompagner le résultat.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "contact_angle",
+      "libelle": "Angle de contact (statique, d'avancée, de recul, hystérésis)",
+      "unite": "°",
+      "comment": "Angle entre la tangente au profil et la ligne de base, moyenne de plusieurs gouttes ; hystérésis = avancée − recul ; préciser le mode.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "surface_energy",
+      "libelle": "Énergie libre de surface et ses composantes",
+      "unite": "mJ/m²",
+      "comment": "Équation de Young combinée au modèle choisi (Owens-Wendt : γL(1 + cos θ) = 2(√γSdγLd + √γSpγLp)) sur au moins deux liquides.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "sliding_angle",
+      "libelle": "Angle de glissement (plan incliné)",
+      "unite": "°",
+      "comment": "Inclinaison du plan à laquelle une goutte de volume donné commence à rouler ; dépend du volume et de l'hystérésis.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Huhtamäki T., Tian X., Korhonen J. T., Ras R. H. A., Surface-wetting characterization using contact-angle measurements, Nature Protocols 13 (2018) 1521–1538.",
+      "doi": "10.1038/s41596-018-0003-z",
+      "url": "https://acris.aalto.fi/ws/portalfiles/portal/26595644/SCI_Ras_Surfacewetting_NatureProtocols_2018_FAM.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Protocole de référence de la goutte posée : mesurer les angles d'avancée et de recul (goutte qui grossit puis se rétracte) plutôt qu'un angle statique, minimiser les erreurs aléatoires et systématiques, répéter sur plusieurs zones."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Law K.-Y., Water–surface interactions and definitions for hydrophilicity, hydrophobicity and superhydrophobicity, Pure and Applied Chemistry 87 (2015).",
+      "doi": "10.1515/pac-2014-1206",
+      "url": null,
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Propose de définir hydrophilie et hydrophobie par l'angle de recul (≈ 90°) plutôt que par l'angle statique, et rappelle le rôle de la tension de surface de l'eau."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -44,7 +44,7 @@ In order to study the characteristics of the adsorption process, pseudo-first-or
 The rate constant of adsorption could be calculated from the slope of the plot in Fig. 12 and was listed in Table 2. R2 of pseudo-second-order model is much higher than the other, indicating that the pseudo-second order equation is more suitable to describe the CV adsorption with SrCO3/g-C3N4. So the chemisorptions or chemical sorption was the rate-controlling step for the adsorption process.
 [TABLE] Kinetic parameters of different initial CV concentration
 C 0 (mg L−1) | Pseudo-first-order | Pseudo-second-order
-q e (cal) (mg g−1) | k 1 (min−1) | R 2 | q e (exp) (mg g−1) | q e (cal) (mg g−1) | k 2 (g (mg−1 min−1)) × 10−5 | R 2
+q e (cal) (mg g−1) | k 1 (min−1) | R 2 | q e (exp) (mg g−1) | q e (cal) (mg g−1) | k 2 (g (mg−1 min−1)) × 10^−5 | R 2
 1600 | 16.91 | 0.014 | 0.5357 | 1576.9 | 1666.7 | 3.67 | 0.9425
 1800 | 28.33 | 0.016 | 0.7481 | 1378.6 | 1428.5 | 3.53 | 0.9577
 2000 | 29.53 | 0.024 | 0.7822 | 1143.4 | 1250.0 | 8.10 | 0.9902

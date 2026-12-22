@@ -1,0 +1,283 @@
+{
+  "nom": "thermal_analysis",
+  "nom_fr": "Analyse thermique (ATG, ATD, DSC)",
+  "famille": "Analyse thermique",
+  "definition": "L'ATG enregistre la masse d'un échantillon pendant un programme de température sous une atmosphère contrôlée ; la dérivée (DTG) sépare les étapes de perte de masse (eau, solvant, ligand, décomposition, combustion du carbone). L'analyse thermique différentielle (ATD) et la calorimétrie différentielle à balayage (DSC), souvent mesurées simultanément, détectent les effets thermiques sans perte de masse (fusion, transition vitreuse, cristallisation, transition de phase). Le couplage à un spectromètre de masse ou infrarouge identifie les gaz dégagés. Les températures caractéristiques dépendent de la vitesse de chauffe, de la masse, du creuset et du gaz.",
+  "perimetre": "Inclus : ATG seule ou couplée (ATG-ATD, ATG-DSC, ATG-SM, ATG-IR), DSC seule, mesures isothermes, analyse de composition (taux de charge organique, teneur en carbone, cendres) et cinétique de décomposition. Exclus : la calcination de synthèse elle-même (thermal_treatment) ; la TPR et la TPD (TPD_TPR), qui suivent un gaz consommé ou désorbé plutôt qu'une masse ; la diffraction en température (XRD).",
+  "reglages": [
+    {
+      "nom": "atmosphere",
+      "libelle": "Gaz de balayage (N2, Ar, air, O2) et changements de gaz au cours du programme",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Sous gaz inerte, un ligand organique se pyrolyse en laissant du carbone ; sous air, il brûle et la perte totale est plus grande ; un oxyde réductible peut perdre de l'oxygène sous gaz inerte. La méthode ASTM E1131 fonde même l'analyse de composition sur une bascule inerte → oxydant. Absente dans 4 mesures v2 sur 14.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "carrier_gas_flow",
+      "libelle": "Débit du gaz de balayage",
+      "unite": "mL/min",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le débit évacue les produits de décomposition : trop faible, il laisse une pression partielle de gaz dégagés (H2O, CO2) qui décale les étapes réversibles vers les hautes températures ; il modifie aussi la poussée apparente. Les recommandations ICTAC le classent parmi les conditions à fixer et déclarer.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de chauffe (et paliers isothermes)",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Plus la vitesse est élevée, plus les étapes se décalent vers les hautes températures (souvent de plusieurs dizaines de degrés entre 2 et 20 °C/min) et se recouvrent ; une température de décomposition n'est comparable qu'à vitesse égale. Une étude cinétique exige plusieurs vitesses (méthodes isoconversionnelles). Citée dans 12 mesures v2 sur 14.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_range",
+      "libelle": "Plage de température (début, fin) du programme",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La fin du programme décide si la décomposition est complète et si le résidu est l'oxyde final ; un programme arrêté à 600 °C peut laisser des carbonates ou du carbone. Citée dans 12 mesures v2 sur 14.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_mass",
+      "libelle": "Masse initiale de l'échantillon",
+      "unite": "mg",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Une masse élevée crée des gradients de température et retient les gaz dégagés, ce qui élargit et décale les étapes ; une masse trop faible rend imprécise une petite perte (taux de greffage de quelques %). Les recommandations ICTAC conseillent de petites masses et de vérifier l'absence d'effet de masse.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "sample_container",
+      "libelle": "Creuset (alumine, platine, aluminium ; ouvert, couvert, percé)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Un creuset couvert ou percé retient les gaz et modifie les étapes ; le platine catalyse l'oxydation de certains composés et s'allie aux métaux réduits ; l'aluminium ne dépasse pas ≈ 600 °C. Le creuset fait partie des conditions qui changent la cinétique observée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation et état de l'échantillon (séchage préalable, broyage, poudre ou film, stockage)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "L'eau adsorbée pendant le stockage donne une première perte (25–150 °C) qui change le pourcentage des étapes suivantes s'il est rapporté à la masse initiale ; la granulométrie modifie la diffusion des gaz. Vue hors grille dans 3 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_model",
+      "libelle": "Appareil (ATG seule ou simultanée ATG-DSC/ATD, couplage SM ou IR)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Un appareil simultané rattache chaque perte de masse à un effet thermique (endothermique ou exothermique), ce qui distingue déshydratation, décomposition et combustion ; le couplage SM/IR identifie les gaz. L'appareil dit quelles grandeurs on peut attendre.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "calibration",
+      "libelle": "Étalonnage en température (points de fusion, points de Curie) et en masse",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La température mesurée par le thermocouple diffère de celle de l'échantillon ; l'étalonnage par métaux de référence ou par points de Curie corrige ce décalage, qui dépend du débit et de la vitesse de chauffe. La norme ISO 11358 décrit ces étalonnages.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "blank_reference",
+      "libelle": "Correction de ligne de base (creuset vide dans les mêmes conditions)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La poussée du gaz varie avec la température et donne une prise de masse apparente de quelques dixièmes de mg ; un blanc dans les mêmes conditions est soustrait. Sans lui, un faible taux de greffage ou de charge est mal mesuré.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass_loss_reference_basis",
+      "libelle": "Base de calcul des pourcentages (masse initiale, masse sèche à 150 °C, résidu)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Une teneur organique ou un taux de greffage calculé sur la masse initiale ou sur la masse sèche diffère de la part d'eau physisorbée ; le choix doit être dit pour convertir la perte en mmol/g de ligand.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "characteristic_temperature_definition",
+      "libelle": "Définition de la température caractéristique (onset, pic DTG, T5 %, T10 %)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "La « température de décomposition » peut être la température d'onset (intersection des tangentes), le maximum de DTG ou la température à 5 ou 10 % de perte ; ces définitions diffèrent de dizaines de degrés. Sans la définition, la stabilité thermique de deux matériaux n'est pas comparable.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "kinetic_method",
+      "libelle": "Méthode d'analyse cinétique (Kissinger, Friedman, Ozawa-Flynn-Wall, ajustement de modèle) et vitesses utilisées",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Une énergie d'activation tirée d'une seule courbe par ajustement d'un modèle est peu fiable ; l'ICTAC recommande les méthodes isoconversionnelles sur au moins trois vitesses de chauffe. La méthode et les vitesses conditionnent la valeur publiée.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "mass_loss_residue",
+      "libelle": "Perte de masse par étape et résidu final",
+      "unite": "%",
+      "comment": "Différence de masse entre deux paliers de la courbe ATG (bornes lues sur la DTG), rapportée à la base déclarée ; le résidu est la masse finale, supposée être l'oxyde ou le métal stable dans l'atmosphère utilisée.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "decomposition_temperature",
+      "libelle": "Température de décomposition ou de stabilité thermique",
+      "unite": "°C",
+      "comment": "Onset, maximum de DTG ou T à x % de perte selon la définition déclarée, à vitesse de chauffe donnée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "melting_glass_transition",
+      "libelle": "Température de fusion, de cristallisation ou de transition vitreuse (DSC/ATD)",
+      "unite": "°C",
+      "comment": "Pic endothermique (fusion), exothermique (cristallisation) ou marche de ligne de base (transition vitreuse, point milieu ou onset) sur le signal DSC/ATD, à vitesse donnée.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "phase_transition_temperature",
+      "libelle": "Température d'une transition de phase solide-solide",
+      "unite": "°C",
+      "comment": "Pic ou épaulement DSC/ATD sans perte de masse associée ; la réversibilité se vérifie au refroidissement.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "bioactive_loading",
+      "libelle": "Teneur en molécule chargée ou greffée déduite de la perte de masse",
+      "unite": "% massique",
+      "comment": "Perte attribuée à la molécule (bornes de température déclarées) moins la perte du support seul mesuré dans les mêmes conditions, convertie en mg/g ou mmol/g.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "activation_energy",
+      "libelle": "Énergie d'activation de décomposition",
+      "unite": "kJ/mol",
+      "comment": "Méthodes isoconversionnelles (Friedman, Ozawa-Flynn-Wall, Kissinger-Akahira-Sunose) sur plusieurs vitesses de chauffe, en fonction du taux de conversion.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "recommandation",
+      "citation": "Vyazovkin S., Chrissafis K., Di Lorenzo M. L., Koga N., Pijolat M., Roduit B., Sbirrazzuoli N., Suñol J. J., ICTAC Kinetics Committee recommendations for collecting experimental thermal analysis data for kinetic computations, Thermochimica Acta 590 (2014).",
+      "doi": "10.1016/j.tca.2014.05.036",
+      "url": "http://hsta.gr/wp-content/uploads/2018/09/ICTAC_I.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Recommandations ICTAC : la masse d'échantillon, la forme des particules, le type de creuset, la nature et le débit du gaz et la vitesse de chauffe changent la courbe ATG/DSC ; elles doivent être choisies et déclarées. Référence de fond de la grille TGA."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "ISO 11358-1:2022, Plastics — Thermogravimetry (TG) of polymers — Part 1: General principles, ISO/TC 61/SC 5, 2022.",
+      "doi": null,
+      "url": "https://www.iso.org/standard/79999.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Conditions générales de l'analyse thermogravimétrique (étalonnage en température et en masse, gaz, vitesse de chauffe, forme de l'échantillon) ; écrite pour les polymères mais transposable."
+    },
+    {
+      "id": "R3",
+      "type": "norme",
+      "citation": "ASTM E1131-25, Standard Test Method for Compositional Analysis by Thermogravimetry, ASTM International, 2025.",
+      "doi": "10.1520/E1131-25",
+      "url": "https://www.astm.org/Standards/E1131.htm",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Analyse de composition par ATG avec bascule de gaz inerte vers gaz réactif : matières volatiles, matière combustible (carbone), cendres ; illustre pourquoi l'atmosphère et le moment du changement de gaz définissent le résultat."
+    },
+    {
+      "id": "R4",
+      "type": "recommandation",
+      "citation": "Vyazovkin S. et al., ICTAC Kinetics Committee recommendations for performing kinetic computations on thermal analysis data, Thermochimica Acta (2011).",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Recommandations ICTAC sur le calcul : méthodes isoconversionnelles à plusieurs vitesses de chauffe plutôt qu'un ajustement sur une seule courbe ; vue citée dans les recommandations de 2014."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

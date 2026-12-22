@@ -453,7 +453,7 @@
      "result": "QD diameter 5.3 nm from the first-excited-state energy equal to the Tauc band gap 2.5 eV, using the quantum confinement equation",
      "instrument": null,
      "conditions": "reference values: bulk band gap of CdSe Eg = 1.84 eV; me = 0.1 m0; mh = 0.45 m0; m0 = 9.11 × 10−31 kg; dielectric constant ε = 9.2; ℏ = 6.58 × 10−16 eVs; e = 1.602 × 10−19 C; E = 2.5 eV from the Tauc plot of SA5 (ESI S4)",
-     "quote": "where E is the energy of the first excited states of CdSe, Eg = 1.84 eV is the bulk band gap of CdSe,me and mh are the effective mass of the electron and hole respectively in CdSe (here, me = 0.1m0 and mh = 0.45m0, where m0 = 9.11 × 10−31 kg is the free-electron mass), ε = 9.2 is the dielectric constant of CdSe, ℏ = 6.58 × 10−16 eVs is the reduced Planck constant, and e = 1.602 × 10−19 C is the electronic charge"
+     "quote": "where E is the energy of the first excited states of CdSe, Eg = 1.84 eV is the bulk band gap of CdSe,me and mh are the effective mass of the electron and hole respectively in CdSe (here, me = 0.1m0 and mh = 0.45m0, where m0 = 9.11 × 10^−31 kg is the free-electron mass), ε = 9.2 is the dielectric constant of CdSe, ℏ = 6.58 × 10^−16 eVs is the reduced Planck constant, and e = 1.602 × 10^−19 C is the electronic charge"
     },
     {
      "technique": "XRD (Scherrer analysis, reference pattern)",
@@ -1756,8 +1756,8 @@
      "name": "ITO-coated glass substrate",
      "role": "substrate",
      "supplier": "Optical Filters Inc., UK",
-     "supplier_quote": "ITO-coated glass substrates of sheet resistance 10−15 ohm cm−2 for crossbar sandwich type thin film devices fabrication were purchased from Optical Filters Inc., UK.",
-     "quote": "ITO-coated glass substrates of sheet resistance 10−15 ohm cm−2 for crossbar sandwich type thin film devices fabrication were purchased from Optical Filters Inc., UK."
+     "supplier_quote": "ITO-coated glass substrates of sheet resistance 10^−15 ohm cm−2 for crossbar sandwich type thin film devices fabrication were purchased from Optical Filters Inc., UK.",
+     "quote": "ITO-coated glass substrates of sheet resistance 10^−15 ohm cm−2 for crossbar sandwich type thin film devices fabrication were purchased from Optical Filters Inc., UK."
     },
     {
      "name": "SA1",
@@ -1970,12 +1970,12 @@
      "order": 9,
      "action": "deposit",
      "description": "Thermal evaporation of aluminium top electrodes through a shadow mask, perpendicular to the bottom ITO electrode.",
-     "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10−6 torr.",
+     "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10^−6 torr.",
      "parameters": [
       {
        "name": "pressure",
        "value_text": "∼ 10−6 torr",
-       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10−6 torr."
+       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10^−6 torr."
       },
       {
        "name": "thickness",
@@ -1988,12 +1988,12 @@
       {
        "type": "thermal evaporator",
        "detail": "Kurt J. Lesker PVD75",
-       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10−6 torr."
+       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10^−6 torr."
       },
       {
        "type": "shadow mask",
        "detail": "pre-designed",
-       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10−6 torr."
+       "quote": "At last, aluminum (Al) top electrodes were deposited with the help of pre-designed metal shadow mask to complete devices fabrication process using Kurt J. Lesker PVD75 thermal evaporator system at pressure ∼ 10^−6 torr."
       },
       {
        "type": "quartz crystal thickness monitor",
@@ -2013,7 +2013,7 @@
      "result": "I–V curves swept ±1 V; undoped device has the highest resistivity of the five",
      "instrument": "Keithley 4200 SCS parameter analyzer, Janis ST-500 probe station",
      "conditions": "measured at room temperature by sweeping voltage from 0 V to + 1.0 V to −1.0 V to 0 V in multiple cycles using step voltage 20 mV under vacuum of order ∼10−5 torr.",
-     "quote": "These multi-layer thick devices were used for further electrical characterizations using Keithley 4200 SCS parameter analyzer by making electrical contacts inside Janis ST-500 probe station under vacuum at ∼10−5 torr at room temperature (∼24 °C)."
+     "quote": "These multi-layer thick devices were used for further electrical characterizations using Keithley 4200 SCS parameter analyzer by making electrical contacts inside Janis ST-500 probe station under vacuum at ∼10^−5 torr at room temperature (∼24 °C)."
     },
     {
      "technique": "AFM (scratched films)",
@@ -2273,7 +2273,7 @@
     {
      "property": "conductivity_enhancement_vs_SA1",
      "value_text": "enhanced by the order of 104 (10^4) compared with the undoped SA1 device (superscript lost in the text)",
-     "quote": "Conductivity is enhanced by the order of 104 between undoped (SA1) and 2% Mn2+-doped CdSe QDs (SA5) sample based devices as shown in Fig. 6a."
+     "quote": "Conductivity is enhanced by the order of 10^4 between undoped (SA1) and 2% Mn2+-doped CdSe QDs (SA5) sample based devices as shown in Fig. 6a."
     },
     {
      "property": "Poole_Frenkel_linear_fit",

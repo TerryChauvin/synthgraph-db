@@ -356,17 +356,17 @@
      "order": 4,
      "action": "sublime",
      "description": "Purification of the orange solid by sublimation.",
-     "quote": "which was further purified by sublimation (90–100 °C, 10−3 mbar)",
+     "quote": "which was further purified by sublimation (90–100 °C, 10^−3 mbar)",
      "parameters": [
       {
        "name": "temperature",
        "value_text": "90–100 °C",
-       "quote": "which was further purified by sublimation (90–100 °C, 10−3 mbar)"
+       "quote": "which was further purified by sublimation (90–100 °C, 10^−3 mbar)"
       },
       {
        "name": "pressure",
        "value_text": "10−3 mbar",
-       "quote": "which was further purified by sublimation (90–100 °C, 10−3 mbar)"
+       "quote": "which was further purified by sublimation (90–100 °C, 10^−3 mbar)"
       }
      ],
      "equipment": [],
@@ -557,7 +557,7 @@
       {
        "name": "pressure",
        "value_text": "p < 10−6 bar",
-       "quote": "The MOCVD experiments were conducted in a cold-wall CVD reactor under low-pressure conditions (p < 10−6 bar), equipped with cooling traps, an internal pressure sensor and external temperature sensors."
+       "quote": "The MOCVD experiments were conducted in a cold-wall CVD reactor under low-pressure conditions (p < 10^−6 bar), equipped with cooling traps, an internal pressure sensor and external temperature sensors."
       }
      ],
      "equipment": [
@@ -569,7 +569,7 @@
       {
        "type": "cold-wall CVD reactor",
        "detail": "low pressure, cooling traps, internal pressure sensor, external temperature sensors",
-       "quote": "The MOCVD experiments were conducted in a cold-wall CVD reactor under low-pressure conditions (p < 10−6 bar), equipped with cooling traps, an internal pressure sensor and external temperature sensors."
+       "quote": "The MOCVD experiments were conducted in a cold-wall CVD reactor under low-pressure conditions (p < 10^−6 bar), equipped with cooling traps, an internal pressure sensor and external temperature sensors."
       }
      ],
      "not_stated": [

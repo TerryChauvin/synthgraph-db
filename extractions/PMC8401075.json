@@ -557,7 +557,7 @@
      "result": "cells seeded at 1 × 104 cells/well in a 96-well plate, 24 h, then treated with AgNPs in triplicate for 48 h",
      "instrument": "SYNERGY-H1 microplate reader (Biotek)",
      "conditions": "37 °C; MTT 5 mg/mL in PBS, 100 µL per well, 4 h; formazan dissolved in DMSO (100 µL); OD at 570 nm, reference filter 655 nm",
-     "quote": "Both the cancerous cell lines (1 × 104 cells/well) were seeded in a 96-well microtiter plate and incubated at 37 °C for 24 h. After incubation, various concentrations (µg/mL) of synthesized AgNPs were treated in triplicates and incubated at 37 °C for 48 h."
+     "quote": "Both the cancerous cell lines (1 × 10^4 cells/well) were seeded in a 96-well microtiter plate and incubated at 37 °C for 24 h. After incubation, various concentrations (µg/mL) of synthesized AgNPs were treated in triplicates and incubated at 37 °C for 48 h."
     },
     {
      "technique": "Catalytic 4-nitrophenol reduction test conditions",

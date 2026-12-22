@@ -367,7 +367,7 @@
      "value_num": 2.84,
      "unit": "mg/mL",
      "value_text": "2.84 mg/mL (determined by direct weighing after drying)",
-     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10−3 M."
+     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10^−3 M."
     },
     {
      "property": "FEM_calculated_near_field_enhancement_785nm",
@@ -401,7 +401,7 @@
     "morphology": "elongated AgNPs with R6G adsorbed"
    },
    "method": "physical adsorption of R6G on AgNPs (incubation)",
-   "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10−3 M.",
+   "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10^−3 M.",
    "scale": null,
    "yield": null,
    "not_stated": [
@@ -415,7 +415,7 @@
      "role": "intermediate",
      "amount": 0.65,
      "unit": "mL",
-     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10−3 M."
+     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10^−3 M."
     },
     {
      "name": "rhodamine 6G (tetraethylrhodamine hydrochloride), 10−3 M solution",
@@ -426,7 +426,7 @@
      "purity": "reagent grade",
      "supplier_quote": "All chemicals were of reagent grade and have been used without further purification: tetraethylrhodamine hydrochloride (Rhodamine 6G) and BSA from Sigma Aldrich (Madrid, Spain), silver nitrate, sodium citrate, ascorbic acid and hydroxylamine hydrochloride from Panreac (Barcelona, Spain).",
      "supplier": "Sigma Aldrich",
-     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10−3 M."
+     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10^−3 M."
     }
    ],
    "steps": [
@@ -434,12 +434,12 @@
      "order": 1,
      "action": "mix",
      "description": "Mix 0.65 mL of the AgNPs suspension (2.84 mg/mL) with 120 µL of R6G 10−3 M and incubate.",
-     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10−3 M.",
+     "quote": "A volume of 0.65 mL of the AgNPs suspension (2.84 mg/mL) was incubated with 120 µL of R6G 10^−3 M.",
      "parameters": [
       {
        "name": "concentration",
        "value_text": "10−3 M",
-       "quote": "120 µL of R6G 10−3 M"
+       "quote": "120 µL of R6G 10^−3 M"
       }
      ],
      "equipment": [],
@@ -706,12 +706,12 @@
     {
      "property": "bound_R6G_remaining_concentration",
      "value_text": "9.8 × 10−7 M",
-     "quote": "The amount of bound R6G was determined using the UV-Vis spectrum (Ocean Optic, Largo, FL, USA) of a R6G blank solution (mixing 120 µL R6G and 0.65 mL of Milli-Q water) as a standard and comparing with the supernatant obtained after incubation with the particles and centrifugation. The remaining concentration of R6G in AgNPs was calculated to be 9.8 × 10−7 M (4.1 × 10−10mol R6G/mg AgNPs)."
+     "quote": "The amount of bound R6G was determined using the UV-Vis spectrum (Ocean Optic, Largo, FL, USA) of a R6G blank solution (mixing 120 µL R6G and 0.65 mL of Milli-Q water) as a standard and comparing with the supernatant obtained after incubation with the particles and centrifugation. The remaining concentration of R6G in AgNPs was calculated to be 9.8 × 10^−7 M (4.1 × 10^−10mol R6G/mg AgNPs)."
     },
     {
      "property": "bound_R6G_per_mass_Ag",
      "value_text": "4.1 × 10−10mol R6G/mg AgNPs",
-     "quote": "The amount of bound R6G was determined using the UV-Vis spectrum (Ocean Optic, Largo, FL, USA) of a R6G blank solution (mixing 120 µL R6G and 0.65 mL of Milli-Q water) as a standard and comparing with the supernatant obtained after incubation with the particles and centrifugation. The remaining concentration of R6G in AgNPs was calculated to be 9.8 × 10−7 M (4.1 × 10−10mol R6G/mg AgNPs)."
+     "quote": "The amount of bound R6G was determined using the UV-Vis spectrum (Ocean Optic, Largo, FL, USA) of a R6G blank solution (mixing 120 µL R6G and 0.65 mL of Milli-Q water) as a standard and comparing with the supernatant obtained after incubation with the particles and centrifugation. The remaining concentration of R6G in AgNPs was calculated to be 9.8 × 10^−7 M (4.1 × 10^−10mol R6G/mg AgNPs)."
     },
     {
      "property": "hydrodynamic_diameter_DLS",
@@ -729,17 +729,17 @@
     {
      "property": "analytical_enhancement_factor_633nm",
      "value_text": "2.7 × 10^7 (633 nm laser, 1360 cm−1 band)",
-     "quote": "The AEF for the AgNP@R6G@BSA nanosystem was thus calculated as 2.7 × 107."
+     "quote": "The AEF for the AgNP@R6G@BSA nanosystem was thus calculated as 2.7 × 10^7."
     },
     {
      "property": "EM_contribution_estimate_633nm",
      "value_text": "of the order of 8 × 10^5 (estimate)",
-     "quote": "For the 633 nm laser and assuming the R6G to be near the spot with the highest near field enhancement, the EM contribution would be of the order of 8 × 105."
+     "quote": "For the 633 nm laser and assuming the R6G to be near the spot with the highest near field enhancement, the EM contribution would be of the order of 8 × 10^5."
     },
     {
      "property": "EM_contribution_estimate_785nm",
      "value_text": "as high as 2 × 10^8 (estimate)",
-     "quote": "However, using equation 2 and the field enhancements obtained from the FEM calculations for the 785 nm laser under the same conditions, we can estimate that the EM contribution in this case could be as high as 2 × 108."
+     "quote": "However, using equation 2 and the field enhancements obtained from the FEM calculations for the 785 nm laser under the same conditions, we can estimate that the EM contribution in this case could be as high as 2 × 10^8."
     },
     {
      "property": "intracellular_SERS_785nm",
@@ -911,7 +911,7 @@
    "type": "conclusion_auteurs",
    "route": "AgNPs@R6G@BSA",
    "text": "Les auteurs concluent que la sonde amplifie fortement le signal de la R6G et reste peu toxique, avec une viabilité compatible jusqu'à 70 μg/mL ; l'AEF pourrait être plus élevé à 785 nm que les 2,7 × 10^7 mesurés à 633 nm.",
-   "quote": "The AgNP@R6G@BSA bioprobe has shown an extraordinary capacity to amplify the Raman signal of the R6G dye, reaching an AEF of 2.7 × 107 at 633 nm and possibly even higher at 785 nm."
+   "quote": "The AgNP@R6G@BSA bioprobe has shown an extraordinary capacity to amplify the Raman signal of the R6G dye, reaching an AEF of 2.7 × 10^7 at 633 nm and possibly even higher at 785 nm."
   },
   {
    "type": "limite_reproductibilite",

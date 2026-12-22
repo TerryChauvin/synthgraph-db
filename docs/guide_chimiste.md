@@ -1,8 +1,8 @@
-<p align="center"><a href="chemist_guide.md">English</a> · <b>Français</b></p>
+<!-- langues --><p align="center"><a href="en/chemist_guide.md">English</a> · <b>Français</b> · <a href="es/chemist_guide.md">Español</a></p>
 
 # Guide du chimiste : lire une fiche et interroger la base
 
-Chiffres au 17 octobre 2026 (`synthese.db`, requêtes SELECT en lecture seule). Pour la méthode : [methodologie.md](methodologie.md). Pour ce qu'il ne faut pas croire sans vérifier : [limites_et_avertissements.md](limites_et_avertissements.md).
+Chiffres au 17 octobre 2026 (`synthese.db`, requêtes SELECT en lecture seule). Pour la méthode : [methodologie.md](methodologie_v1.md). Pour ce qu'il ne faut pas croire sans vérifier : [limites_et_avertissements.md](limites_et_avertissements.md).
 
 ## 1. Lire une fiche
 

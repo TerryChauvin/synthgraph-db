@@ -642,7 +642,7 @@
     },
     {
      "property": "carrier_concentration_order_of_magnitude",
-     "quote": "Because of having an extra electron in the outermost shell (4S2 4P1), Ga-doing is an effective way to increase the average carrier concentration from 1016 in UZRs to 1021 in 5% GZRs.",
+     "quote": "Because of having an extra electron in the outermost shell (4S2 4P1), Ga-doing is an effective way to increase the average carrier concentration from 10^16 in UZRs to 10^21 in 5% GZRs.",
      "value_text": "10^16 (exposant aplati par la conversion du texte)"
     },
     {
@@ -1479,7 +1479,7 @@
     },
     {
      "property": "carrier_concentration_order_of_magnitude",
-     "quote": "Ga-doing is an effective way to increase the average carrier concentration from 1016 in UZRs to 1021 in 5% GZRs.",
+     "quote": "Ga-doing is an effective way to increase the average carrier concentration from 10^16 in UZRs to 10^21 in 5% GZRs.",
      "value_text": "10^21 (exposant aplati par la conversion du texte)"
     },
     {

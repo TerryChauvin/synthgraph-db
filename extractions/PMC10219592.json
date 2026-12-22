@@ -1156,13 +1156,13 @@
     },
     {
      "property": "SCLC_trap_filled_limit_voltage",
-     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 1015 to 3.63 × 1015 cm−3.",
+     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 10^15 to 3.63 × 10^15 cm−3.",
      "value_num": 1.13,
      "unit": "V"
     },
     {
      "property": "SCLC_trap_density",
-     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 1015 to 3.63 × 1015 cm−3.",
+     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 10^15 to 3.63 × 10^15 cm−3.",
      "value_text": "4.94 × 1015 cm−3"
     },
     {
@@ -1277,13 +1277,13 @@
     },
     {
      "property": "SCLC_trap_filled_limit_voltage",
-     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 1015 to 3.63 × 1015 cm−3.",
+     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 10^15 to 3.63 × 10^15 cm−3.",
      "value_num": 0.83,
      "unit": "V"
     },
     {
      "property": "SCLC_trap_density",
-     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 1015 to 3.63 × 1015 cm−3.",
+     "quote": "the trap-filled limit voltage (VTFL) is reduced to 0.83 V from 1.13 V with the assistance of [PPN][TFSI], corresponding to a decreased density of trap states from 4.94 × 10^15 to 3.63 × 10^15 cm−3.",
      "value_text": "3.63 × 1015 cm−3"
     },
     {

@@ -1172,13 +1172,13 @@
    "outcomes": [
     {
      "property": "self_diffusion_coefficient_amine",
-     "quote": "Self-diffusion coefficients, measured by PFG NMR spectroscopy, for OA alone (D = 17.9 × 10−10 m2 s−1) and OctAc (D = 11.4 × 10−10 m2 s−1) were significantly higher than those measured for the complex (bis)octylamine silver octanoate for which D values were respectively D = 7.2 × 10−10 m2 s−1 and D = 3.9 × 10−10 m2 s−1.",
+     "quote": "Self-diffusion coefficients, measured by PFG NMR spectroscopy, for OA alone (D = 17.9 × 10^−10 m2 s−1) and OctAc (D = 11.4 × 10^−10 m2 s−1) were significantly higher than those measured for the complex (bis)octylamine silver octanoate for which D values were respectively D = 7.2 × 10^−10 m2 s−1 and D = 3.9 × 10^−10 m2 s−1.",
      "value_num": 7.2,
      "unit": "× 10−10 m2 s−1"
     },
     {
      "property": "self_diffusion_coefficient_octanoate",
-     "quote": "Self-diffusion coefficients, measured by PFG NMR spectroscopy, for OA alone (D = 17.9 × 10−10 m2 s−1) and OctAc (D = 11.4 × 10−10 m2 s−1) were significantly higher than those measured for the complex (bis)octylamine silver octanoate for which D values were respectively D = 7.2 × 10−10 m2 s−1 and D = 3.9 × 10−10 m2 s−1.",
+     "quote": "Self-diffusion coefficients, measured by PFG NMR spectroscopy, for OA alone (D = 17.9 × 10^−10 m2 s−1) and OctAc (D = 11.4 × 10^−10 m2 s−1) were significantly higher than those measured for the complex (bis)octylamine silver octanoate for which D values were respectively D = 7.2 × 10^−10 m2 s−1 and D = 3.9 × 10^−10 m2 s−1.",
      "value_num": 3.9,
      "unit": "× 10−10 m2 s−1"
     },

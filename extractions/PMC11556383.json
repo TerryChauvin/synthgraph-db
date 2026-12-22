@@ -263,7 +263,7 @@
      "result": "soft ferrite, Ms 80.07 emu g−1 (highest of the series)",
      "instrument": "High temperature extraction magnetometer BS1 (Louis Néel Magnetism Laboratory, CNRS, Grenoble)",
      "conditions": "resolution 5 × 10−6, 300 K to 800 K, field ±7 teslas; hysteresis loops at room temperature",
-     "quote": "For magnetic properties High temperature extraction magnetometer BS1 (Louis Néel Magnetism Laboratory, CNRS, Grenoble) was used, with a resolution of 5 × 10−6, and a temperature of 300 K to 800 K, and the field strength range is ±7 teslas."
+     "quote": "For magnetic properties High temperature extraction magnetometer BS1 (Louis Néel Magnetism Laboratory, CNRS, Grenoble) was used, with a resolution of 5 × 10^−6, and a temperature of 300 K to 800 K, and the field strength range is ±7 teslas."
     },
     {
      "technique": "EDS",

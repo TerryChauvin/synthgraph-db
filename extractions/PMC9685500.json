@@ -1466,7 +1466,7 @@
     {
      "property": "Stern_Volmer_constant_KSV",
      "value_text": "1.0133 × 105 M−1",
-     "quote": "The value of KSV, obtained from the slope of linear fit (Fig. 8b), was found to be 1.0133 × 105 M−1, and the linear correlation coefficient (R2) is 0.99496."
+     "quote": "The value of KSV, obtained from the slope of linear fit (Fig. 8b), was found to be 1.0133 × 10^5 M−1, and the linear correlation coefficient (R2) is 0.99496."
     },
     {
      "property": "Stern_Volmer_linear_R2",
@@ -1651,63 +1651,63 @@
      "value_num": 1070,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Zn2+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1110,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Mg2+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1270,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_K+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1230,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Na+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1300,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Cd2+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1215,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Co2+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1095,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_Mn2+_1_mL_1e-2_M_selectivity_test",
      "value_num": 1095,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     },
     {
      "property": "FL_intensity_with_RDX_1_mL_1e-2_M_selectivity_test",
      "value_num": 1105,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
+     "quote": "mixing the different metal ions and other nitro explosives (1 mL, 1 × 10^−2 M) with the 2 mL N-CDs@MSN-NH2 composites"
     }
    ],
    "missing_fields": [

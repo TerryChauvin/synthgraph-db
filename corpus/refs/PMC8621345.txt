@@ -62,7 +62,7 @@ k1 (min−1) | 0.0160 ± 0.0009 | 0.0145 ± 0.0006 | 0.0131 ± 0.0007 | 0.0124 �
 Qe cal (mg·g−1) | 131.73 ± 2.65 | 153.29 ± 2.24 | 173.94 ± 3.56 | 195.87 ± 5.54
 R2 adjusted | 0.9918 | 0.9965 | 0.9945 | 0.9907
 Pseudo-second-order model | | | |
-k2 (10−4 g·mg−1·min−1) | 0.8610 ± 0.0910 | 0.6419 ± 0.0466 | 0.4869 ± 0.0413 | 0.4023 ± 0.0577
+k2 (10^−4 g·mg−1·min−1) | 0.8610 ± 0.0910 | 0.6419 ± 0.0466 | 0.4869 ± 0.0413 | 0.4023 ± 0.0577
 Qe cal (mg·g−1) | 170.50 ± 4.85 | 201.73 ± 4.08 | 232.87 ± 5.71 | 264.43 ± 11.17
 R2 adjusted | 0.9935 | 0.9973 | 0.9967 | 0.9912
 | | MO | |
@@ -72,7 +72,7 @@ k1 (min−1) | 0.0409 ± 0.0037 | 0.0243 ± 0.0023 | 0.0235 ± 0.0016 | 0.0166 �
 Qe cal (mg·g−1) | 87.50 ± 2.00 | 147.44 ± 4.15 | 179.20 ± 3.57 | 259.83 ± 7.89
 R2 adjusted | 0.9471 | 0.9604 | 0.9816 | 0.9776
 Pseudo-second-order model | | | |
-k2 (10−3 g·mg−1·min−1) | 0.5522 ± 0.0522 | 0.1560 ± 0.0146 | 0.1201 ± 0.0062 | 0.4885 ± 0.0067
+k2 (10^−3 g·mg−1·min−1) | 0.5522 ± 0.0522 | 0.1560 ± 0.0146 | 0.1201 ± 0.0062 | 0.4885 ± 0.0067
 Qe cal (mg·g−1) | 98.10 ± 1.71 | 175.32 ± 3.72 | 214.72 ± 2.59 | 329.58 ± 11.88
 R2 adjusted | 0.9834 | 0.9900 | 0.9970 | 0.9869
 [TABLE] Table 4 The kinetic parameters for dyes adsorption onto CoFe2O4 samples from binary solutions (nonlinear regression).
@@ -84,7 +84,7 @@ k1 (min−1) | 0.0109 ± 0.0007 | 0.0108 ± 0.0074 | 0.0122 ± 0.0087 | 0.0103 �
 Qe cal (mg·g−1) | 95.76 ± 2.56 | 105.66 ± 2.99 | 105.85 ± 3.56 | 127.23 ± 8.06
 R2 adjusted | 0.9954 | 0.9948 | 0.9933 | 0.9769
 Pseudo-second-order model | | | |
-k2 (10−4 g·mg−1·min−1) | 0.6613 ± 0.0740 | 0.6098 ± 0.0116 | 0.7253 ± 0.0710 | 0.4636 ± 0.0084
+k2 (10^−4 g·mg−1·min−1) | 0.6613 ± 0.0740 | 0.6098 ± 0.0116 | 0.7253 ± 0.0710 | 0.4636 ± 0.0084
 Qe cal (mg·g−1) | 133.25 ± 4.62 | 146.60 ± 0.8644 | 143.24 ± 4.15 | 178.58 ± 102
 R2 adjusted | 0.9966 | 0.9985 | 0.9968 | 0.9982
 | | MO | |
@@ -94,7 +94,7 @@ k1 (min−1) | 0.0396 ± 0.0037 | 0.0252 ± 0.0019 | 0.0261 ± 0.0025 | 0.0212 �
 Qe cal (mg·g−1) | 81.63 ± 1.94 | 113.02 ± 2.44 | 125.02 ± 3.45 | 154.17 ± 5.77
 R2 adjusted | 0.9744 | 0.9848 | 0.9742 | 0.9617
 Pseudo-second-order model | | | |
-k2 (10−3 g·mg−1·min−1) | 0.5590 ± 0.0690 | 0.2130 ± 0.0119 | 0.2034 ± 0.0019 | 0.1256 ± 0.0208
+k2 (10^−3 g·mg−1·min−1) | 0.5590 ± 0.0690 | 0.2130 ± 0.0119 | 0.2034 ± 0.0019 | 0.1256 ± 0.0208
 Qe cal (mg·g−1) | 91.94 ± 2.13 | 133.91 ± 1.68 | 147.33 ± 3.07 | 185.88 ± 7.32
 R2 adjusted | 0.9871 | 0.9977 | 0.9933 | 0.9814
 According to some studies, external mass transfer occurs at the beginning of the adsorption process, followed by intraparticle diffusion [[[B60-nanomaterials-11-03128]]]. In the first stage, there is a high concentration gradient between the aqueous and adsorbent surfaces, which causes the solute to migrate faster onto the adsorbent surface. After a period of time, intraparticle diffusion to the adsorbent’s internal adsorption sites occurs, which is a sluggish process. This behavior is described by the Weber-Morris model, also known as the intraparticle diffusion model (Equation (6)). According to this model, if a straight line passing through the origin is generated from the plot of Equation (6), it can be inferred that the adsorption mechanism involves intraparticle diffusion of the species. The slope of the linear curve is the rate constant of the intraparticle diffusion process [[[B61-nanomaterials-11-03128]]]. However, in the current investigation the plot is not linear and the trend line does not pass through the origin, indicating that intraparticle diffusion is not the only rate-limiting step in dye adsorption on CoFe2O4 samples. A piecewise linear regression was applied to the experimental data using a Microsoft Excel worksheet developed by Malash and El-Khaiary [[[B62-nanomaterials-11-03128]]]. The results are presented in Figure 15 and Figure 16 and Table 5. As seen in Figure 16 and Figure 17, the adsorption process can be described based on three stages represented by three straight lines. The first one, characterized by a steep slope, indicates rapid adsorption of the dye at the external surface of the adsorbent. The second stage, in which the slope gradually becomes less slanting, is mainly associated with the diffusion of dye molecules through the internal pores of the adsorbent. The third line is almost horizontal in the last stage, indicating that the equilibrium condition has been reached. This pattern suggests that adsorption is controlled by both external mass transfer and intraparticle diffusion.

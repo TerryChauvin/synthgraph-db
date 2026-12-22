@@ -54,7 +54,7 @@ qmax | K1 | R2 | RL | Kf | 1/n | R2
 [TABLE] Table 2 Pseudo-first-order and Pseudo-second order kinetics models of nitrate adsorption onto ZLCH-Fe.
 Pseudo-First Order | Pseudo-Second Order
 qe | K1 | R2 | qe | K2 | R2
-9.274 | −5.9259 × 10−6 | 0.5049 | 500 | 4.914 × 10−5 | 0.9974
+9.274 | −5.9259 × 10^−6 | 0.5049 | 500 | 4.914 × 10^−5 | 0.9974
 [TABLE] Table 3 Comparison of the nitrate adsorption capacity of several adsorbents.
 Adsorbent | Adsorption Capacity (mg/g) | References
 FeMgMn-LDH | 10.56 | []

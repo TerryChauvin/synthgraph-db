@@ -655,25 +655,25 @@
     {
      "property": "pore_volume_Table2",
      "value_text": "3.124 × 10-8 m3/g",
-     "quote": "FV500 | 3.124 × 10-8 | 20.819 | 0.105 | 60.030"
+     "quote": "FV500 | 3.124 × 10^-8 | 20.819 | 0.105 | 60.030"
     },
     {
      "property": "pore_size_Table2",
      "value_num": 20.819,
      "unit": "nm",
-     "quote": "FV500 | 3.124 × 10-8 | 20.819 | 0.105 | 60.030"
+     "quote": "FV500 | 3.124 × 10^-8 | 20.819 | 0.105 | 60.030"
     },
     {
      "property": "tap_density_Table2",
      "value_num": 0.105,
      "unit": "g/mL",
-     "quote": "FV500 | 3.124 × 10-8 | 20.819 | 0.105 | 60.030"
+     "quote": "FV500 | 3.124 × 10^-8 | 20.819 | 0.105 | 60.030"
     },
     {
      "property": "BET_surface_area_Table2",
      "value_num": 60.03,
      "unit": "m2/g",
-     "quote": "FV500 | 3.124 × 10-8 | 20.819 | 0.105 | 60.030"
+     "quote": "FV500 | 3.124 × 10^-8 | 20.819 | 0.105 | 60.030"
     }
    ],
    "missing_fields": [
@@ -801,25 +801,25 @@
     {
      "property": "pore_volume_Table2",
      "value_text": "4.681 × 10-8 m3/g",
-     "quote": "FV600 | 4.681 × 10-8 | 5.472 | 0.218 | 34.222"
+     "quote": "FV600 | 4.681 × 10^-8 | 5.472 | 0.218 | 34.222"
     },
     {
      "property": "pore_size_Table2",
      "value_num": 5.472,
      "unit": "nm",
-     "quote": "FV600 | 4.681 × 10-8 | 5.472 | 0.218 | 34.222"
+     "quote": "FV600 | 4.681 × 10^-8 | 5.472 | 0.218 | 34.222"
     },
     {
      "property": "tap_density_Table2",
      "value_num": 0.218,
      "unit": "g/mL",
-     "quote": "FV600 | 4.681 × 10-8 | 5.472 | 0.218 | 34.222"
+     "quote": "FV600 | 4.681 × 10^-8 | 5.472 | 0.218 | 34.222"
     },
     {
      "property": "BET_surface_area_Table2",
      "value_num": 34.222,
      "unit": "m2/g",
-     "quote": "FV600 | 4.681 × 10-8 | 5.472 | 0.218 | 34.222"
+     "quote": "FV600 | 4.681 × 10^-8 | 5.472 | 0.218 | 34.222"
     }
    ]
   },
@@ -947,25 +947,25 @@
     {
      "property": "pore_volume_Table2",
      "value_text": "3.049 × 10-8 m3/g",
-     "quote": "FV700 | 3.049 × 10-8 | 4.955 | 1.057 | 24.616"
+     "quote": "FV700 | 3.049 × 10^-8 | 4.955 | 1.057 | 24.616"
     },
     {
      "property": "pore_size_Table2",
      "value_num": 4.955,
      "unit": "nm",
-     "quote": "FV700 | 3.049 × 10-8 | 4.955 | 1.057 | 24.616"
+     "quote": "FV700 | 3.049 × 10^-8 | 4.955 | 1.057 | 24.616"
     },
     {
      "property": "tap_density_Table2",
      "value_num": 1.057,
      "unit": "g/mL",
-     "quote": "FV700 | 3.049 × 10-8 | 4.955 | 1.057 | 24.616"
+     "quote": "FV700 | 3.049 × 10^-8 | 4.955 | 1.057 | 24.616"
     },
     {
      "property": "BET_surface_area_Table2",
      "value_num": 24.616,
      "unit": "m2/g",
-     "quote": "FV700 | 3.049 × 10-8 | 4.955 | 1.057 | 24.616"
+     "quote": "FV700 | 3.049 × 10^-8 | 4.955 | 1.057 | 24.616"
     }
    ]
   },

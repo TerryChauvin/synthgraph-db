@@ -1,0 +1,463 @@
+{
+  "nom": "BET",
+  "nom_fr": "Physisorption de gaz (N2, Ar, CO2) : surface BET, volumes et tailles de pores",
+  "famille": "Texture des solides : adsorption physique de gaz",
+  "definition": "On mesure, à température constante (77 K pour N2, 87 K pour Ar, 273 K pour CO2), la quantité de gaz adsorbée physiquement par un solide préalablement dégazé, en fonction de la pression relative p/p0 : c'est l'isotherme d'adsorption-désorption. Sa forme (types I à VI et boucles H1 à H5 de l'IUPAC) renseigne sur la micro-, la méso- et la macroporosité. La surface BET est tirée de la capacité de la monocouche dans un domaine de pression choisi ; les volumes et distributions de tailles de pores sont tirés de modèles (t-plot, Dubinin, BJH, NLDFT/QSDFT) dont le résultat dépend des hypothèses (géométrie de pore, nature de la paroi, branche de l'isotherme).",
+  "perimetre": "Inclus : isothermes volumétriques ou gravimétriques de N2, Ar, Kr ou CO2 aux températures cryogéniques ou à 273 K destinées à décrire la texture (surface, volumes, tailles de pores), y compris la surface Langmuir et les analyses t-plot, DR, HK, BJH et DFT. Exclus : l'essai d'adsorption d'un gaz ou d'une vapeur pour mesurer une capacité de stockage ou de séparation à température ambiante ou en mélange (vapor_adsorption_test), la chimisorption (dispersion métallique, TPD_TPR), la porosimétrie au mercure et la pycnométrie (density_porosimetry). Une isotherme de CO2 à 273 K exploitée pour la microporosité relève d'ici ; la même isotherme présentée comme capacité de captage relève de vapor_adsorption_test.",
+  "reglages": [
+    {
+      "nom": "adsorbate",
+      "libelle": "Gaz adsorbé (N2, Ar, CO2, Kr) et sa pureté",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "Le gaz fixe l'aire moléculaire, la température et les pores accessibles. Le quadrupôle de N2 l'oriente sur les surfaces polaires (hydroxyles, cations), ce qui rend incertaine l'aire σm = 0,162 nm² ; l'IUPAC 2015 recommande l'argon à 87 K pour les micropores, et le CO2 à 273 K pour les ultramicropores (< 0,7 nm) où la diffusion de N2 à 77 K est trop lente. Le krypton sert aux très faibles surfaces. Cité dans les 24 mesures v2, c'est la case la mieux renseignée.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de l'isotherme (bain cryogénique ou thermostat)",
+      "unite": "K",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La température fixe la pression de saturation p0 et l'état de l'adsorbat : N2 à 77 K et Ar à 87 K sont sous-critiques et condensent dans les mésopores, le CO2 à 273 K ne permet pas d'atteindre p/p0 = 1. Pour le CO2, 273 K et 298 K donnent des capacités et des distributions différentes. Omise dans 13 mesures v2 sur 24, souvent parce que l'auteur la croit implicite ; elle ne l'est pas pour l'argon (77 ou 87 K) ni pour le CO2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "degassing",
+      "libelle": "Dégazage avant mesure : température, durée, vide ou balayage de gaz, rampe",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Le dégazage retire l'eau et les solvants physisorbés ; trop doux, il laisse des molécules qui occupent les micropores et abaissent la surface ; trop dur, il déshydroxyle un oxyde, effondre un MOF ou un hydrogel, décompose un tensioactif résiduel ou fritte des nanoparticules. Les valeurs usuelles vont de 100–150 °C (MOF, polymères, matériaux organiques) à 200–350 °C (oxydes, carbones, zéolithes), sous vide primaire ou secondaire, de quelques heures à une nuit. L'IUPAC 1985 demande de déclarer ces conditions avec chaque surface ; elles manquent dans 13 mesures v2 sur 24. Pour un MOF, l'activation préalable (échange de solvant, séchage supercritique) relève de la voie de synthèse mais doit être citée.",
+      "sources": [
+        "R2",
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_mass",
+      "libelle": "Masse d'échantillon analysée, pesée après dégazage",
+      "unite": "g",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "La quantité adsorbée est rapportée à la masse ; une pesée avant dégazage (échantillon encore hydraté) sous-estime la surface spécifique d'autant que la perte de masse au dégazage est grande. La masse doit aussi donner une surface totale suffisante dans le tube pour que la quantité adsorbée dépasse nettement l'incertitude de l'appareil, surtout pour les faibles surfaces (quelques m²/g). Presque jamais déclarée dans les articles.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure_range",
+      "libelle": "Domaine de pression relative mesuré et nombre de points (adsorption et désorption)",
+      "unite": "p/p0",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "La micro-porosité se remplit à p/p0 < 0,01 (jusqu'à 10⁻⁶–10⁻⁷ pour les ultramicropores) ; une isotherme qui commence à 0,01 ne permet ni une analyse NLDFT des micropores ni un choix correct du domaine BET pour un solide de type I. Le nombre et l'espacement des points dans le domaine 0,01–0,3 conditionnent l'ajustement BET. La branche de désorption doit être mesurée pour qualifier la boucle d'hystérésis.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "equilibration_interval",
+      "libelle": "Critère d'équilibre de chaque point (intervalle d'équilibration ou durée)",
+      "unite": "s",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Dans les micropores et à basse température, l'adsorption est lente ; un critère d'équilibre trop court enregistre des points hors équilibre, ce qui abaisse les quantités adsorbées à basse pression et déplace les distributions de tailles. Les recommandations IUPAC signalent ce problème pour N2 à 77 K dans les ultramicropores, motif du passage à Ar à 87 K ou au CO2 à 273 K. Paramètre propre au logiciel de l'appareil, presque jamais publié.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "free_space_method",
+      "libelle": "Mesure du volume mort (hélium avant ou après l'isotherme, ou calcul)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La quantité adsorbée se déduit d'un bilan de gaz dans le volume libre du tube ; ce volume est mesuré à l'hélium, supposé non adsorbé. Dans des micropores très étroits, l'hélium peut être retenu à 77 K et fausser les premiers points de l'isotherme ; certains appareils mesurent le volume mort après l'isotherme pour l'éviter. Réglage à déclarer quand on discute la microporosité fine.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "saturation_pressure_p0",
+      "libelle": "Pression de saturation p0 (mesurée en continu par une cellule p0 ou valeur fixée)",
+      "unite": "kPa",
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Toutes les grandeurs sont exprimées en p/p0 ; p0 dépend de la température réelle du bain (pression atmosphérique, pureté de l'azote liquide, niveau du bain). Une p0 fixée à 101,3 kPa alors que le bain est à une autre température décale la fin de l'isotherme et le volume poreux total. L'IUPAC 1985 demande de déclarer p0 avec la surface BET.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_model",
+      "libelle": "Appareil (fabricant, modèle) et principe (volumétrique, gravimétrique)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Le principe de mesure et le logiciel associé déterminent la gestion du volume mort, du critère d'équilibre et des noyaux DFT disponibles ; deux appareils peuvent donner des distributions NLDFT différentes pour la même isotherme si les noyaux diffèrent. Le modèle est souvent cité, la version du logiciel rarement.",
+      "sources": [
+        "R4",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "analysis_model",
+      "libelle": "Modèles d'analyse appliqués (BET, Langmuir, t-plot, DR, HK, BJH, NLDFT/QSDFT)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le modèle définit la grandeur rapportée : surface BET ou Langmuir (la seconde dépasse la première sur un solide microporeux, car elle suppose une monocouche saturée), volume microporeux par t-plot, Dubinin-Radushkevich ou DFT, distribution de mésopores par BJH ou NLDFT. Cité dans 31 mesures v2 sur 32, mais souvent sans le détail des réglages du modèle (domaine, noyau, branche), qui suivent.",
+      "sources": [
+        "R1",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "bet_pressure_range",
+      "libelle": "Domaine de p/p0 retenu pour le tracé BET, nombre de points, constante C et critères de choix (Rouquerol)",
+      "unite": "p/p0",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "La surface BET dépend du domaine de pression choisi : le domaine classique 0,05–0,30 ne vaut que pour les isothermes II et IV ; pour un solide microporeux (type I), il faut appliquer les critères de Rouquerol (C > 0, n(1 − p/p0) croissant, p/p0 de la monocouche dans le domaine), ce qui ramène souvent le domaine sous 0,05. L'exercice inter-laboratoires d'Osterrieth et al. montre que, sur des isothermes identiques, des laboratoires experts obtiennent des surfaces très dispersées faute d'un domaine commun. Sans domaine ni C, une surface BET de MOF ou de carbone activé ne peut pas être recalculée.",
+      "sources": [
+        "R6",
+        "R4",
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "surface BET rapportée"
+    },
+    {
+      "nom": "molecular_cross_section",
+      "libelle": "Aire moléculaire de l'adsorbat σm utilisée (N2 0,162 nm², Ar 0,142 nm²…)",
+      "unite": "nm²",
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "La surface BET est le produit de la capacité de monocouche par σm ; la valeur conventionnelle de N2 (0,162 nm²) suppose une monocouche compacte liquide et n'est pas exacte sur les surfaces polaires où N2 s'oriente. Toute autre valeur de σm change la surface dans la même proportion ; pour Kr et CO2, les valeurs retenues varient d'un auteur à l'autre.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dft_kernel",
+      "libelle": "Noyau DFT : méthode (NLDFT, QSDFT, 2D-NLDFT), adsorbat et température, géométrie de pore, nature de la paroi, branche",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Une distribution DFT est l'inversion de l'isotherme par un jeu d'isothermes théoriques calculées pour une géométrie (fente, cylindre, sphère, hybride) et une paroi (carbone, silice, zéolithe) données ; un noyau inadapté au matériau crée des pics ou des creux artificiels (le creux vers 1 nm des carbones en NLDFT fente en est l'exemple, corrigé par QSDFT). Il faut aussi dire si le noyau traite la branche d'adsorption (métastable) ou d'équilibre. Les distributions publiées ne sont comparables qu'à noyau égal.",
+      "sources": [
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "distribution de pores calculée par DFT ou NLDFT"
+    },
+    {
+      "nom": "isotherm_branch_used",
+      "libelle": "Branche de l'isotherme exploitée pour la distribution de tailles (adsorption ou désorption)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Sur une boucle H2 ou H3, la désorption se ferme par cavitation à p/p0 ≈ 0,42–0,50 pour N2 à 77 K, quelle que soit la taille réelle des pores : une distribution BJH tirée de la branche de désorption montre alors un pic artificiel vers 4 nm. L'IUPAC déconseille la branche de désorption d'une boucle H2 et recommande l'adsorption ou un noyau DFT adapté. Rarement précisé, c'est pourtant ce qui décide si un « pic à 3,8 nm » est réel.",
+      "sources": [
+        "R2",
+        "R1",
+        "R7"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "distribution de taille de pores rapportée"
+    },
+    {
+      "nom": "total_pore_volume_p_p0",
+      "libelle": "Pression relative à laquelle le volume poreux total est lu (0,95, 0,98, 0,99…) et densité de l'adsorbat liquide",
+      "unite": "p/p0",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le volume poreux total se calcule par la règle de Gurvich à partir de la quantité adsorbée près de la saturation, convertie en volume liquide (N2 : 0,808 g/cm³). Lu à 0,95, il exclut les pores de plus de ≈ 40 nm ; lu à 0,99, il inclut une partie des vides interparticulaires d'une poudre fine. La même isotherme peut donner deux volumes très différents selon ce choix, qui manque souvent.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "volume poreux total rapporté"
+    },
+    {
+      "nom": "t_plot_thickness_equation",
+      "libelle": "Courbe de référence du t-plot ou de l'αs-plot (Harkins-Jura, de Boer, isotherme de référence) et domaine de t",
+      "unite": "nm",
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Le volume microporeux et la surface externe du t-plot dépendent de l'équation d'épaisseur statistique et du domaine linéaire choisi ; une courbe de référence d'un solide non poreux de même chimie de surface (αs-plot) est plus juste que l'équation générique. Le volume microporeux peut varier de plusieurs dizaines de pour-cent selon ces choix sur un carbone activé.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "software",
+      "libelle": "Logiciel et version d'analyse (logiciel de l'appareil, BETSI, autre)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les logiciels n'appliquent pas tous les critères de Rouquerol ni les mêmes noyaux DFT ; Osterrieth et al. proposent BETSI pour rendre le choix du domaine BET automatique et reproductible. Déclarer le logiciel permet de refaire le calcul à l'identique.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_standard",
+      "libelle": "Matériau de référence mesuré pour vérifier l'appareil (alumine ou noir de carbone certifiés)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Une mesure périodique d'un matériau de surface certifiée vérifie l'étalonnage des volumes et des capteurs ; l'IUPAC 1985 recommande déjà de rapporter la surface à des échantillons de référence quand la procédure s'écarte de la procédure BET standard. Rarement cité dans les articles, il est attendu en laboratoire accrédité.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre de mesures répétées (même lot, nouveaux échantillons dégazés)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Une surface BET est souvent publiée sans incertitude ; deux mesures sur deux prises d'essai dégazées séparément donnent l'écart réel, qui inclut l'hétérogénéité du lot et le dégazage. Utile quand une différence de 5 à 10 % entre échantillons est interprétée.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "BET_surface_area",
+      "libelle": "Surface spécifique BET (ou Langmuir)",
+      "unite": "m²/g",
+      "comment": "Capacité de la monocouche nm tirée de la droite BET 1/[n(p0/p − 1)] = 1/(nm C) + (C − 1)/(nm C)·p/p0 dans le domaine retenu, puis aBET = nm·L·σm/m. Pour un solide microporeux, c'est une surface « apparente » (remplissage des micropores et non couverture d'une monocouche) : à rapporter avec le domaine, C et σm. La surface Langmuir suppose une monocouche saturée et dépasse la surface BET sur les solides microporeux.",
+      "sources": [
+        "R3",
+        "R6",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "micropore_volume",
+      "libelle": "Volume microporeux (pores < 2 nm)",
+      "unite": "cm³/g",
+      "comment": "Ordonnée à l'origine du t-plot ou de l'αs-plot convertie en volume liquide, équation de Dubinin-Radushkevich, ou volume cumulé d'une distribution DFT jusqu'à 2 nm ; les trois méthodes ne donnent pas la même valeur : préciser laquelle.",
+      "sources": [
+        "R1",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mesopore_volume",
+      "libelle": "Volume mésoporeux (pores de 2 à 50 nm)",
+      "unite": "cm³/g",
+      "comment": "Différence entre volume total et volume microporeux, ou volume cumulé BJH/DFT entre 2 et 50 nm ; dépend de la pression de lecture du volume total et de la branche utilisée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pore_volume_total",
+      "libelle": "Volume poreux total (règle de Gurvich)",
+      "unite": "cm³/g",
+      "comment": "Quantité adsorbée à p/p0 proche de 1 (préciser 0,95 à 0,99) convertie en volume de liquide (N2 : 0,808 g/cm³ à 77 K) ; suppose les pores remplis d'adsorbat liquide de densité normale.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "micropore_surface_area",
+      "libelle": "Surface microporeuse",
+      "unite": "m²/g",
+      "comment": "Différence entre la surface BET et la surface externe du t-plot, ou surface cumulée DFT sous 2 nm ; grandeur indirecte, sensible aux mêmes choix que le t-plot.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "external_surface_area",
+      "libelle": "Surface externe (hors micropores)",
+      "unite": "m²/g",
+      "comment": "Pente de la partie linéaire du t-plot ou de l'αs-plot après remplissage des micropores ; dépend de la courbe de référence et du domaine de t.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pore_diameter",
+      "libelle": "Diamètre de pore (mode de la distribution ou diamètre moyen)",
+      "unite": "nm",
+      "comment": "Mode d'une distribution BJH ou DFT (préciser la branche et le noyau), ou diamètre moyen 4V/S en géométrie cylindrique ; BJH, fondée sur l'équation de Kelvin, sous-estime la taille des mésopores étroits et ne s'applique pas aux micropores.",
+      "sources": [
+        "R7",
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "isotherm_type",
+      "libelle": "Type d'isotherme et de boucle d'hystérésis (classification IUPAC)",
+      "unite": null,
+      "comment": "Lecture de la forme de l'isotherme (I(a), I(b), II, III, IV(a), IV(b), V, VI) et de la boucle (H1 à H5) selon l'IUPAC 2015 ; qualitative mais elle conditionne les modèles applicables (BET pour II et IV, critères de Rouquerol pour I).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "porosity",
+      "libelle": "Porosité (fraction volumique de vide)",
+      "unite": "%",
+      "comment": "Calculée à partir du volume poreux total Vp et de la masse volumique de squelette ρs (pycnométrie) : ε = Vp/(Vp + 1/ρs) ; ne compte que les pores accessibles au gaz et de taille inférieure à la limite de lecture du volume total.",
+      "sources": [
+        "R1",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "adsorption_capacity",
+      "libelle": "Quantité adsorbée à une pression donnée (par exemple CO2 à 273 K et 1 bar)",
+      "unite": "mmol/g",
+      "comment": "Quantité adsorbée lue sur l'isotherme à la pression et à la température indiquées, exprimée en mmol/g ou en cm³(STP)/g ; préciser si la quantité est en excès (mesure volumétrique) ou absolue.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "recommandation",
+      "citation": "Thommes M., Kaneko K., Neimark A. V., Olivier J. P., Rodriguez-Reinoso F., Rouquerol J., Sing K. S. W., Physisorption of gases, with special reference to the evaluation of surface area and pore size distribution (IUPAC Technical Report), Pure and Applied Chemistry 87 (2015) 1051–1069.",
+      "doi": null,
+      "url": "https://www.posmat.cefetmg.br/wp-content/uploads/sites/120/2017/11/IUPAC_Recommendations_gas_sorption_2015.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Recommandations IUPAC en vigueur : classification des isothermes (I à VI) et des boucles d'hystérésis (H1 à H5), choix de l'adsorbable (N2 à 77 K, Ar à 87 K, CO2 à 273 K), critères de choix du domaine BET pour les solides microporeux, méthodes NLDFT/QSDFT, limites de la méthode BJH. Référence de fond de la grille BET."
+    },
+    {
+      "id": "R2",
+      "type": "recommandation",
+      "citation": "Sing K. S. W., Everett D. H., Haul R. A. W., Moscou L., Pierotti R. A., Rouquerol J., Siemieniewska T., Reporting physisorption data for gas/solid systems with special reference to the determination of surface area and porosity (Recommendations 1984), Pure and Applied Chemistry 57 (1985) 603–619.",
+      "doi": null,
+      "url": "https://publications.iupac.org/pac/pdf/1985/pdf/5704x0603.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Premières recommandations IUPAC : demande explicitement de déclarer les conditions de dégazage, la température de mesure, le domaine de linéarité du tracé BET, p°, nm et C ; met en garde contre la branche de désorption des boucles H2 pour la distribution de tailles de pores."
+    },
+    {
+      "id": "R3",
+      "type": "norme",
+      "citation": "ISO 9277:2022, Determination of the specific surface area of solids by gas adsorption — BET method, 3e édition, ISO/TC 24/SC 4, 2022.",
+      "doi": null,
+      "url": "https://www.iso.org/standard/71014.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Norme de la méthode BET alignée sur l'IUPAC 2015 : applicable aux isothermes de types II et IV, prudence pour IVb, inapplicable aux solides qui absorbent le gaz ; annexe B donnant la stratégie pour les solides microporeux (critères de Rouquerol)."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Osterrieth J. W. M., Rampersad J., Madden D., Rampal N., Skoric L., Connolly B., Allendorf M. D., Stavila V., Snider J. L., Ameloot R. et al., How reproducible are surface areas calculated from the BET equation?, Advanced Materials 34 (2022) 2201502.",
+      "doi": "10.1002/adma.202201502",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.202201502",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Exercice inter-laboratoires : 61 laboratoires ont calculé la surface BET des 18 mêmes isothermes brutes et obtenu des valeurs très dispersées ; le choix du domaine de pression relative est la principale source d'écart. Montre que le domaine BET et le logiciel doivent être déclarés (outil BETSI)."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Landers J., Gor G. Yu., Neimark A. V., Density functional theory methods for characterization of porous materials, Colloids and Surfaces A 437 (2013) 3–32.",
+      "doi": "10.1016/j.colsurfa.2013.01.007",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927775713000277",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des méthodes NLDFT et QSDFT : construction des noyaux (géométrie de pore, adsorbable, nature de la paroi), inversion de l'isotherme, comparaison avec les méthodes fondées sur l'équation de Kelvin (BJH)."
+    },
+    {
+      "id": "R6",
+      "type": "fondateur",
+      "citation": "Rouquerol J., Llewellyn P., Rouquerol F., Is the BET equation applicable to microporous adsorbents?, Studies in Surface Science and Catalysis 160 (2007) 49–56.",
+      "doi": "10.1016/S0167-2991(07)80008-5",
+      "url": "https://www.sciencedirect.com/science/chapter/bookseries/abs/pii/S0167299107800085",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article qui pose les critères (dits de Rouquerol) pour choisir le domaine de pression relative du tracé BET quand le solide est microporeux : C positif, n(1−p/p0) croissant, p/p0 de la monocouche dans le domaine retenu."
+    },
+    {
+      "id": "R7",
+      "type": "fondateur",
+      "citation": "Barrett E. P., Joyner L. G., Halenda P. P., The determination of pore volume and area distributions in porous substances. I. Computations from nitrogen isotherms, Journal of the American Chemical Society (1951).",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de la méthode BJH (équation de Kelvin corrigée de l'épaisseur du film adsorbé) encore utilisée pour les distributions de mésopores ; vu cité dans Landers et al. (2013)."
+    },
+    {
+      "id": "R8",
+      "type": "article_effet",
+      "citation": "Sinha P., Datar A., Jeong C., Deng X., Chung Y. G., Lin L.-C., Surface area determination of porous materials using the Brunauer–Emmett–Teller (BET) method: limitations and improvements, Journal of Physical Chemistry C 123 (2019) 20195–20209.",
+      "doi": null,
+      "url": "https://pubs.acs.org/jpccck/article/123/33/20195/620401/Surface-Area-Determination-of-Porous-Materials",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Compare surfaces BET et surfaces géométriques sur plus de 200 MOF et des nanotubes : l'écart dépend de la taille de pore, la surface BET d'un solide microporeux n'est pas une surface vraie."
+    },
+    {
+      "id": "R9",
+      "type": "norme",
+      "citation": "ISO 12154:2014, Determination of density by volumetric displacement — Skeleton density by gas pycnometry, 1re édition, 2014.",
+      "doi": null,
+      "url": "https://www.iso.org/standard/54731.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Norme de la pycnométrie à gaz : prétraitement et pesée de l'échantillon, mesure du volume de squelette, étalonnage, interférences (annexe)."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

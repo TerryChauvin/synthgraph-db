@@ -382,7 +382,7 @@
      "property": "Li_diffusion_coefficient",
      "value_text": "1.03 × 10−9",
      "unit": "cm2/s",
-     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10−9 cm2/s, 7.95 × 10−10 cm2/s, and 1.19 × 10−9 cm2/s, respectively."
+     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10^−9 cm2/s, 7.95 × 10^−10 cm2/s, and 1.19 × 10^−9 cm2/s, respectively."
     },
     {
      "property": "particle_size_SEM_trend",
@@ -621,7 +621,7 @@
      "property": "Li_diffusion_coefficient",
      "value_text": "7.95 × 10−10",
      "unit": "cm2/s",
-     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10−9 cm2/s, 7.95 × 10−10 cm2/s, and 1.19 × 10−9 cm2/s, respectively."
+     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10^−9 cm2/s, 7.95 × 10^−10 cm2/s, and 1.19 × 10^−9 cm2/s, respectively."
     },
     {
      "property": "particle_size_SEM_trend",
@@ -743,7 +743,7 @@
      "property": "Li_diffusion_coefficient",
      "value_text": "1.19 × 10−9",
      "unit": "cm2/s",
-     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10−9 cm2/s, 7.95 × 10−10 cm2/s, and 1.19 × 10−9 cm2/s, respectively."
+     "quote": "Based on the results, the lithium diffusion constants for the PS4, PM4, and PL4 samples were determined to be 1.03 × 10^−9 cm2/s, 7.95 × 10^−10 cm2/s, and 1.19 × 10^−9 cm2/s, respectively."
     },
     {
      "property": "particle_size_SEM_trend",

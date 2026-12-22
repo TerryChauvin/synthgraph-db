@@ -1169,7 +1169,7 @@
      "result": "composite signal, peak a at g = 2.0031 and peak b at g = 2.0062",
      "instrument": "Bruker Elexys E-500 X-band (9 GHz) spectrometer",
      "conditions": "room temperature, 16 scans, sweep width 140 G, 1024 points, modulation 100 kHz / 1.0 G, time constant 20.5 ms, attenuation 10 dB; internal standard Mn2+-doped MgO calibrated against DPPH",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016"
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16"
     },
     {
      "technique": "CV",
@@ -1205,29 +1205,29 @@
     },
     {
      "property": "EPR_g_factor_peak_a",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016",
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16",
      "value_num": 2.0031
     },
     {
      "property": "EPR_g_factor_peak_b",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016",
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16",
      "value_num": 2.0062
     },
     {
      "property": "EPR_peak_width_a",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016",
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16",
      "value_num": 6.5,
      "unit": "G"
     },
     {
      "property": "EPR_peak_width_b",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016",
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16",
      "value_num": 3.5,
      "unit": "G"
     },
     {
      "property": "EPR_spin_density",
-     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 1016",
+     "quote": "T-cat0.05 | 2.0031 (a), 2.0062 (b) | 6.5 (a), 3.5 (b) | 2.5 × 10^16",
      "value_num": 2.5e+16,
      "unit": "g–1"
     },
@@ -2183,7 +2183,7 @@
      "result": "broad symmetric single peak (Gaussian), g = 2.0034",
      "instrument": "Bruker Elexys E-500 X-band (9 GHz) spectrometer",
      "conditions": "room temperature, 16 scans, sweep width 140 G, 1024 points, modulation 100 kHz / 1.0 G, time constant 20.5 ms, attenuation 10 dB; internal standard Mn2+-doped MgO calibrated against DPPH",
-     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 1016"
+     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 10^16"
     },
     {
      "technique": "CV",
@@ -2224,18 +2224,18 @@
     },
     {
      "property": "EPR_g_factor",
-     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 1016",
+     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 10^16",
      "value_num": 2.0034
     },
     {
      "property": "EPR_peak_width",
-     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 1016",
+     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 10^16",
      "value_num": 9.9,
      "unit": "G"
     },
     {
      "property": "EPR_spin_density",
-     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 1016",
+     "quote": "T-dop0.05 | 2.0034 | 9.9 | 1.5 × 10^16",
      "value_num": 1.5e+16,
      "unit": "g–1"
     },
@@ -2862,7 +2862,7 @@
      "result": "asymmetric signal with two components: peak a g = 2.0045, peak b g = 2.0065",
      "instrument": "Bruker Elexys E-500 X-band (9 GHz) spectrometer",
      "conditions": "room temperature, 16 scans, sweep width 140 G, 1024 points, modulation 100 kHz / 1.0 G, time constant 20.5 ms, attenuation 10 dB; internal standard Mn2+-doped MgO calibrated against DPPH",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016"
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16"
     },
     {
      "technique": "CV",
@@ -2893,29 +2893,29 @@
     },
     {
      "property": "EPR_g_factor_peak_a",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016",
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16",
      "value_num": 2.0045
     },
     {
      "property": "EPR_g_factor_peak_b",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016",
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16",
      "value_num": 2.0065
     },
     {
      "property": "EPR_peak_width_a",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016",
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16",
      "value_num": 7.5,
      "unit": "G"
     },
     {
      "property": "EPR_peak_width_b",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016",
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16",
      "value_num": 2.3,
      "unit": "G"
     },
     {
      "property": "EPR_spin_density",
-     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 1016",
+     "quote": "T-asc0.05 | 2.0045 (a), 2.0065 (b) | 7.5 (a), 2.3 (b) | 1.0 × 10^16",
      "value_num": 1e+16,
      "unit": "g–1"
     },

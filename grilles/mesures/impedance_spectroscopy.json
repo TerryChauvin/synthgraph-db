@@ -1,0 +1,213 @@
+{
+  "nom": "impedance_spectroscopy",
+  "nom_fr": "Spectroscopie d'impédance d'un solide entre deux contacts (électrolytes solides, céramiques, diélectriques)",
+  "famille": "Électrochimie et électricité du solide",
+  "definition": "On applique à une pastille ou un film placé entre deux électrodes une petite tension (ou un courant) sinusoïdale de fréquence variable et l'on mesure l'impédance complexe Z(ω). Les contributions du volume des grains, des joints de grains et des interfaces électrode-échantillon se séparent par leurs constantes de temps (capacités typiques de l'ordre du pF, du nF et du µF) et s'ajustent par un circuit équivalent. La conductivité se calcule à partir des résistances et de la géométrie, son évolution avec la température donne l'énergie d'activation (loi d'Arrhenius). La validité repose sur la linéarité, la stationnarité et une géométrie bien connue.",
+  "perimetre": "Inclus : impédance de pastilles d'électrolytes solides (Li+, Na+, O2−, H+), de céramiques électroniques et diélectriques, de films entre électrodes, en fonction de la température et de l'atmosphère ; mesures de permittivité basse fréquence. Exclus : l'impédance d'une électrode dans un électrolyte liquide (Rs, Rct : electrochemistry), la permittivité micro-onde (microwave_vna), la résistivité continue à quatre pointes (electrical_measurement).",
+  "reglages": [
+    {
+      "nom": "frequency_range",
+      "libelle": "Plage de fréquences balayée et nombre de points par décade",
+      "unite": "Hz",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La plage décide quelles contributions sont visibles : le demi-cercle du volume d'un bon conducteur ionique peut sortir au-delà de 1 MHz à température ambiante, et la réponse des électrodes bloquantes n'apparaît qu'aux basses fréquences. Citée dans les 3 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ac_amplitude",
+      "libelle": "Amplitude du signal alternatif",
+      "unite": "mV",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "L'analyse suppose une réponse linéaire : l'amplitude doit être assez faible pour rester linéaire (typiquement 10 à 100 mV sur une pastille) mais assez grande pour un bon rapport signal/bruit sur un échantillon résistif. Lazanas et Prodromidis rappellent de vérifier la linéarité. Absente dans 1 mesure v2 sur 3.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "electrode_contacts",
+      "libelle": "Électrodes de contact : nature (Au, Pt, Ag pulvérisés ou en pâte, Li), dépôt, recuit, pression de serrage",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Des électrodes bloquantes (Au, Pt) font apparaître une capacité interfaciale aux basses fréquences ; des électrodes non bloquantes (Li sur un conducteur Li+) donnent une résistance d'interface. Un contact mal adhérent ajoute un arc parasite que l'on peut confondre avec les joints de grains. Citées dans les 3 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation de la pastille ou du film : pressage (pression, durée), frittage, densité relative, polissage",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La conductivité totale d'un électrolyte solide dépend fortement de la densité relative et de la microstructure (porosité, joints de grains) : une pastille simplement pressée à froid et une pastille frittée à 95 % ne donnent pas la même conductivité. La densité relative doit accompagner toute conductivité. Citée dans les 3 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "thickness_used",
+      "libelle": "Épaisseur et surface des électrodes utilisées pour le facteur géométrique L/A",
+      "unite": "mm ; cm²",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "σ = L/(R·A) : une erreur sur l'épaisseur ou sur la surface des électrodes (souvent plus petite que la face de la pastille) se reporte directement sur la conductivité.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Températures de mesure, temps de stabilisation et sens du programme (chauffe ou refroidissement)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La conductivité ionique varie de plusieurs ordres de grandeur avec la température ; chaque point doit être stabilisé, et une hystérésis entre chauffe et refroidissement révèle une transition de phase ou une perte de solvant. Citée dans les 3 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère de mesure (air sec, argon, boîte à gants, humidité contrôlée)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les électrolytes sulfures s'hydrolysent à l'air, les conducteurs protoniques dépendent de l'humidité, les oxydes conducteurs mixtes de la pression d'oxygène ; la conductivité mesurée n'a de sens que dans l'atmosphère déclarée. Vue hors grille dans 1 mesure v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_correction",
+      "libelle": "Analyseur d'impédance et corrections (circuit ouvert, court-circuit, câbles, cellule)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Aux hautes fréquences, l'inductance des câbles et la capacité parasite de la cellule déforment le spectre ; les corrections de circuit ouvert et de court-circuit sont nécessaires pour séparer un demi-cercle de volume au-delà de 1 MHz.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Circuit équivalent ajusté (R‖CPE en série…), logiciel et attribution des arcs",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Plusieurs circuits ajustent également bien un même spectre ; l'attribution d'un arc au volume ou aux joints de grains se justifie par l'ordre de grandeur de sa capacité (pF pour le volume, nF pour les joints, µF pour l'électrode, Irvine et al.). Le circuit et les capacités ajustées doivent être publiés avec les résistances. Vu hors grille dans 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "circuit équivalent ajusté"
+    },
+    {
+      "nom": "data_validation",
+      "libelle": "Validation des spectres (transformée de Kramers-Kronig, répétabilité, stationnarité)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Un échantillon qui évolue pendant le balayage (réaction avec l'électrode, absorption d'eau) donne un spectre non causal ; le test de Kramers-Kronig détecte ces dérives avant tout ajustement.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dc_bias",
+      "libelle": "Polarisation continue superposée",
+      "unite": "V",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Sur une jonction ou un semi-conducteur, une polarisation continue change les capacités de zone de charge d'espace et les résistances ; sur une pastille d'électrolyte, on mesure normalement à polarisation nulle, ce qu'il faut dire.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "conductivity",
+      "libelle": "Conductivité ionique (volume, joints de grains, totale)",
+      "unite": "S/cm",
+      "comment": "σ = L/(R·A) avec la résistance de la contribution concernée tirée de l'ajustement et le facteur géométrique ; la conductivité « spécifique » des joints de grains exige un modèle de microstructure (brick-layer).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "impedance_resistance",
+      "libelle": "Résistances de volume, de joints de grains et d'interface",
+      "unite": "Ω",
+      "comment": "Diamètres des arcs du diagramme de Nyquist ou résistances du circuit équivalent ajusté.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "activation_energy",
+      "libelle": "Énergie d'activation de la conduction",
+      "unite": "eV",
+      "comment": "Pente de ln(σT) (ou ln σ) en fonction de 1/T (loi d'Arrhenius) sur un domaine sans transition de phase.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dielectric",
+      "libelle": "Permittivité relative et pertes diélectriques",
+      "unite": null,
+      "comment": "ε′ = C·L/(ε0·A) tirée de la capacité ajustée ou de la partie imaginaire de l'admittance ; tan δ = ε″/ε′ à fréquence donnée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Irvine J. T. S., Sinclair D. C., West A. R., Electroceramics: characterization by impedance spectroscopy, Advanced Materials 2 (1990) 132–138.",
+      "doi": "10.1002/adma.19900020304",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article de référence de l'impédance des céramiques : séparation des contributions du volume, des joints de grains et des électrodes par leurs capacités (ordres de grandeur pF, nF, µF) et leurs fréquences caractéristiques."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Lazanas A. Ch., Prodromidis M. I., Electrochemical impedance spectroscopy — a tutorial, ACS Measurement Science Au 3 (2023) 162–193.",
+      "doi": "10.1021/acsmeasuresciau.2c00070",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288619/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Tutoriel complet : linéarité et amplitude du signal, stationnarité, validation des spectres (Kramers-Kronig), circuits équivalents et éléments à phase constante, exemples en énergie et en capteurs."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

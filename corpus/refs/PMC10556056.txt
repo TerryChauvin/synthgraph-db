@@ -24,7 +24,7 @@ W–H models, for example, a uniform deformation model (UDM) could gauge the lat
 According to W–H method, the peak widening is owing to the crystal size and the impact of the strain. The influence of the strain is represented by the Eq. (5)5\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\beta }_{strain}=4\varepsilon tan\theta$$\end{document}βstrain=4εtanθwhere, \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\varepsilon$$\end{document}ε is the internal strain.
 Hence, the total peak width is shown in Eq. (6) represent UDM[[CR51]];6\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\beta }_{hkl}=4\varepsilon tan\theta +\frac{N\lambda }{Dcos\theta }$$\end{document}βhkl=4εtanθ+NλDcosθ
 The UDM plot drawn 4 sin θ along the X-axis and βhkl cos θ along the Y-axis of the prepared samples are shown in Fig. 1b.
-The strain was assessed from the slop of linearly fitted diagrams and normal crystallite size from the Y-intercept[[CR52]]. The strain of ZnS nanoparticles is viewed as 2.7 × 10–3, − 3.9 × 10–3, 0.01 × 10–3, -0.25 × 10–3, 0.35 × 10–3 for ZnS0.67, ZnS1, ZnS1.5, ZnS2 and ZnS3 samples respectively. The negative slope of Williamson and Hall plots for the unit S/Zn molar proportion demonstrates the presence of compressive strain, which could initiate the negative strain mutilation. Nonetheless, the positive slope could be ascribed to the tensile strain or inside stress in the crystal owing to the thermal expansion during the crystal development[[CR53]]. In this manner, grid strain differs from a positive to a negative worth, explicitly relying upon the S/Zn molar proportion. The crystallite size is obtained as 2.9 nm, 2.7 nm, 26.2 nm, 32.6 nm, and 29.7 nm for the ZnS0.67, ZnS1, ZnS1.5, ZnS2, and ZnS3 respectively.
+The strain was assessed from the slop of linearly fitted diagrams and normal crystallite size from the Y-intercept[[CR52]]. The strain of ZnS nanoparticles is viewed as 2.7 × 10^–3, − 3.9 × 10^–3, 0.01 × 10^–3, -0.25 × 10^–3, 0.35 × 10^–3 for ZnS0.67, ZnS1, ZnS1.5, ZnS2 and ZnS3 samples respectively. The negative slope of Williamson and Hall plots for the unit S/Zn molar proportion demonstrates the presence of compressive strain, which could initiate the negative strain mutilation. Nonetheless, the positive slope could be ascribed to the tensile strain or inside stress in the crystal owing to the thermal expansion during the crystal development[[CR53]]. In this manner, grid strain differs from a positive to a negative worth, explicitly relying upon the S/Zn molar proportion. The crystallite size is obtained as 2.9 nm, 2.7 nm, 26.2 nm, 32.6 nm, and 29.7 nm for the ZnS0.67, ZnS1, ZnS1.5, ZnS2, and ZnS3 respectively.
 ## Uniform deformation stress model (UDSM)
 The postulation of homogeneity and isotropy is not satisfied in all cases. To consolidate more sensible circumstances, an anisotropic methodology is taken on; consequently, the W–H condition is altered by an anisotropic strain ϵ. In USDM, the lattice deformation stress is considered uniform in all crystallographic orientations, expecting a little microstrain in the particles.7\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$$\mathrm{According to Hooks Law }\epsilon =\frac{\sigma }{{Y}_{hkl}}$$\end{document}AccordingtoHooksLawϵ=σYhklwhere ϵ is the anisotropic strain and \documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${Y}_{hkl}$$\end{document}Yhkl is Young's modulus in the plane (h k l), and σ is the stress of the crystal.
 In this approach, Eq. (6) is modified as follows[[CR54]]8\documentclass[12pt]{minimal} \usepackage{amsmath} \usepackage{wasysym} \usepackage{amsfonts} \usepackage{amssymb} \usepackage{amsbsy} \usepackage{mathrsfs} \usepackage{upgreek} \setlength{\oddsidemargin}{-69pt} \begin{document}$${\beta }_{hkl}Cos {\theta }_{hkl}=\frac{k\lambda }{D}+\frac{4\mathrm{\sigma sin}{\theta }_{hkl}}{{Y}_{hkl}}$$\end{document}βhklCosθhkl=kλD+4σsinθhklYhkl
@@ -32,23 +32,23 @@ Equation (8) is called the Uniform Deformation Stress Model (UDSM). Figure 1c sh
 [TABLE] Table 2 Structural parameters for ZnS NPs determined using different approaches.
 Samples | Parameter | Scherrer | UDM | UDSM | UDEDM | SSP
 ZnS 0.67 | D (nm) | 2.8 | 2.9 | 2.9 | 2.9 | 2.8
-ε (10–3) | 50.4 | 2.7 | (110) = 2.92(220) = 3.15(311) = 3.42 | (110) = 3.66(220) = 3.80(311) = 3.96 | 51.2
+ε (10^–3) | 50.4 | 2.7 | (110) = 2.92(220) = 3.15(311) = 3.42 | (110) = 3.66(220) = 3.80(311) = 3.96 | 51.2
 σ (G Pa) | | | 0.25 | 0.3 |
 U (kJm−3) | | | | 582.34 |
 ZnS 1 | D (nm) | 2.9 | 2.7 | 2.8 | 2.8 | 2.9
-ε (10–3) | 48.4 | −3.97 | (110) = −1.63(220) = −1.76(311) = −1.91 | (110) = 1.96(220) = 2.04(311) = 2.12 | 36.6
+ε (10^–3) | 48.4 | −3.97 | (110) = −1.63(220) = −1.76(311) = −1.91 | (110) = 1.96(220) = 2.04(311) = 2.12 | 36.6
 σ (G Pa) | | | −0.15 | 0.16 |
 U (kJ m−3) | | | | 167.513 |
 ZnS 1.5 | D (nm) | 27.2 | 26.3 | 36.8 | 38.9 | 32.7
-ε (10–3) | 5.15 | 0.01 | (110) = 1.29(220) = 1.40(311) = 1.52 | (110) = 1.49(220) = 1.55(311) = 1.62 | 14.4
+ε (10^–3) | 5.15 | 0.01 | (110) = 1.29(220) = 1.40(311) = 1.52 | (110) = 1.49(220) = 1.55(311) = 1.62 | 14.4
 σ (G Pa) | | | 0.11 | 0.13 |
 U (kJ m−3) | | | | 974.52 |
 ZnS 2 | D (nm) | 36.7 | 32.6 | 51.4 | 55.2 | 46.0
-ε (10–3) | 3.8 | −0.025 | (110) = 1.09(220) = 1.17(311) = 1.27 | (110) = 1.26(220) = 1.31(311) = 1.36 | 10.5
+ε (10^–3) | 3.8 | −0.025 | (110) = 1.09(220) = 1.17(311) = 1.27 | (110) = 1.26(220) = 1.31(311) = 1.36 | 10.5
 σ (G Pa) | | | 0.09 | 0.11 |
 U (kJ m−3) | | | | 693.5 |
 ZnS 3 | D (nm) | 28.6 | 29.7 | 42.7 | 46.2 | 36.6
-ε (10–3) | 4.9 | 0.35 | (110) = 1.55(220) = 1.68(311) = 1.82 | (110) = 1.78(220) = 1.86(311) = 1.93 | 13.8
+ε (10^–3) | 4.9 | 0.35 | (110) = 1.55(220) = 1.68(311) = 1.82 | (110) = 1.78(220) = 1.86(311) = 1.93 | 13.8
 σ (G Pa) | | | 0.01 | 0.15 |
 U (kJ m−3) | | | | 138.997 |
 ## Uniform deformation energy density model (UDEDM)

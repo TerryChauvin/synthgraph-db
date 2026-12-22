@@ -325,7 +325,7 @@
      "name": "heterofunctional thiol-PEG-carboxylic acid (3 kDa)",
      "formula": null,
      "role": "capping_agent",
-     "quote": "105 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
+     "quote": "10^5 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
      "amount_text": "105 PEG molecules per NP (exponent possibly lost in the text)",
      "supplier": "Rapp polymer",
      "supplier_quote": "In this work, the as-prepared Au NPs were modified with a heterofunctional PEG chain with a thiol group at one, and a carboxylic group at the other end (molecular mass Mw = 3 kDa, Rapp polymer #133000-4-32, Tuebingen, Germany).",
@@ -337,7 +337,7 @@
      "name": "sodium hydroxide (1 M)",
      "formula": "NaOH",
      "role": "base",
-     "quote": "105 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
+     "quote": "10^5 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
      "not_stated": [
       "amount",
       "purity",
@@ -356,7 +356,7 @@
      "order": 1,
      "action": "add",
      "description": "Add the PEG chains to the Au NPs (about 10^5 PEG per NP, exponent not legible in the text).",
-     "quote": "105 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
+     "quote": "10^5 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
      "parameters": [],
      "equipment": [],
      "not_stated": [
@@ -369,11 +369,11 @@
      "order": 2,
      "action": "adjust_ph",
      "description": "Raise the pH to 12 with 1 M NaOH to deprotonate the thiol end and speed up attachment.",
-     "quote": "105 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
+     "quote": "10^5 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
      "parameters": [
       {
        "name": "ph",
-       "quote": "105 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
+       "quote": "10^5 PEG molecules were added per each NP, and the pH was risen to 12 with NaOH (1 M).",
        "value_num": 12
       }
      ],
@@ -1029,7 +1029,7 @@
       },
       {
        "name": "edc_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "7.5 × 106 EDC molecules"
       }
      ],
@@ -1101,7 +1101,7 @@
      "parameters": [
       {
        "name": "antibody_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "50 antibodies"
       }
      ],
@@ -1136,7 +1136,7 @@
      "parameters": [
       {
        "name": "tamra_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "103 TAMRA molecules"
       }
      ],
@@ -1169,7 +1169,7 @@
      "parameters": [
       {
        "name": "amine_peg_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "2.5 × 104 amine-PEG molecules"
       }
      ],
@@ -1518,7 +1518,7 @@
       },
       {
        "name": "edc_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "7.5 × 106 EDC molecules"
       }
      ],
@@ -1590,7 +1590,7 @@
      "parameters": [
       {
        "name": "tamra_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "103 TAMRA molecules"
       }
      ],
@@ -1623,7 +1623,7 @@
      "parameters": [
       {
        "name": "amine_peg_per_np",
-       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 106 EDC molecules, 50 antibodies, 103 TAMRA molecules, and 2.5 × 104 amine-PEG molecules were added for reaction.",
+       "quote": "The ratios were chosen that per 1 Au NP 7.5 × 10^6 EDC molecules, 50 antibodies, 10^3 TAMRA molecules, and 2.5 × 10^4 amine-PEG molecules were added for reaction.",
        "value_text": "2.5 × 104 amine-PEG molecules"
       }
      ],

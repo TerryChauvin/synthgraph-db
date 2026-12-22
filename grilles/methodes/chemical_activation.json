@@ -1,0 +1,294 @@
+{
+  "nom": "chemical_activation",
+  "nom_fr": "Activation chimique (KOH, NaOH, K2CO3, ZnCl2, H3PO4) et physique (CO2, vapeur) des carbones",
+  "famille": "Voies thermiques de développement de la porosité des carbones",
+  "definition": "Un précurseur carboné (biomasse brute, charbon déjà carbonisé, polymère, nanotubes, graphène) est mélangé ou imprégné avec un agent activant puis chauffé sous gaz inerte : les hydroxydes et carbonates alcalins (KOH, NaOH, K2CO3, 600–900 °C) gazéifient le carbone en formant carbonates et métal alcalin qui s'intercale, ZnCl2 et H3PO4 (400–600 °C) déshydratent la biomasse et figent un squelette poreux. Après lavage, on obtient des carbones activés de 1000 à plus de 3000 m²/g, surtout microporeux. L'activation physique gazéifie partiellement un charbon par CO2 ou vapeur d'eau (800–950 °C) ; elle est incluse ici parce qu'elle répond à la même question (créer la porosité par consommation contrôlée du carbone).",
+  "perimetre": "Inclus : activation en une étape (précurseur brut + agent) ou en deux étapes (carbonisation puis activation), mélange solide ou imprégnation par solution, activation physique au CO2 ou à la vapeur, activation combinée. Exclus ou à cumuler : la carbonisation préalable relève de pyrolysis_carbonization (à cumuler) ; l'activation de MOF au sens « départ du solvant des pores » n'est pas une activation chimique (étape `activate` d'une voie MOF) ; l'oxydation de surface par HNO3 relève de post_synthetic_modification. Proposition à trancher : le vocabulaire ne connaît pas `physical_activation` ; on la range ici plutôt que de créer une méthode à part.",
+  "etapes_types": [
+    "pyrolyze",
+    "impregnate",
+    "mix",
+    "grind",
+    "dry",
+    "activate",
+    "cool",
+    "wash",
+    "etch"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Précurseur carboné et son état (brut, charbon carbonisé à quelle température, nanocarbone)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "impregnate",
+      "justification": "Le même agent ne produit pas la même porosité sur une biomasse brute, sur un charbon déjà carbonisé ou sur un carbone très ordonné : Lillo-Ródenas et al. et les études sur nanotubes montrent que l'organisation structurale du précurseur règle sa réactivité vis-à-vis de KOH et NaOH. Pour une activation en deux étapes, la température de carbonisation préalable est indispensable (c'est une autre voie de l'article, à citer).",
+      "sources": [
+        "R3",
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "activating_agent",
+      "libelle": "Agent activant (KOH, NaOH, K2CO3, ZnCl2, H3PO4, CO2, vapeur d'eau) et sa forme (solide, solution, gaz)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "impregnate",
+      "justification": "Les mécanismes diffèrent : KOH et NaOH gazéifient le carbone et intercalent le métal alcalin (porosité surtout microporeuse, surfaces jusqu'à ≈ 3000 m²/g) ; ZnCl2 et H3PO4 agissent par déshydratation et réticulation à plus basse température et donnent davantage de mésopores ; CO2 et la vapeur gazéifient lentement. Molina-Sabio et Rodríguez-Reinoso comparent ces agents sur un même précurseur.",
+      "sources": [
+        "R5",
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass_ratio_agent_precursor",
+      "libelle": "Rapport d'imprégnation (masse d'agent / masse de précurseur)",
+      "unite": "g/g",
+      "niveau": "essentiel",
+      "etape": "impregnate",
+      "justification": "C'est le levier principal de la porosité : pour KOH, des rapports de 1 à 6 font croître la surface et le volume microporeux puis élargissent les pores et font chuter le rendement ; pour H3PO4 et ZnCl2, le rapport règle la proportion de mésopores. Lillo-Ródenas et al. citent ce rapport en tête des variables. Il doit être donné sur une base claire (agent anhydre, précurseur sec ou carbonisé).",
+      "sources": [
+        "R4",
+        "R5",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mixing_method",
+      "libelle": "Mode de mise en contact (mélange physique des solides, imprégnation par solution : concentration, durée, température)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "impregnate",
+      "justification": "Un mélange physique de pastilles de KOH et de charbon, une imprégnation par solution suivie d'évaporation, ou une imprégnation de biomasse par H3PO4 pendant des heures à 85 °C ne mettent pas l'agent au même contact du carbone ; Lillo-Ródenas et al. identifient le mode de mélange comme une variable majeure de la porosité. Concentration et durée de l'imprégnation sont souvent omises.",
+      "sources": [
+        "R4",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Séchage du mélange imprégné avant activation",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "L'eau résiduelle fait mousser le mélange KOH-carbone en début de chauffage et projette la charge ; un séchage incomplet change aussi la réaction initiale. La température et la durée de séchage sont rarement données.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'activation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "Pour KOH, les réactions produisant K2CO3 puis potassium métallique s'enchaînent entre ≈ 400 et 800 °C ; au-delà de 700 °C, le potassium s'intercale et élargit les pores. Chaque agent a sa fenêtre (H3PO4 vers 400–500 °C, ZnCl2 500–700 °C, CO2 et vapeur 800–950 °C). Quelques dizaines de degrés changent la distribution des pores et le rendement.",
+      "sources": [
+        "R3",
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du palier d'activation",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "La durée fixe l'avancement de la gazéification : pour l'activation physique, la porosité suit le taux de consommation du carbone (burn-off), qui croît avec le temps ; pour KOH, des durées de 1 à 3 h sont usuelles et des durées plus longues élargissent les pores. L'audit v2 n'a vu aucune étape `activate` décrite, signe que l'action est sous-employée par les extracteurs.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de montée jusqu'à l'activation",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "activate",
+      "justification": "La rampe règle la fusion de l'agent (KOH fond vers 360 °C) et sa répartition avant les réactions de gazéification, ainsi que la décomposition de la biomasse brute en activation en une étape. Souvent omise ou réduite à « 5 °C/min » sans palier intermédiaire.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère (N2, Ar ; CO2 ou vapeur et leur pression partielle pour l'activation physique)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "En activation chimique, le gaz inerte évacue H2, CO et H2O produits et protège de l'oxydation ; en activation physique, la nature et la pression partielle de l'oxydant (CO2 pur, vapeur dans N2) fixent la vitesse de gazéification. L'atmosphère détermine donc à la fois le mécanisme et la sécurité.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit de gaz (inerte ou oxydant)",
+      "unite": "mL/min",
+      "niveau": "recommande",
+      "etape": "activate",
+      "justification": "En activation physique, le débit d'oxydant règle la vitesse de gazéification et l'homogénéité dans le lit ; en activation chimique, il évacue les vapeurs de potassium et l'hydrogène. Pour l'activation physique, ce débit est en pratique essentiel.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "crucible_material",
+      "libelle": "Nacelle ou creuset (nickel, argent, acier inoxydable, alumine, quartz) et tube du four",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "KOH et NaOH fondus attaquent l'alumine, la silice et le quartz : la nacelle se corrode, contamine le carbone en Al ou Si et le tube du four est endommagé ; on utilise du nickel, de l'argent ou de l'acier. Le potassium métallique formé réagit violemment avec l'eau et l'air au déchargement : le matériau du creuset et les précautions sont des données de reproductibilité et de sécurité, rarement fournies.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "burn_off",
+      "libelle": "Activation physique : taux de consommation du carbone (burn-off)",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "En activation au CO2 ou à la vapeur, la porosité est une fonction du burn-off : à faible taux, les micropores s'ouvrent ; au-delà de 50 % environ, ils s'élargissent et les parois se consomment. Marsh et Rodríguez-Reinoso l'utilisent comme variable de référence ; c'est le paramètre qui rend comparables des activations menées à des températures et durées différentes.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement sous inerte et déchargement",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Les carbones activés au KOH contiennent du potassium métallique ou intercalé et peuvent être pyrophoriques ; un déchargement chaud sous air brûle une partie du carbone et oxyde la surface. Refroidir sous inerte et passiver avant l'ouverture est une précaution à décrire.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Lavage acide après activation (HCl ou autre : concentration, volume, durée, température)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "etch",
+      "justification": "Les résidus (K2CO3, K2O, ZnO, polyphosphates) bouchent les pores, ajoutent de la masse inerte et faussent la surface massique ; le lavage acide (souvent HCl 1–2 mol/L) les dissout. Un lavage insuffisant laisse plusieurs pour-cent de cendres. Les conditions de ce lavage sont souvent résumées par « washed with HCl and water ».",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "Critère de fin de lavage (pH du filtrat, conductivité, absence de chlorure)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage à l'eau jusqu'à pH neutre retire l'acide et les sels ; un critère explicite rend l'état final reproductible, en particulier pour les usages électrochimiques sensibles aux impuretés. Souvent donné de façon qualitative.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Marsh H., Rodríguez-Reinoso F., Activated Carbon, Elsevier, 2006.",
+      "doi": "10.1016/B978-0-08-044463-5.X5013-4",
+      "url": "https://www.sciencedirect.com/book/monograph/9780080444635/activated-carbon",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence : chapitres sur l'activation thermique ou physique (CO2, vapeur, cinétique de gazéification) et chimique, caractérisation de la porosité. DOI relevé dans la bibliographie d'un article (d-nb.info) ; il désigne un chapitre de l'ouvrage, à vérifier."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Wang J., Kaskel S., KOH activation of carbon-based materials for energy storage, Journal of Materials Chemistry 22 (2012) 23710–23725.",
+      "doi": "10.1039/c2jm34066f",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2012/jm/c2jm34066f",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de l'activation par KOH : mécanismes, effets du rapport, de la température et du précurseur sur la porosité et la chimie de surface, procédés de mise en œuvre."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "Lillo-Ródenas M. A., Cazorla-Amorós D., Linares-Solano A., Understanding chemical reactions between carbons and NaOH and KOH: an insight into the chemical activation mechanism, Carbon 41 (2003) 267–275.",
+      "doi": "10.1016/S0008-6223(02)00279-8",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article de référence sur le mécanisme de l'activation par les hydroxydes (réactions avec le carbone, rôle de la température). DOI relevé dans la bibliographie d'articles en accès libre."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Lillo-Ródenas M. A., Juan-Juan J., Cazorla-Amorós D., Linares-Solano A., About reactions occurring during chemical activation with hydroxides, Carbon 42 (2004) 1371–1375.",
+      "doi": "10.1016/j.carbon.2004.01.008",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0008622304000466",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Rappelle l'influence du rapport agent/charbon, du mode de mélange et de la nature du précurseur sur la porosité des carbones activés par hydroxydes."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Molina-Sabio M., Rodríguez-Reinoso F., Role of chemical activation in the development of carbon porosity, Colloids and Surfaces A 241 (2004) 15–25.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Compare les agents d'activation chimique (ZnCl2, H3PO4, KOH) et l'effet du rapport d'imprégnation sur la distribution des pores. Référence relevée dans la bibliographie d'un article ; DOI non relevé."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Prauchner M. J., Rodríguez-Reinoso F., Chemical versus physical activation of coconut shell: a comparative study, Microporous and Mesoporous Materials 152 (2012).",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Compare sur la coque de noix de coco l'activation physique au CO2 et chimique par H3PO4 ou ZnCl2 : pertes de masse plus faibles et proportion de mésopores plus élevée en activation chimique. Pages et DOI non relevés."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement de l'activation (masse de carbone activé / masse de précurseur ou de charbon)",
+      "unite": "%",
+      "justification": "Le rendement baisse quand le rapport d'imprégnation ou la température augmentent ; c'est le compromis central avec la surface. Prauchner et Rodríguez-Reinoso comparent les pertes de masse de l'activation chimique et physique d'un même précurseur. On l'enregistre comme résultat `yield`, en précisant la base.",
+      "sources": [
+        "R6",
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

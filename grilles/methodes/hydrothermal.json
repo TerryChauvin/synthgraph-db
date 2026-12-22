@@ -1,0 +1,467 @@
+{
+  "nom": "hydrothermal",
+  "nom_fr": "Synthèse hydrothermale",
+  "famille": "Voies liquides en enceinte fermée chauffée",
+  "definition": "Cristallisation ou réaction hétérogène en milieu aqueux dans un récipient fermé (autoclave, le plus souvent en acier chemisé PTFE) chauffé au-dessus de 100 °C, sous la pression autogène de la vapeur d'eau. La température, la pression et le minéralisateur (base, acide, fluorure) augmentent la solubilité de précurseurs peu solubles à l'ambiante ; la sursaturation qui suit fixe la phase, la taille et la forme des cristaux. Domaine de laboratoire courant : 100–250 °C (limite des chemisages PTFE), quelques bars à quelques dizaines de bars ; au-delà, autoclaves sans chemisage ou ampoules métalliques. Produits typiques : oxydes et hydroxydes, zéolithes et aluminophosphates, phosphates, titanates, chalcogénures, nanostructures anisotropes.",
+  "perimetre": "Inclus : tout traitement en récipient scellé dont le solvant est l'eau (avec éventuellement un cosolvant minoritaire, un tensioactif, un agent structurant), chauffé en étuve, four ou bloc chauffant, avec ou sans agitation, y compris la croissance sur substrat dans un autoclave scellé et la carbonisation hydrothermale. Exclus : solvant majoritairement non aqueux (solvothermal) ; chauffage par micro-ondes (microwave_assisted, éventuellement avec hydrothermal si l'article le décrit ainsi) ; réacteur continu à eau sous- ou supercritique (flow_synthesis) ; bain chimique à pression ambiante sous 100 °C même si l'article l'appelle « hydrothermal » (chemical_bath_deposition) ; reflux à pression atmosphérique (solution_reflux) ; calcination qui suit le traitement (thermal_treatment, voie ou étape distincte).",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "add",
+    "adjust_ph",
+    "stir",
+    "transfer",
+    "hydrothermal_treatment",
+    "cool",
+    "centrifuge",
+    "filter",
+    "wash",
+    "dry",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Nature exacte des précurseurs (sel et contre-ion, état d'hydratation, oxyde ou hydroxyde solide et sa granulométrie)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le contre-ion (nitrate, chlorure, sulfate, acétate) reste en solution et s'adsorbe sur certaines faces, change le pH final et peut s'insérer dans le produit (hydroxysels, phases lamellaires) : à métal égal, deux sels donnent souvent deux morphologies. Pour un précurseur solide (TiO2, SiO2, oxydes), la taille de grain et la phase de départ fixent la vitesse de dissolution, donc la sursaturation : à NaOH égal, une titane plus fine forme plus vite les nanotubes de titanate. Les articles écrivent souvent « nitrate de zinc » sans l'état d'hydratation, ce qui fausse la stœchiométrie, et omettent la granulométrie du solide.",
+      "sources": [
+        "R1",
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté (grade) et fournisseur des réactifs, y compris l'eau",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "En milieu hydrothermal, des traces deviennent réactives : carbonate des bases (NaOH, Ba(OH)2) qui précipite en carbonates parasites, silice ou bore lixiviés de la verrerie pendant la préparation, Na+ ou K+ qui servent de cations structurants dans les zéolithes. La qualité de l'eau (déionisée, ultrapure, dégazée) est rarement donnée alors qu'elle conditionne l'oxydation de Fe2+ ou Mn2+. Le grade et le fournisseur permettent au moins de retrouver le niveau d'impuretés attendu.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration des précurseurs métalliques dans le mélange introduit dans l'autoclave",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La concentration fixe la sursaturation au moment où la solubilité croît puis décroît avec la température : plus concentré donne en général plus de germes, donc des cristaux plus petits et plus agglomérés, mais peut aussi favoriser une phase métastable. Pour BaTiO3, la concentration des précurseurs et le volume de solution déplacent l'équilibre entre formes cubique et quadratique. Il faut la concentration finale dans l'autoclave, pas seulement celle des solutions mères, ce que beaucoup d'articles ne permettent pas de recalculer faute de volumes.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Rapports molaires de la composition du gel ou de la solution (cation/cation, cation/minéralisateur, H2O/oxyde, agent structurant/oxyde)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Pour les oxydes mixtes, le rapport des cations dans la solution n'est pas celui du solide : un excès du cation le plus soluble (Ba, Sr, Bi) est souvent nécessaire pour obtenir la phase stœchiométrique. Pour les zéolithes et aluminophosphates, la composition s'écrit en rapports molaires d'oxydes (SiO2/Al2O3, Na2O/SiO2, H2O/SiO2) : changer un seul rapport change la charpente obtenue. C'est la donnée la plus transférable d'un article à l'autre, à exiger sous forme de rapports explicites.",
+      "sources": [
+        "R1",
+        "R3",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mineralizer_concentration",
+      "libelle": "Nature et concentration du minéralisateur (NaOH, KOH, NH3, HF, NH4F, HCl, urée)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "Le minéralisateur dissout le précurseur en formant des complexes solubles et sert souvent de réactif (Na+ incorporé dans les titanates). Sa concentration est fréquemment le paramètre dominant : pour les titanates de sodium, monter NaOH fait passer de H2TiO3 à Na2Ti2O4(OH)2 puis NaTi3O6(OH)·2H2O, avec des formes nanoplaquettes, fils puis rubans ; pour Bi2WO6, quelques millimoles de NaOH en plus changent la morphologie. La nature du cation compte aussi (NH4OH, KOH, NaOH ne donnent pas la même agglomération pour BaTiO3). À donner en concentration finale, pas seulement « pH ajusté avec NaOH ».",
+      "sources": [
+        "R9",
+        "R5",
+        "R6",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH du mélange avant scellage (et pH final des eaux mères si mesuré)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "Le pH contrôle l'hydrolyse, la spéciation des anions (silicates, phosphates, tungstates) et la charge de surface, donc la phase et le faciès : la boehmite à pH 11 et 160 °C, le brookite ou l'anatase selon le pH initial, Bi2WO6 sphérique dans une fenêtre de pH 10–11. Le pH change pendant le traitement (décomposition de l'urée, consommation de OH−) ; le pH final renseigne sur l'avancement. Les articles donnent souvent le pH à température ambiante sans dire avec quoi il a été ajusté ni s'il a été mesuré après l'ajout de tous les réactifs.",
+      "sources": [
+        "R8",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "structure_directing_agent",
+      "libelle": "Agent structurant, tensioactif ou additif de forme (nature, quantité ou rapport au métal)",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Les ammoniums quaternaires des zéolithes, les tensioactifs (CTAB, SDS), les polymères (PVP, polyacrylate) et les complexants (citrate, EDTA) orientent la croissance ou la charpente : du polyacrylate de sodium suffit à éviter l'agrégation de la boehmite et, sur des temps longs, à faire des fibres. Quand il est présent, sa nature exacte (masse molaire du polymère, contre-ion) et sa quantité sont indispensables ; c'est aussi lui qu'il faut retirer ensuite (lavage, calcination).",
+      "sources": [
+        "R8",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "seed_crystals",
+      "libelle": "Germes ajoutés (nature, taille, quantité en % massique)",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "L'ensemencement supprime la période d'induction et oriente la phase (croissance induite par germes) ; il est courant pour les zéolithes et pour la croissance de films sur substrat. Une quantité de germes non déclarée rend une synthèse irreproductible, car quelques pourcents suffisent à changer la phase obtenue ou la durée nécessaire.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre d'ajout des réactifs et manière de former le précipité ou le gel avant scellage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "mix",
+      "justification": "Ajouter la base au sel métallique ou l'inverse ne forme pas le même précurseur amorphe (hydroxyde, hydroxysel, complexe) ; or ce précurseur se transforme ensuite par dissolution-reprécipitation, et sa nature se retrouve dans l'agglomération et la phase du produit. Pour BaTiO3, la température de préparation du précurseur suffit à changer l'agglomération finale. Les articles décrivent souvent un simple « mélangé » sans ordre ni vitesse.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée d'agitation ou de vieillissement du mélange avant scellage",
+      "unite": "h",
+      "niveau": "recommande",
+      "etape": "stir",
+      "justification": "Le vieillissement à l'ambiante d'un gel (zéolithes) ou d'une suspension laisse se former des germes ou des oligomères qui changent la cinétique de cristallisation et la taille des cristaux. Une durée de 10 min contre une nuit peut suffire à obtenir une autre phase. L'information est souvent donnée sans la température ni le mode (agité ou statique).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "liner_material",
+      "libelle": "Matériau du chemisage ou du récipient (PTFE, PPL, sans chemisage, ampoule d'or ou d'argent)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "hydrothermal_treatment",
+      "justification": "Le PTFE se déforme et flue au-delà d'environ 220–250 °C, ce qui fixe la température maximale réelle et peut causer des fuites ; le PPL (polyphénylène) monte plus haut. Un acier non chemisé libère du fer et du chrome en milieu acide ou chloruré. Les ampoules métalliques scellées permettent des températures et pressions plus élevées. Le matériau du récipient explique certains écarts de pureté ou de température entre laboratoires et il est rarement donné.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "autoclave_volume",
+      "libelle": "Volume intérieur du chemisage ou de l'autoclave",
+      "unite": "mL",
+      "niveau": "essentiel",
+      "etape": "hydrothermal_treatment",
+      "justification": "Sans ce volume, le volume de solution ne dit rien du taux de remplissage, donc de la pression. Il conditionne aussi la masse thermique, donc le temps réel de montée et de descente en température : un autoclave de 25 mL et un de 500 mL ne suivent pas le même profil dans la même étuve. Les extractions v2 ne le trouvent cité que dans un quart des étapes hydrothermales.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fill_fraction",
+      "libelle": "Taux de remplissage de l'autoclave (volume de liquide / volume intérieur)",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "hydrothermal_treatment",
+      "justification": "À température donnée, la pression dans un récipient fermé dépend du remplissage : pour l'eau pure, sous un remplissage d'environ 32 % (densité critique) la phase liquide disparaît en chauffant, au-dessus le liquide se dilate jusqu'à remplir l'enceinte et la pression monte très vite. La pression et le volume de solution changent l'équilibre de phases (BaTiO3) et la cristallinité ; c'est aussi un paramètre de sécurité (usage courant 50–80 %). Aucune des 26 étapes hydrothermales des extractions v2 ne le cite explicitement : il faut au minimum le volume de solution et celui de l'autoclave pour le recalculer.",
+      "sources": [
+        "R2",
+        "R4",
+        "R6",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Gaz de l'espace de tête et dégazage éventuel de la solution avant scellage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "hydrothermal_treatment",
+      "justification": "L'oxygène de l'air enfermé suffit à oxyder Fe2+, Mn2+, Co2+ ou des sulfures pendant le traitement ; un barbotage d'azote ou d'argon avant scellage change alors la phase (magnétite contre hématite, MnO contre Mn3O4). La plupart des articles ne disent rien de l'espace de tête, ce qui est sans effet pour les oxydes stables mais décisif pour les phases réduites.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du traitement (consigne de l'étuve, et température interne si mesurée)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "hydrothermal_treatment",
+      "justification": "La température fixe la solubilité, la vitesse de dissolution-recristallisation et la stabilité relative des phases : pour les titanates, elle fait passer de fils à rubans ; pour BaTiO3 en milieu KOH, la taille moyenne passe d'environ 120 à 250 nm entre 100 et 200 °C. La consigne d'une étuve n'est pas la température de la solution, surtout dans les premières heures ; il faut au minimum le type d'appareil de chauffe (étuve à convection, bloc, four tournant).",
+      "sources": [
+        "R9",
+        "R6",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de montée en température ou mode d'introduction dans l'étuve (étuve froide ou préchauffée)",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "hydrothermal_treatment",
+      "justification": "Un autoclave en acier introduit dans une étuve préchauffée met de quelques dizaines de minutes à plus d'une heure à atteindre la consigne ; pendant ce temps la nucléation se produit à une température plus basse que celle annoncée. Pour des traitements courts (moins de 6 h), cette montée change la taille et parfois la phase. Aucune des étapes hydrothermales des extractions v2 ne la donne : il faut au moins dire si l'étuve était préchauffée.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du palier hydrothermal (en précisant si la montée est comprise)",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "hydrothermal_treatment",
+      "justification": "La durée contrôle le mûrissement d'Ostwald, les transformations de phase successives (amorphe, phase métastable, phase stable) et l'anisotropie : la boehmite passe de particules de 15–40 nm à des fibres de 1–2 µm entre 24 et 168 h ; les titanates de sodium passent de fils à rubans avec le temps. Le point de départ du chronomètre (mise en étuve ou atteinte de la consigne) est rarement précisé.",
+      "sources": [
+        "R8",
+        "R9",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant le traitement (statique, agitation magnétique, rotation ou culbutage de l'autoclave)",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "hydrothermal_treatment",
+      "justification": "La plupart des synthèses sont statiques, mais l'agitation ou la rotation change le transfert de matière autour des cristaux : pour les titanates, l'agitation interagit avec la taille de la titane de départ et raccourcit fortement la durée nécessaire ; pour les zéolithes, statique et culbuté ne donnent pas la même taille de cristaux. L'absence d'agitation doit être déclarée comme telle.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Pression (autogène estimée ou mesurée, ou pression extérieure imposée)",
+      "unite": "MPa",
+      "niveau": "recommande",
+      "etape": "hydrothermal_treatment",
+      "justification": "En autoclave simple, la pression n'est pas une variable indépendante : elle découle de la température, du remplissage et de la composition (sels, gaz dégagés par l'urée ou les nitrates). Elle est donc rarement mesurée, mais elle doit l'être ou être estimée dès qu'un manomètre ou une pression extérieure est utilisé, car elle change la cinétique de cristallisation et la phase de certaines charpentes. Sans remplissage, la pression annoncée ne peut pas être vérifiée.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Mode et vitesse de refroidissement (dans l'étuve éteinte, à l'air, trempe à l'eau ou dans la glace)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "cool",
+      "justification": "Le refroidissement lent dans l'étuve prolonge la croissance pendant une à plusieurs heures à une température décroissante, alors qu'une trempe dans l'eau glacée fige l'état du système. Pour BaTiO3, la vitesse de refroidissement fait partie des paramètres qui gouvernent la proportion de phase cubique et quadratique. Les extractions v2 ne trouvent le refroidissement cité que dans 6 étapes hydrothermales sur 26.",
+      "sources": [
+        "R6",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Séparation du solide (vitesse et durée de centrifugation, ou filtration et porosité du filtre)",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "La séparation trie les produits : une centrifugation lente ou un filtre grossier perd la fraction la plus fine et modifie la distribution de tailles mesurée ensuite. Les tours par minute sans rayon du rotor ne donnent pas l'accélération (g), qu'il vaut mieux demander.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Solvant(s) de lavage et critère d'arrêt (pH neutre, conductivité, test aux chlorures)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage retire les ions du minéralisateur ; les titanates ou les hydroxydes doubles lamellaires échangent leurs cations pendant un lavage acide, ce qui change leur composition et leur structure. Un lavage à l'éthanol en fin de procédé limite l'agglomération au séchage. Le critère d'arrêt (pH 7 des eaux de lavage) est plus reproductible qu'un nombre de lavages.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de cycles de lavage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le nombre de cycles détermine la teneur résiduelle en sodium, chlorure ou agent structurant, qui pèse sur les propriétés de surface (acidité, activité catalytique, potentiel zêta). Il est donné dans environ la moitié des étapes de lavage des extractions v2.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "drying_mode",
+      "libelle": "Mode de séchage (étuve à l'air, sous vide, lyophilisation)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Le séchage à l'air d'un solide humide provoque une agglomération par forces capillaires que la lyophilisation ou un échange de solvant évite ; il peut aussi oxyder une phase réduite ou déshydrater un hydroxyde. Le mode est cité dans moins de la moitié des étapes de séchage des extractions v2.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température et durée de séchage",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Entre 60 et 120 °C, un hydroxyde, un hydrate ou un oxyhydroxyde peut perdre son eau de structure ou commencer à se transformer ; la température de séchage fait donc partie de la définition du produit qui n'est pas calciné ensuite.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Byrappa K., Yoshimura M., Handbook of Hydrothermal Technology, 2e édition, William Andrew (Elsevier), 2013.",
+      "doi": "10.1016/C2009-0-20354-0",
+      "url": "https://www.sciencedirect.com/book/monograph/9780123750907/handbook-of-hydrothermal-technology",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence de la méthode : définition, minéralisateurs, appareillage (choix de l'autoclave et des chemisages), physico-chimie de la croissance (solubilité, cinétique de cristallisation), chapitres par famille (zéolithes, oxydes simples, titanates). Sert de référence de fond pour les paramètres de récipient, de composition et de traitement du produit."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "Rabenau A., The Role of Hydrothermal Synthesis in Preparative Chemistry, Angewandte Chemie International Edition in English 24, 1026–1040, 1985.",
+      "doi": "10.1002/anie.198510261",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Définition classique (réactions hétérogènes en milieu aqueux au-dessus de 100 °C et 1 bar) et diagramme pression–température–taux de remplissage de l'eau, avec le remplissage critique d'environ 32 %, repris dans les cours (voir R11). Source du raisonnement sur le taux de remplissage et la pression autogène."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Feng S., Xu R., New Materials in Hydrothermal Synthesis, Accounts of Chemical Research 34, 239–247, 2001 (en ligne en décembre 2000).",
+      "doi": "10.1021/ar0000105",
+      "url": "https://pubs.acs.org/doi/10.1021/ar0000105",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue très citée sur les matériaux obtenus (microporeux, oxydes et fluorures complexes, hybrides) et les leviers de synthèse : germes, agents structurants, minéralisateurs, complexants. Sert pour les paramètres de composition et d'additifs."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Setianingsih T., Ewies E. F., Hydrothermal Methods in Synthesis of Inorganic Materials, ChemEngineering 10(8), 103, 2026.",
+      "doi": "10.3390/chemengineering10080103",
+      "url": "https://www.mdpi.com/2305-7084/10/8/103",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue récente en accès libre : définitions, rôle de l'eau et du minéralisateur, température contrôlée par le chauffage ou par le taux de remplissage d'après le diagramme P–T, autoclave, reflux et variante micro-ondes. Pas un handbook ; utile comme lecture d'entrée gratuite."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Cui Z., Yang H., Wang B., Li R., Wang X., Effect of Experimental Parameters on the Hydrothermal Synthesis of Bi2WO6 Nanostructures, Nanoscale Research Letters 11, 2016.",
+      "doi": "10.1186/s11671-016-1413-x",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4828365",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Étude systématique de la concentration de NaOH (minéralisateur), de la température et de la durée sur la phase et la morphologie de Bi2WO6 ; NaOH est le paramètre dominant, T et durée ont un effet mineur dans la fenêtre optimale. Autoclave de 100 mL, refroidissement naturel."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Özen M., Influence of precursor synthesis temperature and hydrothermal alkaline medium on agglomeration and crystal phase of barium titanate nanoparticles, Turkish Journal of Chemistry, 2026.",
+      "doi": "10.55730/1300-0527.3792",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189372",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Effet de la nature de la base (NH4OH, KOH, NaOH 10 M), de la température (100–200 °C) et de la préparation du précurseur sur BaTiO3 ; l'affinement Rietveld montre que vitesse de refroidissement, volume de solution et concentration des précurseurs gouvernent l'équilibre cubique/quadratique. Refroidissement au bain de glace."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Safaei M., Sarraf-Mamoory R., Rashidzadeh M., The interactive effect of agitation condition and titania particle size in hydrothermal synthesis of titanate nanostructures, Journal of Nanoparticle Research 12, 2723–2728, 2010.",
+      "doi": "10.1007/s11051-010-9963-9",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre l'interaction entre agitation pendant le traitement et granulométrie de la titane de départ sur la formation des nanostructures de titanate. Vu dans la bibliographie d'une revue en accès libre (PMC11125610), non ouvert."
+    },
+    {
+      "id": "R8",
+      "type": "article_effet",
+      "citation": "Mathieu Y., Lebeau B., Valtchev V., Control of the morphology and particle size of boehmite nanoparticles synthesized under hydrothermal conditions, Langmuir 23, 9435–9442, 2007.",
+      "doi": "10.1021/la700233q",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17676774",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "pH ajusté à 11, 160 °C : effet de la durée (24 à 168 h, de particules de 15–40 nm à des fibres de 1–2 µm) et d'un polymère additif (polyacrylate de sodium) qui supprime l'agrégation."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Deng J., Liu K., Ren Z., Effect of experimental parameters on the formation of hydrated sodium titanate nanocrystals, Acta Crystallographica Section C 82, 250–257, 2026.",
+      "doi": "10.1107/S2053229626003852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42047240",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "La concentration de NaOH fixe la séquence de phases et de morphologies des titanates de sodium ; à NaOH fixé (10 M), température et durée changent surtout la morphologie (fils puis rubans)."
+    },
+    {
+      "id": "R10",
+      "type": "revue",
+      "citation": "Walton R. I., Perovskite Oxides Prepared by Hydrothermal and Solvothermal Synthesis: A Review of Crystallisation, Chemistry, and Compositions, Chemistry – A European Journal 26, 9041–9069, 2020.",
+      "doi": "10.1002/chem.202000707",
+      "url": "https://wrap.warwick.ac.uk/id/eprint/135580/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue critique (version acceptée en libre accès) sur la cristallisation hydro- et solvothermale des pérovskites : rôle des solvants, additifs, composition ; complète R1 pour les oxydes complexes. Citée pour les rapports de cations des oxydes mixtes."
+    },
+    {
+      "id": "R11",
+      "type": "revue",
+      "citation": "Trunschke A., Synthesis of Inorganic Materials by Solvothermal Methods, support de cours Modern Methods in Heterogeneous Catalysis Research, Fritz-Haber-Institut, 2008.",
+      "doi": null,
+      "url": "https://www.fhi.mpg.de/1073012/Annette_Trunschke_Solvothermal_synthesis_12_08.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Support de cours (non relu par des pairs) qui reproduit le diagramme pression–remplissage–température de l'eau de Rabenau (remplissage critique 32 %, densité critique 0,32 g/cm3) et rappelle les règles de sécurité (disques de rupture). Utilisé seulement comme relais du diagramme de R2."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement (masse obtenue, rendement rapporté au métal limitant)",
+      "unite": "%",
+      "justification": "Le rendement indique si la cristallisation est complète ou si une partie du métal reste en solution, ce qui change la stœchiométrie réelle d'un oxyde mixte ; il sert aussi à vérifier qu'un protocole reproduit donne la même conversion. Il est rarement donné pour les synthèses de nanomatériaux. C'est une propriété du vocabulaire (outcome), pas un paramètre d'étape.",
+      "sources": []
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

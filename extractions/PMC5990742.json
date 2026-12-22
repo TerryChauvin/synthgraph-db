@@ -243,7 +243,7 @@
      "technique": "photocatalytic degradation of RhB",
      "instrument": "500 W Xe lamp with a cut-off filter (l > 400 nm)",
      "conditions": "30 mg of catalyst in 150 ml of RhB solution at 2 × 10−5 mol l−1; stirred 120 min in the dark before irradiation; 2 ml sampled every 15 min and filtered (220 nm); RhB followed by UV–vis at 553 nm",
-     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
+     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10^−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
      "result": "constante de réaction 0,26 h−1 (tableau 1)"
     },
     {
@@ -507,7 +507,7 @@
      "technique": "photocatalytic degradation of RhB",
      "instrument": "500 W Xe lamp with a cut-off filter (l > 400 nm)",
      "conditions": "30 mg of catalyst in 150 ml of RhB solution at 2 × 10−5 mol l−1; stirred 120 min in the dark before irradiation; 2 ml sampled every 15 min and filtered (220 nm); RhB followed by UV–vis at 553 nm",
-     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
+     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10^−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
      "result": "constante de réaction 1,53 h−1, la plus élevée de la série"
     },
     {
@@ -708,7 +708,7 @@
      "technique": "photocatalytic degradation of RhB",
      "instrument": "500 W Xe lamp with a cut-off filter (l > 400 nm)",
      "conditions": "30 mg of catalyst in 150 ml of RhB solution at 2 × 10−5 mol l−1; stirred 120 min in the dark before irradiation; 2 ml sampled every 15 min and filtered (220 nm); RhB followed by UV–vis at 553 nm",
-     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
+     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10^−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
      "result": "constante de réaction au tableau 1"
     }
    ],
@@ -800,7 +800,7 @@
      "technique": "photocatalytic degradation of RhB",
      "instrument": "500 W Xe lamp with a cut-off filter (l > 400 nm)",
      "conditions": "30 mg of catalyst in 150 ml of RhB solution at 2 × 10−5 mol l−1; stirred 120 min in the dark before irradiation; 2 ml sampled every 15 min and filtered (220 nm); RhB followed by UV–vis at 553 nm",
-     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
+     "quote": "Specifically, 30 mg of catalyst was suspended in 150 ml of the RhB solution at a concentration of 2 × 10^−5 mol l−1. The suspension was stirred for 120 min in the dark to achieve adsorption equilibrium before the light irradiation.",
      "result": "constante de réaction au tableau 1"
     }
    ],

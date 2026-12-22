@@ -683,7 +683,7 @@
     },
     {
      "property": "Ni_leaching_after_6_runs",
-     "quote": "no significant loss of catalytic activity and low metal leaching (3.9 × 10−4 mmol) at the end of six reaction runs",
+     "quote": "no significant loss of catalytic activity and low metal leaching (3.9 × 10^−4 mmol) at the end of six reaction runs",
      "value_num": 0.00039,
      "unit": "mmol"
     },

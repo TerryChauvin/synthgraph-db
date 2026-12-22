@@ -778,7 +778,7 @@
     {
      "property": "BJH_cumulative_pore_volume",
      "value_text": "8.09 × 10−3 cm3 g−1",
-     "quote": "the cumulative pore volumes are 8.09 × 10−3, 12.80 × 10−3, 14.95 × 10−3 and 13.96 × 10−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
+     "quote": "the cumulative pore volumes are 8.09 × 10^−3, 12.80 × 10^−3, 14.95 × 10^−3 and 13.96 × 10^−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
     },
     {
      "property": "constant_current_charge_share_at_5C",
@@ -1043,7 +1043,7 @@
     {
      "property": "BJH_cumulative_pore_volume",
      "value_text": "12.80 × 10−3 cm3 g−1",
-     "quote": "the cumulative pore volumes are 8.09 × 10−3, 12.80 × 10−3, 14.95 × 10−3 and 13.96 × 10−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
+     "quote": "the cumulative pore volumes are 8.09 × 10^−3, 12.80 × 10^−3, 14.95 × 10^−3 and 13.96 × 10^−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
     },
     {
      "property": "constant_current_charge_share_at_5C",
@@ -1308,7 +1308,7 @@
     {
      "property": "BJH_cumulative_pore_volume",
      "value_text": "14.95 × 10−3 cm3 g−1",
-     "quote": "the cumulative pore volumes are 8.09 × 10−3, 12.80 × 10−3, 14.95 × 10−3 and 13.96 × 10−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
+     "quote": "the cumulative pore volumes are 8.09 × 10^−3, 12.80 × 10^−3, 14.95 × 10^−3 and 13.96 × 10^−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
     },
     {
      "property": "constant_current_charge_share_at_5C",
@@ -1569,7 +1569,7 @@
     {
      "property": "BJH_cumulative_pore_volume",
      "value_text": "13.96 × 10−3 cm3 g−1",
-     "quote": "the cumulative pore volumes are 8.09 × 10−3, 12.80 × 10−3, 14.95 × 10−3 and 13.96 × 10−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
+     "quote": "the cumulative pore volumes are 8.09 × 10^−3, 12.80 × 10^−3, 14.95 × 10^−3 and 13.96 × 10^−3 cm3 g−1 for LNMO-0.1, LNMO-0.2, LNMO-0.3 and LNMO-0.4 samples, respectively"
     },
     {
      "property": "constant_current_charge_share_at_5C",
@@ -2031,7 +2031,7 @@
    "type": "tendance_observee",
    "route": null,
    "text": "Les quatre échantillons ont un coefficient de diffusion de Li+ du même ordre, entre 10−8 et 10−11 cm2 s−1 selon le potentiel (GITT, 3e décharge), indépendamment de la taille des particules ; ce résultat de groupe n'est pas rattaché à une voie. Les courbes de Fig. 8 n'ont pas été relevées.",
-   "quote": "However, the four samples exhibit similar DLi+ values in the range of 10−8 to 10−11 cm2 s−1 during the lithium insertion process irrespective of the particle size"
+   "quote": "However, the four samples exhibit similar DLi+ values in the range of 10^−8 to 10^−11 cm2 s−1 during the lithium insertion process irrespective of the particle size"
   },
   {
    "type": "tendance_observee",

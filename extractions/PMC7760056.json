@@ -462,7 +462,7 @@
      "result": "93.37% degradation after 130 min under UV; first-order kinetics; Ea 11.79 KJ/mol; five recycling cycles",
      "instrument": "UV chamber with an 11 W UV light source, three-neck flask; UV–visible spectrophotometer",
      "conditions": "Rhodamine B (95 %, Sigma Aldrich) en solution mère 1,0 × 10−5 M dans l'eau bidistillée ; pH initial ajusté avec 0,1 (M) HCl ou NaOH (pureté et fournisseur de HCl et NaOH non cités) ; 50 mL of 1.0 × 10−5 M RB, 50 mg/mL AgNPs, stirred in the dark before irradiation to reach adsorption–desorption equilibrium; samples taken every 10 min, centrifuged 5 min at 10,000 rpm; control without AgNPs; temperature 30–60 °C, pH 2–8 (0.1 M HCl or NaOH), RB 1–5 × 10−5 M, catalyst dose 10–50 (mg or mg/mL as written); recycling: catalyst centrifuged, washed with deionized water, dried about 1 hour at 100 °C",
-     "quote": "In a typical degradation experiment, 50 mL of 1.0 × 10−5 M dyes solution was taken in a three-neck flask, and 50 mg/mL was added to the RB dyes solutions under continuous stirring under dark conditions to maintain the adsorption–desorption equilibrium."
+     "quote": "In a typical degradation experiment, 50 mL of 1.0 × 10^−5 M dyes solution was taken in a three-neck flask, and 50 mg/mL was added to the RB dyes solutions under continuous stirring under dark conditions to maintain the adsorption–desorption equilibrium."
     },
     {
      "technique": "Ag+ complete-reduction test (NaCl / NaBr)",
@@ -497,7 +497,7 @@
      "result": "N = 539,272.1315 atoms per nanoparticle",
      "instrument": null,
      "conditions": "Density of face-centered cubic silver ρ = 10.5 g/cm3; average diameter D = 26 nm = 26 × 10−7 cm; atomic mass of silver M = 107.868 g; Avogadro number NA = 6.023 × 10^23 mol−1 (the exponent is flattened to 1023 in the text); 100 % reduction of Ag+ to Ag0 assumed",
-     "quote": "ρ = density of face-centered cubic silver = 10.5 g/cm3, D = average diameter of nanoparticles = 26 nm = 26 × 10−7 cm, M = atomic mass of silver = 107.868 g"
+     "quote": "ρ = density of face-centered cubic silver = 10.5 g/cm3, D = average diameter of nanoparticles = 26 nm = 26 × 10^−7 cm, M = atomic mass of silver = 107.868 g"
     },
     {
      "technique": "Calculation of AgNP molar concentration (reference values)",
@@ -588,7 +588,7 @@
     },
     {
      "property": "calculated_AgNP_molar_concentration",
-     "quote": "The following equation calculated the molar concentration of as-prepared AgNPs, C = 6.18 × 10−8 mol/L (Equation (7)).",
+     "quote": "The following equation calculated the molar concentration of as-prepared AgNPs, C = 6.18 × 10^−8 mol/L (Equation (7)).",
      "value_num": 6.18e-08,
      "unit": "mol/L"
     },
@@ -736,152 +736,152 @@
     },
     {
      "property": "RB_degradation_percent_initial_RB_concentration_1.0 × 10−5_M",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 93.36
     },
     {
      "property": "RB_rate_constant_k_initial_RB_concentration_1.0 × 10−5_M",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 0.02117
     },
     {
      "property": "R2_first_order_fit_initial_RB_concentration_1.0 × 10−5_M",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 0.982
     },
     {
      "property": "RB_degradation_percent_AgNPs_catalyst_10_mg",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 45.4
     },
     {
      "property": "RB_rate_constant_k_AgNPs_catalyst_10_mg",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 0.00201
     },
     {
      "property": "R2_first_order_fit_AgNPs_catalyst_10_mg",
-     "quote": "1.0 × 10−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
+     "quote": "1.0 × 10^−5 | 93.36 | 0.02117 | 0.982 | 10 | 45.40 | 0.00201 | 0.989",
      "value_num": 0.989
     },
     {
      "property": "RB_degradation_percent_initial_RB_concentration_2.0 × 10−5_M",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 79.59
     },
     {
      "property": "RB_rate_constant_k_initial_RB_concentration_2.0 × 10−5_M",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 0.01275
     },
     {
      "property": "R2_first_order_fit_initial_RB_concentration_2.0 × 10−5_M",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 0.995
     },
     {
      "property": "RB_degradation_percent_AgNPs_catalyst_20_mg",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 57.65
     },
     {
      "property": "RB_rate_constant_k_AgNPs_catalyst_20_mg",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 0.00692
     },
     {
      "property": "R2_first_order_fit_AgNPs_catalyst_20_mg",
-     "quote": "2.0 × 10−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
+     "quote": "2.0 × 10^−5 | 79.59 | 0.01275 | 0.995 | 20 | 57.65 | 0.00692 | 0.989",
      "value_num": 0.989
     },
     {
      "property": "RB_degradation_percent_initial_RB_concentration_3.0 × 10−5_M",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 67.85
     },
     {
      "property": "RB_rate_constant_k_initial_RB_concentration_3.0 × 10−5_M",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 0.00927
     },
     {
      "property": "R2_first_order_fit_initial_RB_concentration_3.0 × 10−5_M",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 0.997
     },
     {
      "property": "RB_degradation_percent_AgNPs_catalyst_30_mg",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 70.91
     },
     {
      "property": "RB_rate_constant_k_AgNPs_catalyst_30_mg",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 0.00987
     },
     {
      "property": "R2_first_order_fit_AgNPs_catalyst_30_mg",
-     "quote": "3.0 × 10−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
+     "quote": "3.0 × 10^−5 | 67.85 | 0.00927 | 0.997 | 30 | 70.91 | 0.00987 | 0.997",
      "value_num": 0.997
     },
     {
      "property": "RB_degradation_percent_initial_RB_concentration_4.0 × 10−5_M",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 54.55
     },
     {
      "property": "RB_rate_constant_k_initial_RB_concentration_4.0 × 10−5_M",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 0.00641
     },
     {
      "property": "R2_first_order_fit_initial_RB_concentration_4.0 × 10−5_M",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 0.99
     },
     {
      "property": "RB_degradation_percent_AgNPs_catalyst_40_mg",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 82.65
     },
     {
      "property": "RB_rate_constant_k_AgNPs_catalyst_40_mg",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 0.01386
     },
     {
      "property": "R2_first_order_fit_AgNPs_catalyst_40_mg",
-     "quote": "4.0 × 10−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
+     "quote": "4.0 × 10^−5 | 54.55 | 0.00641 | 0.990 | 40 | 82.65 | 0.01386 | 0.993",
      "value_num": 0.993
     },
     {
      "property": "RB_degradation_percent_initial_RB_concentration_5.0 × 10−5_M",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 39.79
     },
     {
      "property": "RB_rate_constant_k_initial_RB_concentration_5.0 × 10−5_M",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 0.00462
     },
     {
      "property": "R2_first_order_fit_initial_RB_concentration_5.0 × 10−5_M",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 0.989
     },
     {
      "property": "RB_degradation_percent_AgNPs_catalyst_50_mg",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 93.36
     },
     {
      "property": "RB_rate_constant_k_AgNPs_catalyst_50_mg",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 0.02117
     },
     {
      "property": "R2_first_order_fit_AgNPs_catalyst_50_mg",
-     "quote": "5.0 × 10−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
+     "quote": "5.0 × 10^−5 | 39.79 | 0.00462 | 0.989 | 50 | 93.36 | 0.02117 | 0.982",
      "value_num": 0.982
     },
     {

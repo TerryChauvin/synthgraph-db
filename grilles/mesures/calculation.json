@@ -1,0 +1,330 @@
+{
+  "nom": "calculation",
+  "nom_fr": "Calcul et simulation : théorie de la fonctionnelle de la densité (DFT), dynamique moléculaire, simulations optiques",
+  "famille": "Calcul et modélisation",
+  "definition": "Une voie de type calcul prédit des propriétés (structure relaxée, énergies d'adsorption, de formation ou de réaction, barrières, structure de bandes, densité d'états, spectres) à partir d'un modèle atomistique. En DFT, le résultat dépend de la fonctionnelle d'échange-corrélation et de ses corrections (dispersion, U de Hubbard, hybride), de la représentation des électrons (ondes planes et pseudopotentiels, PAW, bases localisées, tous électrons), des paramètres numériques (énergie de coupure, maillage de points k, critères de convergence) et du modèle structural (supercellule, surface, vide). Lejaeghere et al. et Bosoni et al. ont montré que, réglages déclarés et convergés, les codes modernes concordent à la précision expérimentale ; sans eux, un calcul ne se refait pas.",
+  "perimetre": "Inclus : DFT périodique et moléculaire, DFT+U, hybrides, calculs de phonons et de spectres, dynamique moléculaire ab initio et classique, Monte-Carlo, simulations optiques (FDTD, matrices de transfert) et ajustements de modèles physiques quand ils constituent une voie de calcul. Exclus : les ajustements de données expérimentales par un modèle (kinetics_fit, isothermes), qui restent des traitements de mesure de la technique concernée ; l'apprentissage automatique sur bases de données hors corpus.",
+  "reglages": [
+    {
+      "nom": "software",
+      "libelle": "Code de calcul et version (VASP, Quantum ESPRESSO, CASTEP, Gaussian, CP2K, LAMMPS, Lumerical…)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "Les codes diffèrent par leurs potentiels, leurs bases et leurs réglages par défaut ; Lejaeghere et al. montrent que la concordance entre codes dépend des potentiels utilisés. La version compte quand les valeurs par défaut changent. Absent dans 9 calculs v2 sur 15.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "functional_or_model",
+      "libelle": "Fonctionnelle d'échange-corrélation (LDA, PBE, PBEsol, SCAN, HSE06, B3LYP) ou champ de force",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La fonctionnelle fixe la qualité de la prédiction : une GGA sous-estime la bande interdite, souvent de plusieurs dixièmes d'eV à plus de 1 eV, alors qu'une hybride la corrige en partie ; les énergies d'adsorption et les paramètres de maille en dépendent aussi. Citée dans les 15 calculs v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pseudopotential",
+      "libelle": "Traitement des électrons de cœur (pseudopotentiels : bibliothèque, électrons de valence ; PAW ; tous électrons)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "Le choix du pseudopotentiel est un réglage de premier ordre : les anciens jeux de pseudopotentiels s'écartent des calculs tous électrons bien plus que les codes récents entre eux (Lejaeghere et al.). Le nombre d'électrons de valence (semi-cœur des métaux de transition) change aussi les énergies.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "calcul DFT à pseudopotentiels"
+    },
+    {
+      "nom": "basis_or_cutoff",
+      "libelle": "Base (ondes planes : énergie de coupure ; base localisée : nom de la base) et test de convergence",
+      "unite": "eV",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une énergie de coupure insuffisante donne des énergies et des contraintes non convergées, surtout pour les relaxations de maille (contrainte de Pulay) ; la valeur seule ne suffit pas, il faut dire qu'elle a été convergée. Absente dans 11 calculs v2 sur 15.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "kpoint_mesh",
+      "libelle": "Échantillonnage de la zone de Brillouin (maillage Monkhorst-Pack ou centré Γ, densité de points k)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "L'intégration sur la zone de Brillouin par les points spéciaux de Monkhorst et Pack converge avec la densité du maillage ; un maillage trop grossier donne des erreurs d'énergie supérieures aux différences étudiées, en particulier pour les métaux. Le maillage doit être donné pour chaque cellule (massif, surface).",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "calcul périodique"
+    },
+    {
+      "nom": "smearing",
+      "libelle": "Occupation électronique (méthode d'élargissement : Gaussienne, Methfessel-Paxton, Marzari-Vanderbilt, tétraèdres ; largeur)",
+      "unite": "eV",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Pour les métaux, l'élargissement accélère la convergence en points k mais introduit une erreur d'entropie électronique ; une largeur trop grande fausse les énergies et les forces.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "convergence_criteria",
+      "libelle": "Critères de convergence (énergie électronique, forces résiduelles, contraintes)",
+      "unite": "eV/Å",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une structure relaxée jusqu'à 0,05 eV/Å et une autre jusqu'à 0,01 eV/Å ne donnent pas les mêmes géométries de surface ni les mêmes énergies d'adsorption à 0,05 eV près ; les critères sont indispensables à la reproduction.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "spin_treatment",
+      "libelle": "Polarisation de spin et ordre magnétique initial (ferro, antiferro), couplage spin-orbite",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Pour les composés de métaux de transition, l'ordre magnétique et la polarisation de spin changent la structure électronique et les énergies ; le couplage spin-orbite est indispensable pour les éléments lourds (pérovskites au plomb, tellurures).",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "hubbard_u",
+      "libelle": "DFT+U : formulation (Dudarev, Liechtenstein), valeurs de U (et J) par élément et orbitale, origine des valeurs",
+      "unite": "eV",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La valeur de U modifie la bande interdite, les moments et les énergies de réaction des oxydes de métaux de transition ; elle est souvent choisie pour reproduire une donnée expérimentale. Sans la formulation et la valeur, le calcul ne se refait pas et ses énergies ne se comparent pas à d'autres.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "calcul DFT+U"
+    },
+    {
+      "nom": "dispersion_correction",
+      "libelle": "Correction de dispersion (DFT-D2, D3, D3(BJ), TS, vdW-DF)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les fonctionnelles semi-locales ne décrivent pas les interactions de van der Waals ; pour l'adsorption de molécules, les solides lamellaires et les MOF, la correction de dispersion change les énergies d'adsorption de plusieurs dixièmes d'eV (Grimme et al.).",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "structural_model",
+      "libelle": "Modèle structural : cellule ou supercellule, source de la structure initiale, surface (plan, épaisseur, couches fixées), épaisseur du vide, défauts, taux de dopage",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La taille de supercellule fixe la concentration de défauts et les interactions entre images périodiques ; l'épaisseur de la couche et du vide conditionne l'énergie de surface et d'adsorption. Un dopage de 3 % expérimental est souvent modélisé à 12,5 % faute de grande cellule : la différence doit être dite.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "relaxation_scheme",
+      "libelle": "Relaxation : positions seules ou positions et maille, contraintes, algorithme ; états de transition (NEB, nombre d'images)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Une maille fixée à la valeur expérimentale et une maille relaxée avec la fonctionnelle donnent des énergies différentes ; la méthode de recherche de l'état de transition conditionne la barrière.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvation_model",
+      "libelle": "Solvatation et électrolyte (implicite, explicite) et correction de potentiel (électrode à hydrogène calculée)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les énergies d'intermédiaires en électrocatalyse dépendent de la solvatation et de la référence de potentiel ; les corrections d'énergie libre (point zéro, entropie) doivent être données.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reference_states",
+      "libelle": "États de référence des énergies (molécules en phase gaz, phase massique, potentiels chimiques) et corrections d'énergie libre",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Une énergie d'adsorption ou de formation est une différence d'énergies : changer la référence (O2 calculé ou corrigé, H2O, métal massif) déplace toutes les valeurs. Les énergies de formation se reproduisent seulement si les références sont explicites (Bosoni et al. discutent leur réutilisation).",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "md_protocol",
+      "libelle": "Dynamique moléculaire : ensemble, thermostat et barostat, pas de temps, durée d'équilibration et de production, champ de force",
+      "unite": "fs ; ps",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les propriétés moyennes (diffusion, structure) ne convergent qu'avec une durée suffisante ; un pas de temps trop long fait dériver l'énergie. Ces réglages remplacent, pour la dynamique, la base et les points k.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "dynamique moléculaire"
+    },
+    {
+      "nom": "input_optical_constants",
+      "libelle": "Simulation optique : constantes optiques d'entrée (n, k, sources), méthode (FDTD, matrices de transfert), maillage, conditions aux limites",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le résultat d'une simulation optique dépend entièrement des constantes optiques d'entrée, souvent prises dans la littérature pour un matériau voisin ; leur source doit être citée. Vu hors grille dans 1 calcul v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "data_availability",
+      "libelle": "Mise à disposition des entrées et sorties (structures, fichiers d'entrée, dépôt de données)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Bosoni et al. défendent des flux de travail reproductibles où les entrées sont publiées ; un fichier de structure et un fichier d'entrée déposés suffisent à refaire le calcul.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "calculated_value",
+      "libelle": "Valeur calculée (énergie, longueur de liaison, moment, propriété optique), à préciser par suffixe",
+      "unite": null,
+      "comment": "Valeur tirée de l'énergie totale ou de la structure électronique convergées, avec la fonctionnelle et les références déclarées.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calculated_value_adsorption_energy",
+      "libelle": "Énergie d'adsorption calculée",
+      "unite": "eV",
+      "comment": "Eads = E(surface + adsorbat) − E(surface) − E(adsorbat de référence) ; signe et référence à déclarer, dispersion incluse ou non.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calculated_value_band_gap",
+      "libelle": "Bande interdite calculée",
+      "unite": "eV",
+      "comment": "Écart entre le haut de la bande de valence et le bas de la bande de conduction sur la structure de bandes ou la densité d'états ; dépend fortement de la fonctionnelle (GGA, +U, hybride).",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calculated_value_formation_energy",
+      "libelle": "Énergie de formation (composé, défaut, lacune)",
+      "unite": "eV",
+      "comment": "Différence entre l'énergie du système et celles des références (éléments, potentiels chimiques), corrigée de la charge pour les défauts chargés.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calculated_value_reaction_barrier",
+      "libelle": "Barrière d'activation calculée",
+      "unite": "eV",
+      "comment": "Différence d'énergie entre l'état de transition (NEB, dimère) et l'état initial.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "article_effet",
+      "citation": "Lejaeghere K. et al., Reproducibility in density functional theory calculations of solids, Science 351 (2016) aad3000.",
+      "doi": "10.1126/science.aad3000",
+      "url": null,
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Compare 15 codes DFT et 40 jeux de potentiels ou de bases sur les équations d'état PBE de 71 cristaux élémentaires : les codes récents concordent à la précision expérimentale, les anciens pseudopotentiels non ; le choix du potentiel est un réglage de premier ordre."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Bosoni E. et al., How to verify the precision of density-functional-theory implementations via reproducible and universal workflows, Nature Reviews Physics 6 (2024) 45–58.",
+      "doi": "10.1038/s42254-023-00655-3",
+      "url": "https://arxiv.org/abs/2305.17274v1",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Recommandation d'experts : 960 équations d'état de référence (Z = 1 à 96) calculées par deux codes tous électrons, protocoles de vérification et flux de travail reproductibles (AiiDA) ; fixe ce qu'il faut déclarer pour qu'un calcul se refasse."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "Monkhorst H. J., Pack J. D., Special points for Brillouin-zone integrations, Physical Review B 13 (1976) 5188–5192.",
+      "doi": "10.1103/PhysRevB.13.5188",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Grilles de points k de Monkhorst-Pack pour l'intégration sur la zone de Brillouin, utilisées par la plupart des codes à ondes planes."
+    },
+    {
+      "id": "R4",
+      "type": "fondateur",
+      "citation": "Dudarev S. L., Botton G. A., Savrasov S. Y., Humphreys C. J., Sutton A. P., Electron-energy-loss spectra and the structural stability of nickel oxide: An LSDA+U study, Physical Review B 57 (1998) 1505–1509.",
+      "doi": "10.1103/PhysRevB.57.1505",
+      "url": "https://itp.tugraz.at/LV/sormann/TFKP4/papers/LDA+U/Dudarev_98.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Formulation simplifiée de DFT+U (U effectif = U − J) qui corrige la localisation des électrons d sur NiO ; la valeur de U change bande interdite, moments et énergies."
+    },
+    {
+      "id": "R5",
+      "type": "fondateur",
+      "citation": "Grimme S., Antony J., Ehrlich S., Krieg H., A consistent and accurate ab initio parametrization of density functional dispersion correction (DFT-D) for the 94 elements H-Pu, Journal of Chemical Physics 132 (2010) 154104.",
+      "doi": "10.1063/1.3382344",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Correction de dispersion DFT-D3 : coefficients et rayons de coupure par paire d'atomes ; réduit de 15 à 40 % l'erreur sur les interactions non covalentes ; indispensable pour l'adsorption et les solides lamellaires."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

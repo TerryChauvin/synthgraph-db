@@ -1466,7 +1466,7 @@
      "property": "pseudo_first_order_rate_constant",
      "value_num": 2.73,
      "unit": "× 10−2 min−1",
-     "quote": "Fe(15)/Ni(5)@ZIF-8 exhibited the highest degradation rate constant of 2.73 × 10−2 min−1"
+     "quote": "Fe(15)/Ni(5)@ZIF-8 exhibited the highest degradation rate constant of 2.73 × 10^−2 min−1"
     },
     {
      "property": "MB_degradation_efficiency_pH_3",

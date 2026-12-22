@@ -34,10 +34,10 @@ To clarify the enhancement of the cycling performance for MS/CN compared to MS, 
 in which σ is the Warburg coefficient, which is calculated as slope derived from the linear plot of low frequency real impedance (Z’) vs. ω−1/2; ω is the angular frequency calculated from the frequency of the obtained data; R is the ideal gas constant (8.314 J·mol−1·K−1); T is the Kelvin room temperature (298 K); n is the number of transferred electrons; A is the effective contact area of the electrode (0.636 cm2); F is the Faraday constant (96485 C·mol−1); C is the Li+ ion concentration. The impedance-related parameters obtained from EIS fitting and Warburg analysis are summarized in Table 1.
 [TABLE] Table 1 Fitted values of the corresponding parameters of the anode electrodes.
 Sample | Rs (Internal Ohmic Resistance)(Ω) | Rct (Charge Transfer Resistance)(Ω) | Warburg Coefficient(Ω·s−1/2) | Li+ Ion Diffusion Coefficient DLi+(cm2·s−1/2)
-Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10−13
-Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10−12
-200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10−12
-200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10−10
+Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10^−13
+Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10^−12
+200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10^−12
+200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10^−10
 From the comparison, the charge transfer resistance of MS is much lower than that of MS/CN, which re-confirms the aforementioned discussion about the effect of C-rich g-C3N4 on the electronic conductivity of the composite. In addition, the significant increase of the Li+ ion diffusion coefficient of the MS/CN sample compared to MS could be evidence confirming the effect of the g-C3N4 support on the enhancement of the Li+ ion transferring ability of MoS2 in the composite.
 The volume change for the MS and MS/CN electrodes after 200 cycles was observed from the SEM images (Figure 7). For the MS electrode, it was broken into small fragments, while the MS/CN electrode exhibited a smooth surface with some small cracks, suggesting a larger volume change for MS electrode as compared to MS/CN. This result further supports stable cycling for the MS/CN electrode.
 In order to support the lithium storage mechanism of MoS2 as mentioned earlier, the 200th-cycled electrode for MS/CN was characterized by ex situ XRD (Figure 8), which shows the signals corresponding to the various polymorphs of sulfur without any peak belonging to MoS2. This is reasonably ascribed to the presence of S from the equation of Li2S − 2e− ↔ S + 2Li+ (Equation (4)) and demonstrates that MoS2 was insignificantly recovered or amorphous after delithiation (Equation (3)), which agrees with the observation in the report [[[B69-materials-12-01730]]].

@@ -362,7 +362,7 @@
      "result": "isotherme de type IV ; surface BET 354 m2·g−1 (Tableau 1)",
      "instrument": "Micromeritics ASAP 2010",
      "conditions": "77 K ; échantillons dégazés (10−1 mbar, 573 K, 4 h) ; surface BET, volume et diamètre de pore par BJH",
-     "quote": "Nitrogen adsorption–desorption measurements were performed at 77 K using a Micromeritics ASAP 2010 analyzer on degassed samples (10−1 mbar, 573 K, 4 h)."
+     "quote": "Nitrogen adsorption–desorption measurements were performed at 77 K using a Micromeritics ASAP 2010 analyzer on degassed samples (10^−1 mbar, 573 K, 4 h)."
     },
     {
      "technique": "Py-FTIR",

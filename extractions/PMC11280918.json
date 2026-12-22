@@ -808,7 +808,7 @@
     {
      "property": "acetophenone_detection_limit",
      "value_text": "10−11 M",
-     "quote": "Therefore, it is concluded that the TiO2NTs/AuNPs@ZIF−8 have a detection limit of gaseous acetophenone as low as 10−11 M."
+     "quote": "Therefore, it is concluded that the TiO2NTs/AuNPs@ZIF−8 have a detection limit of gaseous acetophenone as low as 10^−11 M."
     },
     {
      "property": "SERS_linear_correlation_R2",

@@ -1,0 +1,170 @@
+{
+  "nom": "TOC_analysis",
+  "nom_fr": "Analyse du carbone organique total ou dissous (COT, COD)",
+  "famille": "Dosages globaux en solution",
+  "definition": "Le carbone d'un échantillon aqueux est oxydé en CO2, par combustion catalytique à haute température ou par voie humide (persulfate, UV), et le CO2 est dosé, le plus souvent par infrarouge non dispersif. Le carbone organique total s'obtient soit par différence entre carbone total et carbone inorganique, soit directement après acidification et dégazage du carbone inorganique (carbone organique non purgeable, NPOC) ; le carbone organique dissous se mesure sur un échantillon filtré à 0,45 µm. En sciences des matériaux, il sert surtout à mesurer la minéralisation d'un polluant en photocatalyse ou en oxydation avancée, et la libération de matière organique par un matériau.",
+  "perimetre": "Inclus : COT, COD, NPOC, carbone total et inorganique d'échantillons liquides, suivi de minéralisation. Exclus : carbone d'un solide par combustion (grille elemental_analysis, analyse CHNS), demande chimique en oxygène, dosage d'un composé précis (grilles chromatography_ms, UV_vis).",
+  "reglages": [
+    {
+      "nom": "instrument_model",
+      "libelle": "Analyseur (fabricant, modèle)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Le modèle fixe le principe d'oxydation, la gamme et le volume injecté ; il suffit souvent à retrouver le mode de mesure quand l'article ne le décrit pas. Les valeurs basses (< 1 mg/L) sont particulièrement sensibles au blanc propre à l'appareil.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "toc_oxidation_method",
+      "libelle": "Principe d'oxydation (combustion catalytique à haute température, persulfate, UV-persulfate) et détection du CO2 (infrarouge non dispersif, conductimétrie)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La combustion à haute température oxyde aussi les particules et les composés réfractaires ; l'oxydation humide peut les sous-estimer, si bien que deux analyseurs donnent des COT différents pour une eau chargée en particules ou en sous-produits aromatiques. ISO 8245 et EPA 415.3 décrivent ces principes et leurs limites.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "toc_measurement_mode",
+      "libelle": "Mode de calcul (différence TC − IC ou NPOC après acidification et dégazage)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La différence TC − IC devient imprécise quand le carbone inorganique domine (eaux carbonatées, tampons bicarbonate) ; le NPOC évite cette soustraction mais perd les composés organiques volatils purgés avec le CO2, ce qui sous-estime le COT de solutions contenant des solvants ou des intermédiaires volatils. Le mode doit être donné pour interpréter un taux de minéralisation.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "calibration",
+      "libelle": "Étalonnage (hydrogénophtalate de potassium pour le carbone organique, carbonates pour le carbone inorganique ; plage, nombre de niveaux)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "L'étalonnage se fait habituellement avec de l'hydrogénophtalate de potassium séché (solution mère à 1000 mg/L de carbone, ISO 8245) ; la plage doit encadrer les échantillons, car les analyseurs ne sont pas linéaires sur plusieurs décades. C'est le seul réglage attendu par le vocabulaire actuel, et il manquait dans la seule mesure v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation (filtration 0,45 µm pour le COD, retrait du catalyseur, acidification, dilution, conservation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Dans un essai photocatalytique, le catalyseur en suspension doit être retiré (filtration ou centrifugation) : des particules de carbone, de MOF ou de polymère comptées comme COT faussent la minéralisation. Le COD se définit sur un filtrat à 0,45 µm (ASTM D7573), et le filtre lui-même peut relarguer du carbone. La conservation (acidification, froid, délai) évite la biodégradation avant mesure.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "blank_reference",
+      "libelle": "Blanc (eau ultrapure, filtre, réactifs) et sa valeur",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "À faible teneur, le blanc de l'eau de dilution, des filtres et du persulfate est du même ordre que le signal ; il doit être mesuré et soustrait. Un taux de minéralisation de 90 % sur une solution initiale à 5 mg/L de COT n'a de sens qu'avec un blanc nettement inférieur à 0,5 mg/L.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "injection_volume",
+      "libelle": "Volume injecté",
+      "unite": "µL",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le volume injecté fixe la sensibilité et la gamme ; il change aussi la représentativité pour des échantillons contenant des particules. Il est rarement précisé.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre d'injections par échantillon et dispersion acceptée",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les analyseurs moyennent plusieurs injections et rejettent les valeurs aberrantes selon un critère de dispersion ; le nombre d'injections et l'écart toléré conditionnent l'incertitude d'un taux de minéralisation, calculé comme différence de deux mesures.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "solution_concentration",
+      "libelle": "Carbone organique total ou dissous",
+      "unite": "mg/L (de C)",
+      "comment": "Lecture sur l'étalonnage, en mode NPOC ou TC − IC, blanc soustrait. Hypothèses : oxydation complète de toute la matière organique (dépend du principe d'oxydation), aucune perte de volatils (mode NPOC), échantillon sans particules du matériau.",
+      "sources": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "nom": "removal_rate",
+      "libelle": "Taux de minéralisation (ou d'élimination du COT)",
+      "unite": "%",
+      "comment": "(1 − COT_t/COT_0) × 100 entre le début et la fin de l'essai. Hypothèses : même mode de mesure aux deux instants, catalyseur retiré, carbone éventuellement adsorbé sur le matériau compté à part (un COT qui baisse par adsorption n'est pas une minéralisation). Le vocabulaire rattache aujourd'hui cette propriété à membrane_filtration et adsorption_test : à étendre à TOC_analysis.",
+      "sources": [
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "norme",
+      "citation": "ISO 8245:1987, Water quality — Guidelines for the determination of total organic carbon (TOC), 1re édition, ISO, 1987.",
+      "doi": null,
+      "url": "https://cdn.standards.iteh.ai/samples/15348/f4f2174a39fe4bff8521446f3c7ed881/ISO-8245-1987.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Guide de dosage du COT : principes d'oxydation, carbone inorganique, étalonnage à l'hydrogénophtalate de potassium (solution mère de 2,125 g/L, soit 1000 mg/L de C). Édition de 1987 consultée (extrait) ; une édition plus récente et la norme européenne EN 1484 existent probablement : à vérifier."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "US EPA, Method 415.3, Determination of Total Organic Carbon and Specific UV Absorbance at 254 nm in Source Water and Drinking Water, révision 1.1.",
+      "doi": null,
+      "url": "https://webarchive.library.unt.edu/web/20090508195131/http:/www.epa.gov/nerlcwww/m_415_3Rev1_1.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Méthode de dosage du COT et du COD des eaux : modes d'oxydation, TC − IC et NPOC, étalonnage au KHP, blancs et contrôle qualité. Titre complet donné d'après la référence usuelle ; seule la révision 1.1 a été relevée sur la page consultée : à vérifier."
+    },
+    {
+      "id": "R3",
+      "type": "norme",
+      "citation": "ASTM D7573-18, Standard Test Method for Total Carbon and Organic Carbon in Water by High Temperature Catalytic Combustion and Infrared Detection, ASTM International, 2018.",
+      "doi": null,
+      "url": "https://cdn.standards.iteh.ai/samples/100710/8899043e943e4c098c82cc33f3c6596a/ASTM-D7573-18.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Combustion catalytique à haute température et détection infrarouge ; définit le COD sur filtrat à 0,45 µm et discute la perte des organiques purgeables en mode NPOC. Titre complet reconstitué : à vérifier."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

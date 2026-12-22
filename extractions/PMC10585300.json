@@ -986,63 +986,63 @@
      "property": "crystallite_size_UDM",
      "value_num": 7.8,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 7.8 | −4.45 × 10−4 | |"
+     "quote": "IPA + MEA 15 ml | 7.8 | −4.45 × 10^−4 | |"
     },
     {
      "property": "strain_UDM",
      "value_text": "−4.45 × 10−4",
-     "quote": "IPA + MEA 15 ml | 7.8 | −4.45 × 10−4 | |"
+     "quote": "IPA + MEA 15 ml | 7.8 | −4.45 × 10^−4 | |"
     },
     {
      "property": "crystallite_size_USDM",
      "value_num": 7.86,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10−2 | 44.6 |"
+     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10^−2 | 44.6 |"
     },
     {
      "property": "strain_USDM",
      "value_text": "1.76 × 10−2",
-     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10−2 | 44.6 |"
+     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10^−2 | 44.6 |"
     },
     {
      "property": "stress_USDM",
      "value_num": 44.6,
      "unit": "MPa",
-     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10−2 | 44.6 |"
+     "quote": "IPA + MEA 15 ml | 7.86 | 1.76 × 10^−2 | 44.6 |"
     },
     {
      "property": "crystallite_size_UDEDM",
      "value_num": 7.83,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10−2 | 51.2 | 1.05 × 104"
+     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10^−2 | 51.2 | 1.05 × 10^4"
     },
     {
      "property": "strain_UDEDM",
      "value_text": "1.77 × 10−2",
-     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10−2 | 51.2 | 1.05 × 104"
+     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10^−2 | 51.2 | 1.05 × 10^4"
     },
     {
      "property": "stress_UDEDM",
      "value_num": 51.2,
      "unit": "MPa",
-     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10−2 | 51.2 | 1.05 × 104"
+     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10^−2 | 51.2 | 1.05 × 10^4"
     },
     {
      "property": "deformation_energy_density_UDEDM",
      "value_text": "1.05 × 104",
      "unit": "J/m3",
-     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10−2 | 51.2 | 1.05 × 104"
+     "quote": "IPA + MEA 15 ml | 7.83 | 1.77 × 10^−2 | 51.2 | 1.05 × 10^4"
     },
     {
      "property": "crystallite_size_SSP",
      "value_num": 6.17,
      "unit": "nm",
-     "quote": "IPA + MEA | 6.17 | 1.86 × 10−2 | |"
+     "quote": "IPA + MEA | 6.17 | 1.86 × 10^−2 | |"
     },
     {
      "property": "strain_SSP",
      "value_text": "1.86 × 10−2",
-     "quote": "IPA + MEA | 6.17 | 1.86 × 10−2 | |"
+     "quote": "IPA + MEA | 6.17 | 1.86 × 10^−2 | |"
     },
     {
      "property": "morphology_after_annealing_SEM",
@@ -1136,63 +1136,63 @@
      "property": "crystallite_size_UDM",
      "value_num": 17.24,
      "unit": "nm",
-     "quote": "UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10−3 | |"
+     "quote": "UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10^−3 | |"
     },
     {
      "property": "strain_UDM",
      "value_text": "1.09 × 10−3",
-     "quote": "UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10−3 | |"
+     "quote": "UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10^−3 | |"
     },
     {
      "property": "crystallite_size_USDM",
      "value_num": 17.23,
      "unit": "nm",
-     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10−3 | 135.33 |"
+     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10^−3 | 135.33 |"
     },
     {
      "property": "strain_USDM",
      "value_text": "8.04 × 10−3",
-     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10−3 | 135.33 |"
+     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10^−3 | 135.33 |"
     },
     {
      "property": "stress_USDM",
      "value_num": 135.33,
      "unit": "MPa",
-     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10−3 | 135.33 |"
+     "quote": "USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10^−3 | 135.33 |"
     },
     {
      "property": "crystallite_size_UDEDM",
      "value_num": 17.33,
      "unit": "nm",
-     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10−3 | 137 | 7.50 × 104"
+     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10^−3 | 137 | 7.50 × 10^4"
     },
     {
      "property": "strain_UDEDM",
      "value_text": "8.00 × 10−3",
-     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10−3 | 137 | 7.50 × 104"
+     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10^−3 | 137 | 7.50 × 10^4"
     },
     {
      "property": "stress_UDEDM",
      "value_num": 137.0,
      "unit": "MPa",
-     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10−3 | 137 | 7.50 × 104"
+     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10^−3 | 137 | 7.50 × 10^4"
     },
     {
      "property": "deformation_energy_density_UDEDM",
      "value_text": "7.50 × 104",
      "unit": "J/m3",
-     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10−3 | 137 | 7.50 × 104"
+     "quote": "UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10^−3 | 137 | 7.50 × 10^4"
     },
     {
      "property": "crystallite_size_SSP",
      "value_num": 12.89,
      "unit": "nm",
-     "quote": "SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10−3 | |"
+     "quote": "SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10^−3 | |"
     },
     {
      "property": "strain_SSP",
      "value_text": "8.96 × 10−3",
-     "quote": "SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10−3 | |"
+     "quote": "SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10^−3 | |"
     },
     {
      "property": "morphology_after_annealing_SEM",
@@ -1306,63 +1306,63 @@
      "property": "crystallite_size_UDM",
      "value_num": 46.22,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10−3 | |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10^−3 | |"
     },
     {
      "property": "strain_UDM",
      "value_text": "1.14 × 10−3",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10−3 | |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10^−3 | |"
     },
     {
      "property": "crystallite_size_USDM",
      "value_num": 45.5,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10−3 | 138.19 |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10^−3 | 138.19 |"
     },
     {
      "property": "strain_USDM",
      "value_text": "1.11 × 10−3",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10−3 | 138.19 |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10^−3 | 138.19 |"
     },
     {
      "property": "stress_USDM",
      "value_num": 138.19,
      "unit": "MPa",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10−3 | 138.19 |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10^−3 | 138.19 |"
     },
     {
      "property": "crystallite_size_UDEDM",
      "value_num": 46.22,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10−3 | 141.24 | 7.96 × 104"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10^−3 | 141.24 | 7.96 × 10^4"
     },
     {
      "property": "strain_UDEDM",
      "value_text": "1.1 × 10−3",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10−3 | 141.24 | 7.96 × 104"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10^−3 | 141.24 | 7.96 × 10^4"
     },
     {
      "property": "stress_UDEDM",
      "value_num": 141.24,
      "unit": "MPa",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10−3 | 141.24 | 7.96 × 104"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10^−3 | 141.24 | 7.96 × 10^4"
     },
     {
      "property": "deformation_energy_density_UDEDM",
      "value_text": "7.96 × 104",
      "unit": "J/m3",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10−3 | 141.24 | 7.96 × 104"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10^−3 | 141.24 | 7.96 × 10^4"
     },
     {
      "property": "crystallite_size_SSP",
      "value_num": 35.4,
      "unit": "nm",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10−3 | |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10^−3 | |"
     },
     {
      "property": "strain_SSP",
      "value_text": "5.6 × 10−3",
-     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10−3 | |"
+     "quote": "IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10^−3 | |"
     },
     {
      "property": "XRD_peak_shift_and_FWHM_MEA_series",
@@ -1434,63 +1434,63 @@
      "property": "crystallite_size_UDM",
      "value_num": 47.08,
      "unit": "nm",
-     "quote": "IPA + MEA 7.2 ml | 47.08 | 9.67 × 10−4 | |"
+     "quote": "IPA + MEA 7.2 ml | 47.08 | 9.67 × 10^−4 | |"
     },
     {
      "property": "strain_UDM",
      "value_text": "9.67 × 10−4",
-     "quote": "IPA + MEA 7.2 ml | 47.08 | 9.67 × 10−4 | |"
+     "quote": "IPA + MEA 7.2 ml | 47.08 | 9.67 × 10^−4 | |"
     },
     {
      "property": "crystallite_size_USDM",
      "value_num": 46.4,
      "unit": "nm",
-     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10−4 | 117 |"
+     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10^−4 | 117 |"
     },
     {
      "property": "strain_USDM",
      "value_text": "9.36 × 10−4",
-     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10−4 | 117 |"
+     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10^−4 | 117 |"
     },
     {
      "property": "stress_USDM",
      "value_num": 117.0,
      "unit": "MPa",
-     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10−4 | 117 |"
+     "quote": "IPA + MEA 7.2 ml | 46.4 | 9.36 × 10^−4 | 117 |"
     },
     {
      "property": "crystallite_size_UDEDM",
      "value_num": 46.9,
      "unit": "nm",
-     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10−4 | 120 | 5.72 × 104"
+     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10^−4 | 120 | 5.72 × 10^4"
     },
     {
      "property": "strain_UDEDM",
      "value_text": "9.56 × 10−4",
-     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10−4 | 120 | 5.72 × 104"
+     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10^−4 | 120 | 5.72 × 10^4"
     },
     {
      "property": "stress_UDEDM",
      "value_num": 120.0,
      "unit": "MPa",
-     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10−4 | 120 | 5.72 × 104"
+     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10^−4 | 120 | 5.72 × 10^4"
     },
     {
      "property": "deformation_energy_density_UDEDM",
      "value_text": "5.72 × 104",
      "unit": "J/m3",
-     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10−4 | 120 | 5.72 × 104"
+     "quote": "IPA + MEA 7.2 ml | 46.9 | 9.56 × 10^−4 | 120 | 5.72 × 10^4"
     },
     {
      "property": "crystallite_size_SSP",
      "value_num": 30.8,
      "unit": "nm",
-     "quote": "IPA + MEA 7.2 ml | 30.8 | 4.19 × 10−3 | |"
+     "quote": "IPA + MEA 7.2 ml | 30.8 | 4.19 × 10^−3 | |"
     },
     {
      "property": "strain_SSP",
      "value_text": "4.19 × 10−3",
-     "quote": "IPA + MEA 7.2 ml | 30.8 | 4.19 × 10−3 | |"
+     "quote": "IPA + MEA 7.2 ml | 30.8 | 4.19 × 10^−3 | |"
     },
     {
      "property": "XRD_peak_shift_and_FWHM_MEA_series",
@@ -1562,63 +1562,63 @@
      "property": "crystallite_size_UDM",
      "value_num": 50.54,
      "unit": "nm",
-     "quote": "IPA + MEA 3.6 ml | 50.54 | 9.63 × 10−4 | |"
+     "quote": "IPA + MEA 3.6 ml | 50.54 | 9.63 × 10^−4 | |"
     },
     {
      "property": "strain_UDM",
      "value_text": "9.63 × 10−4",
-     "quote": "IPA + MEA 3.6 ml | 50.54 | 9.63 × 10−4 | |"
+     "quote": "IPA + MEA 3.6 ml | 50.54 | 9.63 × 10^−4 | |"
     },
     {
      "property": "crystallite_size_USDM",
      "value_num": 49.43,
      "unit": "nm",
-     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10−4 | 115.34 |"
+     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10^−4 | 115.34 |"
     },
     {
      "property": "strain_USDM",
      "value_text": "9.23 × 10−4",
-     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10−4 | 115.34 |"
+     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10^−4 | 115.34 |"
     },
     {
      "property": "stress_USDM",
      "value_num": 115.34,
      "unit": "MPa",
-     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10−4 | 115.34 |"
+     "quote": "IPA + MEA 3.6 ml | 49.43 | 9.23 × 10^−4 | 115.34 |"
     },
     {
      "property": "crystallite_size_UDEDM",
      "value_num": 49.52,
      "unit": "nm",
-     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10−4 | 119 | 5.61 × 104"
+     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10^−4 | 119 | 5.61 × 10^4"
     },
     {
      "property": "strain_UDEDM",
      "value_text": "9.47 × 10−4",
-     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10−4 | 119 | 5.61 × 104"
+     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10^−4 | 119 | 5.61 × 10^4"
     },
     {
      "property": "stress_UDEDM",
      "value_num": 119.0,
      "unit": "MPa",
-     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10−4 | 119 | 5.61 × 104"
+     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10^−4 | 119 | 5.61 × 10^4"
     },
     {
      "property": "deformation_energy_density_UDEDM",
      "value_text": "5.61 × 104",
      "unit": "J/m3",
-     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10−4 | 119 | 5.61 × 104"
+     "quote": "IPA + MEA 3.6 ml | 49.52 | 9.47 × 10^−4 | 119 | 5.61 × 10^4"
     },
     {
      "property": "crystallite_size_SSP",
      "value_num": 35.91,
      "unit": "nm",
-     "quote": "IPA + MEA 3.6 ml | 35.91 | 5.27 × 10−3 | |"
+     "quote": "IPA + MEA 3.6 ml | 35.91 | 5.27 × 10^−3 | |"
     },
     {
      "property": "strain_SSP",
      "value_text": "5.27 × 10−3",
-     "quote": "IPA + MEA 3.6 ml | 35.91 | 5.27 × 10−3 | |"
+     "quote": "IPA + MEA 3.6 ml | 35.91 | 5.27 × 10^−3 | |"
     },
     {
      "property": "XRD_peak_shift_and_FWHM_MEA_series",

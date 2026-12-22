@@ -460,7 +460,7 @@
      "result": "cell viability of U20S and 143B cells above 90 % up to 160 μg mL−1",
      "instrument": "Bio-Rad 680 microplate reader",
      "conditions": "5.0 × 103 cells per well in 96-well plates, 150 μL of P,N-CD solution, 24 h; 30 μl MTT (5 mg mL−1 in PBS), 4 h; formazan dissolved in 150 μL DMSO; absorbance at 570 nm",
-     "quote": "Briefly, 5.0 × 103 cells (U20S cells and 143B cells) per well were seeded into 96-well cell culture plates and then incubated with a gradient dose of the tested P,N-CD solution (150 μL) for 24 h."
+     "quote": "Briefly, 5.0 × 10^3 cells (U20S cells and 143B cells) per well were seeded into 96-well cell culture plates and then incubated with a gradient dose of the tested P,N-CD solution (150 μL) for 24 h."
     },
     {
      "technique": "confocal fluorescence microscopy",
@@ -911,7 +911,7 @@
      "result": "cell viability of U20S and 143B cells above 90 % up to 160 μg mL−1",
      "instrument": "Bio-Rad 680 microplate reader",
      "conditions": "5.0 × 103 cells per well in 96-well plates, 150 μL of P,N-CD solution, 24 h; 30 μl MTT (5 mg mL−1 in PBS), 4 h; formazan dissolved in 150 μL DMSO; absorbance at 570 nm",
-     "quote": "Briefly, 5.0 × 103 cells (U20S cells and 143B cells) per well were seeded into 96-well cell culture plates and then incubated with a gradient dose of the tested P,N-CD solution (150 μL) for 24 h."
+     "quote": "Briefly, 5.0 × 10^3 cells (U20S cells and 143B cells) per well were seeded into 96-well cell culture plates and then incubated with a gradient dose of the tested P,N-CD solution (150 μL) for 24 h."
     },
     {
      "technique": "confocal fluorescence microscopy",

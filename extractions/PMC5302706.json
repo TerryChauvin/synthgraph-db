@@ -719,7 +719,7 @@
         {
           "property": "selectivity_NO2_vs_NH3_1ppm_200C",
           "value_text": "more than 105 times greater than the response of NH3",
-          "quote": "The response (Equation (1)) of ZnO nanostructure to the effect of NO2 at a temperature of 200 °C is more than 105 times greater than the response of NH3, and more than 106 times greater than that to H2 in the relation of 1 ppm."
+          "quote": "The response (Equation (1)) of ZnO nanostructure to the effect of NO2 at a temperature of 200 °C is more than 10^5 times greater than the response of NH3, and more than 10^6 times greater than that to H2 in the relation of 1 ppm."
         },
         {
           "property": "H2_response_RT",
@@ -880,7 +880,7 @@
         },
         {
           "property": "selectivity_NO2_vs_H2_1ppm_200C",
-          "quote": "The response (Equation (1)) of ZnO nanostructure to the effect of NO2 at a temperature of 200 °C is more than 105 times greater than the response of NH3, and more than 106 times greater than that to H2 in the relation of 1 ppm.",
+          "quote": "The response (Equation (1)) of ZnO nanostructure to the effect of NO2 at a temperature of 200 °C is more than 10^5 times greater than the response of NH3, and more than 10^6 times greater than that to H2 in the relation of 1 ppm.",
           "value_text": "more than 106 times greater than that to H2"
         },
         {

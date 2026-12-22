@@ -1098,7 +1098,7 @@
     },
     {
      "property": "Li_ion_diffusion_coefficient",
-     "quote": "The calculated Li ion diffusion coefficient of the LFS600 is 2.53 × 10−16 cm2·s−1",
+     "quote": "The calculated Li ion diffusion coefficient of the LFS600 is 2.53 × 10^−16 cm2·s−1",
      "value_num": 2.53e-16,
      "unit": "cm2·s−1"
     },

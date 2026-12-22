@@ -1068,12 +1068,12 @@
      "order": 5,
      "action": "deposit",
      "description": "Metallize the source/drain contacts with Ti/Al by electron beam evaporation.",
-     "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10−6 mbar.",
+     "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10^−6 mbar.",
      "parameters": [
       {
        "name": "pressure",
        "value_text": "vacuum ≤10−6 mbar",
-       "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10−6 mbar."
+       "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10^−6 mbar."
       },
       {
        "name": "thickness_ti",
@@ -1092,7 +1092,7 @@
       {
        "type": "electron beam evaporator",
        "detail": null,
-       "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10−6 mbar."
+       "quote": "The s/d contact metallization is performed by electron beam evaporation at vacuum ≤10^−6 mbar."
       }
      ],
      "not_stated": [
@@ -1163,26 +1163,26 @@
      "property": "threshold_voltage_variation",
      "value_num": -5.4,
      "unit": "V",
-     "quote": "0 | −5.4 ± 4.7 | 106–107 | 3.8 ± 3.3 | 4.3 ± 3.9 × 1016",
+     "quote": "0 | −5.4 ± 4.7 | 10^6–10^7 | 3.8 ± 3.3 | 4.3 ± 3.9 × 10^16",
      "value_text": "−5.4 ± 4.7"
     },
     {
      "property": "on_off_current_ratio",
      "value_text": "10^6–10^7",
-     "quote": "0 | −5.4 ± 4.7 | 106–107 | 3.8 ± 3.3 | 4.3 ± 3.9 × 1016"
+     "quote": "0 | −5.4 ± 4.7 | 10^6–10^7 | 3.8 ± 3.3 | 4.3 ± 3.9 × 10^16"
     },
     {
      "property": "field_effect_mobility",
      "value_num": 3.8,
      "unit": "cm2/Vs",
-     "quote": "0 | −5.4 ± 4.7 | 106–107 | 3.8 ± 3.3 | 4.3 ± 3.9 × 1016",
+     "quote": "0 | −5.4 ± 4.7 | 10^6–10^7 | 3.8 ± 3.3 | 4.3 ± 3.9 × 10^16",
      "value_text": "3.8 ± 3.3"
     },
     {
      "property": "free_charge_density",
      "value_text": "4.3 ± 3.9 × 10^16",
      "unit": "/cm3",
-     "quote": "0 | −5.4 ± 4.7 | 106–107 | 3.8 ± 3.3 | 4.3 ± 3.9 × 1016"
+     "quote": "0 | −5.4 ± 4.7 | 10^6–10^7 | 3.8 ± 3.3 | 4.3 ± 3.9 × 10^16"
     },
     {
      "property": "number_of_devices_measured",
@@ -1232,26 +1232,26 @@
      "property": "threshold_voltage_variation",
      "value_num": -20.7,
      "unit": "V",
-     "quote": "20 | −20.7 ± 18 | 105–106 | 2 ± 2 | 8.3 ± 4 × 1016",
+     "quote": "20 | −20.7 ± 18 | 10^5–10^6 | 2 ± 2 | 8.3 ± 4 × 10^16",
      "value_text": "−20.7 ± 18"
     },
     {
      "property": "on_off_current_ratio",
      "value_text": "10^5–10^6",
-     "quote": "20 | −20.7 ± 18 | 105–106 | 2 ± 2 | 8.3 ± 4 × 1016"
+     "quote": "20 | −20.7 ± 18 | 10^5–10^6 | 2 ± 2 | 8.3 ± 4 × 10^16"
     },
     {
      "property": "field_effect_mobility",
      "value_num": 2,
      "unit": "cm2/Vs",
-     "quote": "20 | −20.7 ± 18 | 105–106 | 2 ± 2 | 8.3 ± 4 × 1016",
+     "quote": "20 | −20.7 ± 18 | 10^5–10^6 | 2 ± 2 | 8.3 ± 4 × 10^16",
      "value_text": "2 ± 2"
     },
     {
      "property": "free_charge_density",
      "value_text": "8.3 ± 4 × 10^16",
      "unit": "/cm3",
-     "quote": "20 | −20.7 ± 18 | 105–106 | 2 ± 2 | 8.3 ± 4 × 1016"
+     "quote": "20 | −20.7 ± 18 | 10^5–10^6 | 2 ± 2 | 8.3 ± 4 × 10^16"
     },
     {
      "property": "number_of_devices_measured",
@@ -1296,26 +1296,26 @@
      "property": "threshold_voltage_variation",
      "value_num": -13,
      "unit": "V",
-     "quote": "40 | −13 ± 18 | 105–107 | 0.35 ± 0.3 | 2 ± 1 × 1017",
+     "quote": "40 | −13 ± 18 | 10^5–10^7 | 0.35 ± 0.3 | 2 ± 1 × 10^17",
      "value_text": "−13 ± 18"
     },
     {
      "property": "on_off_current_ratio",
      "value_text": "10^5–10^7",
-     "quote": "40 | −13 ± 18 | 105–107 | 0.35 ± 0.3 | 2 ± 1 × 1017"
+     "quote": "40 | −13 ± 18 | 10^5–10^7 | 0.35 ± 0.3 | 2 ± 1 × 10^17"
     },
     {
      "property": "field_effect_mobility",
      "value_num": 0.35,
      "unit": "cm2/Vs",
-     "quote": "40 | −13 ± 18 | 105–107 | 0.35 ± 0.3 | 2 ± 1 × 1017",
+     "quote": "40 | −13 ± 18 | 10^5–10^7 | 0.35 ± 0.3 | 2 ± 1 × 10^17",
      "value_text": "0.35 ± 0.3"
     },
     {
      "property": "free_charge_density",
      "value_text": "2 ± 1 × 10^17",
      "unit": "/cm3",
-     "quote": "40 | −13 ± 18 | 105–107 | 0.35 ± 0.3 | 2 ± 1 × 1017"
+     "quote": "40 | −13 ± 18 | 10^5–10^7 | 0.35 ± 0.3 | 2 ± 1 × 10^17"
     },
     {
      "property": "number_of_devices_measured",

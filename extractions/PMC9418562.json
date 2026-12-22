@@ -1565,19 +1565,19 @@
      "result": "mobilité d'effet de champ ≈ 1 cm2 V−1 s−1, Vth = 4.9 V",
      "instrument": null,
      "conditions": "ID–VG à VDS = 1 V ; Cox = 11.9 nF cm−2, capacité par unité de surface de l'oxyde de grille de SiO2 de 290 nm d'épaisseur",
-     "quote": "The transfer characteristics ID−VG of the transistor at VDS = 1 V are reported in Fig. 8b. By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10−9 S μm−1), according to the relation , with Cox = 11.9 nF cm−2 being the capacitance per unit area of the 290 nm thick SiO2 gate oxide."
+     "quote": "The transfer characteristics ID−VG of the transistor at VDS = 1 V are reported in Fig. 8b. By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10^−9 S μm−1), according to the relation , with Cox = 11.9 nF cm−2 being the capacitance per unit area of the 290 nm thick SiO2 gate oxide."
     }
    ],
    "outcomes": [
     {
      "property": "field_effect_mobility",
-     "quote": "By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10−9 S μm−1)",
+     "quote": "By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10^−9 S μm−1)",
      "value_num": 1,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "transconductance_gm_over_W",
-     "quote": "By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10−9 S μm−1)",
+     "quote": "By fitting the linear region of this curve, the field effect mobility (μ ≈ 1 cm2 V−1 s−1) was obtained from the slope (gm/W = 1.12 × 10^−9 S μm−1)",
      "value_num": 1.12,
      "unit": "× 10−9 S μm−1"
     },
@@ -1595,12 +1595,12 @@
     },
     {
      "property": "p_type_doping_estimate",
-     "quote": "A p-type doping of MoS2 of 1.85 × 1012 cm−2 was estimated from the difference of the threshold voltages (ΔVth = 24.9 V) measured on FET devices fabricated with MoS2 flakes grown with and without AuNPs",
+     "quote": "A p-type doping of MoS2 of 1.85 × 10^12 cm−2 was estimated from the difference of the threshold voltages (ΔVth = 24.9 V) measured on FET devices fabricated with MoS2 flakes grown with and without AuNPs",
      "value_text": "1.85 × 10^12 cm−2 (exposant aplati en « 1012 » dans le texte source)"
     },
     {
      "property": "threshold_voltage_difference_with_vs_without_AuNP",
-     "quote": "A p-type doping of MoS2 of 1.85 × 1012 cm−2 was estimated from the difference of the threshold voltages (ΔVth = 24.9 V) measured on FET devices fabricated with MoS2 flakes grown with and without AuNPs",
+     "quote": "A p-type doping of MoS2 of 1.85 × 10^12 cm−2 was estimated from the difference of the threshold voltages (ΔVth = 24.9 V) measured on FET devices fabricated with MoS2 flakes grown with and without AuNPs",
      "value_num": 24.9,
      "unit": "V"
     },

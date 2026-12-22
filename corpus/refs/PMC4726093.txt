@@ -10,9 +10,9 @@ The Pd content is 1.2%, 2.6% and 4.2% for the Pd/LSM-1 Pd/LSM-2 and Pd/LSM-3 by 
 Catalyst | BET surface area (m2·g−1) | Pd contenta wt% | Date of H2-TPR (mmol/g)
 T1b (oC) | A1c (mmol/g) | T2b (oC) | A2d (mmol/g) | T3b (oC) | A3d (mmol/g)
 LSM | 15 ± 0.6 | – | – | – | 326/426 | 0.36/2.04 | 782 | 0.47
-Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10−3 | 309 | 0.43 | 765 | 0.47
-Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10−2 | 305 | 0.46 | 766 | 0.47
-Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10−2 | 261 | 0.50 | 766 | 0.47
+Pd/LSM-1 | 19 ± 1.1 | 1.2 | 55 | 7.4 × 10^−3 | 309 | 0.43 | 765 | 0.47
+Pd/LSM-2 | 21 ± 0.8 | 2.6 | 59 | 3.7 × 10^−2 | 305 | 0.46 | 766 | 0.47
+Pd/LSM-3 | 41 ± 1.2 | 4.2 | 59 | 4.3 × 10^−2 | 261 | 0.50 | 766 | 0.47
 ## TEM characterization
 The TEM and elemental micrograph were conducted to investigate the morphology of the Pd/LSM-x using the Pd/LSM-2 as sample displayed in Fig. 2. From Fig. 2a, it is difficult to distinguish the Pd and LSM phase in the low resolution TEM, which may be attributed to their similar contrast in the TEM image and Pd good dispersion on the LSM. In the HRTEM of the Pd/LSM-2 sample given in Fig. 2b, there were clear lattice fringes, revealed that Pd nanoparticles in the catalyst were bound with (100) facets, and (111) facets, and the (100) and (111) fringes in the spherical nanoparticles exhibited periods of 1.94 and 2.28 Å, respectively, as expected for the lattice spacing of face-centered cubic(fcc) Pd[[b38]]. Meanwhile, it is found that the lattice spacings of nanoparticle is 2.63 Å, which are indexed as the (101) plane of tetragonal PdO[[b39]]. The EDX spectrum of the Pd/LSM-2 (Fig. 2c) exhibits the presence of strong signals of La, Sr, Mn, O and Pd elements. The mapping results of the Fig. 2d zone are presented in Fig. 2e–i in which the distributions of La, Sr, Mn, O and Pd elements are the very same. It indicates that the Pd element is evenly dispersed among La, Sr, Mn and O elements. Figure S1 show the results of TEM for the Pd/LSM-1 and Pd/LSM-3, which is similar to that of Pd/LSM-2. Thus, it is difficult to measure accurately the Pd particle size and their distributions based on the above reasons. The particle size Pd species was evaluated in range of 8–20 nm and the mean particle size is about 12 ± 2 nm based the TEM images. TEM results show that the Pd supported on LSM catalysts were successfully synthesized by microwave method, and in which there are metallic Pd and PdO phase.
 ## H2-TPR characterization

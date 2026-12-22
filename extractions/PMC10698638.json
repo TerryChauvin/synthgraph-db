@@ -586,13 +586,13 @@
      "property": "Km_p-NPP_hydrolysis",
      "value_num": 0.7285,
      "unit": "mM",
-     "quote": "CRL@ZIF-8 | 0.7285 | 4.343 × 10−3"
+     "quote": "CRL@ZIF-8 | 0.7285 | 4.343 × 10^−3"
     },
     {
      "property": "Vmax_p-NPP_hydrolysis",
      "value_text": "4.343 × 10−3",
      "unit": "mM min−1",
-     "quote": "CRL@ZIF-8 | 0.7285 | 4.343 × 10−3"
+     "quote": "CRL@ZIF-8 | 0.7285 | 4.343 × 10^−3"
     },
     {
      "property": "relative_activity_after_incubation_at_55_C",
@@ -906,7 +906,7 @@
    "type": "comparaison_branches",
    "route": "CRL@ZIF-8",
    "text": "L'enzyme libre, témoin commercial sans voie, donne Km = 0,0602 mM et Vmax = 3,796 × 10−3 mM min−1 contre 0,7285 mM et 4,343 × 10−3 mM min−1 pour CRL@ZIF-8 (affinité divisée par 12 environ) ; après incubation à 55 °C, la lipase libre garde 31 % de son activité contre 62 % pour CRL@ZIF-8.",
-   "quote": "Free CRL | 0.0602 | 3.796 × 10−3"
+   "quote": "Free CRL | 0.0602 | 3.796 × 10^−3"
   },
   {
    "type": "conclusion_auteurs",

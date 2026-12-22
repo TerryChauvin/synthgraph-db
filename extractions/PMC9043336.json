@@ -973,35 +973,35 @@
      "property": "pseudo_first_order_k1",
      "value_num": 0.057,
      "unit": "min−1",
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "pseudo_first_order_qe1",
      "value_num": 58.21,
      "unit": "mg g−1",
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "pseudo_first_order_R2",
      "value_num": 96.64,
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "pseudo_second_order_k2",
      "value_text": "1.1 × 10−3",
      "unit": "g mg−1 min−1",
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "pseudo_second_order_qe",
      "value_num": 67.23,
      "unit": "mg g−1",
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "pseudo_second_order_R2",
      "value_num": 99.45,
-     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10−3 | 67.23 | 99.45"
+     "quote": "GO2–CTS5 | 0.057 | 58.21 | 96.64 | 1.1 × 10^−3 | 67.23 | 99.45"
     },
     {
      "property": "intraparticle_diffusion_kp1",
@@ -1476,35 +1476,35 @@
      "property": "pseudo_first_order_k1",
      "value_num": 0.061,
      "unit": "min−1",
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "pseudo_first_order_qe1",
      "value_num": 62.55,
      "unit": "mg g−1",
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "pseudo_first_order_R2",
      "value_num": 95.55,
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "pseudo_second_order_k2",
      "value_text": "1.1 × 10−3",
      "unit": "g mg−1 min−1",
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "pseudo_second_order_qe",
      "value_num": 72.31,
      "unit": "mg g−1",
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "pseudo_second_order_R2",
      "value_num": 99.47,
-     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10−3 | 72.31 | 99.47"
+     "quote": "AGO2–CTS5 | 0.061 | 62.55 | 95.55 | 1.1 × 10^−3 | 72.31 | 99.47"
     },
     {
      "property": "intraparticle_diffusion_kp1",

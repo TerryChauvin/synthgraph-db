@@ -1,0 +1,379 @@
+{
+  "nom": "physical_vapor_deposition",
+  "nom_fr": "Dépôt physique en phase vapeur (pulvérisation cathodique, évaporation, ablation laser pulsée)",
+  "famille": "Voies gazeuses sous vide : condensation d'une vapeur produite physiquement",
+  "definition": "Une source solide (cible ou charge) est vaporisée par un moyen physique, sans réaction chimique nécessaire du précurseur : évaporation thermique par effet Joule ou par canon à électrons, pulvérisation par les ions d'un plasma (magnétron DC, RF, pulsé, HiPIMS), ablation par un laser pulsé (PLD). La vapeur traverse une enceinte sous vide ou sous faible pression de gaz et se condense sur un substrat, éventuellement chauffé ou polarisé ; un gaz réactif (O2, N2) permet de former des oxydes ou des nitrures (pulvérisation réactive, PLD sous O2). L'énergie des espèces qui arrivent (de 0,1 eV en évaporation à plusieurs dizaines d'eV en pulvérisation ionisée) et la température réduite du substrat gouvernent la microstructure du film.",
+  "perimetre": "Inclus : évaporation thermique et par faisceau d'électrons (contacts métalliques, couches organiques), pulvérisation DC, RF, pulsée, réactive et HiPIMS, ablation laser pulsée sous vide ou sous gaz, dépôt par arc cathodique, dépôt sous incidence oblique (GLAD), et le recuit post-dépôt qui fait partie de la recette. Exclus : la CVD et la PECVD, où le dépôt vient de la réaction d'un gaz précurseur (chemical_vapor_deposition) ; l'ALD (atomic_layer_deposition) ; l'ablation laser dans un liquide pour produire des colloïdes (laser_ablation) ; la synthèse de poudres dans un plasma ou un arc en volume (plasma_synthesis). Le dépôt d'électrodes ou de contacts pour un dispositif reste une voie PVD rattachée à device_fabrication quand il sert seulement à la mesure.",
+  "etapes_types": [
+    "wash",
+    "etch",
+    "vacuum_deposit",
+    "anneal",
+    "cool"
+  ],
+  "parametres": [
+    {
+      "nom": "pvd_technique",
+      "libelle": "Technique PVD et alimentation (évaporation Joule ou canon à électrons, magnétron DC, RF, pulsé, HiPIMS, PLD, arc)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Les techniques diffèrent d'abord par l'énergie des espèces qui se condensent : moins de 1 eV en évaporation, quelques eV en pulvérisation, beaucoup plus avec une forte ionisation (HiPIMS, arc) ; cette énergie règle la mobilité de surface, la densité, les contraintes et la texture du film. La pulvérisation RF est nécessaire pour une cible isolante, la pulvérisation DC pulsée limite les arcs en mode réactif. Le seul mot « sputtering » ne suffit pas.",
+      "sources": [
+        "R3",
+        "R5",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "target_composition",
+      "libelle": "Cible ou charge source : composition, pureté, forme, densité, fournisseur",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La composition du film suit celle de la cible avec des écarts dus aux rendements de pulvérisation différents, à la diffusion dans le gaz et, en PLD, à la perte d'éléments volatils (Li, Pb, Bi) qu'on compense par un excès dans la cible. La densité de la cible céramique et sa pureté (99,9 contre 99,999 %) influent sur les éclaboussures et les impuretés. Les articles donnent souvent la nature de la cible sans pureté ni taille.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Substrat : nature, orientation cristalline, taille",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Le désaccord de maille et l'orientation du substrat (SrTiO3(001), saphir plan c, Si(100) avec oxyde natif) fixent le mode de croissance (couche par couche, îlots, mixte), l'épitaxie et les contraintes des films ; la nature chimique fixe l'adhérence et les interdiffusions au recuit. Pour un film polycristallin, le substrat amorphe ou métallique change la texture.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_cleaning",
+      "libelle": "Nettoyage et préparation du substrat (solvants, attaque, décapage ionique in situ)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "wash",
+      "justification": "La contamination de surface (hydrocarbures, eau adsorbée, oxyde) gouverne l'adhérence et la nucléation : le manuel de Mattox consacre des chapitres entiers à la surface réelle du substrat, au nettoyage et à l'adhésion. Un décapage ionique in situ ou un traitement thermique sous vide avant dépôt est souvent déterminant pour les films épitaxiés. Cette étape est fréquemment résumée en « nettoyé aux ultrasons ».",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "base_pressure",
+      "libelle": "Pression de base avant dépôt",
+      "unite": "Pa ou mbar",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Le vide résiduel fixe le flux de gaz parasites (H2O, O2, hydrocarbures) incorporés pendant le dépôt : à 10^-4 Pa, une monocouche de gaz résiduel arrive en quelques secondes, d'où l'oxydation de métaux réactifs et des films moins conducteurs. En PLD, les enceintes travaillent typiquement entre 10^-6 et 10^-9 mbar de pression de base. Elle est souvent omise alors que la pression de travail est donnée.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Pression de travail pendant le dépôt (gaz de pulvérisation ou gaz de fond en PLD)",
+      "unite": "Pa ou mbar",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La pression fixe le libre parcours moyen et donc la thermalisation des espèces entre source et substrat : Thornton a ajouté la pression d'argon comme second axe du diagramme de zones, une pression basse donnant des films denses (zone T), une pression haute des colonnes poreuses (zone 1). En PLD, la pression d'oxygène contrôle l'expansion du panache, l'énergie cinétique des espèces, la stœchiométrie en oxygène et le taux de lacunes. Valeurs usuelles : 0,1 à 2 Pa en pulvérisation, 10^-3 à 0,5 mbar d'O2 en PLD d'oxydes.",
+      "sources": [
+        "R3",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Composition du gaz de travail (Ar, Ar/O2, Ar/N2, O2 pur) et pressions partielles",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "En pulvérisation réactive, la fraction de gaz réactif fait basculer la cible du mode métallique (dépôt rapide, film sous-stœchiométrique) au mode empoisonné (dépôt lent, film stœchiométrique), avec une hystérésis qui rend le résultat sensible au chemin suivi. En PLD, la nature du gaz de fond (O2, N2O, Ar) change la chimie du panache. Donner la composition en pressions partielles ou en rapport de débits.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débits des gaz de travail et réactifs",
+      "unite": "sccm",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "À vitesse de pompage donnée, les débits fixent la pression partielle des gaz réactifs et le point de fonctionnement sur la courbe d'hystérésis de la pulvérisation réactive ; deux bâtis à même pression totale peuvent avoir des débits de gaz réactif très différents. Les débits sont nécessaires pour reproduire une stœchiométrie d'oxyde ou de nitrure.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "power",
+      "libelle": "Puissance ou densité de puissance sur la cible (pulvérisation), puissance du canon (évaporation)",
+      "unite": "W ou W/cm2",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La puissance appliquée à la cible fixe le courant ionique, donc la vitesse de dépôt et, avec la tension, l'énergie des atomes pulvérisés ; rapportée à la surface de la cible (W/cm2) elle devient transposable entre bâtis. Une puissance trop élevée fissure les cibles céramiques. La tension et le courant de décharge complètent l'information.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "frequency",
+      "libelle": "Fréquence : impulsions de l'alimentation pulsée ou HiPIMS, taux de répétition du laser en PLD",
+      "unite": "Hz ou kHz",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "En PLD, le taux de répétition (1 à 20 Hz) fixe le temps de relaxation entre deux impulsions et donc la diffusion de surface : il change le mode de croissance et la cristallinité à température égale. En pulvérisation DC pulsée, la fréquence et le rapport cyclique conditionnent la suppression des arcs en mode réactif ; en HiPIMS, ils fixent la puissance de crête et l'ionisation. Le paramètre est souvent omis pour la pulvérisation.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "irradiation",
+      "libelle": "Laser de PLD : type, longueur d'onde, durée d'impulsion",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La longueur d'onde (KrF 248 nm, ArF 193 nm, Nd:YAG 355 nm) fixe la profondeur d'absorption dans la cible et la composition du panache : en ablation nanoseconde à 248 ou 193 nm, le panache contient surtout des espèces atomiques, à 308 nm davantage d'agrégats. La durée d'impulsion (ns ou fs) change le mécanisme d'ablation et la quantité de gouttelettes. Le type de laser est presque toujours donné, la durée d'impulsion moins souvent.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "laser_fluence",
+      "libelle": "Fluence laser sur la cible (et taille du spot)",
+      "unite": "J/cm2",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La fluence (1 à 3 J/cm2 typiquement pour les oxydes) fixe la quantité ablatée par impulsion, l'énergie cinétique des espèces et le transfert stœchiométrique : sous le seuil, l'évaporation est sélective, bien au-dessus, les éclaboussures augmentent. Elle dépend de l'énergie par impulsion et de la surface du spot, cette dernière étant la donnée la plus souvent omise. L'énergie par impulsion seule ne suffit pas.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du substrat pendant le dépôt",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Le rapport de la température du substrat à la température de fusion du matériau déposé (température homologue) est l'axe principal des diagrammes de zones : en dessous d'environ 0,3 Tm, croissance colonnaire poreuse dominée par l'ombrage ; au-delà, diffusion de surface puis de volume et grains équiaxes. Pour l'épitaxie d'oxydes par PLD, 500 à 800 °C sont usuels. Préciser si la valeur est celle du chauffage ou une mesure au substrat (pyromètre, thermocouple), qui diffèrent souvent de 50 à 100 °C.",
+      "sources": [
+        "R3",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "distance",
+      "libelle": "Distance cible-substrat",
+      "unite": "cm",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Avec la pression, la distance fixe le nombre de collisions subies par les espèces (produit pression × distance), donc leur énergie à l'arrivée ; elle fixe aussi la vitesse de dépôt et l'uniformité d'épaisseur. En PLD, la position du substrat par rapport à la longueur du panache (4 à 8 cm) change la stœchiométrie. Elle manque souvent dans les articles.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_bias",
+      "libelle": "Polarisation du substrat",
+      "unite": "V",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "Une tension négative appliquée au substrat accélère les ions vers le film en croissance : le bombardement densifie le film, change la texture et les contraintes résiduelles, et peut provoquer de la repulvérisation. Le rapport du flux d'ions au flux d'atomes, réglé par la polarisation et la configuration du magnétron (équilibré ou non), est l'un des axes des diagrammes de structure étendus. Souvent non précisé, ce qui laisse supposer un substrat flottant ou à la masse.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "deposition_angle",
+      "libelle": "Angle d'incidence du flux et rotation du substrat",
+      "unite": "° et tr/min",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "Sous incidence oblique, l'ombrage produit des colonnes inclinées et des films très poreux (dépôt sous angle rasant, structures sculptées) ; la rotation du substrat moyenne les gradients d'épaisseur et de composition en co-dépôt. Les deux sont nécessaires pour reproduire l'uniformité ou une nanostructure volontaire.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "target_presputtering",
+      "libelle": "Prépulvérisation de la cible (durée, conditions, cache fermé)",
+      "unite": "min",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "La prépulvérisation, cache fermé, retire la couche oxydée ou contaminée de la cible et amène la décharge dans un état stable avant d'ouvrir sur le substrat ; en mode réactif, elle fixe l'état d'empoisonnement de départ, donc le point de l'hystérésis où l'on dépose. Elle est souvent omise, ce qui rend les premiers nanomètres du film différents du reste.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "deposition_rate",
+      "libelle": "Vitesse de dépôt (mesurée par microbalance à quartz ou déduite de l'épaisseur)",
+      "unite": "nm/s ou Å/s",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "La vitesse de dépôt fixe le temps dont disposent les adatomes pour diffuser avant d'être recouverts et le taux d'incorporation des gaz résiduels ; en évaporation de métaux de contact on vise 0,1 à 1 Å/s, en pulvérisation quelques nm/min. Elle permet aussi de convertir une durée en épaisseur. Elle n'apparaît jamais dans les 50 extractions v2 (0 citée sur 7 étapes), ce qui en fait un manque systématique.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "thickness",
+      "libelle": "Épaisseur déposée et méthode de mesure",
+      "unite": "nm",
+      "niveau": "essentiel",
+      "etape": "vacuum_deposit",
+      "justification": "Les propriétés des films minces (résistivité, bande interdite, contraintes, magnétisme) varient avec l'épaisseur, et la microstructure évolue avec elle (zones des diagrammes en fonction de l'épaisseur nette). Préciser si l'épaisseur est une consigne de la microbalance (densité et facteur d'outillage) ou une mesure après dépôt (profilomètre, ellipsométrie, réflectivité X). Pour un empilement, donner l'épaisseur de chaque couche.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de dépôt ou nombre d'impulsions laser",
+      "unite": "min ou impulsions",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "La durée (ou, en PLD, le nombre d'impulsions) avec la vitesse de dépôt donne l'épaisseur ; elle fixe aussi l'échauffement du substrat par le plasma en pulvérisation longue. Elle sert de contrôle quand l'épaisseur n'est pas mesurée.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dimension",
+      "libelle": "Masque et géométrie (taille de la cible, ouverture du masque, surface déposée)",
+      "unite": "mm",
+      "niveau": "recommande",
+      "etape": "vacuum_deposit",
+      "justification": "La taille de la cible est nécessaire pour convertir une puissance en densité de puissance ; l'ouverture du masque d'ombrage fixe la surface active des électrodes et donc les densités de courant calculées ensuite. Les deux sont souvent absentes.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du recuit post-dépôt",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "anneal",
+      "justification": "Beaucoup de films déposés à basse température sont amorphes ou sous-stœchiométriques et ne cristallisent qu'au recuit ; la température de recuit fixe la phase, la taille de grain et les interdiffusions avec le substrat. Elle doit être donnée avec la durée et la rampe, qui conditionnent la fissuration par dilatation différentielle.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère du recuit post-dépôt (O2, air, N2, forming gas, vide)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "anneal",
+      "justification": "Pour les oxydes, le recuit ou le refroidissement sous forte pression d'oxygène remplit les lacunes d'oxygène, qui changent la conductivité, le magnétisme ou les propriétés supraconductrices ; sous vide ou sous gaz réducteur on les crée volontairement. L'atmosphère du recuit doit être donnée avec sa pression.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement après dépôt ou recuit (vitesse, atmosphère)",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Un refroidissement lent sous O2 (souvent sous plusieurs centaines de mbar en PLD) fixe la teneur en oxygène finale des oxydes ; un refroidissement rapide limite les interdiffusions mais peut fissurer le film par dilatation différentielle. Il est rarement décrit au-delà de « refroidi à l'ambiante ».",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Mattox D. M., Handbook of Physical Vapor Deposition (PVD) Processing, 2e édition, William Andrew (Elsevier), 2010.",
+      "doi": "10.1016/C2009-0-18800-1",
+      "url": "https://www.sciencedirect.com/book/monograph/9780815520375/handbook-of-physical-vapor-deposition-pvd-processing",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Manuel de référence de la PVD : surfaces réelles du substrat et leur modification, environnement sous vide et vide résiduel, plasma basse pression, évaporation, pulvérisation, arc, dépôt assisté par ions, croissance atomistique, adhésion et nettoyage."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Kelly P. J., Arnell R. D., Magnetron sputtering: a review of recent developments and applications, Vacuum 56, 159-172, 2000.",
+      "doi": null,
+      "url": "http://staff.ustc.edu.cn/~fuzp/course/paper/Magnetron%20sputtering-a%20review%20of%20recent%20developments.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue très citée de la pulvérisation magnétron : magnétrons non équilibrés et rapport ions/atomes, pulvérisation réactive et empoisonnement de la cible, DC pulsé (fréquence, temps inverse) contre les arcs, modèles de zones de structure. DOI non affiché sur la page consultée."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Anders A., A structure zone diagram including plasma-based deposition and ion etching, Thin Solid Films, 2010 (prépublication LBNL 2009).",
+      "doi": null,
+      "url": "https://www.osti.gov/servlets/purl/974538",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Historique et extension des diagrammes de zones (Movchan-Demchishin, Thornton qui ajoute la pression d'argon) avec la température homologue généralisée, le flux d'énergie cinétique normalisé et l'épaisseur nette ; discute la traduction des paramètres primaires (pression, distance, courant) en paramètres de croissance."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Shepelin N. A., Tehrani Z. P., Ohannessian N., Schneider C. W., Pergolesi D., Lippert T., A practical guide to pulsed laser deposition, Chemical Society Reviews 52(7), 2294-2321, 2023.",
+      "doi": "10.1039/d2cs00938b",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068590/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Guide pratique de la PLD : pression de base (10^-6 à 10^-9 mbar), effets de la longueur d'onde, de la fluence, du taux de répétition, de la pression et de la nature du gaz de fond, de la température et du contact thermique du substrat sur la croissance et la stœchiométrie. Un correctif de 2026 (doi 10.1039/d6cs90021f) rectifie d'un facteur 100 les libres parcours moyens de la figure 3."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Anders A., Energetic or not energetic: considerations for fabricating nanostructures by physical vapor deposition, Lawrence Berkeley National Laboratory, 2005.",
+      "doi": null,
+      "url": "https://eta-publications.lbl.gov/sites/default/files/view.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Propose de classer les procédés PVD par l'énergie des espèces qui forment le film plutôt que par le mode de vaporisation ; évaporation et pulvérisation à haute pression donnent des colonnes poreuses, utilisées avec substrats inclinés et mobiles pour les structures sculptées. Texte de conférence, pas d'article à DOI identifié."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

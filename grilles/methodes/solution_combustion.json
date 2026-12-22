@@ -1,0 +1,304 @@
+{
+  "nom": "solution_combustion",
+  "nom_fr": "Synthèse par combustion en solution (auto-combustion)",
+  "famille": "Voies réactives auto-entretenues en phase condensée",
+  "definition": "Une solution aqueuse (ou un gel) contenant des sels oxydants, presque toujours des nitrates métalliques, et un combustible organique (urée, glycine, acide citrique, hydrazides) est chauffée : l'eau s'évapore, un gel se forme, puis une réaction redox exothermique s'amorce vers 150–300 °C et s'auto-entretient en quelques secondes. Les températures de flamme atteignent 1000–1500 °C, mais brièvement, et l'abondant dégagement gazeux (N2, CO2, H2O) produit des poudres d'oxydes volumineuses, nanocristallines et poreuses ; selon le rapport combustible/oxydant on obtient aussi des métaux ou des phases réduites.",
+  "perimetre": "Inclus : combustion en volume dans un four préchauffé ou sur plaque chauffante, mode autopropagé, combustion assistée par micro-ondes, voies glycine-nitrate, urée-nitrate, citrate-nitrate (« sol-gel auto-combustion »), combustibles mélangés, ajout de nitrate d'ammonium. Exclus : une résine citrate ou Pechini décomposée progressivement sans inflammation relève de sol_gel ; la combustion à l'état solide de poudres (SHS) n'est pas couverte ; la pyrolyse de gouttelettes en flamme relève de spray_pyrolysis. La calcination éventuelle après combustion se décrit avec la grille thermal_treatment.",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "adjust_ph",
+    "stir",
+    "evaporate",
+    "combust",
+    "cool",
+    "grind",
+    "calcine"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Sels oxydants (nitrates hydratés, nitrate d'ammonium cérique…) et leur hydratation",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le nitrate est l'oxydant de la réaction ; sa nature (nitrate simple, nitrate d'ammonium cérique) et son nombre d'eaux d'hydratation fixent la valence oxydante apportée, la température d'amorçage et l'eau à évaporer. Kang et al. obtiennent des CeO2 différents avec le nitrate de cérium et le nitrate d'ammonium cérique. Un sel noté sans hydratation fausse le calcul du rapport combustible/oxydant.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fuel_identity",
+      "libelle": "Combustible (urée, glycine, acide citrique, hydrazine, combustibles mélangés)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le combustible joue trois rôles : réducteur, complexant des cations (glycine et acide citrique gardent les cations en solution et évitent leur ségrégation) et source de gaz. Il fixe la température d'inflammation, la température adiabatique et le volume de gaz : à φ égal, la glycine brûle plus chaud que l'acide citrique et donne des surfaces spécifiques plus faibles. Chick et al. obtiennent avec la glycine des poudres plus homogènes et moins carbonées qu'avec le citrate amorphe.",
+      "sources": [
+        "R1",
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fuel_to_oxidizer_ratio",
+      "libelle": "Rapport combustible / oxydant φ (et méthode de calcul : valences de Jain)",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "φ = 1 correspond à la stœchiométrie où l'oxygène de l'air n'est pas nécessaire ; φ < 1 (pauvre) ou φ > 1 (riche) change la température de combustion, le volume de gaz et l'atmosphère locale. Varma et al. montrent pour le système nitrate de fer-glycine que la température adiabatique varie de 600 à 1200 K avec φ et que les phases d'équilibre changent ; en milieu riche, on peut obtenir des métaux (Ni au lieu de NiO). Il faut la valeur, la convention (valences totales oxydantes et réductrices) et les quantités qui la fondent, car les articles utilisent des définitions différentes.",
+      "sources": [
+        "R1",
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_ammonium_nitrate_metal",
+      "libelle": "Oxydant supplémentaire (nitrate d'ammonium) : rapport au nitrate métallique",
+      "unite": "mol/mol",
+      "niveau": "recommande",
+      "etape": "mix",
+      "justification": "Le nitrate d'ammonium sert d'agent générateur de gaz et d'oxydant d'appoint : il augmente le volume de gaz et peut abaisser la taille des cristallites, ou au contraire élever la température. Kang et al. obtiennent un CeO2 de 7,9 nm avec un rapport nitrate d'ammonium/nitrate métallique de 4 ; Mimani et Patil l'ajoutent pour faire brûler la glycine avec l'aluminium. Sa quantité doit être donnée.",
+      "sources": [
+        "R4",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Quantité d'eau de la solution (concentration en cations)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "L'eau absorbe une partie de la chaleur de réaction : Varma et al. montrent que sa quantité influence à la fois la température de combustion et la phase (Fe3O4 ou Fe2O3 dans le même système). Une solution plus diluée met aussi plus de temps à former le gel. Le volume d'eau est souvent omis (« dissolved in a minimum amount of water »).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH de la solution (ajusté à l'ammoniaque pour les citrates)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "adjust_ph",
+      "justification": "Le pH conditionne la complexation des cations par le combustible (acide citrique déprotoné) et donc l'homogénéité du gel ; l'ammoniaque ajoutée change aussi le bilan redox. Carlos et al. soulignent que le choix d'un combustible acide ou basique sert à régler le pH et l'interaction avec les cations.",
+      "sources": [
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Formation du gel : température et durée d'évaporation avant combustion",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "evaporate",
+      "justification": "Une évaporation lente à 80–100 °C forme un gel visqueux homogène ; une évaporation rapide peut laisser cristalliser des sels séparés ou déclencher une combustion partielle. La teneur en eau résiduelle au moment de l'inflammation module la température atteinte. Ces conditions sont souvent résumées par « heated until a gel formed ».",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_mode",
+      "libelle": "Mode d'amorçage (four préchauffé, plaque chauffante, micro-ondes, inflammation locale)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "combust",
+      "justification": "L'amorçage dans un four préchauffé (combustion en volume, tout le gel à la fois) et sur plaque chauffante (front autopropagé depuis le fond) ne donnent pas les mêmes températures maximales ni les mêmes durées ; le micro-ondes chauffe dans la masse. Varma et al. décrivent ces modes ; des études comparatives rapportent des surfaces spécifiques nettement plus faibles en micro-ondes. Le mode doit être explicite.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du four ou de la plaque à l'amorçage",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "combust",
+      "justification": "Typiquement 300 à 600 °C : une température plus haute accélère la déshydratation et l'inflammation, et le produit reste plus longtemps chaud après la combustion, ce qui fait croître les cristallites et réduit la surface. Il faut la consigne et, si possible, le moment d'introduction (four déjà chaud ou montée depuis l'ambiante).",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "combustion_mode",
+      "libelle": "Régime observé (flamme ou couvant, explosif, durée de la combustion)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "combust",
+      "justification": "Le régime observé renseigne sur la température atteinte : Mimani et Patil décrivent une combustion couvante sans flamme avec la glycine et le nitrate d'ammonium, Chick et al. une combustion rapide avec flamme à 1100–1450 °C. Rapporter le régime et la durée permet au lecteur de vérifier qu'il a reproduit la réaction et non une simple décomposition.",
+      "sources": [
+        "R6",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "combustion_temperature",
+      "libelle": "Température maximale mesurée pendant la combustion (thermocouple, pyromètre)",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "combust",
+      "justification": "La température réelle de la réaction, mesurée et non calculée, explique la cristallinité, la taille des cristallites et le carbone résiduel ; Mukasyan et al. et Varma et al. la mesurent par thermocouple dans le gel. Elle est rarement rapportée, alors que la température adiabatique calculée surestime souvent la réalité à cause des pertes.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass",
+      "libelle": "Taille du lot (masse de précurseurs, volume de solution)",
+      "unite": "g",
+      "niveau": "recommande",
+      "etape": "combust",
+      "justification": "Les pertes de chaleur relatives diminuent quand le lot grossit : la température atteinte et donc la taille des cristallites changent avec l'échelle. Chick et al. brûlent environ 40 mL de solution à la fois et mettent en garde contre les quantités plus grandes ou confinées. La taille du lot est aussi une donnée de sécurité.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Récipient (matériau, volume, forme, couvert ou non)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "combust",
+      "justification": "Le récipient (bécher en acier inoxydable, creuset en porcelaine ou en alumine, plat en Pyrex) fixe les pertes thermiques, la projection de la mousse et une éventuelle contamination ; un récipient trop petit déborde et perd du produit. Les dégagements de NOx et les projections imposent une hotte : c'est aussi une donnée de sécurité.",
+      "sources": [
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère de combustion (air, inerte)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "combust",
+      "justification": "En combustion pauvre ou stœchiométrique sous air, l'oxygène extérieur participe ; sous inerte ou en milieu riche, on peut stabiliser des métaux ou des oxydes réduits. Varma et al. discutent l'effet de l'oxygène de l'air sur l'équilibre ; l'atmosphère est implicite (air) dans presque tous les articles.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "residual_carbon",
+      "libelle": "Carbone résiduel du produit brut (analyse CHN, ATG)",
+      "unite": "% massique",
+      "niveau": "recommande",
+      "etape": "collect",
+      "justification": "Une combustion riche en combustible laisse du carbone qui colore la poudre, fausse la composition et peut réduire le produit à la calcination suivante ; Chick et al. comparent le carbone résiduel des voies glycine-nitrate et citrate. Sa mesure permet de décider si une calcination est nécessaire.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Broyage de la mousse après combustion (moyen, durée)",
+      "unite": "min",
+      "niveau": "recommande",
+      "etape": "grind",
+      "justification": "La mousse friable est presque toujours broyée au mortier ; ce broyage change la taille des agglomérats mesurée et la surface accessible, sans toucher aux cristallites. Il est rarement décrit au-delà de « ground ».",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Varma A., Mukasyan A. S., Rogachev A. S., Manukyan K. V., Solution combustion synthesis of nanoscale materials, Chemical Reviews 116 (2016) 14493–14586.",
+      "doi": "10.1021/acs.chemrev.6b00279",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.6b00279",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence de la méthode : thermodynamique et cinétique des solutions réactives, rôle de φ et de la quantité d'eau sur la température et les phases (Fe2O3 ou Fe3O4), modes de chauffage (plaque, four préchauffé), mécanismes. Sert de fond pour la grille ; aucun handbook en accès libre n'a été trouvé."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "Chick L. A., Pederson L. R., Maupin G. D., Bates J. L., Thomas L. E., Exarhos G. J., Glycine-nitrate combustion synthesis of oxide ceramic powders, Materials Letters 10 (1990) 6–12.",
+      "doi": "10.1016/0167-577X(90)90003-5",
+      "url": "https://www.sciencedirect.com/science/article/pii/0167577X90900035",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Article fondateur du procédé glycine-nitrate : auto-inflammation vers 180 °C, flamme à 1100–1450 °C, comparaison avec le citrate amorphe (homogénéité, carbone résiduel, taille). Accès gratuit indiqué par l'éditeur (« complimentary access »)."
+    },
+    {
+      "id": "R3",
+      "type": "article_effet",
+      "citation": "Mukasyan A. S., Epstein P., Dinka P., Solution combustion synthesis of nanomaterials, Proceedings of the Combustion Institute 31 (2007) 1789–1795.",
+      "doi": "10.1016/j.proci.2006.07.052",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Modes de combustion (volume, autopropagé) et mesure des profils de température dans les solutions réactives. DOI relevé dans la bibliographie d'un article en accès libre (PMC10446917)."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Kang W., Ozgur D. O., Varma A., Solution combustion synthesis of high surface area CeO2 nanopowders for catalytic applications: reaction mechanism and properties, ACS Applied Nano Materials 1 (2018) 675–685.",
+      "doi": "10.1021/acsanm.7b00154",
+      "url": "https://pubs.acs.org/doi/suppl/10.1021/acsanm.7b00154/suppl_file/an7b00154_si_001.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Étude systématique de l'oxydant (nitrate de cérium, nitrate d'ammonium cérique), du combustible (glycine, hydrazine), de φ (0,5–3) et du nitrate d'ammonium sur la température, les gaz, la taille des cristallites et la surface."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Carlos E., Martins R., Fortunato E., Branquinho R., Solution combustion synthesis: towards a sustainable approach for metal oxides, Chemistry – A European Journal 26 (2020) 9099–9125.",
+      "doi": "10.1002/chem.202000678",
+      "url": "https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.202000678",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Revue des paramètres critiques (type de combustible, rapport φ selon Jain et al. 1981, pH, combustion des films minces) ; utile pour la convention de calcul de φ."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Mimani T., Patil K. C., Solution combustion synthesis of nanoscale oxides and their composites, Materials Physics and Mechanics 4 (2001) 134–137.",
+      "doi": null,
+      "url": "https://www.ipme.ru/e-journals/MPM/no_2401/mimani/mimani.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Protocoles nitrate-nitrate d'ammonium-glycine dans un four préchauffé à 400 °C, combustion couvante, rôle de l'oxydant supplémentaire pour l'alumine, comparaison glycine-urée sur la surface."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Masse de produit récupérée et rendement",
+      "unite": "g",
+      "justification": "La combustion projette une partie du produit hors du récipient ; la masse récupérée comparée à la masse théorique d'oxyde indique ces pertes et la présence de résidus. Rarement donnée, elle est enregistrée comme résultat `yield`.",
+      "sources": [
+        "R2"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

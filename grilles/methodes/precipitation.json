@@ -1,0 +1,392 @@
+{
+  "nom": "precipitation",
+  "nom_fr": "Précipitation (un seul cation)",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Formation d'un solide peu soluble (hydroxyde, oxyde hydraté, oxyde, carbonate, oxalate, phosphate, sulfure) à partir d'une solution d'un seul cation métallique, en créant une sursaturation par ajout d'un agent précipitant, par variation du pH, par génération lente du précipitant dans la solution (hydrolyse de l'urée, hydrolyse forcée à chaud) ou par ajout d'un antisolvant. La taille, la forme et la phase résultent de la compétition entre nucléation, croissance, agrégation et mûrissement (modèle de LaMer et ses critiques). Le domaine usuel va de l'ambiante à environ 100 °C, à pression atmosphérique, en récipient ouvert ; les produits sont des poudres, souvent calcinées ensuite pour obtenir l'oxyde.",
+  "perimetre": "Inclus : précipitation directe ou inverse par une base, un carbonate, un oxalate, un phosphate ou un sulfure ; précipitation homogène (urée, hexaméthylènetétramine) et hydrolyse forcée en récipient ouvert ; précipitation par antisolvant d'un solide moléculaire ou ionique. Exclus : plusieurs cations dans la phase visée (coprecipitation ; un dopant de quelques % reste ici si les auteurs ne parlent pas de coprécipitation, point à trancher), réduction en métal (chemical_reduction), hydrolyse-condensation d'alcoxydes avec gel (sol_gel), chauffage en autoclave fermé au-dessus de 100 °C (hydrothermal), croissance sur un substrat immergé (chemical_bath_deposition), réactif ou solvant d'origine biologique (green_synthesis). La calcination qui suit relève de l'action calcine (méthode thermal_treatment) et de sa propre grille.",
+  "etapes_types": [
+    "dissolve",
+    "add",
+    "adjust_ph",
+    "stir",
+    "age",
+    "centrifuge",
+    "filter",
+    "wash",
+    "dry"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Sel métallique (nature, contre-ion, hydratation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le contre-ion (chlorure, nitrate, sulfate, acétate) complexe plus ou moins le cation en solution et s'adsorbe ou s'incorpore dans le précipité : il change la vitesse d'hydrolyse, la phase (akaganéite β-FeOOH en milieu chlorure contre goethite ou hématite en milieu nitrate) et la forme des particules. L'état d'hydratation (FeCl3·6H2O contre FeCl3 anhydre) fixe la quantité réelle de cation pesée. Les articles donnent souvent le nom du sel sans son hydratation, ce qui rend la concentration molaire incertaine.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté et fournisseur des réactifs",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "À faible concentration, des impuretés (autres cations, silicate du verre, poussières) servent de germes hétérogènes ou d'inhibiteurs de croissance et modifient la distribution de tailles, ce que les travaux sur les colloïdes monodisperses ont montré en filtrant les solutions avant précipitation. Les sels hygroscopiques (nitrates, chlorures de fer) changent de titre au stockage. La pureté et le fournisseur sont souvent donnés en bloc dans la partie Matériels ; il faut les rattacher à chaque réactif.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du cation métallique",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La concentration du cation fixe, avec celle du précipitant, la sursaturation atteinte au mélange : une forte sursaturation favorise une nucléation abondante et de petites particules, une faible sursaturation une croissance lente et des cristaux plus gros ou plus réguliers. Les préparations de colloïdes monodisperses travaillent souvent en dessous de 10⁻² mol/L, les préparations de poudres entre 0,1 et 1 mol/L. Les articles donnent souvent une masse sans le volume, ou l'inverse.",
+      "sources": [
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant (eau, mélange eau-alcool, antisolvant)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La constante diélectrique et la solvatation du solvant changent la solubilité du précipité, donc la sursaturation, ainsi que la vitesse d'hydrolyse et la charge de surface des particules : l'ajout d'éthanol à l'eau abaisse la solubilité et réduit souvent la taille. Pour une précipitation par antisolvant, la nature et la proportion de l'antisolvant sont le paramètre principal. Le type d'eau (distillée, déionisée, résistivité) est rarement précisé alors que les ions résiduels jouent sur l'agrégation.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "volume",
+      "libelle": "Volume réactionnel (échelle du lot)",
+      "unite": "mL",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Avec la concentration, le volume donne la quantité de matière et l'échelle du lot ; or le temps de mélange croît avec le volume, si bien qu'un protocole transposé de 50 mL à 1 L à même vitesse d'ajout ne donne pas la même distribution de tailles. Il permet aussi de calculer un rendement. Les articles qui donnent masses et concentrations omettent parfois le volume total après ajout du précipitant.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precipitant_agent",
+      "libelle": "Agent précipitant (nature)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Le précipitant décide du solide formé : une base forte (NaOH, KOH) donne un hydroxyde ou un oxyde hydraté ; l'ammoniaque peut complexer le cation (Cu, Zn, Ni, Co) et redissoudre une partie du précipité ; un carbonate, un oxalate ou un phosphate donnent le sel correspondant, de décomposition thermique différente ; l'urée ou l'hexaméthylènetétramine libèrent la base lentement à chaud (précipitation homogène) et donnent des particules plus uniformes. Le cation du précipitant (Na⁺, K⁺, NH₄⁺) peut rester dans le solide s'il est mal lavé.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration de la solution de précipitant",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "La concentration du précipitant règle la sursaturation locale au point d'ajout : une goutte de NaOH 5 mol/L crée un pic de sursaturation bien plus fort qu'une goutte à 0,1 mol/L, d'où une nucléation locale et des particules plus petites ou agrégées. Pour l'urée, c'est la concentration initiale avec la température qui fixe la vitesse de libération de la base. Elle manque souvent quand l'auteur écrit « NaOH a été ajouté jusqu'à pH 10 ».",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Rapport molaire précipitant / cation (par exemple OH/M)",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Le rapport précipitant sur cation dit si la précipitation est partielle, stœchiométrique ou en excès : un défaut de base laisse des sels basiques (hydroxychlorures, hydroxynitrates) au lieu de l'hydroxyde, un excès peut redissoudre un hydroxyde amphotère (Zn, Al) en zincate ou aluminate. C'est la grandeur qui permet de comparer des protocoles écrits en concentrations différentes ; elle se calcule si les deux quantités sont données, ce qui n'est pas toujours le cas.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre d'ajout (directe : précipitant dans le sel ; inverse : sel dans le précipitant)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "En précipitation directe, le pH monte progressivement et le solide traverse des domaines où se forment des sels basiques ou des phases intermédiaires ; en précipitation inverse, le cation arrive dans un milieu déjà basique, la sursaturation reste forte et les particules sont plus petites et plus homogènes. Deux protocoles aux mêmes quantités mais à ordre inverse peuvent donner des phases différentes. L'ordre est souvent implicite dans la phrase et doit être lu avec soin.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_mode",
+      "libelle": "Mode d'ajout (goutte à goutte, en une fois, pousse-seringue, burette)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Un ajout en une fois produit une seule bouffée de nucléation (séparation de la nucléation et de la croissance au sens de LaMer) ; un ajout goutte à goutte prolonge la nucléation et élargit en général la distribution de tailles, mais limite la sursaturation locale. Le mode d'ajout est le réglage le plus souvent cité seul, sans débit chiffré.",
+      "sources": [
+        "R4",
+        "R5",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_rate",
+      "libelle": "Débit d'ajout du précipitant",
+      "unite": "mL/min",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Le débit fixe la vitesse de génération de la sursaturation et donc le rapport entre nucléation et croissance ; à débit élevé et agitation faible, des gradients de pH locaux créent des particules de tailles différentes. Il n'est chiffré que lorsqu'un pousse-seringue ou une pompe est utilisé ; « goutte à goutte » reste qualitatif (une goutte vaut environ 0,05 mL).",
+      "sources": [
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH de précipitation (consigne ou final)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "Le pH fixe la spéciation du cation (complexes hydroxo, oxo), la solubilité du solide, la charge de surface par rapport au point de charge nulle (donc l'agrégation) et souvent la phase obtenue (par exemple Cu(OH)2 ou CuO, goethite ou ferrihydrite). Il faut savoir s'il s'agit d'une consigne maintenue, du pH final ou du pH initial, et à quelle température il a été mesuré ; les articles le donnent souvent sans dire si l'électrode était étalonnée ni à quel moment il a été lu.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de précipitation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "La température change la solubilité, la vitesse d'hydrolyse et de condensation et la phase stable : à température ambiante, de nombreux cations donnent des hydroxydes amorphes ou des oxyhydroxydes, alors qu'au-dessus de 60–80 °C la déshydratation in situ peut donner directement l'oxyde (ZnO, CuO). En précipitation homogène par l'urée, la température (souvent 80–95 °C) commande la vitesse de libération de la base. « Température ambiante » sans valeur est fréquent et laisse un écart de 15 à 30 °C.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Vitesse et mode d'agitation pendant l'ajout",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "stir",
+      "justification": "L'agitation règle le micromélange au point d'ajout : faible, elle laisse des zones de sursaturation élevée et une nucléation hétérogène dans le réacteur ; forte, elle homogénéise mais peut favoriser l'agrégation par collisions. Le type d'agitateur (barreau magnétique, pale) compte autant que la vitesse. Les articles écrivent « sous agitation vigoureuse » sans valeur dans plus de la moitié des cas.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère au-dessus de la solution",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "stir",
+      "justification": "Pour un cation oxydable (Fe²⁺, Mn²⁺, Co²⁺) l'oxygène dissous change l'état d'oxydation et donc la phase ; pour un hydroxyde basique, le CO2 de l'air introduit des carbonates. Une purge à l'azote ou l'argon est alors un paramètre essentiel ; pour un cation stable à l'air elle n'est que recommandée. Les articles l'omettent presque toujours quand ils travaillent à l'air.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "growth_modifier",
+      "libelle": "Additif de croissance (tensioactif, polymère, complexant) et sa quantité",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Un tensioactif (CTAB, SDS), un polymère (PVP, PEG) ou un complexant (citrate, EDTA) s'adsorbe sur certaines faces ou complexe le cation, ralentit la croissance, oriente la forme et stabilise contre l'agrégation. Quand il est présent, sa nature et sa concentration deviennent essentielles pour reproduire la morphologie. Il est parfois ajouté sans masse ni concentration.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ionic_strength",
+      "libelle": "Force ionique ou électrolyte de fond",
+      "unite": "mol/L",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "La force ionique écrante la double couche électrique des particules : au-delà d'environ 0,1 mol/L de sel, la répulsion électrostatique devient faible et les nanoparticules primaires s'agrègent, ce qui change la taille apparente et la porosité de la poudre. Elle résulte souvent des contre-ions apportés par les réactifs, rarement d'un sel ajouté volontairement ; elle se calcule si les quantités sont toutes données.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de vieillissement (mûrissement) du précipité dans ses eaux mères",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "Pendant le vieillissement, les petites particules se dissolvent au profit des grosses (mûrissement d'Ostwald), les phases métastables (amorphes, ferrihydrite) se transforment par dissolution-reprécipitation et la cristallinité augmente. Une heure ou vingt-quatre heures de vieillissement peuvent donner des tailles et des phases différentes. Les articles disent souvent « laissé reposer une nuit », ce qui doit être noté tel quel.",
+      "sources": [
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de vieillissement",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "La vitesse de mûrissement et de transformation de phase croît fortement avec la température : un vieillissement à 60–90 °C accomplit en quelques heures ce qu'un vieillissement à l'ambiante fait en plusieurs jours. Elle est souvent identique à la température de précipitation mais doit être confirmée, car beaucoup de protocoles laissent refroidir avant le repos.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "separation_mode",
+      "libelle": "Mode de séparation du solide (centrifugation, filtration, décantation)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "Le mode de séparation sélectionne une partie de la population : une centrifugation douce ou une filtration sur une membrane donnée perd les plus fines particules, ce qui change la taille moyenne et le rendement. Pour la centrifugation, la vitesse (ou mieux l'accélération en g), la durée et le rotor sont utiles ; pour la filtration, le seuil du filtre.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Solvant de lavage",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage à l'eau retire les sels solubles (NaNO3, NaCl, NH4Cl) qui sinon fondent, se décomposent ou dopent le solide à la calcination ; un dernier lavage à l'éthanol ou à l'acétone réduit l'agrégation dure au séchage par diminution de la tension capillaire. Le solvant est presque toujours donné, le volume et le nombre de lavages moins souvent.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_endpoint",
+      "libelle": "Critère de fin de lavage (nombre de lavages, pH neutre, conductivité, test aux ions)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Un nombre fixe de lavages ne garantit pas la même pureté d'un lot à l'autre ; un critère mesuré (pH neutre du filtrat, conductivité inférieure à un seuil, absence de précipité au nitrate d'argent pour les chlorures) le fait. Les ions résiduels changent la cristallisation à la calcination et la surface spécifique. Les articles donnent rarement ce critère.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de séchage",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "dry",
+      "justification": "Le séchage n'est pas neutre pour un hydroxyde : Cu(OH)2 se déshydrate en CuO dès 60–80 °C, certains oxyhydroxydes perdent leur eau de structure vers 100–150 °C, et un séchage rapide provoque une agrégation dure. Le mode (étuve, vide, lyophilisation) et la durée complètent l'information ; la température est la plus souvent donnée, le mode le moins souvent.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "drying_mode",
+      "libelle": "Mode de séchage (étuve à l'air, sous vide, lyophilisation, air libre)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "La lyophilisation ou un séchage sous vide à basse température limitent les ponts capillaires entre particules et conservent une surface spécifique élevée, alors qu'un séchage à l'étuve à l'air donne des agrégats compacts ; sous air, un cation oxydable peut aussi s'oxyder pendant le séchage. Le mode manque dans près de la moitié des étapes de séchage des extractions v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "J.-P. Jolivet, M. Henry, J. Livage (trad. E. Bescher), Metal Oxide Chemistry and Synthesis: From Solution to Solid State, John Wiley & Sons, 2000 (ISBN 978-0-471-97056-9).",
+      "doi": null,
+      "url": "https://wiley-vch.de/en/areas-interest/natural-sciences/metal-oxide-chemistry-and-synthesis-978-0-471-97056-9",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence sur la condensation et la précipitation des cations en solution aqueuse (spéciation, hydrolyse, rôle du contre-ion et du pH, phases d'oxydes et d'hydroxydes, chimie de surface). Fond de la grille pour le précurseur, le précipitant, le pH, la température et le lavage. La table des matières a été vue, pas le texte. Une édition plus récente du même auteur existe chez Oxford University Press (Metal Oxide Nanostructures Chemistry), non consultée."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "E. Matijević, Preparation and properties of uniform size colloids, Chemistry of Materials 5(4), 412–426, 1993.",
+      "doi": null,
+      "url": "https://www.osti.gov/scitech/biblio/6266306",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence sur la préparation de colloïdes uniformes par précipitation en solution homogène : rôle de la concentration, du contre-ion, des impuretés, de la force ionique et de la précipitation homogène. Le DOI n'est pas apparu sur les pages consultées."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "T. Sugimoto, Preparation of monodispersed colloidal particles, Advances in Colloid and Interface Science 28, 65–108, 1987.",
+      "doi": "10.1016/0001-8686(87)80009-x",
+      "url": "https://www.scilit.net/publications/9b17820e21fd45f79a20c4015b881104",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue classique sur le contrôle de la distribution de tailles : séparation nucléation-croissance, inhibition de la coagulation, modes de croissance, mûrissement (effet Gibbs-Thomson). Source pour l'ajout, l'agitation, le vieillissement et la force ionique."
+    },
+    {
+      "id": "R4",
+      "type": "fondateur",
+      "citation": "V. K. LaMer, R. H. Dinegar, Theory, production and mechanism of formation of monodispersed hydrosols, Journal of the American Chemical Society 72, 4847–4854, 1950.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur du modèle de nucléation en bouffée suivie de croissance contrôlée par la diffusion, cadre habituel pour relier sursaturation, mode d'ajout et distribution de tailles. Référence vue seulement à travers les revues qui l'analysent ; DOI non vu."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "C. B. Whitehead, S. Özkar, R. G. Finke, LaMer's 1950 model of particle formation: a review and critical analysis of its classical nucleation and fluctuation theory basis, of competing models and mechanisms for phase-changes and particle formation, and then of its application to silver halide, semiconductor, metal, and metal-oxide nanoparticles, Materials Advances 2(1), 186–235, 2021.",
+      "doi": "10.1039/d0ma00439a",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2021/ma/d0ma00439a",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Analyse critique, en accès libre, du modèle de LaMer sur 164 articles qui le citent, dont des oxydes métalliques : montre que la nucléation instantanée et la croissance par diffusion sont rarement démontrées, ce qui justifie de noter précisément le mode d'ajout et le vieillissement plutôt que de supposer un mécanisme."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement (masse obtenue ou rendement en cation)",
+      "unite": "%",
+      "justification": "Le rendement dit si la précipitation est complète au pH choisi (un hydroxyde amphotère redissous ou un complexe ammoniacal soluble le font chuter) et si la séparation perd des fines ; il permet de contrôler la stœchiométrie du protocole. Il est rarement donné pour les poudres inorganiques ; il correspond au champ « yield » de la voie.",
+      "sources": [
+        "R1"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

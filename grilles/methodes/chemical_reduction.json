@@ -1,0 +1,465 @@
+{
+  "nom": "chemical_reduction",
+  "nom_fr": "Réduction chimique en solution (nanoparticules métalliques)",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Réduction d'un sel ou complexe métallique (Au, Ag, Pt, Pd, Cu, Ni, alliages) en solution par un réducteur chimique (citrate, borohydrure, ascorbate, hydrazine, polyol, amine) en présence d'un stabilisant qui limite la croissance et l'agrégation. La taille et la forme résultent du rapport entre vitesse de réduction et vitesse de croissance, de l'adsorption sélective du stabilisant sur certaines faces et de la stabilité colloïdale des germes. Méthodes types : Turkevich-Frens (citrate, eau bouillante), Brust-Schiffrin (NaBH4, biphasique eau-toluène, thiol), polyol (éthylène glycol chaud, PVP), croissance sur germes ; de 0 °C à environ 200 °C, pression atmosphérique.",
+  "perimetre": "Inclus : réduction en phase aqueuse, organique ou biphasique, procédé polyol en récipient ouvert, croissance sur germes (seeded growth) et dépôt de nanoparticules métalliques sur un support par réduction in situ. Exclus : réducteur d'origine biologique, extrait de plante ou de micro-organisme (green_synthesis), réduction en autoclave fermé (solvothermal), décomposition thermique de carbonyles ou d'organométalliques (thermal_decomposition), injection à chaud de nanocristaux (hot_injection), réduction de l'oxyde de graphène seule (graphite_oxidation ou post_synthetic_modification), réduction sous gaz à haute température (thermal_treatment). La réduction sous ultrasons associe sonochemical.",
+  "etapes_types": [
+    "dissolve",
+    "heat",
+    "add",
+    "react",
+    "cool",
+    "centrifuge",
+    "wash",
+    "disperse",
+    "store"
+  ],
+  "parametres": [
+    {
+      "nom": "glassware_cleaning",
+      "libelle": "Nettoyage de la verrerie (eau régale, piranha, rinçage)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Des traces métalliques ou organiques sur la verrerie servent de germes hétérogènes et changent la taille et la polydispersité des colloïdes d'or et d'argent ; les protocoles de référence lavent à l'eau régale puis à l'eau ultrapure. La variabilité d'un lot à l'autre de la méthode de Turkevich est attribuée en partie à ces facteurs non contrôlés. Rarement décrit dans les articles.",
+      "sources": [
+        "R4",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_identity",
+      "libelle": "Précurseur métallique (HAuCl4·3H2O, AgNO3, H2PtCl6, K2PdCl4…)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le potentiel de réduction et la cinétique dépendent du complexe de départ : AuCl4⁻ s'hydrolyse en AuCl3(OH)⁻ et en espèces moins réactives quand le pH monte, les chlorures de palladium et de platine se réduisent bien plus lentement que AgNO3. Le contre-ion (Cl⁻, NO3⁻) s'adsorbe sur certaines faces et intervient dans le contrôle de forme (attaque oxydante par Cl⁻/O2 en polyol). L'hydratation de HAuCl4 (hygroscopique) fausse la masse pesée si elle n'est pas donnée.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté, fournisseur et lot des réactifs",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Des impuretés à l'état de traces changent la forme : des ions iodure ou argent dans le tensioactif ou des traces de fer dans l'éthylène glycol modifient la croissance anisotrope ; la qualité du PVP (masse molaire) et l'âge de l'éthylène glycol changent la cinétique du procédé polyol. Le fournisseur est souvent donné sans grade ni masse molaire du polymère.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du précurseur métallique",
+      "unite": "mmol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La concentration en métal fixe le nombre de germes et la quantité disponible pour la croissance : en méthode citrate, les protocoles classiques travaillent vers 0,25 mmol/L de HAuCl4, et l'augmenter sans changer le reste donne des particules plus grosses ou polydisperses. En croissance sur germes, c'est le rapport précurseur/germes qui fixe la taille finale. Souvent donnée en masse et volume séparés.",
+      "sources": [
+        "R2",
+        "R4",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant ou système de phases (eau, polyol, eau-toluène)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le solvant peut être lui-même le réducteur (éthylène glycol, qui s'oxyde en glycolaldéhyde à chaud) et fixe la température maximale ; en Brust-Schiffrin, la réduction a lieu à l'interface d'un système biphasique et les particules finissent dans la phase organique. La qualité de l'eau (ultrapure, résistivité) compte pour l'or et l'argent. Le type d'eau est souvent omis.",
+      "sources": [
+        "R3",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reducing_agent",
+      "libelle": "Réducteur (nature)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Un réducteur fort (NaBH4) donne une nucléation rapide et de petites particules de 1–5 nm, un réducteur faible (citrate, ascorbate à pH acide, polyol) une croissance plus lente et des tailles de 10 à 100 nm ou des formes contrôlées. Le citrate est à la fois réducteur, stabilisant et tampon de pH dans la méthode de Turkevich. La nature du réducteur est presque toujours donnée.",
+      "sources": [
+        "R1",
+        "R5",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_reducer_metal",
+      "libelle": "Rapport molaire réducteur / métal",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Dans la méthode citrate, faire varier le rapport citrate/or est le levier historique du contrôle de taille (environ 15 à 150 nm), avec des particules plus polydisperses aux faibles rapports ; une étude systématique a cartographié ce domaine de 9 à 120 nm. Avec NaBH4, un excès est nécessaire car le borohydrure s'hydrolyse dans l'eau. Ce rapport se calcule si les deux quantités sont données.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reducer_solution_preparation",
+      "libelle": "Préparation de la solution de réducteur (fraîche, glacée, concentration, âge)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "NaBH4 se décompose dans l'eau en quelques minutes à l'ambiante ; les protocoles imposent une solution fraîche et glacée, sans quoi la quantité de réducteur actif est inconnue. L'ascorbate s'oxyde à l'air, le citrate en solution peut être contaminé. Cette information est souvent présente sous forme d'adjectif (« freshly prepared, ice-cold ») et doit être relevée.",
+      "sources": [
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "capping_agent",
+      "libelle": "Stabilisant ou agent de forme (citrate, PVP, thiol, CTAB, oléylamine)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Le stabilisant empêche l'agrégation et, par adsorption sélective sur certaines faces, oriente la forme (PVP sur les faces {100} de l'argent, CTAB pour les bâtonnets d'or). Il reste à la surface du produit et conditionne la dispersibilité, l'activité catalytique et la toxicité. Pour un polymère, la masse molaire fait partie de son identité.",
+      "sources": [
+        "R3",
+        "R5",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_capping_metal",
+      "libelle": "Rapport molaire stabilisant / métal",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Le rapport PVP/AgNO3 décide en procédé polyol entre cubes, fils et particules multimaclées ; en Brust-Schiffrin, le rapport thiol/or fixe la taille (plus de thiol, plus petites particules). Pour un polymère, le rapport s'exprime en unités de répétition, ce qu'il faut préciser.",
+      "sources": [
+        "R3",
+        "R9",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "phase_transfer_agent",
+      "libelle": "Agent de transfert de phase (TOAB) et quantité",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Dans la méthode de Brust-Schiffrin, le bromure de tétraoctylammonium transfère AuCl4⁻ dans le toluène avant réduction ; sa quantité et sa purification ultérieure changent la taille et la pureté (il reste partiellement adsorbé). Sans objet pour les voies monophasiques ; essentiel pour les voies biphasiques.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "seed_to_precursor_ratio",
+      "libelle": "Croissance sur germes : nature, quantité et âge des germes",
+      "unite": "mol/mol",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "En croissance sur germes, le rapport précurseur/germes fixe la taille finale et l'âge de la solution de germes (minutes à heures) change leur réactivité ; la température, le rapport et le pH sont réglés pour éviter une nucléation secondaire. Sans objet en synthèse en une étape ; essentiel en croissance sur germes.",
+      "sources": [
+        "R8",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre d'ajout (réducteur dans le sel chaud, ou inverse)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Ajouter l'or au citrate bouillant (méthode dite inverse) au lieu du citrate à l'or change le pH vu par l'or au moment de la nucléation et, selon les travaux qui l'emploient, la taille et la polydispersité ; de même, en polyol, l'ordre d'ajout du PVP et du sel métallique change la nucléation. L'ordre est souvent implicite.",
+      "sources": [
+        "R4",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_mode",
+      "libelle": "Mode d'ajout (en une fois, rapide, goutte à goutte, pousse-seringue)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "Un ajout rapide en une fois sépare nucléation et croissance et donne une distribution étroite ; un ajout lent du précurseur (pousse-seringue en polyol) maintient une faible concentration et favorise la croissance anisotrope (fils, cubes). Le mode est souvent qualitatif (« rapidly ») ; le débit chiffré est rare.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_rate",
+      "libelle": "Débit d'ajout",
+      "unite": "mL/min",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "En procédé polyol, le débit d'injection du sel et du stabilisant fixe la concentration instantanée en atomes et donc le mode de croissance ; en croissance sur germes, il évite la nucléation secondaire. Donné seulement quand un pousse-seringue est employé.",
+      "sources": [
+        "R5",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH du milieu de réduction",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "Le pH change la spéciation de l'or (AuCl4⁻ réactif à pH acide, complexes hydroxylés moins réactifs au-dessus de pH 6–7), le pouvoir réducteur de l'ascorbate et du citrate, et la charge des particules. Dans la méthode citrate, il est fixé par la quantité de citrate et explique une part de l'effet du rapport citrate/or ; en croissance sur germes, il est réglé pour éviter la nucléation secondaire. Rarement mesuré.",
+      "sources": [
+        "R8",
+        "R4",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de réduction",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La température fixe la vitesse de réduction : la méthode citrate exige l'ébullition (environ 100 °C), le procédé polyol 140–200 °C, la réduction par NaBH4 se fait souvent à 0 °C ou à l'ambiante. Quelques degrés de moins changent le nombre de germes et la taille. La mesure (dans le liquide ou consigne de la plaque) est rarement précisée.",
+      "sources": [
+        "R1",
+        "R4",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Chauffage et préchauffage du milieu (montée, durée de préchauffage du polyol)",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "heat",
+      "justification": "En procédé polyol, la durée de préchauffage de l'éthylène glycol avant ajout fixe la quantité de glycolaldéhyde formé, donc le pouvoir réducteur ; le gradient de température local et le mode de chauffage (bain d'huile, plaque, manteau) expliquent une partie de la variabilité de la méthode citrate. Presque jamais donné.",
+      "sources": [
+        "R6",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Vitesse d'agitation",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "L'efficacité du mélange au moment de l'ajout du réducteur crée ou non des gradients locaux de concentration ; elle est citée parmi les causes de variabilité de la méthode de Turkevich. En système biphasique, l'agitation fixe la surface d'échange entre phases. Valeur souvent absente.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de réaction après ajout",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La réduction et la croissance se poursuivent après le virage de couleur ; un arrêt trop tôt laisse du précurseur, un chauffage prolongé fait mûrir ou agréger les particules et, en polyol, transforme des germes multimaclés. Les articles donnent parfois seulement le critère visuel (« jusqu'à couleur rouge vin »), à noter tel quel.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère (air, N2, Ar) et exposition à la lumière",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "L'oxygène dissous, avec les chlorures, attaque les germes maclés en procédé polyol et change la forme ; le cuivre et le nickel métalliques s'oxydent à l'air pendant la synthèse et le lavage. Les sels et colloïdes d'argent sont photosensibles : un travail à l'abri de la lumière est parfois requis. Rarement précisé quand la réaction se fait à l'air.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Arrêt de la réaction (refroidissement à l'air, bain de glace)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Un refroidissement rapide fige la taille et la forme, un refroidissement lent prolonge la croissance et le mûrissement ; en polyol, la trempe dans un bain froid sert à arrêter la croissance anisotrope à un stade donné. Souvent cité (« laissé refroidir »), sans vitesse.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Purification : vitesse (ou accélération) et durée de centrifugation",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "La centrifugation trie par taille et par forme (elle sert d'ailleurs à séparer fils et particules en polyol) et retire l'excès de stabilisant ; trop forte, elle agrège irréversiblement des particules mal stabilisées. L'accélération en g est plus transposable que la vitesse en tr/min, qui dépend du rotor.",
+      "sources": [
+        "R6",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Solvant et nombre de lavages",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage retire le réducteur et le stabilisant en excès (PVP, CTAB, TOAB) qui changent l'activité de surface, la toxicité et les spectres ; un lavage trop poussé déstabilise le colloïde. Pour le polyol, l'acétone ou l'éthanol font précipiter les particules couvertes de PVP. Le nombre de lavages manque souvent.",
+      "sources": [
+        "R3",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "storage_conditions",
+      "libelle": "Conservation du colloïde (température, lumière, durée avant usage)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "store",
+      "justification": "Les colloïdes d'argent et de cuivre s'oxydent et s'agrègent au stockage, ceux d'or stabilisés par le citrate évoluent lentement ; la conservation à 4 °C et à l'obscurité et l'âge au moment des mesures conditionnent les propriétés rapportées. Rarement donné.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "J. Turkevich, P. C. Stevenson, J. Hillier, A study of the nucleation and growth processes in the synthesis of colloidal gold, Discussions of the Faraday Society 11, 55–75, 1951.",
+      "doi": "10.1039/DF9511100055",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/1951/DF/df9511100055",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de la réduction de HAuCl4 par le citrate dans l'eau bouillante ; étude de la nucléation et de la croissance par microscopie électronique."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "G. Frens, Controlled nucleation for the regulation of the particle size in monodisperse gold suspensions, Nature Physical Science 241, 20–22, 1973.",
+      "doi": "10.1038/physci241020a0",
+      "url": "https://www.nature.com/articles/physci241020a0.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre que le rapport citrate/or règle le nombre de germes et donc la taille des colloïdes d'or ; base du paramètre rapport réducteur/métal."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "M. Brust, M. Walker, D. Bethell, D. J. Schiffrin, R. Whyman, Synthesis of thiol-derivatised gold nanoparticles in a two-phase liquid–liquid system, Journal of the Chemical Society, Chemical Communications, 801–802, 1994.",
+      "doi": "10.1039/C39940000801",
+      "url": "https://pubs.rsc.org/en/Content/ArticleLanding/1994/C3/C39940000801",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Méthode biphasique eau-toluène (transfert de phase, NaBH4, thiol) donnant des particules d'or de 1–3 nm ; source pour l'agent de transfert de phase, le rapport thiol/or et le solvant."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "J. Kimling, M. Maier, B. Okenve, V. Kotaidis, H. Ballot, A. Plech, Turkevich method for gold nanoparticle synthesis revisited, The Journal of Physical Chemistry B 110(32), 15700–15707, 2006.",
+      "doi": "10.1021/jp061667w",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Cartographie l'espace des conditions de la réduction par le citrate et l'ascorbate (tailles de 9 à 120 nm) ; cité pour la variabilité liée aux gradients de température et à l'efficacité du mélange."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Y. Xia, Y. Xiong, B. Lim, S. E. Skrabalak, Shape-controlled synthesis of metal nanocrystals: simple chemistry meets complex physics?, Angewandte Chemie International Edition 48(1), 60–103, 2009.",
+      "doi": "10.1002/anie.200802248",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence sur la nucléation, la croissance et le contrôle de forme des nanocristaux métalliques : précurseur, réducteur, stabilisant, cinétique, attaque oxydante, impuretés. Fond de la grille."
+    },
+    {
+      "id": "R6",
+      "type": "revue",
+      "citation": "F. Fiévet, S. Ammar-Merah, R. Brayner, F. Chau, M. Giraud, F. Mammeri, J. Peron, J.-Y. Piquemal, L. Sicard, G. Viau, The polyol process: a unique method for easy access to metal nanoparticles with tailored sizes, shapes and compositions, Chemical Society Reviews 47, 5187–5233, 2018.",
+      "doi": "10.1039/C7CS00777A",
+      "url": "https://pubs.rsc.org/en/Content/ArticleLanding/2018/CS/C7CS00777A",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Revue complète du procédé polyol par l'équipe qui l'a créé : rôle du polyol réducteur, de la température, du stabilisant, de l'ajout, de l'oxygène et des ions ; source pour les paramètres propres au polyol."
+    },
+    {
+      "id": "R7",
+      "type": "revue",
+      "citation": "J. Polte, Fundamental growth principles of colloidal metal nanoparticles – a new perspective, CrystEngComm 17, 6809–6830, 2015.",
+      "doi": "10.1039/C5CE01014D",
+      "url": "https://edoc.hu-berlin.de/18452/14295",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre (CC BY) qui explique la taille finale par la stabilité colloïdale des germes plutôt que par la nucléation : justifie l'attention au pH, au réducteur et au stabilisant."
+    },
+    {
+      "id": "R8",
+      "type": "article_effet",
+      "citation": "N. G. Bastús, J. Comenge, V. Puntes, Kinetically controlled seeded growth synthesis of citrate-stabilized gold nanoparticles of up to 200 nm: size focusing versus Ostwald ripening, Langmuir 27(17), 11098–11105, 2011.",
+      "doi": "10.1021/la201938u",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Croissance sur germes jusqu'à 200 nm : la température, le rapport précurseur/germes et le pH sont réglés pour empêcher la nucléation secondaire. Source pour la croissance sur germes et le pH."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Y. Sun, Y. Xia, Shape-controlled synthesis of gold and silver nanoparticles, Science 298(5601), 2176, 2002.",
+      "doi": "10.1126/science.1077229",
+      "url": "https://hero.epa.gov/reference/224914",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Nanocubes d'argent par procédé polyol (éthylène glycol, PVP) ; le rapport molaire PVP/AgNO3 commande la forme et la taille."
+    },
+    {
+      "id": "R10",
+      "type": "revue",
+      "citation": "J. S. Correa et al., Are we facing a reproducibility crises in materials synthesis? A systematic review of Turkevich AuNP synthesis and CVD MoS2 growth, prépublication arXiv:2607.14849, 2026.",
+      "doi": null,
+      "url": "https://arxiv.org/abs/2607.14849",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue systématique de la reproductibilité de la méthode de Turkevich : peu d'articles évaluent la reproductibilité de la synthèse elle-même. Prépublication non relue par les pairs ; liste complète des auteurs non vue."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement ou conversion du précurseur, concentration finale du colloïde",
+      "unite": "%",
+      "justification": "Le rendement en métal (dosage du précurseur restant ou ICP du colloïde) dit si la réduction est complète ; la concentration en particules est nécessaire pour comparer les essais biologiques ou catalytiques. Presque jamais donné, alors que les doses testées en dépendent ; il correspond au champ « yield » de la voie.",
+      "sources": [
+        "R8"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

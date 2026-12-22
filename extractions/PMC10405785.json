@@ -316,7 +316,7 @@
      "result": "C 1s, N 1s and O 1s peaks; pyridinic and pyrrolic N, no graphitic N",
      "instrument": "Axis Supra, Kratos",
      "conditions": "base pressure of ∼2 × 10−9 Torr",
-     "quote": "XPS was measured by Axis Supra, Kratos under the base pressure of ∼2 × 10−9 Torr."
+     "quote": "XPS was measured by Axis Supra, Kratos under the base pressure of ∼2 × 10^−9 Torr."
     },
     {
      "technique": "TEM",

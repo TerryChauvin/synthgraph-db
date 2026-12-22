@@ -343,7 +343,7 @@
      "result": "quenching of the emission at 443 nm with increasing Hg2+; LOD 3.4 × 10−8 mol L−1",
      "instrument": null,
      "conditions": "200 μL of Hg2+ solution (0–5 × 10−6 mol L−1) and 200 μL of Mn(ii)-NGQDs (6.52 mg mL−1) solution diluted to 5 mL with HMTA buffer (pH 7.35); 10 min at room temperature; excitation 370 nm",
-     "quote": "In a typical process, 200 μL of Hg2+ solution with various concentrations (0–5 × 10−6 mol L−1) and 200 μL of Mn(ii)-NGQDs (6.52 mg mL−1) solution were mixed together and diluted to 5 mL with the HMTA buffer solution (pH = 7.35)."
+     "quote": "In a typical process, 200 μL of Hg2+ solution with various concentrations (0–5 × 10^−6 mol L−1) and 200 μL of Mn(ii)-NGQDs (6.52 mg mL−1) solution were mixed together and diluted to 5 mL with the HMTA buffer solution (pH = 7.35)."
     },
     {
      "technique": "MTT cytotoxicity (HepG2)",
@@ -438,13 +438,13 @@
     },
     {
      "property": "Hg2+_limit_of_detection_HMTA_buffer_pH_7.35",
-     "quote": "the limit of detection (LOD) for Hg2+ is calculated to be 3.4 × 10−8 mol L−1 by the 3δ/S",
+     "quote": "the limit of detection (LOD) for Hg2+ is calculated to be 3.4 × 10^−8 mol L−1 by the 3δ/S",
      "value_num": 3.4e-08,
      "unit": "mol L−1"
     },
     {
      "property": "Hg2+_linear_range_HMTA_buffer_pH_7.35",
-     "quote": "the quenching efficiency (F/F0) displays a good linear response to the concentration of Hg2+ in the range of 0 to 3.5 × 10−6 mol L−1",
+     "quote": "the quenching efficiency (F/F0) displays a good linear response to the concentration of Hg2+ in the range of 0 to 3.5 × 10^−6 mol L−1",
      "value_text": "0 to 3.5 × 10−6 mol L−1"
     },
     {

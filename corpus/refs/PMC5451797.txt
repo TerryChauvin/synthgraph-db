@@ -18,7 +18,7 @@ Measurements of linear sweep voltammogram (LSV) and photocurrent density versus 
 description | parameters | TiO2 NWs | CQDs/TiO2 NW | unit
 Ohmic series resistance | Rs | 216.9 | 304.9 | Ω
 charge transfer resistance at electrode/electrolyte interface | Rct | 520.6 | 337.9 | Ω
-CPE for capacitance of electrode | CPE | 1.89×10−5 | 1.90×10−6 | F · sn−1
+CPE for capacitance of electrode | CPE | 1.89×10^−5 | 1.90×10^−6 | F · sn−1
 Warburg impedance | Rw | 4921 | 1273 | Ω
 The proposed scheme of decomposition of H2O2 by peroxidase-like CQDs is shown in figure 5d. Upon solar illumination on CQDs/TiO2 NWs, photo-generated carriers were separated into photo-generated electrons (e−) and photo-generated holes (h+). The e− and h+ react with adsorbed oxidants/reducers (O2/OH−) to produce photo-reactive oxygen radicals (1O2, •OH) which play the key role in the decomposition of the H2O2 intermediates, which is in good agreement with the EPR study (electronic supplementary material, figure S4) [[[RSOS161051C48]],[[RSOS161051C49]]].
 ## Conclusion

@@ -89,7 +89,7 @@ Pseudo-first-order qt=qmax(1−e−k1t) | qmax (mg g−1) | k1 (min−1) | 4.55 
 4.55 | 0.39 | 0.99 | 0.022
 Pseudo-second-order qt=k2qmaxt1+k2qmaxt | qmax (mg g−1) | k2 (g mg−1 min−1) | 4.65 | 0.29
 4.65 | 0.29 | 0.88 | 0.08
-Elovich model qt=1bln(1+αbt) | α (mg g−1 min−1) | b (g mg−1) | 1.38 × 109 | 6.03
+Elovich model qt=1bln(1+αbt) | α (mg g−1 min−1) | b (g mg−1) | 1.38 × 10^9 | 6.03
 1.38E9 | 6.03 | 0.68 | 0.17
 Intraparticle diffusion qt=kidt1/2+C | kid (mg g−1 min0.5) | C | 0.027 | 4.24
 0.027 | 4.24 | 0.3 | 0.19

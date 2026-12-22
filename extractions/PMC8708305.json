@@ -135,13 +135,13 @@
      "order": 1,
      "action": "evacuate",
      "description": "Évacuer la chambre de dépôt avant le dépôt.",
-     "quote": "Before the deposition process, the chamber was evacuated down to 3 × 10−6 Torr",
+     "quote": "Before the deposition process, the chamber was evacuated down to 3 × 10^−6 Torr",
      "parameters": [
       {
        "name": "pressure",
        "value_num": 3e-06,
        "unit": "Torr",
-       "quote": "Before the deposition process, the chamber was evacuated down to 3 × 10−6 Torr"
+       "quote": "Before the deposition process, the chamber was evacuated down to 3 × 10^−6 Torr"
       }
      ],
      "equipment": [],

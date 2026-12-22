@@ -906,7 +906,7 @@
     },
     {
      "property": "zinc_ion_diffusion_coefficient",
-     "quote": "the zinc ion diffusion coefficients are 1.92 × 10−13, 1.37 × 10−12, 2.44 × 10−12 and 1.17 × 10−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
+     "quote": "the zinc ion diffusion coefficients are 1.92 × 10^−13, 1.37 × 10^−12, 2.44 × 10^−12 and 1.17 × 10^−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
      "value_num": 2.44,
      "unit": "× 10−12 cm2 s−1"
     },
@@ -1048,7 +1048,7 @@
     },
     {
      "property": "zinc_ion_diffusion_coefficient",
-     "quote": "the zinc ion diffusion coefficients are 1.92 × 10−13, 1.37 × 10−12, 2.44 × 10−12 and 1.17 × 10−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
+     "quote": "the zinc ion diffusion coefficients are 1.92 × 10^−13, 1.37 × 10^−12, 2.44 × 10^−12 and 1.17 × 10^−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
      "value_num": 1.92,
      "unit": "× 10−13 cm2 s−1"
     },
@@ -1163,7 +1163,7 @@
     },
     {
      "property": "zinc_ion_diffusion_coefficient",
-     "quote": "the zinc ion diffusion coefficients are 1.92 × 10−13, 1.37 × 10−12, 2.44 × 10−12 and 1.17 × 10−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
+     "quote": "the zinc ion diffusion coefficients are 1.92 × 10^−13, 1.37 × 10^−12, 2.44 × 10^−12 and 1.17 × 10^−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
      "value_num": 1.37,
      "unit": "× 10−12 cm2 s−1"
     },
@@ -1278,7 +1278,7 @@
     },
     {
      "property": "zinc_ion_diffusion_coefficient",
-     "quote": "the zinc ion diffusion coefficients are 1.92 × 10−13, 1.37 × 10−12, 2.44 × 10−12 and 1.17 × 10−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
+     "quote": "the zinc ion diffusion coefficients are 1.92 × 10^−13, 1.37 × 10^−12, 2.44 × 10^−12 and 1.17 × 10^−12 (cm2 s−1) for the LVP-pH5, LVP-pH6, LVP-pH7 and LVP-pH8 samples respectively.",
      "value_num": 1.17,
      "unit": "× 10−12 cm2 s−1"
     },

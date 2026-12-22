@@ -721,17 +721,17 @@
      "property": "crystallite_size",
      "value_num": 14.28,
      "unit": "nm",
-     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 1015"
+     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 10^15"
     },
     {
      "property": "lattice_strain_x1e-4",
      "value_num": 70.64,
-     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 1015"
+     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 10^15"
     },
     {
      "property": "dislocation_density",
      "value_text": "4.90 × 1015 lines/m2",
-     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 1015"
+     "quote": "N-doped ZnO/CNT | 14.28 | 70.64 | 4.90 × 10^15"
     },
     {
      "property": "lattice_constant_a",
@@ -1225,17 +1225,17 @@
      "property": "crystallite_size",
      "value_num": 27.13,
      "unit": "nm",
-     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 1015"
+     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 10^15"
     },
     {
      "property": "lattice_strain_x1e-4",
      "value_num": 33.73,
-     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 1015"
+     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 10^15"
     },
     {
      "property": "dislocation_density",
      "value_text": "1.36 × 1015 lines/m2",
-     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 1015"
+     "quote": "N-doped ZnO | 27.13 | 33.73 | 1.36 × 10^15"
     },
     {
      "property": "lattice_constant_a",
@@ -1655,17 +1655,17 @@
      "property": "crystallite_size",
      "value_num": 29.07,
      "unit": "nm",
-     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 1015"
+     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 10^15"
     },
     {
      "property": "lattice_strain_x1e-4",
      "value_num": 30.71,
-     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 1015"
+     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 10^15"
     },
     {
      "property": "dislocation_density",
      "value_text": "1.18 × 1015 lines/m2",
-     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 1015"
+     "quote": "Pure ZnO | 29.07 | 30.71 | 1.18 × 10^15"
     },
     {
      "property": "lattice_constant_a",

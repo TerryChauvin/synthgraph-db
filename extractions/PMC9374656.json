@@ -199,7 +199,7 @@
      "name": "argon (sputtering plasma)",
      "formula": "Ar",
      "role": "gas",
-     "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+     "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
     },
     {
      "name": "nitrogen (annealing ambient)",
@@ -241,19 +241,19 @@
       {
        "name": "pressure",
        "value_text": "base pressure: 3.0 × 10–4 Pa",
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       },
       {
        "name": "atmosphere",
        "value_text": "Ar plasma",
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       }
      ],
      "equipment": [
       {
        "type": "RF magnetron sputtering system",
        "detail": null,
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       }
      ],
      "not_stated": [
@@ -285,19 +285,19 @@
       {
        "name": "pressure",
        "value_text": "base pressure: 3.0 × 10–4 Pa",
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       },
       {
        "name": "atmosphere",
        "value_text": "Ar plasma",
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       }
      ],
      "equipment": [
       {
        "type": "RF magnetron sputtering system",
        "detail": null,
-       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10–4 Pa) with Ar plasma."
+       "quote": "All depositions were performed by radio-frequency (RF) magnetron sputtering (base pressure: 3.0 × 10^–4 Pa) with Ar plasma."
       }
      ],
      "not_stated": [

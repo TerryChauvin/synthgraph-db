@@ -1,0 +1,392 @@
+{
+  "nom": "green_synthesis",
+  "nom_fr": "Synthèse dite verte par extrait biologique",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Synthèse de nanoparticules métalliques (Ag, Au, Pd, Cu) ou d'oxydes (ZnO, CuO, Fe3O4, NiO) dans laquelle un extrait biologique, le plus souvent un extrait aqueux ou alcoolique de plante, plus rarement un micro-organisme, une algue ou une biomolécule, joue le rôle de réducteur, de complexant ou de stabilisant. Les polyphénols, flavonoïdes, terpénoïdes, protéines et sucres de l'extrait réduisent le cation ou le complexent avant précipitation et restent adsorbés sur les particules. La préparation de l'extrait fait partie de la synthèse : sa composition, mal définie et variable selon l'espèce, l'organe, la saison et l'extraction, est la première source d'irreproductibilité. Domaine usuel : ambiante à 90 °C, pression atmosphérique.",
+  "perimetre": "Inclus : préparation de l'extrait (collecte, prétraitement, extraction, filtration, conservation, dosage) quand elle est décrite dans l'article, puis réaction de l'extrait avec le sel métallique, séparation et séchage ; synthèses par micro-organismes ou biomolécules isolées utilisées comme réducteur. La préparation de l'extrait peut aussi être rangée dans une voie precursor_preparation séparée : la grille s'applique alors à la paire. Exclus : réducteur chimique de synthèse (chemical_reduction), précipitation par une base seule même en présence d'un extrait en faible quantité (precipitation ou coprecipitation, à trancher par l'utilisateur), carbonisation d'une biomasse (pyrolysis_carbonization), minéralisation par organismes vivants (biomineralization), calcination ultérieure (action calcine, méthode thermal_treatment).",
+  "etapes_types": [
+    "collect",
+    "wash",
+    "dry",
+    "grind",
+    "solvent_extraction",
+    "filter",
+    "store",
+    "dissolve",
+    "mix",
+    "adjust_ph",
+    "heat",
+    "react",
+    "centrifuge"
+  ],
+  "parametres": [
+    {
+      "nom": "biological_source",
+      "libelle": "Source biologique : espèce (nom botanique complet) ou souche, organe utilisé",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "collect",
+      "justification": "La nature et la teneur des réducteurs (polyphénols, flavonoïdes, terpénoïdes, protéines) varient d'une espèce, d'une variété et d'un organe (feuille, écorce, fruit, graine, pelure) à l'autre : deux extraits « de feuilles de neem » de cultivars différents ne réduisent pas le même sel à la même vitesse. Le nom vernaculaire seul ne suffit pas ; il faut le nom latin, l'organe et, pour un micro-organisme, la souche avec son numéro de collection.",
+      "sources": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "source_collection",
+      "libelle": "Origine, date de récolte, identification et spécimen de référence",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "collect",
+      "justification": "La composition des plantes varie avec la région et la saison, ce qui limite la reproductibilité des synthèses vertes ; un lieu, une date de récolte et un spécimen d'herbier ou une identification par un botaniste permettent de retrouver une matière comparable. Les articles indiquent souvent un marché local ou un campus sans date.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "source_pretreatment",
+      "libelle": "Prétraitement de la matière (lavage, séchage : mode, température, durée ; broyage, granulométrie)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Le séchage au soleil, à l'ombre ou à l'étuve dégrade plus ou moins les polyphénols thermosensibles ; le broyage et la granulométrie fixent la surface d'extraction. Une matière fraîche et une matière séchée ne donnent pas le même extrait à masse égale (teneur en eau). Le prétraitement est souvent résumé par « séchée et broyée ».",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant d'extraction (eau, éthanol, méthanol, mélange)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "solvent_extraction",
+      "justification": "Le solvant sélectionne les familles extraites : l'eau extrait sucres, protéines et polyphénols hydrosolubles, l'éthanol ou le méthanol davantage de flavonoïdes et de terpénoïdes. Il change le pouvoir réducteur de l'extrait et la couronne organique des particules. Il est le plus souvent donné.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solid_to_liquid_ratio",
+      "libelle": "Rapport matière / solvant d'extraction",
+      "unite": "g/mL",
+      "niveau": "essentiel",
+      "etape": "solvent_extraction",
+      "justification": "Le rapport masse de matière sur volume de solvant fixe la concentration de l'extrait, donc la quantité de réducteur apportée par millilitre ; sans lui, les volumes d'extrait du protocole n'ont pas de sens chimique. Les valeurs usuelles vont de 1 à 20 g pour 100 mL. Souvent donné, mais parfois pour la matière fraîche sans le préciser.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'extraction",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "solvent_extraction",
+      "justification": "Une ébullition extrait davantage mais dégrade une partie des polyphénols ; une macération à l'ambiante donne un extrait différent. La température d'extraction fait donc varier le pouvoir réducteur d'un extrait de même origine. Souvent donnée (« bouilli 10 min »), parfois seulement par le mot « décoction ».",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée d'extraction",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "solvent_extraction",
+      "justification": "Avec la température, la durée fixe le taux d'extraction et la dégradation des molécules réductrices ; une extraction de 10 min à l'ébullition et une macération de 24 h ne sont pas interchangeables. Elle est présente dans la plupart des articles qui décrivent l'extraction.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "extraction_technique",
+      "libelle": "Technique d'extraction (décoction, macération, Soxhlet, ultrasons, micro-ondes)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "solvent_extraction",
+      "justification": "Le mode d'extraction (agitation, reflux, Soxhlet, ultrasons) change le rendement d'extraction et la composition à température et durée égales ; les extractions assistées par ultrasons ou micro-ondes sont plus rapides et moins dégradantes. Souvent implicite dans le texte.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "extract_filtration",
+      "libelle": "Clarification de l'extrait (papier filtre, membrane, centrifugation)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "filter",
+      "justification": "Des débris végétaux ou des colloïdes organiques laissés dans l'extrait servent de germes, s'incorporent au produit et faussent les analyses (FTIR, ATG). Le type de filtre (Whatman n° 1, membrane de 0,45 µm) ou la centrifugation est en général donné et doit être relevé.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "extract_storage",
+      "libelle": "Conservation de l'extrait (température, durée avant usage)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "store",
+      "justification": "Les polyphénols s'oxydent et l'extrait fermente à l'ambiante : un extrait gardé une semaine à 4 °C n'a plus le même pouvoir réducteur qu'un extrait frais. Les articles disent souvent « conservé au réfrigérateur » sans durée.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "extract_standardization",
+      "libelle": "Caractérisation de l'extrait (teneur en polyphénols totaux, matière sèche, criblage phytochimique)",
+      "unite": "mg/mL",
+      "niveau": "recommande",
+      "etape": "store",
+      "justification": "Sans dosage, la quantité de réducteur apportée reste inconnue et les synthèses ne se comparent pas ; une teneur en polyphénols totaux (Folin-Ciocalteu), une matière sèche par millilitre ou un profil chromatographique rendent l'extrait standardisable. Les revues insistent sur ce manque de caractérisation, que les articles comblent rarement au-delà d'un criblage qualitatif.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_identity",
+      "libelle": "Sel métallique (nature, hydratation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le sel fixe le cation et son contre-ion ; pour les oxydes (ZnO à partir d'acétate ou de nitrate de zinc), le contre-ion change la vitesse d'hydrolyse et la morphologie. La forme hydratée détermine la quantité réelle pesée. Toujours donné, souvent sans hydratation.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du sel métallique",
+      "unite": "mmol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La concentration du sel (souvent 1 mmol/L pour AgNO3) agit sur la taille, la forme et la stabilité des particules avec le pH, la température et la quantité d'extrait. Une concentration trop forte devant la quantité de réducteur laisse du sel non réduit ou donne des agrégats.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "volume_ratio",
+      "libelle": "Rapport volumique extrait / solution métallique",
+      "unite": "mL/mL",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "C'est la grandeur que les auteurs font varier le plus souvent : plus d'extrait apporte plus de réducteur et de stabilisant, ce qui accélère la réduction et diminue en général la taille, jusqu'à un excès qui favorise l'agrégation. Sans la concentration de l'extrait (rapport matière/solvant), ce rapport reste relatif.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre et mode d'ajout (extrait dans le sel, ou inverse ; goutte à goutte)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "mix",
+      "justification": "Ajouter l'extrait goutte à goutte au sel maintient un excès de cation au début, l'inverse un excès de réducteur ; comme pour toute réduction, cela change le nombre de germes. Souvent implicite.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH du mélange réactionnel",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "Le pH change l'état de protonation des polyphénols (les phénolates réduisent bien plus vite), la spéciation du cation et la charge de surface : un pH basique accélère la réduction et donne de plus petites particules d'argent, et pour les oxydes c'est souvent l'ajout de base qui fait précipiter. Les revues le classent parmi les facteurs majeurs ; il est souvent ajusté sans valeur précise ou non mesuré.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de réaction",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La température accélère la réduction et la nucléation ; à l'ambiante, la formation des particules d'argent peut prendre des heures, à 60–90 °C quelques minutes, avec des tailles différentes. Elle est citée avec le pH et la concentration comme facteur principal de taille et de forme.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de réaction",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La réduction par extrait est lente et progressive ; la durée fixe la conversion et le mûrissement. Beaucoup d'articles suivent la bande plasmonique en UV-visible et arrêtent quand elle ne croît plus : ce critère doit être noté avec la durée.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reaction_endpoint",
+      "libelle": "Critère de fin de réaction (changement de couleur, plateau de la bande plasmonique)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "Le virage de couleur (jaune-brun pour l'argent, rouge pour l'or) et le plateau de la bande plasmonique servent de critère d'arrêt ; ils indiquent le moment où la conversion est jugée complète. Sans critère ni durée, le protocole ne peut être arrêté au même stade.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant la réaction",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "L'agitation homogénéise le mélange d'un extrait souvent visqueux et coloré ; certains protocoles laissent reposer à l'obscurité, d'autres agitent, avec des cinétiques différentes. Valeur souvent absente.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "irradiation",
+      "libelle": "Exposition à la lumière (obscurité, lumière solaire, lampe)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "La réduction de l'argent par les extraits est photo-assistée : une exposition au soleil accélère la réaction, l'obscurité la ralentit et évite la photoréduction non contrôlée. Le mot « à l'obscurité » ou « au soleil » est à relever.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Séparation : vitesse (ou accélération) et durée de centrifugation",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "La centrifugation récupère les particules et une partie de la matière organique de l'extrait ; trop faible, elle perd les fines, et des débris organiques sédimentent avec les particules. L'accélération en g est plus transposable que la vitesse.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Solvant et nombre de lavages",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le lavage décide de la quantité de matière organique de l'extrait qui reste en surface ; or cette couronne porte une partie de l'activité antibactérienne ou antioxydante rapportée. Un lavage insuffisant fausse aussi l'analyse élémentaire et la masse de nanoparticules testée.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de séchage",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Le séchage à l'étuve carbonise ou dégrade partiellement la couronne organique au-dessus de 100 °C et peut agréger les particules ; la lyophilisation la conserve. Pour les oxydes, une calcination ultérieure relève de l'action calcine.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "S. Iravani, Green synthesis of metal nanoparticles using plants, Green Chemistry 13, 2638–2650, 2011.",
+      "doi": "10.1039/C1GC15386B",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2011/gc/c1gc15386b",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue critique très citée des plantes utilisées et des mécanismes de formation des nanoparticules par extraits végétaux ; fond de la grille. Aucun handbook consacré à la synthèse verte n'a été trouvé."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "A. K. Mittal, Y. Chisti, U. C. Banerjee, Synthesis of metallic nanoparticles using plant extracts, Biotechnology Advances 31(2), 346–356, 2013.",
+      "doi": "10.1016/j.biotechadv.2013.01.003",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des métabolites réducteurs (alcaloïdes, phénols, terpénoïdes) et des conditions de synthèse ; source pour la source biologique et le solvant d'extraction."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "S. Ahmed, M. Ahmad, B. L. Swami, S. Ikram, A review on plants extract mediated synthesis of silver nanoparticles for antimicrobial applications: a green expertise, Journal of Advanced Research 7(1), 17–28, 2016.",
+      "doi": "10.1016/j.jare.2015.02.007",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4703479",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre des synthèses d'argent par extraits de plantes : préparation des extraits, rapports extrait/sel, suivi UV-visible, séparation. Les excerpts consultés ne détaillaient pas l'effet du pH et de la température."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "S. Drummer, T. Madzimbamuto, M. Chowdhury, Green synthesis of transition-metal nanoparticles and their oxides: a review, Materials 14(11), 2700, 2021.",
+      "doi": "10.3390/ma14112700",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8196554",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre de la synthèse verte des métaux de transition et de leurs oxydes : effet de la concentration, de la température, du pH et de la calcination, variabilité des extraits."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Y. Xia, Y. Xiong, B. Lim, S. E. Skrabalak, Shape-controlled synthesis of metal nanocrystals: simple chemistry meets complex physics?, Angewandte Chemie International Edition 48(1), 60–103, 2009.",
+      "doi": "10.1002/anie.200802248",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Cadre général de la réduction en solution (nucléation, croissance, rôle de l'ordre et de la vitesse d'ajout) applicable aux réducteurs biologiques."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement (masse de produit, conversion du sel)",
+      "unite": "%",
+      "justification": "Le rendement est réputé faible et la pureté limitée pour les synthèses vertes ; le donner (et la part organique mesurée par ATG) permet de savoir quelle fraction du produit est réellement métallique. Il correspond au champ « yield » de la voie ; très rarement donné.",
+      "sources": [
+        "R4"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

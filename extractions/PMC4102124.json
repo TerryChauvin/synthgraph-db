@@ -122,7 +122,7 @@
          "quote": "Figure 4a is a combined graph of normalized extinction spectra of the as-prepared 70-nm and 200-nm pentacle nanocrystals, polyhedrons and nanorod networks in the range of 300–1,600 nm."},
         {"technique": "UV-vis kinetics of p-nitrophenol reduction by NaBH4", "result": "pseudo-first-order apparent rate constants derived from the absorbance at 400 nm",
          "instrument": null, "conditions": "initial concentrations of p-nitrophenol and NaBH4 kept at 1.4 × 10−4 and 4.2 × 10−2 M, respectively",
-         "quote": "For all experiments, the initial concentrations of p-nitrophenol and NaBH4 were kept at 1.4 × 10−4 and 4.2 × 10−2 M, respectively."}
+         "quote": "For all experiments, the initial concentrations of p-nitrophenol and NaBH4 were kept at 1.4 × 10^−4 and 4.2 × 10^−2 M, respectively."}
       ],
       "outcomes": [
         {"property": "overall_size", "value_num": 200, "unit": "nm",
@@ -146,7 +146,7 @@
         {"property": "photothermal_temperature_rise_vs_70nm", "value_text": "slightly higher than that of 70-nm nanocrystals",
          "quote": "The temperature rise in the solution of 200-nm pentacle nanocrystals was slightly higher than that of 70-nm nanocrystals"},
         {"property": "catalytic_rate_constant_k1", "value_text": "2.30 × 10−3", "unit": "l s−1 mg−1",
-         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10−3, 1.19 × 10−3 and 0.61 × 10−3 l s−1 mg−1, respectively."}
+         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10^−3, 1.19 × 10^−3 and 0.61 × 10^−3 l s−1 mg−1, respectively."}
       ],
       "missing_fields": ["stirring_speed", "centrifuge_temperature", "total_reaction_volume_check", "drying"],
       "not_stated": ["yield", "drying", "product_mass", "xrd_scan_range_and_step", "icp_aes_sample_digestion"]
@@ -240,7 +240,7 @@
         {"property": "au_atomic_percent_icp_aes", "value_num": 89.9, "unit": "%",
          "quote": "For polyhedrons and nanorod networks, the atomic percentages of Cu/Au were 10.1%/89.9% and 11.5%/88.5%, respectively."},
         {"property": "catalytic_rate_constant_k1", "value_text": "0.61 × 10−3", "unit": "l s−1 mg−1",
-         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10−3, 1.19 × 10−3 and 0.61 × 10−3 l s−1 mg−1, respectively."}
+         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10^−3, 1.19 × 10^−3 and 0.61 × 10^−3 l s−1 mg−1, respectively."}
       ]
     },
     {
@@ -262,7 +262,7 @@
         {"property": "au_atomic_percent_icp_aes", "value_num": 88.5, "unit": "%",
          "quote": "For polyhedrons and nanorod networks, the atomic percentages of Cu/Au were 10.1%/89.9% and 11.5%/88.5%, respectively."},
         {"property": "catalytic_rate_constant_k1", "value_text": "1.19 × 10−3", "unit": "l s−1 mg−1",
-         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10−3, 1.19 × 10−3 and 0.61 × 10−3 l s−1 mg−1, respectively."}
+         "quote": "The slope (k1) related to 200-nm pentacle nanocrystals, nanorod networks and polyhedrons were determined to be 2.30 × 10^−3, 1.19 × 10^−3 and 0.61 × 10^−3 l s−1 mg−1, respectively."}
       ]
     },
     {
@@ -601,7 +601,7 @@
         {"property": "overall_size", "value_num": 45, "unit": "nm",
          "quote": "In a synthesis of 45-nm pentacle Au–Cu alloy nanocrystals"},
         {"property": "catalytic_rate_constant_k1", "value_text": "4.27 × 10−3", "unit": "l s−1 mg−1",
-         "quote": "k1 climbed up from 2.30 × 10−3 to 3.67 × 10−3 and 4.27 × 10−3 l s−1 mg−1, respectively, as the size was reduced to 70 and 45 nm"}
+         "quote": "k1 climbed up from 2.30 × 10^−3 to 3.67 × 10^−3 and 4.27 × 10^−3 l s−1 mg−1, respectively, as the size was reduced to 70 and 45 nm"}
       ],
       "missing_fields": ["duration_after_hda_addition", "workup", "stirring_speed"],
       "not_stated": ["yield", "workup", "drying", "product_mass"]
@@ -625,7 +625,7 @@
         {"property": "photothermal_temperature_rise", "value_text": "from 28 to 55 within 10 min", "unit": "°C",
          "quote": "the temperature of the solution containing 70-nm pentacle nanocrystals rose from 28 to 55 °C within 10 min"},
         {"property": "catalytic_rate_constant_k1", "value_text": "3.67 × 10−3", "unit": "l s−1 mg−1",
-         "quote": "k1 climbed up from 2.30 × 10−3 to 3.67 × 10−3 and 4.27 × 10−3 l s−1 mg−1, respectively, as the size was reduced to 70 and 45 nm"}
+         "quote": "k1 climbed up from 2.30 × 10^−3 to 3.67 × 10^−3 and 4.27 × 10^−3 l s−1 mg−1, respectively, as the size was reduced to 70 and 45 nm"}
       ],
       "characterizations": [
         {"technique": "photothermal heating of aqueous suspensions", "result": "temperature of the 250 μl solution of 70-nm pentacle nanocrystals rose from 28 to 55 °C within 10 min",

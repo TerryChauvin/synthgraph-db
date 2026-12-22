@@ -1,0 +1,203 @@
+{
+  "nom": "microwave_vna",
+  "nom_fr": "Mesure hyperfréquence à l'analyseur de réseau vectoriel : permittivité, perméabilité et perte par réflexion des absorbeurs",
+  "famille": "Propriétés électromagnétiques hyperfréquences",
+  "definition": "Un échantillon (le plus souvent la poudre dispersée dans une matrice de paraffine, pressée en tore coaxial ou en plaquette pour guide d'onde) est placé dans une ligne de transmission reliée à un analyseur de réseau vectoriel ; on mesure les paramètres S (réflexion S11, transmission S21) sur une plage de fréquences, typiquement 2–18 GHz. Un algorithme (Nicolson-Ross-Weir ou itératif) en extrait la permittivité et la perméabilité complexes. La perte par réflexion d'une couche adossée à un métal est ensuite calculée par la théorie des lignes de transmission pour des épaisseurs choisies : c'est une propriété d'une couche d'épaisseur et de taux de charge donnés, non une propriété intrinsèque de la poudre.",
+  "perimetre": "Inclus : ligne coaxiale, guide d'onde rectangulaire, espace libre, sonde coaxiale ouverte, calcul de la perte par réflexion, de la bande d'absorption et de l'épaisseur d'accord, mesures de blindage (efficacité de blindage par S21). Exclus : la permittivité basse fréquence par impédance (impedance_spectroscopy), les mesures magnétiques statiques (magnetometry).",
+  "reglages": [
+    {
+      "nom": "frequency_range",
+      "libelle": "Plage de fréquences et nombre de points",
+      "unite": "GHz",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les grandeurs publiées (bande d'absorption, minimum de perte par réflexion) n'existent qu'à l'intérieur de la plage mesurée ; une ligne coaxiale couvre ≈ 1 à plus de 20 GHz selon ses dimensions, un guide d'onde une seule bande (X : 8,2–12,4 GHz). Citée dans les 2 mesures v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "filler_loading",
+      "libelle": "Taux de charge de la poudre dans la matrice (% massique) et nature de la matrice (paraffine, résine époxy)",
+      "unite": "% massique",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La permittivité et la perméabilité effectives dépendent de la fraction de poudre et de la percolation des particules conductrices ; un même matériau donne des pertes par réflexion très différentes à 10, 30 ou 50 % massique. C'est la case qui conditionne le plus la comparaison entre articles.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "matériau dispersé dans une matrice"
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation de l'éprouvette (mélange, fusion de la paraffine, pressage, usinage, défauts)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Un entrefer entre l'éprouvette et les conducteurs de la ligne ou une éprouvette inhomogène faussent fortement la permittivité extraite ; la norme ASTM D7449 traite la mise en place de l'éprouvette comme une source majeure d'erreur. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "specimen_geometry",
+      "libelle": "Géométrie de l'éprouvette (tore : diamètres intérieur et extérieur, par exemple 3,04/7,00 mm ; épaisseur) ",
+      "unite": "mm",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Les dimensions doivent correspondre à la ligne ; l'épaisseur de l'éprouvette fixe la limite basse en fréquence (déphasage minimal) et l'apparition de résonances à demi-longueur d'onde qui rendent instable l'extraction NRW. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "test_fixture",
+      "libelle": "Montage de mesure (ligne coaxiale, guide d'onde, espace libre) et analyseur",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La ligne coaxiale est préférée pour une mesure large bande sur un petit échantillon (ASTM D7449) ; le guide d'onde exige des plaquettes plus grandes et une bande par guide ; l'espace libre mesure des plaques entières. Le montage conditionne les erreurs systématiques.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calibration",
+      "libelle": "Étalonnage de l'analyseur et des plans de référence (SOLT, TRL), dé-embarquement",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Les paramètres S doivent être ramenés aux faces de l'éprouvette ; une erreur de plan de référence se traduit par une erreur de phase et donc de permittivité. La procédure d'étalonnage doit être déclarée.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "permittivity_extraction_algorithm",
+      "libelle": "Algorithme d'extraction de ε et µ (Nicolson-Ross-Weir, itératif NIST, hypothèse µ = 1)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "L'algorithme NRW donne ε et µ simultanément mais devient instable aux fréquences où l'éprouvette fait un multiple de demi-longueur d'onde ; les méthodes itératives qui supposent µ = 1 ne conviennent pas aux absorbeurs magnétiques. Le choix explique des pics artificiels dans les courbes de permittivité.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reflection_loss_model",
+      "libelle": "Modèle de calcul de la perte par réflexion (ligne de transmission, couche adossée à un métal) et épaisseurs simulées",
+      "unite": "mm",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "RL = 20 log|(Zin − Z0)/(Zin + Z0)| avec Zin = Z0 √(µr/εr) tanh(j 2πfd √(µr εr)/c) : le résultat dépend de l'épaisseur d choisie et suppose une couche homogène sur plaque métallique en incidence normale. La RL est donc une propriété de cette couche (épaisseur, taux de charge), pas de la poudre ; les épaisseurs simulées et leur pas doivent être donnés.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "perte par réflexion rapportée"
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure",
+      "unite": "°C",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "La permittivité des matrices polymères et des matériaux magnétiques varie avec la température ; la paraffine se ramollit vers 50 °C. Mesures normalement à l'ambiante, à déclarer.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre d'éprouvettes mesurées",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "La dispersion entre éprouvettes du même mélange (homogénéité, mise en place) est souvent supérieure aux écarts entre matériaux voisins ; une seule éprouvette ne permet pas d'interpréter une différence de quelques dB.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "electromagnetic_parameter",
+      "libelle": "Permittivité (ε′, ε″) et perméabilité (µ′, µ″) complexes, tangentes de pertes, constante d'atténuation",
+      "unite": null,
+      "comment": "Extraites des paramètres S par l'algorithme déclaré ; tan δε = ε″/ε′, tan δµ = µ″/µ′ ; α calculée à partir de ε et µ.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "microwave_reflection_loss",
+      "libelle": "Perte par réflexion minimale et sa fréquence",
+      "unite": "dB",
+      "comment": "Minimum de RL(f, d) calculée par la ligne de transmission pour une couche adossée à un métal ; préciser l'épaisseur et le taux de charge.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "microwave_absorption_bandwidth",
+      "libelle": "Bande d'absorption efficace (RL < −10 dB)",
+      "unite": "GHz",
+      "comment": "Largeur de la plage de fréquences où RL reste sous le seuil, à épaisseur donnée ; limitée par la plage mesurée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "microwave_matching_thickness",
+      "libelle": "Épaisseur d'accord",
+      "unite": "mm",
+      "comment": "Épaisseur simulée qui donne le minimum de RL à une fréquence donnée (condition d'accord d'impédance ou du quart d'onde).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Nicolson A. M., Ross G. F., Measurement of the intrinsic properties of materials by time-domain techniques, IEEE Transactions on Instrumentation and Measurement 19 (1970) 377–382.",
+      "doi": "10.1109/TIM.1970.4313932",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Origine de la méthode Nicolson-Ross(-Weir) : permittivité et perméabilité complexes tirées des paramètres de réflexion et de transmission (S11, S21) d'un échantillon placé dans une ligne TEM."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "ASTM D7449/D7449M-22a, Standard Test Method for Measuring Relative Complex Permittivity and Relative Magnetic Permeability of Solid Materials at Microwave Frequencies Using Coaxial Air Line, ASTM International, 2022.",
+      "doi": null,
+      "url": "https://webstore.ansi.org/standards/astm/astmd7449d7449m22a",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Norme de la mesure en ligne coaxiale (≈ 1 à plus de 20 GHz selon la ligne et l'échantillon) : limites haute (modes supérieurs) et basse (déphasage minimal mesurable) en fréquence, matériaux isotropes non gyromagnétiques."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -47,6 +47,38 @@ def group_rids(rid, text):
     return [f"{m.group(1)}{str(n).zfill(len(m.group(2)))}" for n in nums]
 
 
+# Puissances de dix : `10<sup>5</sup>` etait aplati en « 105 ». On ecrit « 10^5 » quand l'exposant
+# est un nombre et suit directement « 10 » (load.number_forms accepte deja cette forme). Les autres
+# exposants (cm−1, Fe3+, m2 g−1) restent aplatis : les marquer casserait ≈ 9 800 citations (mesure du 2026-12-14).
+CARET_POW10 = True
+_POW10_BASE = re.compile(r"(?:^|[^\d.,])10$")
+_POW10_EXP = re.compile(r"[−\-–+]?\d+(?:[.,]\d+)?")
+
+
+def caret(prev, sup):
+    """'^' a inserer avant le contenu de l'element <sup> si c'est l'exposant d'une puissance de dix."""
+    return "^" if (CARET_POW10 and _POW10_BASE.search(prev)
+                   and _POW10_EXP.fullmatch("".join(sup.itertext()).strip())) else ""
+
+
+def full_text(el):
+    """Tout le texte d'un element (comme itertext), puissances de dix marquees."""
+    parts = []
+
+    def walk(e):
+        if local(e.tag) == "sup":
+            parts.append(caret("".join(parts), e))
+        if e.text:
+            parts.append(e.text)
+        for c in e:
+            walk(c)
+            if c.tail:
+                parts.append(c.tail)
+
+    walk(el)
+    return "".join(parts)
+
+
 def flat(el, skip_refs=True):
     """Texte d'un element, en ignorant les renvois bibliographiques."""
     parts = []
@@ -61,6 +93,8 @@ def flat(el, skip_refs=True):
         elif name in ("fig", "table-wrap", "supplementary-material", "graphic"):
             pass
         else:
+            if name == "sup":
+                parts.append(caret("".join(parts), e))
             if e.text:
                 parts.append(e.text)
             for c in e:

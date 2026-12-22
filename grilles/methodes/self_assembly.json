@@ -1,0 +1,310 @@
+{
+  "nom": "self_assembly",
+  "nom_fr": "Auto-assemblage (induit par évaporation, colloïdal, couche par couche)",
+  "famille": "Voies d'assemblage dirigé de briques moléculaires ou colloïdales",
+  "definition": "Des briques (amphiphiles et oligomères inorganiques, particules colloïdales, polyélectrolytes) s'organisent en structures ordonnées par des interactions non covalentes, sous l'effet d'une force motrice imposée : évaporation du solvant, adsorption alternée, sédimentation. Dans l'auto-assemblage induit par évaporation (EISA), une solution initialement diluée (sous la concentration micellaire critique) se concentre en séchant, forme une mésophase tensioactif-oxyde que la condensation inorganique fige. Dans l'assemblage colloïdal (opales, cristaux colloïdaux), des sphères monodisperses s'empilent par dépôt convectif ou vertical ; dans l'assemblage couche par couche, des espèces de charges opposées s'adsorbent en alternance. Les produits sont surtout des films, des monolithes et des poudres mésostructurés ou des cristaux photoniques, à température ambiante ou modérée.",
+  "perimetre": "Inclus : EISA (films par trempage ou centrifugation, poudres et monolithes séchés en boîte de Petri, aérosols), cristaux colloïdaux et opales, assemblage couche par couche, assemblage de micelles ou de nanoparticules par évaporation. Exclus ou à cumuler : les silices mésoporeuses précipitées en solution diluée relèvent de templating (cumuler templating quand le gabarit est retiré après EISA) ; la chimie du précurseur relève de sol_gel ; les réglages propres au dépôt (vitesse de rotation du spin coating) relèvent de solution_film_deposition, seule la vitesse de retrait, déterminante pour l'EISA en trempage, est reprise ici. Le vocabulaire actuel range aussi dans self_assembly « la cristallisation de MOF/COF à l'ambiante » : cette grille n'est pas conçue pour elle, et il est proposé de la rattacher à room_temperature_solution (point à trancher).",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "age",
+    "dip_coat",
+    "spin_coat",
+    "evaporate",
+    "dry",
+    "calcine",
+    "solvent_extraction"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Briques d'assemblage : gabarit amphiphile et précurseur inorganique, ou nature des colloïdes, ou polyélectrolytes",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La taille et la géométrie des briques fixent la périodicité de la structure : longueur du tensioactif ou du copolymère pour une mésophase, diamètre des sphères pour une opale, nature et masse molaire des polyélectrolytes pour une multicouche. Pour l'EISA, la réactivité du précurseur doit rester faible pendant l'évaporation pour que l'organisation précède la condensation. Les articles nomment les briques mais omettent souvent la masse molaire des polymères ou la provenance des colloïdes.",
+      "sources": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration initiale (gabarit sous la CMC en EISA ; fraction volumique des colloïdes)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "En EISA, la solution de départ doit être sous la concentration micellaire critique pour que l'auto-assemblage se produise pendant l'évaporation, de façon progressive et homogène dans l'épaisseur ; la concentration initiale fixe aussi l'épaisseur du film. En dépôt vertical de colloïdes, Jiang et al. montrent que le nombre de couches est proportionnel à la fraction volumique et inversement proportionnel au diamètre des sphères. Il faut des concentrations, pas seulement des masses sans volume.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_template_precursor",
+      "libelle": "Rapport molaire gabarit / précurseur inorganique",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Comme en solution, ce rapport fixe la fraction volumique organique et donc la mésophase obtenue au séchage (hexagonale 2D, cubique, lamellaire) ; Grosso et al. en dressent les diagrammes de textures pour les films de silice et d'oxydes de transition. Une petite variation peut faire passer d'une phase à l'autre ou à un film désordonné.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_h2o_precursor",
+      "libelle": "Rapport eau / précurseur et acidité du sol (pré-hydrolyse)",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "Pour l'EISA, le sol est pré-hydrolysé en milieu acide (pH ≈ 2 pour la silice) afin de produire de petits oligomères peu condensés, encore capables de s'organiser autour des micelles ; un sol trop condensé ou trop basique fige avant l'organisation et donne un film désordonné. L'eau et l'acide apportés, et leur rapport au précurseur, sont donc des paramètres maîtres, souvent donnés en volumes de solutions sans concentration.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Pré-vieillissement du sol avant dépôt ou coulée (durée et température)",
+      "unite": "h",
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "L'état de condensation des oligomères au moment du dépôt dépend du temps écoulé depuis le mélange ; un même sol utilisé après 1 h ou après 3 jours ne donne pas le même ordre ni la même épaisseur. Kimura souligne l'écart entre un EISA « simple » et un EISA contrôlé où chaque étape est maîtrisée.",
+      "sources": [
+        "R5",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant volatil (éthanol, THF…) et sa proportion",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La volatilité du solvant fixe la vitesse à laquelle la solution traverse le diagramme de phases ; un solvant trop volatil fige le système avant son organisation, un solvant peu volatil laisse le film trop longtemps fluide et sensible à l'humidité. La proportion eau/alcool change aussi la composition qui reste quand l'alcool est parti.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "humidity",
+      "libelle": "Humidité relative pendant le dépôt et le vieillissement du film",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "dip_coat",
+      "justification": "Grosso et al. montrent que l'humidité ambiante règle la quantité d'eau retenue par le film après le départ de l'alcool, donc la mobilité du système hybride : à humidité élevée le film reste modulable (« état stationnaire accordable ») et la mésophase peut s'ordonner ou changer ; à humidité faible il fige en désordre. C'est le paramètre le plus souvent omis et le plus souvent responsable d'échecs de reproduction.",
+      "sources": [
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de dépôt ou d'évaporation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "evaporate",
+      "justification": "La température règle à la fois la vitesse d'évaporation et celle de la condensation inorganique, dont le rapport détermine si l'organisation a le temps de se faire. Pour les poudres et monolithes séchés en boîte de Petri, elle est souvent ambiante non précisée ; pour les copolymères EO-PO, elle joue aussi sur leur solubilité.",
+      "sources": [
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "deposition_rate",
+      "libelle": "Vitesse de retrait du substrat (trempage) ou de déplacement du ménisque",
+      "unite": "mm/s",
+      "niveau": "essentiel",
+      "etape": "dip_coat",
+      "justification": "En trempage, l'épaisseur du film croît avec la vitesse de retrait (régime de Landau-Levich) et, aux faibles vitesses, le régime capillaire inverse la tendance ; la vitesse fixe aussi le temps de passage dans la zone de séchage et donc l'ordre. Pour les opales en dépôt vertical, la vitesse du ménisque (évaporation ou retrait) commande le nombre de couches et la qualité cristalline.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Substrat et sa préparation (nature, nettoyage, hydrophilie)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dip_coat",
+      "justification": "Le mouillage du substrat conditionne l'étalement uniforme de la solution et l'orientation des mésopores à l'interface ; un verre nettoyé par piranha ou plasma et un verre simplement rincé ne donnent pas la même couverture. Pour l'assemblage couche par couche, la charge de surface initiale fixe l'adsorption de la première couche.",
+      "sources": [
+        "R3",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "particle_size_dispersity",
+      "libelle": "Colloïdes : diamètre moyen et dispersion de taille (écart-type relatif)",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Un cristal colloïdal n'apparaît qu'avec des sphères très monodisperses (dispersion de quelques pour-cent) ; au-delà, l'assemblage devient vitreux. Le diamètre fixe la position de la bande interdite photonique et l'épaisseur obtenue par couche. Les articles donnent souvent le diamètre nominal du fournisseur sans la dispersion mesurée.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH et force ionique des solutions (assemblage électrostatique, couche par couche)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "mix",
+      "justification": "Pour l'assemblage couche par couche, le pH fixe le degré d'ionisation des polyélectrolytes faibles et la force ionique écrante les charges : l'épaisseur par bicouche varie fortement avec la concentration en sel. Pour les colloïdes, le pH et le sel règlent la stabilité de la suspension pendant l'assemblage. Decher décrit ces leviers.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de couches ou de cycles de dépôt",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dip_coat",
+      "justification": "En couche par couche, l'épaisseur et la composition croissent avec le nombre de bicouches, linéairement ou exponentiellement selon les couples ; pour les films EISA déposés en plusieurs passes, chaque couche doit être consolidée avant la suivante. Le nombre est en général donné ; le temps d'adsorption et le rinçage entre couches le sont moins.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Temps d'adsorption par couche et rinçage intermédiaire",
+      "unite": "min",
+      "niveau": "recommande",
+      "etape": "dip_coat",
+      "justification": "Un temps d'adsorption trop court donne des couches incomplètes ; un rinçage insuffisant laisse des polyélectrolytes non liés qui forment des complexes en solution à l'étape suivante. Decher utilise quelques minutes par couche avec rinçages ; ces durées sont souvent omises.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Géométrie d'évaporation (récipient, surface, épaisseur de liquide, couvercle)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "evaporate",
+      "justification": "Pour les poudres et monolithes EISA, la surface libre et l'épaisseur de liquide dans la boîte de Petri fixent le temps d'évaporation et le gradient de concentration dans l'épaisseur ; un couvercle ou une enceinte change tout. Pour les opales, le récipient et l'inclinaison du substrat influencent l'écoulement convectif.",
+      "sources": [
+        "R5",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Consolidation après dépôt (température, durée, humidité)",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "Un traitement doux après dépôt (par exemple 24 h à humidité contrôlée puis 60–130 °C) condense le réseau inorganique et fige la mésophase avant le retrait du gabarit ; sans lui, la calcination effondre une structure encore molle. Grosso et al. détaillent ce vieillissement post-dépôt.",
+      "sources": [
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "template_removal_method",
+      "libelle": "Retrait du gabarit (calcination, extraction, UV-ozone) et ses conditions",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "Dans les films, le retrait par calcination provoque une contraction surtout perpendiculaire au substrat, qui déforme la maille et peut fermer les pores ; l'extraction ou l'UV-ozone limitent cette contraction. Les conditions détaillées relèvent de la grille templating, à appliquer quand le gabarit est retiré.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "thickness",
+      "libelle": "Épaisseur du film ou nombre de couches de colloïdes obtenu (mesuré)",
+      "unite": "nm",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "L'épaisseur, mesurée par ellipsométrie ou profilométrie, est le contrôle le plus simple qu'un lecteur peut refaire pour vérifier qu'il a reproduit la concentration et la vitesse de retrait ; pour les films EISA, l'ordre dépend aussi de l'épaisseur.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Brinker C. J., Lu Y., Sellinger A., Fan H., Evaporation-induced self-assembly: nanostructures made easy, Advanced Materials 11 (1999) 579–585.",
+      "doi": "10.1002/(SICI)1521-4095(199905)11:7<579::AID-ADMA579>3.0.CO;2-R",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de l'EISA : solution diluée sous la CMC, concentration progressive par évaporation, sol acide peu condensé, films par trempage, particules par aérosol. DOI relevé dans la bibliographie d'un article en accès libre (PMC13387280)."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Grosso D., Cagnol F., Soler-Illia G. J. de A. A., Crepaldi E. L., Amenitsch H., Brunet-Bruneau A., Bourgeois A., Sanchez C., Fundamentals of mesostructuring through evaporation-induced self-assembly, Advanced Functional Materials 14 (2004) 309–322.",
+      "doi": "10.1002/adfm.200305036",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/adfm.200305036",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article de référence sur les paramètres de l'EISA : composition initiale, humidité relative, conditions de dépôt et de vieillissement, diagrammes de textures ; sert de fond pour la grille."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "Jiang P., Bertone J. F., Hwang K. S., Colvin V. L., Single-crystal colloidal multilayers of controlled thickness, Chemistry of Materials 11 (1999) 2132–2140.",
+      "doi": "10.1021/cm990080+",
+      "url": "https://pubs.acs.org/doi/10.1021/cm990080+",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Dépôt vertical convectif de cristaux colloïdaux : contrôle de l'épaisseur par la fraction volumique et le diamètre des sphères, exigence de monodispersité."
+    },
+    {
+      "id": "R4",
+      "type": "fondateur",
+      "citation": "Decher G., Fuzzy nanoassemblies: toward layered polymeric multicomposites, Science 277 (1997) 1232–1237.",
+      "doi": "10.1126/science.277.5330.1232",
+      "url": "https://www.science.org/doi/10.1126/science.277.5330.1232",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de l'assemblage couche par couche par adsorption alternée de polyanions et polycations, étendu aux colloïdes et protéines."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Kimura T., Evaporation-induced self-assembly process controlled for obtaining highly ordered mesoporous materials with demanded morphologies, Chemical Record 16 (2016) 445–457.",
+      "doi": "10.1002/tcr.201500262",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26806104",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue qui distingue l'EISA simple de l'EISA contrôlé et détaille les étapes physiques et chimiques à maîtriser pour les films, monolithes et poudres."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

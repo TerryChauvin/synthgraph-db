@@ -654,13 +654,13 @@
     "phase": "fcc",
     "morphology": "spherical nanoparticles"
    },
-   "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10−2 M).",
+   "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10^−2 M).",
    "variations": [
     {
      "parameter": "additive",
      "value_text": "xylitol, six mL (10−2 M)",
      "parent_value": "none",
-     "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10−2 M)."
+     "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10^−2 M)."
     }
    ],
    "reagents": [
@@ -672,7 +672,7 @@
      "purity": "≥99.0%",
      "supplier": "Sigma-Aldrich",
      "supplier_quote": "Silver nitrate and xylitol were purchased with ≥99.0% purity from Sigma-Aldrich (St. Louis, MO, USA).",
-     "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10−2 M)."
+     "quote": "Another reaction was carried out using the same amount of extract and 100 mL of AgNO3 with six mL xylitol (10^−2 M)."
     }
    ],
    "succeeded": true,

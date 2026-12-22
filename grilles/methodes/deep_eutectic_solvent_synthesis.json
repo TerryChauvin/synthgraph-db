@@ -1,0 +1,395 @@
+{
+  "nom": "deep_eutectic_solvent_synthesis",
+  "nom_fr": "Synthèse en solvant eutectique profond (et ionothermale)",
+  "famille": "Voies liquides en milieu ionique ou eutectique",
+  "definition": "Synthèse dans un solvant eutectique profond (DES : accepteur de liaison hydrogène, souvent le chlorure de choline, mélangé à un donneur comme l'urée, l'éthylène glycol, la glycérine ou un acide carboxylique, liquide à basse température) ou dans un liquide ionique (voie ionothermale). Le milieu dissout des sels et même des oxydes métalliques, sert de gabarit ou d'agent structurant, et peut réagir (libération d'ammoniac par l'urée, réduction par les polyols). Deux usages principaux : (a) solution de précurseurs dans le DES, puis traitement thermique en creuset ouvert (200–900 °C) qui décompose le solvant et cristallise un oxyde ; (b) synthèse ionothermale en récipient chauffé (100–250 °C) à pression faible, où le DES ou le liquide ionique est à la fois solvant et gabarit (zéotypes, MOF).",
+  "perimetre": "Inclus : DES de type I à IV, solvants eutectiques naturels, liquides ioniques utilisés comme milieu de réaction ; dissolution de précurseurs, chauffage en solution (ouvert ou fermé), calcination de la solution ou du gel obtenu, précipitation par anti-solvant (eau, éthanol). Exclus : DES utilisé seulement comme électrolyte d'électrodépôt (electrochemical_synthesis), comme solvant d'extraction d'une biomasse (precursor_preparation) ou comme simple agent de lavage ; liquide ionique ajouté en faible quantité comme additif à une voie hydrothermale (hydrothermal, avec l'additif en réactif). La calcination finale fait partie de la voie quand elle décompose le DES qui porte les précurseurs ; une calcination d'un solide déjà isolé relève de thermal_treatment.",
+  "etapes_types": [
+    "mix",
+    "heat",
+    "dissolve",
+    "stir",
+    "add",
+    "react",
+    "solvothermal_treatment",
+    "calcine",
+    "cool",
+    "centrifuge",
+    "wash",
+    "dry",
+    "grind",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "des_composition",
+      "libelle": "Composants du DES ou du liquide ionique (accepteur et donneur de liaison hydrogène, ou cation et anion)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Chaque couple donne un liquide différent : acidité (acides carboxyliques), basicité et dégagement d'ammoniac (urée), pouvoir réducteur (polyols), complexation des métaux (chlorures). La solubilité des oxydes métalliques dépend fortement du donneur, et les meilleurs ferrites spinelles s'obtiennent par exemple avec chlorure de choline/acide maléique. Le nom commercial ou un acronyme (« reline ») sans composition ne suffit pas.",
+      "sources": [
+        "R1",
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Rapport molaire accepteur/donneur du DES",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Le point de fusion bas n'existe qu'autour de la composition eutectique (1:2 pour chlorure de choline/urée, 1:1 pour chlorure de choline/acide malonique, fusion vers 10 °C) ; hors de ce rapport, le mélange peut rester solide ou cristalliser et la solubilité des précurseurs change. Le rapport doit être donné en moles, pas en masses.",
+      "sources": [
+        "R1",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Préparation du DES : température et durée de mélange jusqu'au liquide limpide",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "heat",
+      "justification": "Le DES se forme en chauffant (souvent 60–80 °C) les deux solides jusqu'à un liquide homogène ; un chauffage trop fort ou trop long amorce la décomposition de l'urée ou l'estérification des acides par la choline, qui changent la composition réelle avant même l'ajout des précurseurs.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "water_content",
+      "libelle": "Teneur en eau du DES (eau ajoutée, séchage des composants, eau d'hydratation des sels)",
+      "unite": "% massique",
+      "niveau": "essentiel",
+      "etape": "dry",
+      "justification": "Le chlorure de choline est très hygroscopique et les sels hydratés apportent de l'eau. La structure du DES chlorure de choline/urée change dès de faibles hydratations, se maintient en partie jusqu'à environ 42 % massique d'eau, puis devient une simple solution aqueuse vers 51 % : les auteurs recommandent explicitement de toujours déclarer la teneur en eau. Elle change la solubilité, la viscosité et l'hydrolyse des précurseurs.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté, fournisseur et séchage préalable des composants",
+      "unite": "%",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Les composants du DES sont souvent de qualité « synthèse » et contiennent de l'eau ; un séchage sous vide avant usage, ou son absence, explique des écarts de viscosité et de réactivité entre laboratoires.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_identity",
+      "libelle": "Nature des précurseurs métalliques (oxyde, chlorure, nitrate, acétate ; état d'hydratation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Les DES dissolvent des oxydes simples (Mn2O3, Fe2O3, ZnO) aussi bien que des sels ; la spéciation obtenue (chlorocomplexes, carboxylates) et l'anion apporté changent la décomposition ultérieure et la pureté de la phase. Dissoudre un oxyde plutôt qu'un sel permet d'éviter les nitrates mais peut demander un autre DES.",
+      "sources": [
+        "R6",
+        "R7",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Charge en précurseurs dans le DES (mol/kg de DES ou masse de précurseurs par masse de DES)",
+      "unite": "mol/kg",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La quantité de métal par masse de solvant fixe la quantité de matière organique à brûler par gramme d'oxyde, donc l'exotherme, la température locale et l'agrégation pendant la calcination ; près de la limite de solubilité, une précipitation partielle compromet l'homogénéité cationique d'un oxyde mixte. À exprimer par rapport au DES, pas seulement en masses.",
+      "sources": [
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "metal_ratio",
+      "libelle": "Rapport des cations dissous (oxydes mixtes, dopage)",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "L'intérêt de la voie DES pour les pérovskites et les spinelles est de mélanger les cations au niveau moléculaire ; le rapport doit être celui de la phase visée, et sa vérification après calcination (chlorures volatils, ségrégation) fait partie du contrôle.",
+      "sources": [
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Dissolution des précurseurs : température, durée et agitation",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "La dissolution des oxydes est lente et se fait typiquement à 60–80 °C (70 °C pour Mn2O3 et des chlorures dans chlorure de choline/acide malonique) ; une dissolution incomplète laisse des grains d'oxyde de départ qui réapparaissent dans le produit.",
+      "sources": [
+        "R7",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "structure_directing_agent",
+      "libelle": "Agent structurant ou additif ajouté au DES ou au liquide ionique (ammonium, fluorure, eau ajoutée)",
+      "unite": "mol/mol",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "En voie ionothermale, le cation du liquide ionique ou un produit de décomposition du DES (ammonium issu de l'urée) sert d'agent structurant et se retrouve dans les pores du zéotype ; de petites quantités d'eau ou de fluorure changent la charpente obtenue. Ces ajouts sont décisifs quand ils existent.",
+      "sources": [
+        "R5",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Récipient (creuset ouvert, ballon, autoclave) et rapport masse de solution/volume du creuset",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "calcine",
+      "justification": "En calcination de la solution, un creuset ouvert peu rempli (7 g de solution dans un creuset de 30 mL) laisse s'échapper NH3 et les produits organiques ; un creuset trop rempli ou couvert piège les gaz, favorise les chlorures résiduels et les débordements. En ionothermal, la faible pression de vapeur permet de travailler à pression ambiante, mais l'eau et les produits de décomposition imposent parfois un récipient fermé.",
+      "sources": [
+        "R7",
+        "R5"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Traitement ionothermal ou chauffage en solution : température",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "À chaud, l'urée d'un DES se décompose en libérant de l'ammoniac, ce qui sert de base ou d'agent structurant mais change la composition du milieu ; les liquides ioniques imidazolium donnent des charpentes différentes selon la température. La température doit être celle du milieu, souvent visqueux et mal agité.",
+      "sources": [
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Traitement ionothermal ou chauffage en solution : durée",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La durée contrôle l'avancement de la décomposition des composants (et donc la quantité d'ammoniac ou d'ammonium libérée) et la cristallisation ; dans un milieu visqueux, la diffusion lente allonge les durées par rapport à l'eau.",
+      "sources": [
+        "R5",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Calcination de la solution DES : température(s) de palier (dont palier intermédiaire de décomposition)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "La décomposition du DES (souvent en une étape principale en TGA) se fait entre 200 et 400 °C, puis la cristallisation de l'oxyde demande parfois plus ; les ferrites spinelles et pérovskites s'obtiennent ainsi à des températures nettement plus basses qu'en voie solide. La température de palier fixe la taille de cristallite et la présence d'oxychlorures ou de carbonates résiduels.",
+      "sources": [
+        "R6",
+        "R7",
+        "R9"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Calcination : vitesse de montée",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "La combustion de plusieurs grammes de matière organique par gramme d'oxyde est exothermique : une montée rapide provoque un emballement local, des débordements et une agrégation, une montée lente laisse le solvant s'évaporer ou se décomposer progressivement.",
+      "sources": [
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "duration",
+      "libelle": "Calcination : durée de chaque palier",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "Le palier doit être assez long pour brûler le carbone résiduel et transformer les intermédiaires (chlorures, carbonates) ; un palier trop long fait croître les cristallites et réduit la surface spécifique.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère de calcination ou de réaction (air statique, flux d'air, gaz inerte)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "calcine",
+      "justification": "Sous air, la matière organique brûle et l'oxyde se forme ; sous gaz inerte, il reste du carbone et une phase réduite (métal, carbure, oxyde à basse valence) peut apparaître. Le renouvellement de l'atmosphère évacue NH3, HCl et les gaz de combustion qui sinon modifient la phase.",
+      "sources": [
+        "R6",
+        "R7"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement après calcination ou après traitement",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cool",
+      "justification": "Le refroidissement dans le four ou à l'air change peu les oxydes stables, mais peut fixer ou non une phase métastable et l'état d'oxydation des cations à valence variable ; il est cité dans peu de voies.",
+      "sources": [],
+      "dans_vocabulaire": true,
+      "sans_source": true
+    },
+    {
+      "nom": "antisolvent",
+      "libelle": "Anti-solvant ou eau ajouté pour précipiter ou récupérer le produit (nature, volume)",
+      "unite": "mL",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Dans la variante sans calcination, l'ajout d'eau ou d'éthanol à un oxyde dissous dans le DES fait reprécipiter des nanostructures dont la forme dépend de l'anti-solvant ; c'est aussi l'étape qui sépare le produit du DES.",
+      "sources": [
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Lavage du produit (solvants, nombre de cycles) pour retirer le DES ou le liquide ionique",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le DES et les chlorures résiduels restent adsorbés et faussent l'analyse élémentaire et la surface spécifique ; un lavage à l'eau puis à l'éthanol est le plus courant. Dans les synthèses ionothermales, le liquide ionique récupéré peut être recyclé.",
+      "sources": [
+        "R9",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Abbott A. P., Capper G., Davies D. L., Rasheed R. K., Tambyrajah V., Novel solvent properties of choline chloride/urea mixtures, Chemical Communications, 70–71, 2003.",
+      "doi": "10.1039/b210714g",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2003/cc/b210714g",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur des solvants eutectiques profonds : mélange d'urée et de sels d'ammonium quaternaire liquide à l'ambiante, diagramme de fusion, propriétés de solvant."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Smith E. L., Abbott A. P., Ryder K. S., Deep Eutectic Solvents (DESs) and Their Applications, Chemical Reviews 114, 11060–11082, 2014.",
+      "doi": "10.1021/cr300162p",
+      "url": "https://pubs.acs.org/doi/10.1021/cr300162p",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence (tient lieu de handbook) : classification des DES (types I à IV), propriétés physiques, solubilité des sels et des oxydes métalliques, applications au traitement des métaux et comme milieu de synthèse. Pas de handbook dédié trouvé."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Wagle D. V., Zhao H., Baker G. A., Deep Eutectic Solvents: Sustainable Media for Nanoscale and Functional Materials, Accounts of Chemical Research 47, 2299–2308, 2014.",
+      "doi": "10.1021/ar5000488",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24892971",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Rôles multiples du DES en synthèse de nanomatériaux : gabarit supramoléculaire, source de métal ou de carbone, agent sacrificiel (libération d'ammoniac par l'urée), agent redox ; importance de régler ses propriétés physico-chimiques."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Hammond O. S., Bowron D. T., Edler K. J., The Effect of Water upon Deep Eutectic Solvent Nanostructure: An Unusual Transition from Ionic Mixture to Aqueous Solution, Angewandte Chemie International Edition 56, 9782–9785, 2017.",
+      "doi": "10.1002/anie.201702486",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/anie.201702486",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Diffusion totale des neutrons sur chlorure de choline/urée/eau : la structure change dès de faibles hydratations, persiste jusqu'à environ 42 % massique d'eau et disparaît vers 51 % ; les auteurs demandent que la teneur en eau soit toujours déclarée."
+    },
+    {
+      "id": "R5",
+      "type": "fondateur",
+      "citation": "Cooper E. R., Andrews C. D., Wheatley P. S., Webb P. B., Wormald P., Morris R. E., Ionic liquids and eutectic mixtures as solvent and template in synthesis of zeolite analogues, Nature 430, 1012–1016, 2004.",
+      "doi": "10.1038/nature02860",
+      "url": "https://www.nature.com/articles/nature02860",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de la synthèse ionothermale : un liquide ionique imidazolium sert de solvant et de gabarit pour quatre charpentes aluminophosphates selon les conditions, à pression ambiante, et un eutectique chlorure de choline/urée donne une nouvelle charpente ; recyclage du liquide ionique."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Söldner A., Zach J., Iwanow M., Gärtner T., Schlosser M., Pfitzner A., König B., Preparation of Magnesium, Cobalt and Nickel Ferrite Nanoparticles from Metal Oxides using Deep Eutectic Solvents, Chemistry – A European Journal 22, 13108–13113, 2016.",
+      "doi": "10.1002/chem.201602821",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27514793",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Des oxydes simples dissous dans des DES naturels donnent des ferrites spinelles MFe2O4 après calcination à basse température ; le choix du DES (chlorure de choline/acide maléique le meilleur) décide de la pureté de phase ; décomposition des mélanges sous air en une étape principale en TGA."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Hong S., Díez A. M., Adeyemi A. N., Sousa J. P. S., Salonen L. M., Lebedev O. I., Kolen'ko Y. V., Zaikina J. V., Deep Eutectic Solvent Synthesis of Perovskite Electrocatalysts for Water Oxidation, ACS Applied Materials & Interfaces, 2022.",
+      "doi": "10.1021/acsami.1c24223",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9136838",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Protocole détaillé : DES chlorure de choline/acide malonique 1:1 (fusion vers 10 °C), dissolution de Mn2O3 et de chlorures à 70 °C, calcination en creuset ouvert sous air à 200–400 °C pour chasser NH3, 7 g de solution dans un creuset de 30 mL ; pérovskites La pures à l'échelle du gramme."
+    },
+    {
+      "id": "R8",
+      "type": "revue",
+      "citation": "Natural Deep Eutectic Solvents in the Synthesis of Inorganic Nanoparticles (revue en accès libre sur PMC, auteurs non relevés).",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9862785/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue des DES naturels pour la synthèse de nanoparticules métalliques et d'oxydes : classification, propriétés utiles, voie anti-solvant (ZnO dissous dans chlorure de choline/urée puis reprécipité par l'eau ou l'éthanol). Auteurs et année à relever depuis le PC."
+    },
+    {
+      "id": "R9",
+      "type": "revue",
+      "citation": "Richter J., Ruck M., Synthesis and Dissolution of Metal Oxides in Ionic Liquids and Deep Eutectic Solvents, Molecules 25(1), 78, 2019.",
+      "doi": "10.3390/molecules25010078",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6983208",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre sur la dissolution et la synthèse d'oxydes métalliques en liquides ioniques et DES (exemples ionothermaux à 170–280 °C, calcinations ultérieures), et sur la nécessité de séparer le produit du milieu ionique."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement et masse obtenue (échelle de la préparation)",
+      "unite": "%",
+      "justification": "La voie DES est présentée comme facile à mettre à l'échelle (préparations à l'échelle du gramme) : le rendement et la masse par lot permettent de vérifier cette promesse et de détecter une perte de cation volatil. Propriété du vocabulaire, pas paramètre d'étape.",
+      "sources": [
+        "R7"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

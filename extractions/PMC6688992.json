@@ -759,13 +759,13 @@
     },
     {
      "property": "photocurrent_fit_I0",
-     "quote": "alongside I0 and It values of 1.2218 ± (1.7 × 10−3) μA and 14.7356 ± (1.0 × 10−3) μA, respectively",
+     "quote": "alongside I0 and It values of 1.2218 ± (1.7 × 10^−3) μA and 14.7356 ± (1.0 × 10^−3) μA, respectively",
      "value_num": 1.2218,
      "unit": "μA"
     },
     {
      "property": "photocurrent_fit_It",
-     "quote": "alongside I0 and It values of 1.2218 ± (1.7 × 10−3) μA and 14.7356 ± (1.0 × 10−3) μA, respectively",
+     "quote": "alongside I0 and It values of 1.2218 ± (1.7 × 10^−3) μA and 14.7356 ± (1.0 × 10^−3) μA, respectively",
      "value_num": 14.7356,
      "unit": "μA"
     },
@@ -783,12 +783,12 @@
     },
     {
      "property": "photocurrent_rise_A_fast",
-     "quote": "with Af,on and As,on estimated as 0.3637 ± (5 × 10−4) and 0.6363 ± (5 × 10−4), respectively",
+     "quote": "with Af,on and As,on estimated as 0.3637 ± (5 × 10^−4) and 0.6363 ± (5 × 10^−4), respectively",
      "value_num": 0.3637
     },
     {
      "property": "photocurrent_rise_A_slow",
-     "quote": "with Af,on and As,on estimated as 0.3637 ± (5 × 10−4) and 0.6363 ± (5 × 10−4), respectively",
+     "quote": "with Af,on and As,on estimated as 0.3637 ± (5 × 10^−4) and 0.6363 ± (5 × 10^−4), respectively",
      "value_num": 0.6363
     },
     {
@@ -805,13 +805,13 @@
     },
     {
      "property": "photocurrent_relaxation_I_fast",
-     "quote": "in addition to respective values of 0.827 ± (5 × 10−3) μA and 2.077 ± (5 × 10−3) μA for If,off and Is,off",
+     "quote": "in addition to respective values of 0.827 ± (5 × 10^−3) μA and 2.077 ± (5 × 10^−3) μA for If,off and Is,off",
      "value_num": 0.827,
      "unit": "μA"
     },
     {
      "property": "photocurrent_relaxation_I_slow",
-     "quote": "in addition to respective values of 0.827 ± (5 × 10−3) μA and 2.077 ± (5 × 10−3) μA for If,off and Is,off",
+     "quote": "in addition to respective values of 0.827 ± (5 × 10^−3) μA and 2.077 ± (5 × 10^−3) μA for If,off and Is,off",
      "value_num": 2.077,
      "unit": "μA"
     },
