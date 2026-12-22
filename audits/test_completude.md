@@ -1,6 +1,6 @@
 # Test de complétude (20 publications, 28/10/2026)
 
-Question de l'utilisateur : l'extraction contient-elle toutes les informations pertinentes de l'article (propriétés du matériau, paramètres de synthèse, réglages qui ont mené à chaque mesure) ? Consigne : `methodologie/PROMPT_TEST_COMPLETUDE.md` (lecture intégrale de l'article, ajout seulement, relevé de tri de chaque nombre absent). Périmètre validé par l'utilisateur : résultats, conditions de mesure, valeurs de référence, statistiques, littérature (table `comparisons`), calculs (voies `kind: calcul`).
+Question de l'utilisateur : l'extraction contient-elle toutes les informations pertinentes de l'article (propriétés du matériau, paramètres de synthèse, réglages qui ont mené à chaque mesure) ? Consigne : `PROMPT_TEST_COMPLETUDE.md` (lecture intégrale de l'article, ajout seulement, relevé de tri de chaque nombre absent). Périmètre validé par l'utilisateur : résultats, conditions de mesure, valeurs de référence, statistiques, littérature (table `comparisons`), calculs (voies `kind: calcul`).
 
 ## Tirage
 
@@ -51,4 +51,4 @@ Autres corrections faites pendant le test : échelle de sensibilité d'un test a
 
 ## Fichiers
 
-`methodologie/PROMPT_TEST_COMPLETUDE.md` ; `audits/test_completude/` (`tirage.json`, `<PMCID>_listes.md`, `<PMCID>_tri.md`, `<PMCID>_ajouts.md`, `<PMCID>_critique.md`) ; `journaux/<PMCID>_completude.md` ; `audits/jetons.csv` (passes `test_completude`, `critique_ajouts`).
+`PROMPT_TEST_COMPLETUDE.md` ; `audits/test_completude/` (`tirage.json`, `<PMCID>_listes.md`, `<PMCID>_tri.md`, `<PMCID>_ajouts.md`, `<PMCID>_critique.md`) ; `journaux/<PMCID>_completude.md` ; `audits/jetons.csv` (passes `test_completude`, `critique_ajouts`).

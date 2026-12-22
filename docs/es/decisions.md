@@ -30,8 +30,8 @@ Este archivo conserva **lo que ha decidido el autor del proyecto**, con la fecha
 | Fecha | Pregunta | Decisión | Efecto |
 |---|---|---|---|
 | 12/10/2026 | ¿El objetivo son 500 rutas o 500 publicaciones? | 500 publicaciones, auditadas en lotes de 50. | 10 lotes |
-| 13/10/2026 | ¿Hay que extraer todos los cultivos de un artículo que produce una enzima? | No: solo se conserva la ruta reutilizada para el material. | Excepción «bioproceso» en `methodologie/RUNBOOK.md` |
-| 14/10/2026 | ¿Cómo dejar constancia de las decisiones de los agentes? | Cada agente escribe un diario breve de sus elecciones no evidentes. | Carpeta `journaux/` |
+| 13/10/2026 | ¿Hay que extraer todos los cultivos de un artículo que produce una enzima? | No: solo se conserva la ruta reutilizada para el material. | Excepción «bioproceso» en `consignes/RUNBOOK.md` |
+| 14/10/2026 | ¿Cómo dejar constancia de las decisiones de los agentes? | Cada agente escribe un diario breve de sus elecciones no evidentes. | Carpeta `donnees/journaux/` |
 | 28/10/2026 | ¿Qué hacer con un ajuste ausente del artículo? | Siempre se marca: el hueco es una información. | Estado «no citado» |
 | 28/10/2026 | ¿Puede un agente crear un nombre? | Sí, si no existe ya en la lista y si escribe su definición. Los duplicados se fusionan en la auditoría de 50. | Vocabulario común, `vocab.py` |
 | 28/10/2026 | ¿Hay que conservar los valores de referencia, las estadísticas, la literatura y los cálculos? | Sí, cada cosa en su sitio. | Tabla `comparisons`, rutas de cálculo |

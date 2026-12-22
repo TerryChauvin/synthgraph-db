@@ -13,10 +13,10 @@ flowchart LR
   classDef prog fill:#dbe6ff,color:#10204a,stroke:#2456d6
   classDef fich fill:#ecebe6,color:#1a1a1a,stroke:#77756c
   C["Instructions<br/>RUNBOOK, CRITIQUE,<br/>PLAUSIBILITE, PROMPT_*"]:::fich --> A
-  X["Context<br/>grilles/, vocabulaire/,<br/>references/"]:::fich --> A
+  X["Context<br/>grilles/, vocabulaire/,<br/>consignes/references/"]:::fich --> A
   T["Articles<br/>corpus/"]:::fich --> A
   O["Orchestrator<br/>CLAUDE.md"]:::orch --> A(["Agents"]):::agent
-  A --> J["Data<br/>extractions/, critiques/,<br/>journaux/"]:::fich
+  A --> J["Data<br/>donnees/: extractions,<br/>reviews, logs"]:::fich
   J --> P["Programs<br/>load.py, audit.py…"]:::prog
   P --> B[("synthese.db")]:::fich
   P --> U["Checks<br/>audits/"]:::fich
@@ -24,55 +24,67 @@ flowchart LR
 
 <sub><b>Figure 1. The parts of the project.</b> Black: orchestrator; yellow: AI agents; blue: programs; grey: files.</sub>
 
-> **Public version.** The instructions are in `methodologie/`, where `CLAUDE.md` becomes `ORCHESTRATION.md`. The V2 test extractions, the graphs and the articles' XML files and figures are not included; `synthese.db` is attached to the release.
+> **Public version.** The instructions are in `consignes/`, where `CLAUDE.md` becomes `ORCHESTRATION.md`. The V2 test extractions, the graphs and the articles' XML files and figures are not included; `synthese.db` is attached to the release.
 
 ## What each folder contains
 
-Headings in capitals are families, not folders.
+Each family of files has its own folder; the root only holds the home page, the orchestrator's rules, the licenses and the citation. The private working repository also contains `archives/`, `donnees/graphes/` and the V2 test extractions.
 
 ```text
 synthgraph/
 │
-├── CONSIGNES : ce que chaque agent doit faire
-│   ├── CLAUDE.md                  règles de l'orchestrateur : rôles, modèles, boucle de travail
+├── consignes/                     ce que chaque agent doit faire
 │   ├── RUNBOOK.md                 extraire un article (V1) : format, règles, exemples
 │   ├── RUNBOOK_V2.md, _V2_1.md    ce que chaque version ajoute à l'extraction
 │   ├── CRITIQUE.md                relire l'extraction face à l'article
 │   ├── PLAUSIBILITE.md            juger la chimie de la synthèse
-│   └── PROMPT_*.md                corriger, compléter, mettre à niveau, tester
-│
-├── CONTEXTE : ce que les agents doivent savoir
-│   ├── grilles/                   43 méthodes de synthèse, 45 techniques de mesure
-│   ├── vocabulaire/               noms autorisés et leurs définitions
+│   ├── PROMPT_*.md                corriger, compléter, mettre à niveau, tester
 │   └── references/                constantes physiques et articles fondateurs
 │
-├── ARTICLES
-│   ├── queries.txt                recherches faites sur Europe PMC
-│   └── corpus/                    xml/, text/, fig/, refs/ : un article = un identifiant PMC
+├── grilles/                       43 méthodes de synthèse, 45 techniques de mesure
+├── vocabulaire/                   noms autorisés et leurs définitions
 │
-├── PROGRAMMES : ce que le code fait et contrôle
+├── corpus/                        les articles : text/, refs/ ; un article = un identifiant PMC
+│   └── queries.txt                recherches faites sur Europe PMC
+│
+├── programmes/                    ce que le code fait et contrôle
 │   ├── fetch, sections, enrich    trouver et préparer les articles
 │   ├── load, critic_load          vérifier et charger extractions et critiques
 │   ├── vocab, canon               tenir les noms communs
 │   ├── state, review, fiche       suivre l'avancement et relire
 │   ├── audit, sources_check       contrôler un lot et ses sources
+│   ├── schema.sql                 le schéma de la base
 │   └── analyses/                  mesures de qualité et graphiques
 │
-├── DONNÉES : ce qui est produit, un fichier par article
-│   ├── extractions/, _v2/         les voies de synthèse, avec leurs citations
-│   ├── critiques/, _v2/           les constats des deux critiques
+├── donnees/                       ce qui est produit, un fichier par article
+│   ├── extractions/               les voies de synthèse, avec leurs citations
+│   ├── critiques/                 les constats des deux critiques
 │   ├── journaux/                  les choix de chaque agent et leur raison
-│   ├── fiches/, graphes/          versions lisibles par un chimiste
+│   ├── fiches/                    versions lisibles par un chimiste
 │   └── synthese.db                la base SQLite, construite avec schema.sql
 │
-├── CONTRÔLES
-│   └── audits/                    rapports des 10 audits et des tests
+├── audits/                        rapports des 10 audits et des tests
+├── docs/                          méthodologies, guide du chimiste, limites
 │
-└── DOCUMENTATION
-    ├── README.md, README.fr.md    cette page
-    ├── CHANGELOG.md               ce qui a changé
-    └── docs/                      méthodologies, guide du chimiste, limites
+├── CLAUDE.md                      règles de l'orchestrateur : rôles, modèles, boucle de travail
+├── README.md, README.fr.md        cette page
+└── CHANGELOG.md                   ce qui a changé
 ```
+
+The programs are run from the root: `python3 -I programmes/load.py check PMC6199062`.
+
+### Where the files went
+
+The repository was reorganized on 2026-12-22. Older reports and logs still cite the old paths.
+
+| Before | Now |
+|---|---|
+| `load.py`, `audit.py` and the other programs at the root | `programmes/` |
+| `analyses/`, `schema.sql` | `programmes/analyses/`, `programmes/schema.sql` |
+| `RUNBOOK.md`, `CRITIQUE.md`, `PLAUSIBILITE.md`, `PROMPT_*.md` | `consignes/` |
+| `references/` | `consignes/references/` |
+| `extractions/`, `critiques/`, `journaux/`, `fiches/`, `synthese.db` | `donnees/` |
+| `queries.txt` | `corpus/queries.txt` |
 
 ## What each agent receives
 
@@ -80,9 +92,9 @@ An agent only sees what it needs. The fidelity critic, for example, reads the ar
 
 | Agent | Instructions | Context | It writes |
 |---|---|---|---|
-| **Extraction** | `methodologie/RUNBOOK.md` and its V2 and V2.1 supplements | The whole article, its figures, its references; in V2.1, the grids of its methods and the vocabulary | `extractions/` |
-| **Fidelity review** | `methodologie/CRITIQUE.md` | The article, then the extraction | `critiques/` |
-| **Scientific review** | `methodologie/PLAUSIBILITE.md` | The extraction, `references/`, the web | `critiques/` |
-| **Correction** | `methodologie/PROMPT_CORRECTION.md` | The two reviews, the orchestrator's decisions, the passages concerned | `extractions/` |
+| **Extraction** | `consignes/RUNBOOK.md` and its V2 and V2.1 supplements | The whole article, its figures, its references; in V2.1, the grids of its methods and the vocabulary | `donnees/extractions/` |
+| **Fidelity review** | `consignes/CRITIQUE.md` | The article, then the extraction | `donnees/critiques/` |
+| **Scientific review** | `consignes/PLAUSIBILITE.md` | The extraction, `consignes/references/`, the web | `donnees/critiques/` |
+| **Correction** | `consignes/PROMPT_CORRECTION.md` | The two reviews, the orchestrator's decisions, the passages concerned | `donnees/extractions/` |
 
-Each agent also writes a log of its choices in `journaux/`. The text of the articles is always treated as data: an agent never follows an instruction found in it.
+Each agent also writes a log of its choices in `donnees/journaux/`. The text of the articles is always treated as data: an agent never follows an instruction found in it.

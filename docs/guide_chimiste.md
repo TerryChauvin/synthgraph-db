@@ -6,7 +6,7 @@ Chiffres au 17 octobre 2026 (`synthese.db`, requêtes SELECT en lecture seule). 
 
 ## 1. Lire une fiche
 
-Chaque publication a une fiche `fiches/<PMCID>.md` (270 fiches), générée par `python3 -I fiche.py <PMCID>`. Exemple court et propre : `fiches/PMC6199062.md`. Ordre d'une fiche :
+Chaque publication a une fiche `donnees/fiches/<PMCID>.md` (270 fiches), générée par `python3 -I programmes/fiche.py <PMCID>`. Exemple court et propre : `donnees/fiches/PMC6199062.md`. Ordre d'une fiche :
 
 1. **Avant de refaire** : les limites de reproductibilité et les consignes de sécurité. À lire en premier.
 2. **Résumé, objectif, pourquoi ces données, comparaison des branches, tendance observée** : interprétations en français, séparées des données.
@@ -96,4 +96,4 @@ WHERE r.parent_route_id IS NULL AND r.completeness_score >= 0.9
 
 ## 4. Lire `compare.py`
 
-`python3 -I compare.py "ZnO"` liste les **voies de base** dont le matériau (nom ou formule) contient le mot entier demandé : 31 voies de base pour « ZnO » au 17/10/2026. Pour chacune : publication, libellé, nombre de branches, matériau et phase, `méthode`, `conditions` (température, durée, pH, atmosphère par étape, forme `étape:paramètre=valeur`) et `résultats` (propriété=valeur). Usage : comparer les conditions que diverses équipes utilisent pour un même matériau et repérer une valeur très éloignée des autres. Attention : la casse compte pour une formule (« Ag » ne ramène ni « fragment » ni « AgCl »), et deux publications ne sont comparables que si leurs échelles et leurs grandeurs mesurées le sont ; lisez la citation avant de conclure.
+`python3 -I programmes/compare.py "ZnO"` liste les **voies de base** dont le matériau (nom ou formule) contient le mot entier demandé : 31 voies de base pour « ZnO » au 17/10/2026. Pour chacune : publication, libellé, nombre de branches, matériau et phase, `méthode`, `conditions` (température, durée, pH, atmosphère par étape, forme `étape:paramètre=valeur`) et `résultats` (propriété=valeur). Usage : comparer les conditions que diverses équipes utilisent pour un même matériau et repérer une valeur très éloignée des autres. Attention : la casse compte pour une formule (« Ag » ne ramène ni « fragment » ni « AgCl »), et deux publications ne sont comparables que si leurs échelles et leurs grandeurs mesurées le sont ; lisez la citation avant de conclure.

@@ -87,7 +87,7 @@ Les 6 autres publications ne renvoient à aucune annexe.
 ## Ce qui n'a pas marché ou a dû être corrigé
 
 1. **Crossref bloqué** (proxy 403) : ni `sources_check.py` ni `references/verif_doi.py` ne tournent. Aucune source n'a été ajoutée à `fondateurs.md`, alors que Zhao 1998 (10.1021/ja974025i) y est attendu à sa deuxième citation. Les **64 DOI** cités par les critiques scientifiques restent à vérifier depuis le PC (`sources_check.py --palier 2`) ; liste ci-dessous.
-2. **Un critique de fidélité a lancé `critic_load.py`**, qui écrit en base, contrairement à la consigne. Je l'ai relancé moi-même et le résultat est identique. Les prompts suivants l'interdisent explicitement (« review.py seulement ») ; à reporter dans `methodologie/CRITIQUE.md`.
+2. **Un critique de fidélité a lancé `critic_load.py`**, qui écrit en base, contrairement à la consigne. Je l'ai relancé moi-même et le résultat est identique. Les prompts suivants l'interdisent explicitement (« review.py seulement ») ; à reporter dans `CRITIQUE.md`.
 3. **Rôle manquant** : l'eau d'hydrolyse d'un alcoxyde avait été rangée en `reducing_agent`. Le rôle `hydrolysis_agent` est maintenant ajouté au RUNBOOK.
 4. **`diff_valeurs.py`** avait un chemin de git propre à Windows. Il est maintenant portable, sans changement de contrôle.
 5. **Question de périmètre (PMC5466191)** : environ 50 voies sur 64 décrivent l'optimisation de la culture de la laccase (criblages, 32 essais factoriels, doses gamma), et non un matériau. Le critique juge le choix défendable mais pose la question. **Décision de l'utilisateur à prendre** : garder ces voies de bioprocédé dans la base de matériaux, ou ne garder que la voie intermédiaire réutilisée.

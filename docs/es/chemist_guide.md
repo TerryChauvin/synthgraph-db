@@ -6,7 +6,7 @@ Cifras a 17 de octubre de 2026 (`synthese.db`, consultas SELECT de solo lectura)
 
 ## 1. Leer una ficha
 
-Cada publicación tiene una ficha `fiches/<PMCID>.md` (270 fichas), generada por `python3 -I fiche.py <PMCID>`. Ejemplo corto y limpio: `fiches/PMC6199062.md`. Orden de una ficha:
+Cada publicación tiene una ficha `donnees/fiches/<PMCID>.md` (270 fichas), generada por `python3 -I programmes/fiche.py <PMCID>`. Ejemplo corto y limpio: `donnees/fiches/PMC6199062.md`. Orden de una ficha:
 
 1. **Antes de repetir**: los límites de reproducibilidad y las consignas de seguridad. Léanse primero.
 2. **Resumen, objetivo, por qué estos datos, comparación de las ramas, tendencia observada**: interpretaciones en francés, separadas de los datos.
@@ -96,4 +96,4 @@ WHERE r.parent_route_id IS NULL AND r.completeness_score >= 0.9
 
 ## 4. Leer `compare.py`
 
-`python3 -I compare.py "ZnO"` enumera las **rutas base** cuyo material (nombre o fórmula) contiene la palabra completa pedida: 31 rutas base para «ZnO» a 17/10/2026. Para cada una: publicación, etiqueta, número de ramas, material y fase, `méthode`, `conditions` (temperatura, duración, pH, atmósfera por etapa, forma `étape:paramètre=valeur`) y `résultats` (propiedad=valor). Uso: comparar las condiciones que distintos equipos utilizan para un mismo material y detectar un valor muy alejado de los demás. Atención: en una fórmula las mayúsculas cuentan («Ag» no devuelve ni «fragment» ni «AgCl»), y dos publicaciones solo son comparables si sus escalas y magnitudes medidas lo son; lea la cita antes de concluir.
+`python3 -I programmes/compare.py "ZnO"` enumera las **rutas base** cuyo material (nombre o fórmula) contiene la palabra completa pedida: 31 rutas base para «ZnO» a 17/10/2026. Para cada una: publicación, etiqueta, número de ramas, material y fase, `méthode`, `conditions` (temperatura, duración, pH, atmósfera por etapa, forma `étape:paramètre=valeur`) y `résultats` (propiedad=valor). Uso: comparar las condiciones que distintos equipos utilizan para un mismo material y detectar un valor muy alejado de los demás. Atención: en una fórmula las mayúsculas cuentan («Ag» no devuelve ni «fragment» ni «AgCl»), y dos publicaciones solo son comparables si sus escalas y magnitudes medidas lo son; lea la cita antes de concluir.

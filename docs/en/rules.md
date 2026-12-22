@@ -254,7 +254,7 @@ How the rules, grids and names evolve without breaking the database.
 
 ## The extraction rules
 
-These are the rules followed by the agent that reads the article. Full text given to the agent: [`methodologie/RUNBOOK_V2_1.md`](../../methodologie/RUNBOOK_V2_1.md).
+These are the rules followed by the agent that reads the article. Full text given to the agent: [`consignes/RUNBOOK_V2_1.md`](../../consignes/RUNBOOK_V2_1.md).
 
 The "Check" column says what happens if the rule is not followed: **code** = the extraction is rejected; **review** = an independent review or the audit has to spot it.
 

@@ -65,7 +65,7 @@ flowchart TB
     An4 ~~~ An5
   end
   subgraph B["2 · Extraction, one agent per article"]
-    B1[/"RUNBOOK.md, text, figures,<br/>model extraction"/]:::fich
+    B1[/"consignes/RUNBOOK.md, text, figures,<br/>model extraction"/]:::fich
     Bn1["The context given to the agent"]:::note
     B2(["Extractor agent<br/>Sonnet"]):::agent
     Bn2["Records each route, variant and result,<br/>with the exact sentence from the article"]:::note
@@ -109,11 +109,11 @@ flowchart TB
   classDef grp fill:#fafaf7,color:#1a1a1a,stroke:#c9c9c2
   subgraph S["4b · Scientific review"]
     direction TB
-    S1[/"PLAUSIBILITE.md, the article,<br/>references"/]:::fich
+    S1[/"consignes/PLAUSIBILITE.md, the article,<br/>references"/]:::fich
     Sn1["Does the chemistry hold up?"]:::note
     S2(["Science agent<br/>Opus, with web"]):::agent
     Sn2["Stoichiometry, redox,<br/>pressure, literature"]:::note
-    S3[/"critiques/PMCID_science.json"/]:::fich
+    S3[/"donnees/critiques/PMCID_science.json"/]:::fich
     Sn3["Its judgement on each route,<br/>calculations and sources"]:::note
     S1 --> S2
     Sn1 ~~~ Sn2
@@ -122,11 +122,11 @@ flowchart TB
   end
   subgraph F["4a · Fidelity review"]
     direction TB
-    F1[/"CRITIQUE.md, the article,<br/>then the extraction"/]:::fich
+    F1[/"consignes/CRITIQUE.md, the article,<br/>then the extraction"/]:::fich
     Fn1["Is this really what the article says?"]:::note
     F2(["Fidelity agent<br/>Sonnet, no web"]):::agent
     Fn2["Looks for values that are wrong,<br/>misattributed or forgotten"]:::note
-    F3[/"critiques/PMCID.json"/]:::fich
+    F3[/"donnees/critiques/PMCID.json"/]:::fich
     Fn3["Its findings, each with<br/>the passage of the article"]:::note
     F1 --> F2
     Fn1 ~~~ Fn2

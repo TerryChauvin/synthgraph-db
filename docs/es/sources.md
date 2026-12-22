@@ -25,7 +25,7 @@ Las 500 publicaciones vienen de **Europe PMC**: artículos originales, en texto 
 #### Selección de los artículos
 
 - **Filtro** añadido a cada consulta (`fetch.py`): `OPEN_ACCESS:y AND IN_EPMC:y AND HAS_FT:y NOT PUB_TYPE:review`, es decir, artículos originales, a texto completo y de acceso abierto.
-- **Consultas**: una por familia de materiales (`queries.txt`: MOF y ZIF, nanopartículas metálicas, óxidos, perovskitas, zeolitas y sílices mesoporosas, calcogenuros y fosfuros, carbones, materiales de electrodo, cerámicas, materiales 2D, puntos cuánticos). Apuntan a los artículos que **comparan condiciones de síntesis** («effect of», «optimization», «synthesis conditions»), porque son los que contienen ramas.
+- **Consultas**: una por familia de materiales (`corpus/queries.txt`: MOF y ZIF, nanopartículas metálicas, óxidos, perovskitas, zeolitas y sílices mesoporosas, calcogenuros y fosfuros, carbones, materiales de electrodo, cerámicas, materiales 2D, puntos cuánticos). Apuntan a los artículos que **comparan condiciones de síntesis** («effect of», «optimization», «synthesis conditions»), porque son los que contienen ramas.
 - **Licencias**: solo se admiten las licencias Creative Commons. De las 500 publicaciones: 366 CC BY, 88 CC BY-NC, 45 CC BY-NC-ND, 1 CC BY-NC-SA. El texto de `corpus/` sigue bajo la licencia de cada artículo; cualquier reutilización debe respetarla.
 - **Rechazos**: un artículo sin una síntesis aprovechable (fuera de tema, simulación, protocolo remitido por completo a otra parte) se descarta en la extracción, con el motivo por escrito (13 rechazos de 513 artículos tratados).
 

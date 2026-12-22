@@ -6,7 +6,7 @@ Ce qui a été lu : les critiques scientifiques (verdicts, 24 problèmes « rés
 
 ## 1. Ce qui revient : huit contrôles à faire systématiquement
 
-Ajoutés à `methodologie/PLAUSIBILITE.md` (section « Contrôles qui reviennent »).
+Ajoutés à `PLAUSIBILITE.md` (section « Contrôles qui reviennent »).
 
 | # | Contrôle | Vu dans |
 |---|---|---|
@@ -49,7 +49,7 @@ Mesures de cette session (jetons d'un sous-agent, entrée et sortie, cache compr
 | Correction | Sonnet, high | 160–240 k |
 | **Total** | | **≈ 0,9 M par publication**, orchestrateur non compris |
 
-450 publications restantes ≈ 400 M jetons au rythme actuel. Où ça part : chaque agent relit l'article entier (41 ko en moyenne, jusqu'à 220 ko), l'extraction JSON (66 ko en moyenne, dont la moitié en citations), `methodologie/RUNBOOK.md` (19 ko) et les critiques (20 ko) ; le critique scientifique refait les mêmes recherches web d'un article à l'autre ; l'agent de correction réécrit le JSON après l'avoir lu en entier.
+450 publications restantes ≈ 400 M jetons au rythme actuel. Où ça part : chaque agent relit l'article entier (41 ko en moyenne, jusqu'à 220 ko), l'extraction JSON (66 ko en moyenne, dont la moitié en citations), `RUNBOOK.md` (19 ko) et les critiques (20 ko) ; le critique scientifique refait les mêmes recherches web d'un article à l'autre ; l'agent de correction réécrit le JSON après l'avoir lu en entier.
 
 Ce qui change (appliqué) :
 

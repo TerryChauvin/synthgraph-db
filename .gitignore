@@ -1,7 +1,8 @@
 __pycache__/
 *.pyc
-synthese.db
-synthese_v2.db
+donnees/*.db
+donnees/synthese_dump.sql
+donnees/STATE.json
 corpus/xml/
 corpus/pdf/
 corpus/si/

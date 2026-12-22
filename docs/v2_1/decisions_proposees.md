@@ -65,7 +65,7 @@ Principe directeur appliqué partout : **un nom = un sens physique** (même unit
 1. Noter les décisions dans `grilles/A_TRANCHER.md` et les appliquer aux JSON des grilles (script, puis `grilles/rendre.py`).
 2. Remplacer les cases de `vocabulaire/initial.py` par les grilles validées ; renommages et fusions (T5, T6, 21, 22, 35, 42) avec table de synonymes pour les anciennes extractions.
 3. Format v2.1 dans `load.py` (C2, C3, C4, C5, C6) + tests sur les 50 extractions v2 existantes (doivent encore charger, aux renommages près).
-4. Mettre à jour `methodologie/RUNBOOK_V2.md` → `methodologie/RUNBOOK_V2_1.md`.
+4. Mettre à jour `RUNBOOK_V2.md` → `RUNBOOK_V2_1.md`.
 5. Test sur 10 des 50 publications (≈ 2,5 M jetons, 3 agents), comme prévu par le rapport.
 
 Chaque étape : commit sur une branche, PR, à valider par l'utilisateur.

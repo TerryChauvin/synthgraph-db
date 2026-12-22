@@ -2,7 +2,7 @@
 
 # Points à trancher par l'utilisateur
 
-**Tous tranchés le 14/12/2026** par l'utilisateur, en deux tours, avec l'artefact de décision (36 points regroupés, schéma, arguments pour et contre). Décisions appliquées aux grilles par `grilles/appliquer_v2_1.py` (bilan : `grilles/journaux/v2_1_application.md`) et au format v2.1 (`load.py`, `methodologie/RUNBOOK_V2_1.md`). Les codes T1 à T8 renvoient aux décisions transversales de `audits/v2/decisions_v2_1.md`.
+**Tous tranchés le 14/12/2026** par l'utilisateur, en deux tours, avec l'artefact de décision (36 points regroupés, schéma, arguments pour et contre). Décisions appliquées aux grilles par `grilles/appliquer_v2_1.py` (bilan : `grilles/journaux/v2_1_application.md`) et au format v2.1 (`load.py`, `consignes/RUNBOOK_V2_1.md`). Les codes T1 à T8 renvoient aux décisions transversales de `audits/v2/decisions_v2_1.md`.
 
 Questions soulevées par la rédaction des grilles. Chaque point indique la proposition de l'agent ; la décision est notée ici, puis appliquée aux grilles JSON.
 
@@ -63,7 +63,7 @@ Questions soulevées par la rédaction des grilles. Chaque point indique la prop
 34. **Doublons entre lots A et B** : `analysis_area` (EDS, XPS), `background_subtraction` (SAXS, XPS) : un seul nom chacun. — **Décision (14/12/2026) :** un seul nom chacun (T5).
 35. **Propriétés manquantes** : facteur g et concentration de spins (RPE), carbone organique total ; aimantation : suffixes `magnetic_Ms`, `magnetic_Hc`, `magnetic_TB` ou propriétés propres ? — **Décision (14/12/2026) :** g_factor, spin_concentration, total_organic_carbon ; saturation_magnetization, remanent_magnetization, coercivity, blocking_temperature (pas de suffixes).
 36. **Type de référence « note technique »** pour les notes de fabricants (Shimadzu, Quantum Design), aujourd'hui typées `revue` ou `norme`. — **Décision (14/12/2026) :** type note_technique (avec 18).
-37. Propriétés sans source de méthode : `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` et `hopping_attempt_frequency` (RMN), `dissipation_half_life`, `oxidation_state` par titrage. Références incomplètes (premiers auteurs seuls, titres de normes reconstitués) listées dans `journaux/lotB_mesures.md`. Recommandations IUPAC (Kon 1989, Harris 2001 et 2008) citées d'après leurs résumés, textes non joignables depuis le cloud. — **Décision (14/12/2026) :** noté (T8).
+37. Propriétés sans source de méthode : `refractive_index`, `optical_conductivity` (UV-vis), `conductivity` et `hopping_attempt_frequency` (RMN), `dissipation_half_life`, `oxidation_state` par titrage. Références incomplètes (premiers auteurs seuls, titres de normes reconstitués) listées dans `donnees/journaux/lotB_mesures.md`. Recommandations IUPAC (Kon 1989, Harris 2001 et 2008) citées d'après leurs résumés, textes non joignables depuis le cloud. — **Décision (14/12/2026) :** noté (T8).
 38. Incident : un script de l'agent du lot B a renuméroté les références des 11 grilles du lot A ; restauré par l'agent, contrôlé par l'orchestrateur (identiques au commit fc260cd9). — **Décision (14/12/2026) :** rien à décider.
 
 ## Mesures, lot C (texture, thermique, surface, transport, essais fonctionnels, calcul)

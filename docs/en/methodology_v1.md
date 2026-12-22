@@ -17,7 +17,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/accueil/chiffres_en_dark.svg"><img src="../img/accueil/chiffres_en_light.svg" alt="Key figures of the database" width="100%"></picture></p>
 
-<sub>Materials: distinct (composition, phase) pairs, device routes excluded. Shared parameters and properties: mean Jaccard similarity between two base routes of the same method (or family), on the canonical vocabulary. Price: full history of <code>audits/jetons.csv</code> (every agent) at list API rates; the log does not split input, output and cache, hence the range; the orchestrator and the blind re-extraction are not counted. Computed by <code>analyses/chiffres_accueil.py</code>.</sub>
+<sub>Materials: distinct (composition, phase) pairs, device routes excluded. Shared parameters and properties: mean Jaccard similarity between two base routes of the same method (or family), on the canonical vocabulary. Price: full history of <code>audits/jetons.csv</code> (every agent) at list API rates; the log does not split input, output and cache, hence the range; the orchestrator and the blind re-extraction are not counted. Computed by <code>programmes/analyses/chiffres_accueil.py</code>.</sub>
 
 ## The data model
 
@@ -95,7 +95,7 @@ Target of v1: 500 publications, processed in batches of 50 audited publications.
 ### 2.2 Selection of the articles
 
 - **Filter** added to every query (`fetch.py`): `OPEN_ACCESS:y AND IN_EPMC:y AND HAS_FT:y NOT PUB_TYPE:review`, that is original, full-text, open access articles.
-- **Queries**: one per materials family (`queries.txt`: MOFs and ZIFs, metal nanoparticles, oxides, perovskites, zeolites and mesoporous silicas, chalcogenides and phosphides, carbons, electrode materials, ceramics, 2D materials, quantum dots). They target articles that **compare synthesis conditions** ("effect of", "optimization", "synthesis conditions"), because these are the ones that carry branches.
+- **Queries**: one per materials family (`corpus/queries.txt`: MOFs and ZIFs, metal nanoparticles, oxides, perovskites, zeolites and mesoporous silicas, chalcogenides and phosphides, carbons, electrode materials, ceramics, 2D materials, quantum dots). They target articles that **compare synthesis conditions** ("effect of", "optimization", "synthesis conditions"), because these are the ones that carry branches.
 - **Licences**: only Creative Commons licences are retained. Of the 500 publications: 366 CC BY, 88 CC BY-NC, 45 CC BY-NC-ND, 1 CC BY-NC-SA. The text in `corpus/` remains under the licence of each article; any reuse must respect it.
 - **Rejections**: an article without a usable synthesis (off topic, simulation, protocol entirely referred elsewhere) is discarded at extraction, with its reason written down (13 rejections out of 513 articles processed).
 
@@ -175,9 +175,9 @@ Read the diagram from top to bottom: the orchestrator (black) launches the progr
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="../img/accueil/pipeline_detail_en_dark.svg"><img src="../img/accueil/pipeline_detail_en_light.svg" alt="Detailed pipeline: instructions and checking rules by step" width="100%"></picture></p>
 
-Each agent receives written, versioned instructions (`methodologie/RUNBOOK.md`, `methodologie/CRITIQUE.md`, `methodologie/PLAUSIBILITE.md`, `methodologie/PROMPT_CORRECTION.md`). It writes a **decision log** (`journaux/<PMCID>_<passe>.md`, 10 to 30 lines on its non-obvious choices). No agent is taken at its word: the orchestrator reruns the checks itself and reads only the products (JSON, log, short report).
+Each agent receives written, versioned instructions (`consignes/RUNBOOK.md`, `consignes/CRITIQUE.md`, `consignes/PLAUSIBILITE.md`, `consignes/PROMPT_CORRECTION.md`). It writes a **decision log** (`donnees/journaux/<PMCID>_<passe>.md`, 10 to 30 lines on its non-obvious choices). No agent is taken at its word: the orchestrator reruns the checks itself and reads only the products (JSON, log, short report).
 
-#### 4.2.1 Extractor (`methodologie/RUNBOOK.md`)
+#### 4.2.1 Extractor (`consignes/RUNBOOK.md`)
 
 Absolute rules:
 
@@ -227,17 +227,17 @@ A self-test verifies that each faulty case (altered quote, missing number, branc
 - **Full review** (every value compared with the article: value, unit, step, branch, quote) of the first 10 publications, then of **one publication in five drawn by the SHA-1 hash of its identifier**: the draw is deterministic and cannot be chosen.
 - **Threshold**: if more than 5% of the values reread are wrong, the whole batch is reread and the rule that prevents the error is added to the instructions.
 
-#### 4.2.4 Fidelity critique (`methodologie/CRITIQUE.md`)
+#### 4.2.4 Fidelity critique (`consignes/CRITIQUE.md`)
 
 A second agent reads **the article before the extraction**, draws up its own list of samples, then looks, in order of importance, for: wrong value, wrong attribution, missing or invented branch, wrongly "not stated", deduced value presented as quoted, badly split step, missing method source, unfaithful annotation. Each finding carries a severity, a certainty and **what the article says as an exact quote**: `critic_load.py` refuses a finding whose quote is not in the text. This critic has no web access and modifies nothing.
 
-#### 4.2.5 Scientific critique (`methodologie/PLAUSIBILITE.md`)
+#### 4.2.5 Scientific critique (`consignes/PLAUSIBILITE.md`)
 
 A third agent judges the **authors' protocol**, route by route: temperature against vessel (boiling point, autoclave), amounts converted to moles and compared with the target formula, derived quantities recalculated (Bragg, Scherrer, yield), physical vocabulary, control that changes several variables, consistency between sections, discriminating evidence, unwritten safety. Three rules make it checkable:
 
 - **calculations laid out** (inputs, formula, result, source of each constant) so that they can be recounted;
 - **verifiable sources** (title, authors, year, DOI); a reference that cannot be found is declared, never invented;
-- **library before the web**: `references/fondateurs.md` (founding papers by family, DOIs verified on Crossref) and `references/constantes.md`; about ten web searches per article at most.
+- **library before the web**: `consignes/references/fondateurs.md` (founding papers by family, DOIs verified on Crossref) and `consignes/references/constantes.md`; about ten web searches per article at most.
 
 Each route receives a verdict (consistent, doubtful, inconsistent, unverifiable) and the list of what a chemist should check.
 
@@ -352,14 +352,14 @@ The method is written as free text ("template-free hydrothermal reaction at 150 
 
 ### 6.4 What the cleaning does not do
 
-It changes no value, merges no route, and its rules can be regenerated (`python3 -I canon.py apply`). It is a cleaning by regular expressions, applied after the extraction: it leaves 9.1% of the properties without a class (§ 8).
+It changes no value, merges no route, and its rules can be regenerated (`python3 -I programmes/canon.py apply`). It is a cleaning by regular expressions, applied after the extraction: it leaves 9.1% of the properties without a class (§ 8).
 
 <!-- SITE:analysis:begin -->
 <a id="analysis"></a>
 
 ## 7. What the database contains: results
 
-Two content audits (28 October 2026) examine what the 500 papers actually contain and whether the extraction can be trusted. Everything is reproducible: `python3 -I analyses/audit_contenu.py`, `audit_parametres.py`, `audit_verification.py`, `compare_blind.py`, then `build_site.py` for this page.
+Two content audits (28 October 2026) examine what the 500 papers actually contain and whether the extraction can be trusted. Everything is reproducible: `python3 -I programmes/analyses/audit_contenu.py`, `audit_parametres.py`, `audit_verification.py`, `compare_blind.py`, then `build_site.py` for this page.
 
 | **747** | **29** | **96** | **83 %** | **512** | **20** |
 |---|---|---|---|---|---|
@@ -460,7 +460,7 @@ Two content audits (28 October 2026) examine what the 500 papers actually contai
 | Properties shared between two routes of the same family | 14 % |
 | API price of the extraction | $61 to $774 for 305 M logged tokens (1,862 agents); low: everything as cache reads, high: everything as input; orchestrator not counted |
 
-Computed by `analyses/chiffres_accueil.py`.
+Computed by `programmes/analyses/chiffres_accueil.py`.
 
 ## 8. What is still missing: a critique of the results
 
@@ -497,7 +497,7 @@ The scientific critique judges a protocol **against the method that founds its f
 
 ### 9.3 Future work: v2
 
-1. **A complete grid per method.** Move from the list by step type to a list of essential parameters **per synthesis method** (already sketched for about twenty methods in `analyses/audit_parametres.py`), made mandatory at the check: each essential parameter extracted or declared not stated.
+1. **A complete grid per method.** Move from the list by step type to a list of essential parameters **per synthesis method** (already sketched for about twenty methods in `programmes/analyses/audit_parametres.py`), made mandatory at the check: each essential parameter extracted or declared not stated.
 2. **An adaptive vocabulary.** Apply the canonical vocabulary **from the extraction onward**: the extractor chooses from the list, proposes a new term when none fits, and the orchestrator validates it or maps it. The vocabulary grows article by article instead of being cleaned afterwards.
 3. **Characterisation parameters.** A grid per technique (XRD, BET, XPS, SEM/TEM, UV-visible, electrochemistry…) with its expected measurement conditions, extracted or declared not stated, as for synthesis.
 
@@ -506,14 +506,14 @@ A first targeted supplementary trial on 20 publications (`audits/pilote_compleme
 ## 10. Checking for yourself
 
 ```bash
-python3 -I load.py check PMC1234567          # relance tous les contrôles sur une extraction
-python3 -I audit.py 3                        # relance l'audit d'un palier
-python3 -I echantillon.py 100 7              # 100 valeurs au hasard (graine 7) avec leur passage, en page HTML
-python3 -I review.py PMC1234567              # vue compacte d'une extraction, citations comprises
-python3 -I fiche.py PMC1234567               # fiche lisible → fiches/PMC1234567.md
-python3 -I compare.py "ZIF-8"                # toutes les synthèses d'un matériau
-python3 -I diff_valeurs.py PMC1234567        # valeurs perdues entre deux versions d'une extraction
-python3 -I analyses/couverture_valeurs.py    # part des nombres de l'article présents dans la base
+python3 -I programmes/load.py check PMC1234567          # relance tous les contrôles sur une extraction
+python3 -I programmes/audit.py 3                        # relance l'audit d'un palier
+python3 -I programmes/echantillon.py 100 7              # 100 valeurs au hasard (graine 7) avec leur passage, en page HTML
+python3 -I programmes/review.py PMC1234567              # vue compacte d'une extraction, citations comprises
+python3 -I programmes/fiche.py PMC1234567               # fiche lisible → donnees/fiches/PMC1234567.md
+python3 -I programmes/compare.py "ZIF-8"                # toutes les synthèses d'un matériau
+python3 -I programmes/diff_valeurs.py PMC1234567        # valeurs perdues entre deux versions d'une extraction
+python3 -I programmes/analyses/couverture_valeurs.py    # part des nombres de l'article présents dans la base
 ```
 
 In SQL, every row carries `quote`, `char_start`, `char_end`: checking a value amounts to comparing `quote` with the content of `corpus/text/<PMCID>.txt` between these two positions.
@@ -522,17 +522,17 @@ In SQL, every row carries `quote`, `char_start`, `char_end`: checking a value am
 
 | File | Role |
 |---|---|
-| `methodologie/ORCHESTRATION.md` | orchestrator work loop, roles, models and efforts, batch audit |
-| `methodologie/RUNBOOK.md`, `methodologie/CRITIQUE.md`, `methodologie/PLAUSIBILITE.md`, `methodologie/PROMPT_CORRECTION.md` | agent instructions |
-| `schema.sql`, `db.py` | schema, views, shared access |
+| `consignes/ORCHESTRATION.md` | orchestrator work loop, roles, models and efforts, batch audit |
+| `consignes/RUNBOOK.md`, `consignes/CRITIQUE.md`, `consignes/PLAUSIBILITE.md`, `consignes/PROMPT_CORRECTION.md` | agent instructions |
+| `programmes/schema.sql`, `db.py` | schema, views, shared access |
 | `fetch.py`, `sections.py`, `enrich.py` | corpus: search, text, supplementary files, figures, references |
 | `load.py`, `reload_all.py`, `canon.py` | checks, loading, canonical vocabulary |
 | `state.py` | work queue, review draw, statuses |
 | `critic_load.py`, `relabel.py` | checked loading of the critiques |
 | `audit.py`, `sources_check.py`, `compare.py`, `echantillon.py`, `diff_valeurs.py` | audit and verification |
-| `analyses/` | content and verification audits, key figures, charts and home page (`build_site.py`) |
-| `references/` | library of the scientific critic and its Crossref verification |
-| `extractions/`, `critiques/`, `journaux/`, `fiches/`, `audits/` | pipeline products and reports |
+| `programmes/analyses/` | content and verification audits, key figures, charts and home page (`build_site.py`) |
+| `consignes/references/` | library of the scientific critic and its Crossref verification |
+| `donnees/extractions/`, `donnees/critiques/`, `donnees/journaux/`, `donnees/fiches/`, `audits/` | pipeline products and reports |
 
 Order for one publication: `enrich.py` → extraction → `load.py check` / `load` → doubts and review → two critiques → `critic_load.py` → decisions → correction → `diff_valeurs.py` → reload → closure → commit. Python is always run with `-I` from the root of the repository.
 
@@ -592,8 +592,8 @@ Open the database with DB Browser for SQLite, DBeaver, or Python (`sqlite3.conne
 ## 13. References
 
 - Europe PMC: overview (<https://europepmc.org/About>), open access subset (<https://europepmc.org/downloads/openaccess>), funders (<https://europepmc.org/Funders>); "Europe PMC in 2023", *Nucleic Acids Research* (2024), PMC10767826; ERC programme supporting Europe PMC (CORDIS, HORIZON_ERC-2025-EPMC).
-- Founding papers and reviews by materials family, DOIs verified on Crossref: `references/fondateurs.md`.
-- Sources of constants (NIST WebBook, PubChem, NOAA CAMEO, ECHA, IUPAC Gold Book, NIST X-ray, COD): `references/constantes.md`.
+- Founding papers and reviews by materials family, DOIs verified on Crossref: `consignes/references/fondateurs.md`.
+- Sources of constants (NIST WebBook, PubChem, NOAA CAMEO, ECHA, IUPAC Gold Book, NIST X-ray, COD): `consignes/references/constantes.md`.
 - Reports: `audits/palier_NNN_relecture.md`, `audits/audit_contenu.md`, `audits/audit_verification.md`, `audits/couverture_valeurs.md`, `audits/sonde_manques.md`, `audits/registre_tests.md`, `audits/jetons.csv`.
 
 ## 14. The limits: how they were sought
@@ -602,7 +602,7 @@ The limits were not assumed: they were **measured** by checks independent of the
 
 ### 14.1 Missing numbers: coverage of values
 
-Question: are the numbers written in the article in the database? `analyses/couverture_valeurs.py` compares, without any agent, the numbers of each article with those of its extraction.
+Question: are the numbers written in the article in the database? `programmes/analyses/couverture_valeurs.py` compares, without any agent, the numbers of each article with those of its extraction.
 
 | Source | Numbers in the article | Absent from the database | Coverage |
 |---|---|---|---|
@@ -614,9 +614,9 @@ A good share of the absent numbers is outside the scope of the database: compari
 
 ### 14.2 Parameters not stated
 
-Question: for each method, are the essential parameters cited, declared absent, or never looked for? `analyses/audit_parametres.py` splits each route × essential parameter cell into three: **cited** by the article, **declared not stated** by the extractor, **outside the grid** (neither of the two). For hydrothermal, 33% of the cells are cited, 39% declared not stated, 27% outside the grid; for sol-gel, 45%, 25% and 31%. The "declared not stated" share measures what the articles omit; the "outside the grid" share measures what v1 did not look for (cooling, gas flow, repeats, power, fill ratio).
+Question: for each method, are the essential parameters cited, declared absent, or never looked for? `programmes/analyses/audit_parametres.py` splits each route × essential parameter cell into three: **cited** by the article, **declared not stated** by the extractor, **outside the grid** (neither of the two). For hydrothermal, 33% of the cells are cited, 39% declared not stated, 27% outside the grid; for sol-gel, 45%, 25% and 31%. The "declared not stated" share measures what the articles omit; the "outside the grid" share measures what v1 did not look for (cooling, gas flow, repeats, power, fill ratio).
 
-A complementary probe (`analyses/sonde_manques.py`) looks for terms present in the experimental sections with nothing extracted opposite: 1,950 possible gaps, mostly measurement conditions. It was put to the test: about half of its process alerts are false positives, and it **does not predict** missing values (rank correlation of zero with the measurement of § 14.1). It is useful for measurement conditions, not as a detector of values.
+A complementary probe (`programmes/analyses/sonde_manques.py`) looks for terms present in the experimental sections with nothing extracted opposite: 1,950 possible gaps, mostly measurement conditions. It was put to the test: about half of its process alerts are false positives, and it **does not predict** missing values (rank correlation of zero with the measurement of § 14.1). It is useful for measurement conditions, not as a detector of values.
 
 ### 14.3 The blind re-extraction
 

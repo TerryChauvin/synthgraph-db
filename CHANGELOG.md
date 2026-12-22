@@ -2,6 +2,9 @@
 
 Un palier = 50 publications closes et auditées. Sources : `audits/palier_00N_relecture.md`, `state.py status`, `synthese.db` (lecture seule). État au 28 octobre 2026 : cible de 500 publications atteinte.
 
+## Rangement du dépôt (22 décembre 2026)
+Hors palier. Les fichiers de la racine sont répartis dans `programmes/`, `consignes/`, `donnees/` et `archives/` ; `grilles/`, `vocabulaire/`, `corpus/`, `docs/` et `audits/` ne bougent pas. Mêmes données, mêmes résultats : seuls les chemins changent. Table des anciens et nouveaux chemins dans `docs/structure.md`. Le journal daté de `consignes/ORCHESTRATION.md` est devenu `audits/JOURNAL.md`.
+
 ## Nouvelle page d'accueil en trois langues (22 décembre 2026)
 Hors palier. README réécrit avec l'auteur (but, règles, versions V1 / V2 / V2.1, qualité, audit, pipeline), en anglais (`README.md`, page par défaut), français (`README.fr.md`) et espagnol (`README.es.md`). Pages secondaires dans `docs/`, `docs/en/` et `docs/es/` : règles du graphe et de l'extraction, qualité, sources, audit, pipeline, versions, structure, limites. L'ancien README devient `docs/methodologie_v1.md`. Une page par grille avec statut et sources en tête, deux index, paramètres communs à plusieurs grilles. Historique des décisions : `audits/DECISIONS.md`. Traductions générées par `docs/traduction/traduire.py`, non relues par un humain. Grilles : 94 conditions « seulement si » reprises de la branche du test V2.1. Ajout de `LICENSE`, `LICENSE-DATA.md` et `CITATION.cff`. Correction : la V1 avait 0,07 valeur fausse par publication sur les 15 publications comparées, et non 1,0.
 
@@ -43,7 +46,7 @@ Le prompt de correction a été nettoyé de décisions résiduelles d'une autre 
 556 voies, 10 050 citations exactes, 8 relectures intégrales (981 valeurs, 0 fausse), 435 constats (médiane 8,5, 5 « faux »), 0,605 M jetons. Paliers 3 et 4 lancés ensemble sur 100 publications, parallélisation maximale. 123 DOI à vérifier.
 
 ## Palier 2 — publications 51 à 100 (13 octobre 2026)
-581 voies, 8 796 citations exactes, 9 relectures intégrales (776 valeurs, 0 fausse), 403 constats (médiane 8, 7 « faux »), 0,63 M jetons. Ajouts à `methodologie/RUNBOOK.md` : rôles `hydrolysis_agent` et `carbon_source`, règle de périmètre bioprocédé. Journaux de décisions des agents (`journaux/`). Précédé d'un test de 10 publications (`audits/test_10_palier2.md` : médiane 5 constats, 0,67 M jetons). 144 DOI à vérifier.
+581 voies, 8 796 citations exactes, 9 relectures intégrales (776 valeurs, 0 fausse), 403 constats (médiane 8, 7 « faux »), 0,63 M jetons. Ajouts à `RUNBOOK.md` : rôles `hydrolysis_agent` et `carbon_source`, règle de périmètre bioprocédé. Journaux de décisions des agents (`journaux/`). Précédé d'un test de 10 publications (`audits/test_10_palier2.md` : médiane 5 constats, 0,67 M jetons). 144 DOI à vérifier.
 
 ## Palier 1 — publications 1 à 50 (jusqu'au 13 octobre 2026)
 609 voies, 8 712 citations exactes, 20 relectures intégrales (1 307 valeurs, 10 fausses, toutes dans les 10 publications de calibrage, devenues des règles), 526 constats (médiane 10, 29 « faux »), ≈ 0,9 M jetons. Format 2 (grille de reproductibilité, critiques, annexes et figures). 8 DOI sur 10 confirmés par Crossref. Leçons : `audits/palier_001_lecons.md`.
