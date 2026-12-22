@@ -135,7 +135,7 @@
      "result": "Reference photocatalyst: pseudo-first-order rate constant 0.0901 min−1 under sunlight",
      "instrument": "UV–visible spectrophotometry (Shimadzu UV-2450); quartz tube; UV lamp Philips 18 W or sunlight",
      "conditions": "MB 1 × 10−5 mol/L, 50 mg photocatalyst in 100 mL, 30 min dark equilibration then illumination under stirring; 5 mL sampled at regular intervals",
-     "quote": "Methylene blue (MB, 1 × 10−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
+     "quote": "Methylene blue (MB, 1 × 10^−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
     },
     {
      "technique": "XPS (O 1s)",
@@ -469,7 +469,7 @@
      "result": "Less active than ZnO under UV and sunlight at 0.1:1",
      "instrument": "UV–visible spectrophotometry (Shimadzu UV-2450); quartz tube; UV lamp Philips 18 W or sunlight",
      "conditions": "MB 1 × 10−5 mol/L, 50 mg photocatalyst in 100 mL, 30 min dark equilibration then illumination under stirring; 5 mL sampled at regular intervals",
-     "quote": "Methylene blue (MB, 1 × 10−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
+     "quote": "Methylene blue (MB, 1 × 10^−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
     },
     {
      "technique": "XRD",
@@ -813,7 +813,7 @@
      "result": "Best activity of the x:1 CN series; k = 0.1862 min−1 under sunlight; four recycling runs",
      "instrument": "UV–visible spectrophotometry (Shimadzu UV-2450); quartz tube; UV lamp Philips 18 W or sunlight",
      "conditions": "MB 1 × 10−5 mol/L, 50 mg photocatalyst in 100 mL, 30 min dark equilibration then illumination under stirring; 5 mL sampled at regular intervals",
-     "quote": "Methylene blue (MB, 1 × 10−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
+     "quote": "Methylene blue (MB, 1 × 10^−5 mol/L) photocatalytic degradation was typically conducted in a quartz tube under ultraviolet light (Philips, 18 W) or sunlight (place location: 120.76° in longitude, and 30.77° in latitude), and 50 mg of photocatalyst was dispersed in 100 mL of MB solution each time."
     },
     {
      "technique": "XRD",

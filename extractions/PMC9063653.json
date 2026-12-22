@@ -930,7 +930,7 @@
     {
      "property": "retention",
      "value_text": "HRS and LRS stable up to 104 s",
-     "quote": "It is noted that both HRS and LRS are stable up to 104 s."
+     "quote": "It is noted that both HRS and LRS are stable up to 10^4 s."
     },
     {
      "property": "LRS_conduction",
@@ -960,7 +960,7 @@
     {
      "property": "LRS_resistance_temperature_coefficient",
      "value_text": "7.8 × 10−4 K−1",
-     "quote": "The resistance temperature coefficient α is measured to be 7.8 × 10−4 K−1, and similar results were also reported in our previous Pt/NiFe2O4/Pt based memory devices, which indicated that the CFs are composed of oxygen vacancies."
+     "quote": "The resistance temperature coefficient α is measured to be 7.8 × 10^−4 K−1, and similar results were also reported in our previous Pt/NiFe2O4/Pt based memory devices, which indicated that the CFs are composed of oxygen vacancies."
     },
     {
      "property": "Ms_change_fresh_to_LRS",

@@ -423,7 +423,7 @@
     },
     {
      "property": "lithium_diffusion_coefficient_after_100_cycles",
-     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10−13 cm2 s−1) and C-LMFP (2.02 × 10−14 cm2 s−1)",
+     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10^−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10^−13 cm2 s−1) and C-LMFP (2.02 × 10^−14 cm2 s−1)",
      "value_num": 9.54e-13,
      "unit": "cm2 s−1"
     },
@@ -622,7 +622,7 @@
     },
     {
      "property": "lithium_diffusion_coefficient_after_100_cycles",
-     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10−13 cm2 s−1) and C-LMFP (2.02 × 10−14 cm2 s−1)",
+     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10^−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10^−13 cm2 s−1) and C-LMFP (2.02 × 10^−14 cm2 s−1)",
      "value_num": 2.02e-14,
      "unit": "cm2 s−1"
     }
@@ -797,7 +797,7 @@
     },
     {
      "property": "lithium_diffusion_coefficient_after_100_cycles",
-     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10−13 cm2 s−1) and C-LMFP (2.02 × 10−14 cm2 s−1)",
+     "quote": "the N-LMFP had a DLi+ value of 9.54 × 10^−13 cm2 s−1 after the 100th cycle, which was higher than those of O-LMFP (8.29 × 10^−13 cm2 s−1) and C-LMFP (2.02 × 10^−14 cm2 s−1)",
      "value_num": 8.29e-13,
      "unit": "cm2 s−1"
     },
@@ -1123,7 +1123,7 @@
      "result": "semicircle (Rct) at high-to-medium frequency and angled Warburg line at low frequency",
      "instrument": "CH Instruments CHI660E electrochemical work station",
      "conditions": "frequency range 105 to 10−1 Hz, amplitude 5 mV",
-     "quote": "The electrochemical impedance spectroscopy (EIS) tests were carried out on a electrochemical work station (CH Instruments CHI660E, Chenhua, China) over frequency ranges from 105 to 10−1 Hz with an amplitude voltage of 5 mV before the charge/discharge test."
+     "quote": "The electrochemical impedance spectroscopy (EIS) tests were carried out on a electrochemical work station (CH Instruments CHI660E, Chenhua, China) over frequency ranges from 10^5 to 10^−1 Hz with an amplitude voltage of 5 mV before the charge/discharge test."
     },
     {
      "technique": "cyclic voltammetry (Fig. 5a)",

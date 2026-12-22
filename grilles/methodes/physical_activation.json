@@ -1,0 +1,102 @@
+{
+  "nom": "physical_activation",
+  "nom_fr": "Activation physique (CO2, vapeur d'eau)",
+  "famille": "Voies solides et thermiques",
+  "definition": "Développement de la porosité d'un carbone par gazéification partielle sous un gaz oxydant (CO2, vapeur d'eau, air) à haute température, sans agent chimique.",
+  "perimetre": "Inclus : activation au CO2, à la vapeur, à l'air, et l'étape physique d'une activation combinée. Exclus : l'activation par KOH, ZnCl2, H3PO4 (chemical_activation) et la carbonisation seule (pyrolysis_carbonization).",
+  "etapes_types": [
+    "activate",
+    "heat"
+  ],
+  "parametres": [
+    {
+      "nom": "activating_gas",
+      "libelle": "Gaz oxydant (CO2, H2O, air) et pureté",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit du gaz",
+      "unite": "mL/min",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'activation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée d'activation",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de chauffe",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "purge_atmosphere",
+      "libelle": "Atmosphère inerte pendant la montée et le refroidissement",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "heat",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_mass",
+      "libelle": "Masse de précurseur traitée",
+      "unite": "g",
+      "niveau": "recommande",
+      "etape": "activate",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [],
+  "effets_parametres": [],
+  "statut": "a_rediger",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14",
+  "resultats_attendus": [
+    {
+      "nom": "burn_off",
+      "libelle": "Taux de combustion (burn-off)",
+      "unite": "% massique"
+    }
+  ]
+}

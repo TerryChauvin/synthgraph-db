@@ -376,24 +376,24 @@
     },
     {
      "property": "EIS_Re",
-     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10−16",
+     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10^−16",
      "value_num": 1.6,
      "unit": "Ω"
     },
     {
      "property": "EIS_Rct",
-     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10−16",
+     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10^−16",
      "value_num": 59.15,
      "unit": "Ω"
     },
     {
      "property": "EIS_sigma",
-     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10−16",
+     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10^−16",
      "value_num": 391
     },
     {
      "property": "Li_diffusion_coefficient_DLi",
-     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10−16",
+     "quote": "LiCoPO4@C | 1.6 | 59.15 | 391 | 7.11 × 10^−16",
      "value_num": 7.11e-16,
      "unit": "cm2 s−1"
     },
@@ -557,24 +557,24 @@
     },
     {
      "property": "EIS_Re",
-     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10−14",
+     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10^−14",
      "value_num": 1.33,
      "unit": "Ω"
     },
     {
      "property": "EIS_Rct",
-     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10−14",
+     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10^−14",
      "value_num": 25.41,
      "unit": "Ω"
     },
     {
      "property": "EIS_sigma",
-     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10−14",
+     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10^−14",
      "value_num": 103
     },
     {
      "property": "Li_diffusion_coefficient_DLi",
-     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10−14",
+     "quote": "LiCo0.985Y0.01PO4/C | 1.33 | 25.41 | 103 | 1.02 × 10^−14",
      "value_num": 1.02e-14,
      "unit": "cm2 s−1"
     },
@@ -717,24 +717,24 @@
     },
     {
      "property": "EIS_Re",
-     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10−14",
+     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10^−14",
      "value_num": 1.41,
      "unit": "Ω"
     },
     {
      "property": "EIS_Rct",
-     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10−14",
+     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10^−14",
      "value_num": 23.66,
      "unit": "Ω"
     },
     {
      "property": "EIS_sigma",
-     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10−14",
+     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10^−14",
      "value_num": 60
     },
     {
      "property": "Li_diffusion_coefficient_DLi",
-     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10−14",
+     "quote": "LiCo0.97Y0.02PO4/C | 1.41 | 23.66 | 60 | 3.02 × 10^−14",
      "value_num": 3.02e-14,
      "unit": "cm2 s−1"
     },
@@ -922,24 +922,24 @@
     },
     {
      "property": "EIS_Re",
-     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10−14",
+     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10^−14",
      "value_num": 1.53,
      "unit": "Ω"
     },
     {
      "property": "EIS_Rct",
-     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10−14",
+     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10^−14",
      "value_num": 21.03,
      "unit": "Ω"
     },
     {
      "property": "EIS_sigma",
-     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10−14",
+     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10^−14",
      "value_num": 42
     },
     {
      "property": "Li_diffusion_coefficient_DLi",
-     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10−14",
+     "quote": "LiCo0.955Y0.03PO4/C | 1.53 | 21.03 | 42 | 6.16 × 10^−14",
      "value_num": 6.16e-14,
      "unit": "cm2 s−1"
     },

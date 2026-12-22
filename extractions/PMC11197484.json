@@ -1338,7 +1338,7 @@
      "not_stated": [
       "purity"
      ],
-     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa."
+     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa."
     },
     {
      "name": "lithium fluoride",
@@ -1349,7 +1349,7 @@
      "purity": "99.85%",
      "supplier": "Alfa Aesar",
      "supplier_quote": "lithium fluoride (LiF, 99.85%, Alfa Aesar)",
-     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa."
+     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa."
     },
     {
      "name": "aluminium",
@@ -1361,7 +1361,7 @@
       "purity",
       "supplier"
      ],
-     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa."
+     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa."
     }
    ],
    "steps": [
@@ -1610,7 +1610,7 @@
      "order": 10,
      "action": "deposit",
      "description": "Thermally evaporate TPBi, LiF and Al (50, 1 and 100 nm).",
-     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa.",
+     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa.",
      "parameters": [
       {
        "name": "thickness_tpbi",
@@ -1633,14 +1633,14 @@
       {
        "name": "pressure",
        "value_text": "below 2.0 × 10−4 Pa",
-       "quote": "at a pressure below 2.0 × 10−4 Pa"
+       "quote": "at a pressure below 2.0 × 10^−4 Pa"
       }
      ],
      "equipment": [
       {
        "type": "high-vacuum thermal evaporator",
        "detail": null,
-       "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa."
+       "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa."
       }
      ],
      "not_stated": [
@@ -2088,7 +2088,7 @@
      "order": 13,
      "action": "deposit",
      "description": "Thermally evaporate TPBi, LiF and Al (50, 1 and 100 nm).",
-     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa.",
+     "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa.",
      "parameters": [
       {
        "name": "thickness_tpbi",
@@ -2111,14 +2111,14 @@
       {
        "name": "pressure",
        "value_text": "below 2.0 × 10−4 Pa",
-       "quote": "at a pressure below 2.0 × 10−4 Pa"
+       "quote": "at a pressure below 2.0 × 10^−4 Pa"
       }
      ],
      "equipment": [
       {
        "type": "high-vacuum thermal evaporator",
        "detail": null,
-       "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10−4 Pa."
+       "quote": "TPBi, LiF, and Al layers were thermally evaporated with thicknesses of 50, 1, and 100 nm, respectively, in a high-vacuum thermal evaporator at a pressure below 2.0 × 10^−4 Pa."
       }
      ],
      "not_stated": [

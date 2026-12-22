@@ -1442,7 +1442,7 @@
      "result": "degradation of MO under visible light from a solar simulator and under natural sunlight",
      "instrument": "UV–vis spectrophotometer (modèle non précisé pour le suivi) ; solar simulator OAI Trisol",
      "conditions": "10 mg de photocatalyseur dans 50 mL de MO aqueux (10−5 M), agitation magnétique 30 min dans le noir, puis irradiation sous agitation, à température ambiante ; simulateur solaire OAI Trisol (AM 1.5, 100 mW·cm−2, filtre coupe-UV λ > 420 nm) ou lumière solaire naturelle (9.5 × 10^4 lux, luxmètre LX-101A) ; suivi par UV–vis à 454 nm",
-     "quote": "Typically, 10 mg of photocatalysts (CdS–ZnO or CdS–ZnO–GO) was added to 50 mL of the aqueous solution of MO (10−5 M)."
+     "quote": "Typically, 10 mg of photocatalysts (CdS–ZnO or CdS–ZnO–GO) was added to 50 mL of the aqueous solution of MO (10^−5 M)."
     },
     {
      "technique": "FTIR",
@@ -1712,7 +1712,7 @@
      "result": "degradation of MO under visible light from a solar simulator and under natural sunlight",
      "instrument": "UV–vis spectrophotometer (modèle non précisé pour le suivi) ; solar simulator OAI Trisol",
      "conditions": "10 mg de photocatalyseur dans 50 mL de MO aqueux (10−5 M), agitation magnétique 30 min dans le noir, puis irradiation sous agitation, à température ambiante ; simulateur solaire OAI Trisol (AM 1.5, 100 mW·cm−2, filtre coupe-UV λ > 420 nm) ou lumière solaire naturelle (9.5 × 10^4 lux, luxmètre LX-101A) ; suivi par UV–vis à 454 nm",
-     "quote": "Typically, 10 mg of photocatalysts (CdS–ZnO or CdS–ZnO–GO) was added to 50 mL of the aqueous solution of MO (10−5 M)."
+     "quote": "Typically, 10 mg of photocatalysts (CdS–ZnO or CdS–ZnO–GO) was added to 50 mL of the aqueous solution of MO (10^−5 M)."
     },
     {
      "technique": "UV–vis",

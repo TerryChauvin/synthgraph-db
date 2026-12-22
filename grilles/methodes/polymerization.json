@@ -1,0 +1,332 @@
+{
+  "nom": "polymerization",
+  "nom_fr": "Polymérisation en solution (oxydante in situ, radicalaire, par condensation)",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Formation d'un polymère ou d'un réseau organique à partir de monomères en solution ou en dispersion, à pression ambiante : polymérisation oxydante des polymères conducteurs (aniline, pyrrole, EDOT) par un oxydant (persulfate d'ammonium, FeCl3) en milieu acide, polymérisation radicalaire amorcée (acrylamide, acrylates, styrène) ou polymérisation par condensation. Pour les polymères conducteurs, l'acidité, le rapport oxydant/monomère et la température fixent la structure de chaîne, le dopage et la conductivité ; la polymérisation in situ en présence d'un support (oxyde, carbone, oxyde de graphène) donne des composites où le polymère enrobe le support. Domaine usuel : 0 à 80 °C.",
+  "perimetre": "Inclus : polymérisation oxydante chimique en solution ou in situ sur un support (polyaniline, polypyrrole, PEDOT), polymérisation radicalaire en solution ou en émulsion de réseaux et d'hydrogels, polycondensation en solution. Exclus : électropolymérisation sur électrode (electrochemical_synthesis), polymères de coordination et MOF (réseaux métal-ligand, rangés sous solvothermal, room_temperature_solution ou self_assembly selon le chauffage ; à trancher par l'utilisateur), réseaux covalents organiques cristallins en autoclave (solvothermal), carbonisation d'un polymère (pyrolysis_carbonization), mise en forme d'un polymère déjà fait (solution_film_deposition, electrospinning), greffage de chaînes sur une surface (post_synthetic_modification).",
+  "etapes_types": [
+    "dissolve",
+    "disperse",
+    "degas",
+    "add",
+    "polymerize",
+    "stir",
+    "filter",
+    "wash",
+    "dry"
+  ],
+  "parametres": [
+    {
+      "nom": "monomer",
+      "libelle": "Monomère (nature, forme : base ou sel, par exemple aniline ou chlorhydrate d'aniline)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La nature du monomère fixe le polymère, mais sa forme compte aussi : le protocole de référence de l'IUPAC part du chlorhydrate d'aniline, pas de l'aniline, ce qui fixe l'acidité initiale. Les substituants (aniline méthylée, pyrrole substitué) changent le potentiel d'oxydation et la conductivité. Le monomère est toujours donné, sa forme pas toujours.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "monomer_purification",
+      "libelle": "Purification et conservation du monomère (distillation, stockage au froid et à l'abri de la lumière)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "L'aniline et le pyrrole s'oxydent à l'air et à la lumière en oligomères colorés qui servent de germes et modifient la cinétique et la morphologie ; les inhibiteurs ajoutés aux monomères vinyliques retardent l'amorçage radicalaire. Une distillation récente ou un passage sur colonne est souvent mentionné, parfois omis.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration du monomère",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La concentration du monomère fixe la vitesse de polymérisation, la masse molaire et la morphologie : en polymérisation oxydante, une solution diluée favorise des nanofibres ou nanotubes, une solution concentrée des agrégats globulaires ; le protocole IUPAC utilise 0,2 mol/L de chlorhydrate d'aniline. En polymérisation radicalaire, elle commande aussi l'exotherme.",
+      "sources": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant ou milieu (eau, solution acide, mélange, émulsion)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Le milieu fixe la solubilité du monomère et du polymère (précipitation du polymère pendant la croissance), la vitesse de transfert de chaîne en radicalaire et, pour les polymères conducteurs, l'acidité. Un système biphasique (interfacial) ou une émulsion donne d'autres morphologies qu'une solution homogène.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dopant_acid",
+      "libelle": "Acide dopant ou milieu acide (HCl, H2SO4, acide camphosulfonique ; concentration)",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Pour la polyaniline, l'acidité du milieu décide du mécanisme : en milieu fortement acide se forme la polyaniline conductrice para-couplée, en milieu peu acide ou neutre des oligomères ramifiés et non conducteurs ; l'acide fournit aussi le contre-ion dopant qui fixe la conductivité et la processabilité. Le rapport IUPAC a étudié l'effet d'une acidité plus forte sur la conductivité.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "initiator_or_oxidant",
+      "libelle": "Oxydant ou amorceur (persulfate d'ammonium, FeCl3, AIBN, persulfate de potassium) et sa forme",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "L'oxydant fixe le potentiel du milieu et donc le degré d'oxydation du polymère : le persulfate d'ammonium est la référence pour la polyaniline, FeCl3 pour le polypyrrole, avec des conductivités et morphologies différentes ; en radicalaire, l'amorceur et sa température de décomposition fixent la vitesse d'amorçage. Les sous-produits (sulfate, Fe²⁺) restent dans le produit s'il est mal lavé.",
+      "sources": [
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio_oxidant_monomer",
+      "libelle": "Rapport molaire oxydant (ou amorceur) / monomère",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "La stœchiométrie de l'oxydation demande environ 1,25 persulfate par aniline (rapport du protocole IUPAC) et environ 2,3 FeCl3 par pyrrole ; un défaut laisse du monomère et des oligomères, un excès suroxyde le polymère (pernigraniline) et fait chuter la conductivité. En radicalaire, le rapport amorceur/monomère fixe la masse molaire. Il se calcule si les deux quantités sont données.",
+      "sources": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass_ratio_support_monomer",
+      "libelle": "Polymérisation in situ : support (nature) et rapport massique support / monomère",
+      "unite": "g/g",
+      "niveau": "essentiel",
+      "etape": "disperse",
+      "justification": "Dans un composite préparé par polymérisation in situ, le rapport support/monomère fixe la teneur en polymère, l'épaisseur de l'enrobage et la part de polymère libre formée hors du support ; la surface du support sert de site de nucléation du polymère. Sans objet pour un polymère seul.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Dispersion du support avant polymérisation (durée, ultrasons)",
+      "unite": "min",
+      "niveau": "recommande",
+      "etape": "disperse",
+      "justification": "Un support mal dispersé (agrégats de nanotubes ou de feuillets) n'est enrobé qu'en surface des agrégats ; la durée et le mode de dispersion (ultrasons, agitation) conditionnent l'homogénéité du composite. Souvent donnée sans puissance de sonication.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "growth_modifier",
+      "libelle": "Gabarit doux ou additif (tensioactif, colorant comme l'orange de méthyle, polymère stabilisant)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Un tensioactif, un polymère stabilisant ou un colorant organise la croissance : l'orange de méthyle guide la formation de nanotubes de polypyrrole de conductivité élevée, des stabilisants donnent des dispersions colloïdales. Essentiel quand présent, avec sa concentration.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "crosslinker",
+      "libelle": "Agent de réticulation (nature, proportion)",
+      "unite": "mol %",
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Pour un réseau ou un hydrogel radicalaire, la proportion de réticulant (par exemple N,N'-méthylènebisacrylamide) fixe la densité de réticulation, le gonflement et les propriétés mécaniques. Sans objet pour les polymères conducteurs linéaires ; essentiel pour les réseaux.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre d'ajout (oxydant dans le monomère, ou inverse) et pré-adsorption du monomère sur le support",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "En polymérisation in situ, laisser le monomère s'adsorber sur le support avant d'ajouter l'oxydant favorise l'enrobage plutôt que la formation de particules libres ; ajouter le monomère à l'oxydant change le potentiel initial et la nucléation. Souvent implicite.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_mode",
+      "libelle": "Mode d'ajout de l'oxydant (en une fois, goutte à goutte, débit)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Un ajout en une fois produit une nucléation homogène simultanée, un ajout goutte à goutte une croissance prolongée sur les premiers germes, avec des morphologies (fibres, granules) et des masses molaires différentes. Le mode est souvent donné sans débit.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de polymérisation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "polymerize",
+      "justification": "Une polymérisation oxydante à 0–5 °C donne des chaînes plus longues, moins de défauts et souvent une conductivité plus élevée qu'à l'ambiante ; le rapport IUPAC a étudié cet effet. La réaction est exothermique : la température du milieu monte si elle n'est pas régulée. En radicalaire, la température fixe la décomposition de l'amorceur.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de polymérisation",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "polymerize",
+      "justification": "La polymérisation oxydante de l'aniline est quasi complète en une à quelques heures à l'ambiante, plus lente à 0 °C ; les protocoles laissent souvent la nuit, ce qui peut suroxyder ou dégrader le polymère au contact d'un excès d'oxydant. La durée est en général donnée.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation (agité ou statique)",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "polymerize",
+      "justification": "Une polymérisation statique et une polymérisation sous agitation ne donnent pas la même morphologie : l'agitation favorise des agrégats granulaires, l'absence d'agitation des nanostructures unidimensionnelles et des films sur les parois. Il faut au moins savoir si le milieu était agité.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère (air, N2, Ar ; dégazage du milieu)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "degas",
+      "justification": "L'oxygène inhibe la polymérisation radicalaire (piégeage des radicaux) : un dégazage est alors essentiel ; pour la polymérisation oxydante, l'air a peu d'effet mais peut participer à la suroxydation. Souvent omis quand l'auteur travaille à l'air.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Lavages (acide dilué, eau, acétone, éthanol ; nombre)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "wash",
+      "justification": "Le lavage à l'acide dilué retire l'oxydant et ses sous-produits tout en gardant la polyaniline dopée ; un lavage à l'eau seule ou à une base la dédope partiellement et fait chuter la conductivité ; l'acétone ou l'éthanol retirent les oligomères. Le choix du solvant change donc le produit, pas seulement sa pureté.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "post_doping_treatment",
+      "libelle": "Dédopage ou redopage (ammoniaque, autre acide ; concentration, durée)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Le traitement à l'ammoniaque convertit le sel d'émeraldine conducteur en base d'émeraldine isolante ; un redopage par un autre acide change le contre-ion, la conductivité et la solubilité. Quand il est fait, c'est une étape de la voie avec ses propres conditions.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de séchage (et mode : vide, air, lyophilisation)",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Les polymères conducteurs perdent une partie de leur dopant et de leur conductivité quand ils sont séchés à chaud, et la conductivité dérive ensuite au stockage, ce que le rapport IUPAC a suivi ; un séchage sous vide à température modérée limite ces effets. Mode et température sont à relever ensemble.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "recommandation",
+      "citation": "J. Stejskal, R. G. Gilbert, Polyaniline. Preparation of a conducting polymer (IUPAC Technical Report), Pure and Applied Chemistry 74(5), 857–867, 2002.",
+      "doi": "10.1351/pac200274050857",
+      "url": "https://publications.iupac.org/ci/2002/2405/pac_7405x0857.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Rapport technique IUPAC : protocole standard (chlorhydrate d'aniline et persulfate d'ammonium dans l'eau à l'ambiante, rendement supérieur à 90 %) reproduit par plusieurs laboratoires ; effets de la température, de l'acidité et du stockage sur la conductivité. Référence de fond pour les polymères conducteurs."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "I. Sapurina, J. Stejskal, The mechanism of the oxidative polymerization of aniline and the formation of supramolecular polyaniline structures, Polymer International 57, 1295–1325, 2008.",
+      "doi": "10.1002/pi.2476",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue du mécanisme de polymérisation oxydante de l'aniline selon l'acidité et de la formation des morphologies (précipités, colloïdes, films, nanotubes) ; source pour l'acidité, la concentration, l'agitation et la polymérisation in situ."
+    },
+    {
+      "id": "R3",
+      "type": "handbook",
+      "citation": "G. Odian, Principles of Polymerization, 4e édition, John Wiley & Sons, Hoboken (NJ), 2004.",
+      "doi": "10.1002/047147875X",
+      "url": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/principles-of-polymerization-978-0-471-27400-1",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Manuel de référence de la synthèse des polymères (radicalaire, condensation, amorçage, inhibition par l'oxygène, réticulation) ; source pour les voies non conductrices. DOI relevé sur les notices de bibliothèque."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "J. Stejskal, M. Trchová, Conducting polypyrrole nanotubes: a review, Chemical Papers, 2018.",
+      "doi": "10.1007/s11696-018-0394-x",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11696-018-0394-x.pdf",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Revue de la polymérisation oxydante du pyrrole en nanotubes guidée par un colorant (orange de méthyle) ; source pour l'oxydant, les gabarits doux et la morphologie du polypyrrole."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement (masse de polymère par masse de monomère)",
+      "unite": "%",
+      "justification": "Le rendement en polymère (supérieur à 90 % dans le protocole IUPAC de la polyaniline) vérifie la conversion et permet de calculer la teneur en polymère d'un composite ; il correspond au champ « yield » de la voie et manque souvent.",
+      "sources": [
+        "R1"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -1,0 +1,216 @@
+{
+  "nom": "membrane_filtration",
+  "nom_fr": "Essai de filtration ou de perméation d'une membrane (flux, perméance, rejet, colmatage)",
+  "famille": "Essais fonctionnels : séparation membranaire",
+  "definition": "Une membrane d'aire connue est placée dans une cellule (frontale agitée ou tangentielle) et alimentée par de l'eau pure ou une solution sous une pression transmembranaire donnée ; on mesure le débit de perméat (flux, puis perméance rapportée à la pression) et la concentration du soluté dans l'alimentation et le perméat (rejet). Les performances dépendent de la compaction préalable, de la polarisation de concentration à la surface (agitation ou vitesse tangentielle), de la composition de l'alimentation et de la température.",
+  "perimetre": "Inclus : ultrafiltration, nanofiltration, osmose inverse et directe, microfiltration, séparation huile-eau, perméation de gaz au travers de membranes denses si le corpus en contient (mêmes notions de perméance et de sélectivité), essais de colmatage et de nettoyage. Exclus : l'adsorption sur une membrane sans écoulement (adsorption_test) ; la caractérisation structurale de la membrane (SEM, contact_angle, BET).",
+  "reglages": [
+    {
+      "nom": "device_architecture",
+      "libelle": "Cellule et mode de filtration (frontale agitée, tangentielle ; fabricant, volume)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "En mode frontal, la polarisation de concentration et le colmatage s'accumulent et le flux décroît dans le temps ; en tangentiel, la vitesse d'écoulement les limite. Le volume mort de la cellule et l'adsorption du soluté faussent le rejet en mode frontal (Tiraferri et al.). Citée dans les 2 mesures v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "active_area",
+      "libelle": "Surface active de membrane",
+      "unite": "cm²",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Le flux est le débit rapporté à la surface ; la surface réellement exposée (joint compris) peut différer de la surface du coupon. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pretreatment",
+      "libelle": "Conditionnement et compaction (mouillage, pression et durée de précompaction jusqu'à flux stable)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une membrane polymère se comprime sous pression les premières heures et son flux baisse ; une mesure sans précompaction surestime la perméance. Le mouillage préalable (éthanol, eau) ouvre les pores des membranes hydrophobes. Cité dans les 2 mesures v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "operating_pressure",
+      "libelle": "Pression transmembranaire",
+      "unite": "bar",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le flux d'eau est proportionnel à la pression effective (moins la pression osmotique pour une solution salée) ; Tiraferri et al. recommandent de publier la perméance (flux/pression) plutôt que le flux brut. Absente dans les 2 mesures v2, alors qu'un flux sans pression n'est pas comparable.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "feed_solution",
+      "libelle": "Composition de l'alimentation (soluté, concentration, pH, sels de fond, eau réelle ou synthétique)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le rejet d'un sel dépend de sa valence et de la concentration (exclusion de Donnan), celui d'une molécule organique de sa taille et de sa charge ; un rejet mesuré avec un seul sel ne se transpose pas à un mélange. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "agitation",
+      "libelle": "Hydrodynamique côté alimentation : vitesse d'agitation (frontal) ou vitesse tangentielle et débit de recirculation",
+      "unite": "rpm ; m/s",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La polarisation de concentration augmente la concentration à la surface et abaisse le rejet observé ainsi que le flux ; elle est contrôlée par l'agitation ou la vitesse tangentielle, qu'il faut donc déclarer.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de l'alimentation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La viscosité de l'eau varie de ≈ 2 % par degré vers 25 °C, et le flux avec elle ; les perméances sont souvent normalisées à 25 °C.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "permeate_sampling",
+      "libelle": "Collecte du perméat : durée ou volume, taux de récupération, instant après stabilisation",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Au début de la filtration, l'adsorption du soluté sur la membrane donne des rejets transitoirement élevés ; un taux de récupération élevé en frontal concentre l'alimentation et abaisse le rejet.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "concentration_assay",
+      "libelle": "Dosage dans l'alimentation et le perméat (conductimétrie, UV-visible, COT, HPLC)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le rejet se calcule à partir de deux concentrations ; la méthode de dosage et sa limite de quantification bornent le rejet mesurable (un rejet de 99,9 % exige un dosage précis aux faibles concentrations). Cité dans les 2 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "rejection_definition",
+      "libelle": "Définition des grandeurs : flux, perméance, rejet observé ou réel, concentration d'alimentation de référence (initiale, moyenne)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le rejet observé 1 − Cp/Cf diffère du rejet réel corrigé de la polarisation ; en frontal, Cf change au cours de l'essai. Koros et al. donnent la terminologie IUPAC ; la définition doit accompagner chaque valeur.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "fouling_protocol",
+      "libelle": "Essai de colmatage : agent colmatant et concentration, durée, nettoyage, cycles, calcul du taux de récupération de flux",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le taux de récupération de flux dépend du colmatant (BSA, acide humique, huile), de la durée et du nettoyage ; sans protocole, deux valeurs « anticolmatantes » ne se comparent pas.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre de coupons de membrane testés",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les membranes de laboratoire varient d'un coupon à l'autre (défauts, épaisseur) ; une moyenne sur plusieurs coupons donne l'incertitude réelle.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "water_flux",
+      "libelle": "Flux et perméance à l'eau pure ou à la solution",
+      "unite": "L/(m²·h) ; L/(m²·h·bar)",
+      "comment": "J = V/(A·Δt) ; perméance = J/ΔP (ou J/(ΔP − Δπ)) après compaction, à la température déclarée.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "removal_rate",
+      "libelle": "Rejet ou taux d'élimination d'un soluté",
+      "unite": "%",
+      "comment": "R = 100·(1 − Cp/Cf) (rejet observé) ; préciser la définition de Cf et l'hydrodynamique.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "retention_stability",
+      "libelle": "Taux de récupération de flux et stabilité du flux dans le temps",
+      "unite": "%",
+      "comment": "Flux d'eau pure après colmatage et nettoyage rapporté au flux initial ; ou flux à t rapporté au flux initial.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "recommandation",
+      "citation": "Koros W. J., Ma Y. H., Shimidzu T., Terminology for membranes and membrane processes (IUPAC Recommendations 1996), Pure and Applied Chemistry 68 (1996) 1479–1489.",
+      "doi": "10.1351/pac199668071479",
+      "url": "https://joomla.iupac.org/publications/pac/1996/pdf/6807x1479.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Terminologie IUPAC des membranes : flux, perméance, perméabilité, rejet, facteur de séparation, polarisation de concentration ; base des définitions de la grille."
+    },
+    {
+      "id": "R2",
+      "type": "article_effet",
+      "citation": "Tiraferri A., Malaguti M., Mohamed M., Giagnorio M., Aschmoneit F., Standardizing practices and flux predictions in membrane science via simplified equations and membrane characterization, npj Clean Water 6 (2023) 58.",
+      "doi": "10.1038/s41545-023-00270-w",
+      "url": "https://www.nature.com/articles/s41545-023-00270-w",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Plaide pour rapporter la perméance plutôt que le flux brut et le rejet observé, propose des équations simplifiées de flux et de perméabilité au sel et renvoie à la base ouverte Open Membrane Database pour des données comparables."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

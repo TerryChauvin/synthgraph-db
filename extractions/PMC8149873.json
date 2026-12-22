@@ -284,25 +284,25 @@
      "property": "ohmic_resistance",
      "value_num": 7.9,
      "unit": "Ω",
-     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10−10"
+     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10^−10"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 71.65,
      "unit": "Ω",
-     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10−10"
+     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10^−10"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 41.368,
      "unit": "Ω s−0.5",
-     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10−10"
+     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10^−10"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 1.07e-10,
      "unit": "cm2 s−1",
-     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10−10"
+     "quote": "0LCVO-ABR | 7.90 | 71.65 | 41.368 | 1.07 × 10^−10"
     },
     {
      "property": "particle_size",
@@ -555,25 +555,25 @@
      "property": "ohmic_resistance",
      "value_num": 4.35,
      "unit": "Ω",
-     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10−11"
+     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10^−11"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 62.34,
      "unit": "Ω",
-     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10−11"
+     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10^−11"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 101.397,
      "unit": "Ω s−0.5",
-     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10−11"
+     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10^−11"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 4.4e-11,
      "unit": "cm2 s−1",
-     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10−11"
+     "quote": "1LCVO-ABR | 4.35 | 62.34 | 101.397 | 4.4 × 10^−11"
     },
     {
      "property": "Ca_mass_percent_ICP-OES",
@@ -833,25 +833,25 @@
      "property": "ohmic_resistance",
      "value_num": 3.64,
      "unit": "Ω",
-     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10−10"
+     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10^−10"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 57.64,
      "unit": "Ω",
-     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10−10"
+     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10^−10"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 41.057,
      "unit": "Ω s−0.5",
-     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10−10"
+     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10^−10"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 1.08e-10,
      "unit": "cm2 s−1",
-     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10−10"
+     "quote": "3LCVO-ABR | 3.64 | 57.64 | 41.057 | 1.08 × 10^−10"
     },
     {
      "property": "Ca_mass_percent_ICP-OES",
@@ -1352,25 +1352,25 @@
      "property": "ohmic_resistance",
      "value_num": 2.85,
      "unit": "Ω",
-     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10−11"
+     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10^−11"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 67.69,
      "unit": "Ω",
-     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10−11"
+     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10^−11"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 46.729,
      "unit": "Ω s−0.5",
-     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10−11"
+     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10^−11"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 9.4e-11,
      "unit": "cm2 s−1",
-     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10−11"
+     "quote": "5LCVO-ABR | 2.85 | 67.69 | 46.729 | 9.4 × 10^−11"
     },
     {
      "property": "Ca_mass_percent_ICP-OES",
@@ -1643,25 +1643,25 @@
      "property": "ohmic_resistance",
      "value_num": 4.22,
      "unit": "Ω",
-     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10−11"
+     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10^−11"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 87.81,
      "unit": "Ω",
-     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10−11"
+     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10^−11"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 69.206,
      "unit": "Ω s−0.5",
-     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10−11"
+     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10^−11"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 6.4e-11,
      "unit": "cm2 s−1",
-     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10−11"
+     "quote": "0LCVO-SSR | 4.22 | 87.81 | 69.206 | 6.4 × 10^−11"
     },
     {
      "property": "particle_size",
@@ -1810,25 +1810,25 @@
      "property": "ohmic_resistance",
      "value_num": 3.88,
      "unit": "Ω",
-     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10−11"
+     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10^−11"
     },
     {
      "property": "charge_transfer_resistance",
      "value_num": 78.98,
      "unit": "Ω",
-     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10−11"
+     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10^−11"
     },
     {
      "property": "warburg_coefficient_sigma",
      "value_num": 111.9,
      "unit": "Ω s−0.5",
-     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10−11"
+     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10^−11"
     },
     {
      "property": "Li_ion_diffusion_coefficient",
      "value_num": 3.9e-11,
      "unit": "cm2 s−1",
-     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10−11"
+     "quote": "3LCVO-SSR | 3.88 | 78.98 | 111.900 | 3.9 × 10^−11"
     },
     {
      "property": "Ca_mass_percent_ICP-OES",

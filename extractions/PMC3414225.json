@@ -1408,7 +1408,7 @@
     },
     {
      "property": "flow_cytometry_cells_with_internalization",
-     "quote": "The flow cytometry data reveal that HUVECs showed nearly 104 cells with particle internalization, whereas only 101 Gl-1 cells showed internalization of nanoparticles.",
+     "quote": "The flow cytometry data reveal that HUVECs showed nearly 10^4 cells with particle internalization, whereas only 10^1 Gl-1 cells showed internalization of nanoparticles.",
      "value_text": "HUVECs nearly 104 cells vs Gl-1 101 cells (exposants aplatis par le fichier texte)"
     },
     {

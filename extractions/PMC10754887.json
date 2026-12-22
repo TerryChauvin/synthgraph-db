@@ -686,24 +686,24 @@
      "property": "Rs",
      "value_num": 23.94,
      "unit": "Ω",
-     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10−5 | 4.85 × 10−16"
+     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10^−5 | 4.85 × 10^−16"
     },
     {
      "property": "Rct",
      "value_num": 373.24,
      "unit": "Ω",
-     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10−5 | 4.85 × 10−16"
+     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10^−5 | 4.85 × 10^−16"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10−5 | 4.85 × 10−16",
+     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10^−5 | 4.85 × 10^−16",
      "value_num": 1.88e-05
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10−5 | 4.85 × 10−16",
+     "quote": "NMC | 23.94 | 373.24 | 1.88 × 10^−5 | 4.85 × 10^−16",
      "value_num": 4.85e-16
     },
     {
@@ -837,24 +837,24 @@
      "property": "Rs",
      "value_num": 25.72,
      "unit": "Ω",
-     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10−5 | 8.00 × 10−15"
+     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10^−5 | 8.00 × 10^−15"
     },
     {
      "property": "Rct",
      "value_num": 419.19,
      "unit": "Ω",
-     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10−5 | 8.00 × 10−15"
+     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10^−5 | 8.00 × 10^−15"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10−5 | 8.00 × 10−15",
+     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10^−5 | 8.00 × 10^−15",
      "value_num": 1.67e-05
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10−5 | 8.00 × 10−15",
+     "quote": "NMC-1 | 25.72 | 419.19 | 1.67 × 10^−5 | 8.00 × 10^−15",
      "value_num": 8e-15
     },
     {
@@ -987,24 +987,24 @@
      "property": "Rs",
      "value_num": 16.31,
      "unit": "Ω",
-     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10−5 | 7.38 × 10−15"
+     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10^−5 | 7.38 × 10^−15"
     },
     {
      "property": "Rct",
      "value_num": 285.97,
      "unit": "Ω",
-     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10−5 | 7.38 × 10−15"
+     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10^−5 | 7.38 × 10^−15"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10−5 | 7.38 × 10−15",
+     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10^−5 | 7.38 × 10^−15",
      "value_num": 2.45e-05
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10−5 | 7.38 × 10−15",
+     "quote": "NMC-3 | 16.31 | 285.97 | 2.45 × 10^−5 | 7.38 × 10^−15",
      "value_num": 7.38e-15
     },
     {
@@ -1149,24 +1149,24 @@
      "property": "Rs",
      "value_num": 13.88,
      "unit": "Ω",
-     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10−5 | 2.09 × 10−14"
+     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10^−5 | 2.09 × 10^−14"
     },
     {
      "property": "Rct",
      "value_num": 506.97,
      "unit": "Ω",
-     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10−5 | 2.09 × 10−14"
+     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10^−5 | 2.09 × 10^−14"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10−5 | 2.09 × 10−14",
+     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10^−5 | 2.09 × 10^−14",
      "value_num": 1.38e-05
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10−5 | 2.09 × 10−14",
+     "quote": "NMC-5 | 13.88 | 506.97 | 1.38 × 10^−5 | 2.09 × 10^−14",
      "value_num": 2.09e-14
     },
     {
@@ -1374,24 +1374,24 @@
      "property": "Rs",
      "value_num": 4.97,
      "unit": "Ω",
-     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10−4 | 4.16 × 10−13"
+     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10^−4 | 4.16 × 10^−13"
     },
     {
      "property": "Rct",
      "value_num": 48.02,
      "unit": "Ω",
-     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10−4 | 4.16 × 10−13"
+     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10^−4 | 4.16 × 10^−13"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10−4 | 4.16 × 10−13",
+     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10^−4 | 4.16 × 10^−13",
      "value_num": 0.000146
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10−4 | 4.16 × 10−13",
+     "quote": "NMC/C | 4.97 | 48.02 | 1.46 × 10^−4 | 4.16 × 10^−13",
      "value_num": 4.16e-13
     },
     {
@@ -1513,24 +1513,24 @@
      "property": "Rs",
      "value_num": 3.49,
      "unit": "Ω",
-     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10−4 | 2.49 × 10−13"
+     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10^−4 | 2.49 × 10^−13"
     },
     {
      "property": "Rct",
      "value_num": 40.37,
      "unit": "Ω",
-     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10−4 | 2.49 × 10−13"
+     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10^−4 | 2.49 × 10^−13"
     },
     {
      "property": "conductivity",
      "unit": "S/cm",
-     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10−4 | 2.49 × 10−13",
+     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10^−4 | 2.49 × 10^−13",
      "value_num": 0.000173
     },
     {
      "property": "Li_diffusion_coefficient",
      "unit": "cm2/s",
-     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10−4 | 2.49 × 10−13",
+     "quote": "NMC-Sn/C | 3.49 | 40.37 | 1.73 × 10^−4 | 2.49 × 10^−13",
      "value_num": 2.49e-13
     },
     {
@@ -1847,7 +1847,7 @@
    "type": "tendance_observee",
    "route": null,
    "text": "Dans la série Sn, la conductivité calculée passe par un maximum à 3 wt% de Sn (NMC-3, 2.45 × 10−5 S/cm), tandis que NMC-1 (1.67 × 10−5) et NMC-5 (1.38 × 10−5) sont plus bas que NMC (1.88 × 10−5). Le coefficient de diffusion du lithium n'est pas monotone avec la teneur en Sn : d'après la Table 5, NMC-3 (7.38 × 10−15 cm2/s) est le plus bas, devant NMC-1 (8.00 × 10−15) puis NMC-5 (2.09 × 10−14), mais ces trois valeurs dépassent celle de NMC (4.85 × 10−16) ; les auteurs attribuent le D élevé de NMC-5 à Li2SnO3. Le revêtement de carbone activé multiplie la conductivité calculée par environ 6 à 8 (NMC/C : 7,8 fois NMC et 6,0 fois NMC-3 ; NMC-Sn/C : 7,1 fois NMC-3).",
-   "quote": "It can be seen from Table 5 that for the variation of Sn, NMC-3 showed the lowest Rct value (285.97 Ω) and the highest conductivity (2.45 × 10−5 S/cm), higher than that of NMC-1 (419.19 Ω and 1.67 × 10−5 S/cm) and NMC-5 (506.97 Ω and 1.38 × 10−5 S/cm). This demonstrates the improved electron conductivity due to Sn doping that help stabilize bulk structure of NMC []. However, the diffusion coefficient of NMC-3 is lower than that of NMC-1 and NMC-5 (7.38 × 10−15, 8.00 × 10−15, and 2.09 × 10−14)"
+   "quote": "It can be seen from Table 5 that for the variation of Sn, NMC-3 showed the lowest Rct value (285.97 Ω) and the highest conductivity (2.45 × 10^−5 S/cm), higher than that of NMC-1 (419.19 Ω and 1.67 × 10^−5 S/cm) and NMC-5 (506.97 Ω and 1.38 × 10^−5 S/cm). This demonstrates the improved electron conductivity due to Sn doping that help stabilize bulk structure of NMC []. However, the diffusion coefficient of NMC-3 is lower than that of NMC-1 and NMC-5 (7.38 × 10^−15, 8.00 × 10^−15, and 2.09 × 10^−14)"
   },
   {
    "type": "conclusion_auteurs",

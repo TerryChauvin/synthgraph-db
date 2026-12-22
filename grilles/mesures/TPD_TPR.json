@@ -1,0 +1,217 @@
+{
+  "nom": "TPD_TPR",
+  "nom_fr": "Désorption, réduction et oxydation programmées en température (TPD de NH3, CO2 ; TPR-H2 ; TPO)",
+  "famille": "Chimisorption et réactivité de surface",
+  "definition": "L'échantillon, placé dans un microréacteur traversé par un gaz, est chauffé à vitesse constante ; un détecteur (catharomètre ou spectromètre de masse) suit la désorption d'une molécule sonde préalablement adsorbée (NH3 ou pyridine pour l'acidité, CO2 pour la basicité), la consommation d'hydrogène par réduction des oxydes (TPR) ou celle d'oxygène (TPO). La position des pics renseigne sur la force des sites ou la réductibilité, leur aire sur le nombre de sites ou la quantité d'espèce réduite, une fois le détecteur étalonné. Les profils dépendent fortement de la vitesse de chauffe, de la masse et du débit.",
+  "perimetre": "Inclus : TPD de NH3, pyridine, CO2, H2 ; TPR-H2 ou CO ; TPO ; chimisorption pulsée associée au même appareil (dispersion métallique). Exclus : l'ATG (TGA) ; la spectroscopie infrarouge de pyridine adsorbée (FTIR), qui distingue Brønsted et Lewis ; l'essai catalytique (catalytic_test).",
+  "reglages": [
+    {
+      "nom": "probe_gas",
+      "libelle": "Gaz sonde ou réactif et sa concentration (NH3, CO2, 5–10 % H2/Ar…)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La sonde définit ce qu'on mesure (acidité totale pour NH3, basicité pour CO2, réductibilité pour H2) ; en TPR, la concentration en H2 fixe la sensibilité et, avec le débit, la forme des pics (Monti et Baiker). Cité dans la seule mesure v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pretreatment",
+      "libelle": "Prétraitement (température, durée, gaz) avant adsorption ou réduction",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Un catalyseur non calciné ou hydraté libère de l'eau qui se confond avec la désorption de NH3 et masque des sites ; en TPR, une oxydation préalable fixe l'état initial. Absent de la seule mesure v2, il est pourtant ce qui rend deux profils comparables.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "adsorption_conditions",
+      "libelle": "Adsorption de la sonde : température, durée ou nombre de pulses, purge du physisorbé (température, durée, traitement à la vapeur)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le NH3 adsorbé à température trop basse ou mal purgé ajoute un pic de NH3 physisorbé ou faiblement lié vers 100–200 °C, qui gonfle l'acidité « faible ». Katada et Niwa proposent une purge à la vapeur d'eau pour l'éliminer. Les conditions d'adsorption et de purge fixent la frontière entre sites faibles et physisorption.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de chauffe",
+      "unite": "°C/min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La température des pics augmente avec la vitesse de chauffe ; une vitesse trop forte fusionne les étapes de réduction successives. Malet et Caballero montrent que la vitesse, la masse et le débit doivent satisfaire un critère commun pour éviter des profils déformés ; plusieurs vitesses permettent de tirer une énergie d'activation (Kissinger). Absente de la seule mesure v2.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_mass",
+      "libelle": "Masse d'échantillon",
+      "unite": "mg",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Avec le débit et la concentration de H2, la masse fixe le nombre caractéristique de Monti et Baiker : trop de matière réductible épuise localement l'hydrogène et élargit les pics, trop peu donne un signal faible. La masse est aussi la base de la quantité de sites en µmol/g.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "carrier_gas_flow",
+      "libelle": "Gaz porteur et débit total",
+      "unite": "mL/min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le débit règle le temps de séjour et la réadsorption : à faible débit, NH3 se réadsorbe dans les pores et les pics de TPD glissent vers les hautes températures ; en TPR, il entre dans le critère de Monti et Baiker.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_range",
+      "libelle": "Plage de température du programme",
+      "unite": "°C",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Un programme arrêté trop tôt tronque les pics de réduction des espèces massiques ou de désorption des sites forts ; au-delà de la température de calcination, l'échantillon se transforme pendant la mesure.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "detector",
+      "libelle": "Détecteur (catharomètre, spectromètre de masse, masses suivies) et piège à eau",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "Le catharomètre répond à toute variation de conductivité thermique : l'eau formée en TPR ou désorbée en TPD doit être piégée, sinon elle s'ajoute au signal ; le spectromètre de masse identifie l'espèce (NH3 m/z 16/17, H2O 18). Vu hors grille dans la seule mesure v2.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "calibration",
+      "libelle": "Étalonnage de la réponse du détecteur (boucle de gaz, réduction de CuO ou Ag2O de référence)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "La conversion de l'aire des pics en µmol de H2 consommé ou de NH3 désorbé exige un étalonnage par pulses de volume connu ou par la réduction d'un oxyde de stœchiométrie connue. Sans lui, seules les positions de pics sont exploitables.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "peak_deconvolution",
+      "libelle": "Décomposition des profils en pics (nombre, forme, ligne de base)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "La répartition des sites en faibles, moyens et forts dépend du nombre de gaussiennes ajustées et des bornes de température choisies ; ces choix doivent être donnés pour que les quantités par classe soient reproductibles.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "acidity",
+      "libelle": "Quantité et force des sites acides (ou basiques)",
+      "unite": "mmol/g",
+      "comment": "Aire du pic de désorption de NH3 (ou CO2) convertie par étalonnage, rapportée à la masse ; la force se lit sur la température du pic ou se calcule en enthalpie de désorption (méthode de Niwa-Katada).",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reducibility",
+      "libelle": "Température de réduction et consommation d'hydrogène (TPR)",
+      "unite": "°C ; mmol H2/g",
+      "comment": "Température des maxima des pics de TPR et aire convertie en H2 consommé ; le rapport H2/métal donne le degré de réduction attendu d'une stœchiométrie supposée.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "activation_energy",
+      "libelle": "Énergie d'activation de désorption ou de réduction",
+      "unite": "kJ/mol",
+      "comment": "Déplacement de la température du pic avec la vitesse de chauffe (méthode de Kissinger ou équivalent), sous conditions sans limitation de transfert.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Monti D. A. M., Baiker A., Temperature-programmed reduction. Parametric sensitivity and estimation of kinetic parameters, Journal of Catalysis 83 (1983) 323–335.",
+      "doi": "10.1016/0021-9517(83)90058-1",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article de référence de la TPR : sensibilité du profil à la vitesse de chauffe, à la quantité d'espèce réductible, au débit et à la concentration en H2 ; propose un nombre caractéristique pour choisir ces conditions."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Katada N., Niwa M., Analysis of acidic properties of zeolitic and non-zeolitic solid acid catalysts using temperature-programmed desorption of ammonia, Catalysis Surveys from Asia 8 (2004) 161–170.",
+      "doi": "10.1023/B:CATS.0000038534.37849.16",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de la TPD de NH3 : rôle de l'adsorption physique et de la réadsorption, traitement à la vapeur d'eau pour éliminer le NH3 faiblement retenu, calcul de la quantité et de la force des sites acides."
+    },
+    {
+      "id": "R3",
+      "type": "article_effet",
+      "citation": "Malet P., Caballero A., The selection of experimental conditions in temperature-programmed reduction experiments, Journal of the Chemical Society, Faraday Transactions 1, 84 (1988) 2369–2375.",
+      "doi": "10.1039/F19888402369",
+      "url": "https://pubs.rsc.org/en/Content/ArticleLanding/1988/F1/F19888402369",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre qu'un mauvais choix de la vitesse de chauffe, de la masse et du débit d'H2 déforme les profils TPR et fusionne les étapes de réduction ; propose un critère reliant ces trois grandeurs."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Niwa M., Katada N., New method for the temperature-programmed desorption (TPD) of ammonia experiment for characterization of zeolite acidity: a review, The Chemical Record (2013).",
+      "doi": "10.1002/tcr.201300009",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Méthode IRMS-TPD (infrarouge et spectrométrie de masse couplés) qui distingue sites de Brønsted et de Lewis ; montre les limites de la TPD de NH3 simple."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

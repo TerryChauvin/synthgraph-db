@@ -768,7 +768,7 @@
       },
       {
        "name": "pressure",
-       "quote": "The chamber pressure was controlled to be ≈6.4 × 10−4 Pa.",
+       "quote": "The chamber pressure was controlled to be ≈6.4 × 10^−4 Pa.",
        "value_text": "≈6.4 × 10-4 Pa"
       },
       {
@@ -977,7 +977,7 @@
     },
     {
      "property": "electrical_conductivity_electron_only_device",
-     "quote": "The obtained results are 3.07 × 10−4 and 2.36 × 10−3 S m−1 for the modified and control devices, respectively, which are comparable to the previous reports.",
+     "quote": "The obtained results are 3.07 × 10^−4 and 2.36 × 10^−3 S m−1 for the modified and control devices, respectively, which are comparable to the previous reports.",
      "value_text": "3.07 × 10−4",
      "unit": "S m-1"
     },
@@ -1258,7 +1258,7 @@
     },
     {
      "property": "electrical_conductivity_electron_only_device",
-     "quote": "The obtained results are 3.07 × 10−4 and 2.36 × 10−3 S m−1 for the modified and control devices, respectively, which are comparable to the previous reports.",
+     "quote": "The obtained results are 3.07 × 10^−4 and 2.36 × 10^−3 S m−1 for the modified and control devices, respectively, which are comparable to the previous reports.",
      "value_text": "2.36 × 10−3",
      "unit": "S m-1"
     },
@@ -1417,7 +1417,7 @@
       },
       {
        "name": "pressure",
-       "quote": "The chamber pressure was controlled to be ≈6.4 × 10−4 Pa.",
+       "quote": "The chamber pressure was controlled to be ≈6.4 × 10^−4 Pa.",
        "value_text": "≈6.4 × 10-4 Pa"
       },
       {
@@ -1732,7 +1732,7 @@
       },
       {
        "name": "pressure",
-       "quote": "The chamber pressure was controlled to be ≈6.4 × 10−4 Pa.",
+       "quote": "The chamber pressure was controlled to be ≈6.4 × 10^−4 Pa.",
        "value_text": "≈6.4 × 10-4 Pa"
       },
       {

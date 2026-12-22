@@ -1,0 +1,404 @@
+402 sources distinctes, 402 verifiees
+  DOI?  PMC9366981 source sans DOI, titre retrouve sur Crossref : 10.1016/j.molstruc.2008.08.025 (2009) | Synthesis and characterization by FTIR spectroscopy of silic
+  OK    PMC10405785 10.1021/acs.chemmater.7b04446 | Crossref : Artifacts and Errors Associated with the Ubiquitous Presence of Fluore (2018) | critique : artifactsanderrorsassociatedwiththeubiquitouspresenceoffluor (2018)
+  URL   PMC10405785 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1103/physrevb.61.14095 | Interpretation of Raman spectra of disordered and amorphous 
+  URL   PMC9631917 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/j.apsusc.2010.07.086 | Resolving surface chemical states in XPS analysis of first r
+  URL   PMC5466191 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/product/sigald/g4022 | Gold(III) chloride trihydrate, ACS reagent, ≥49.0% Au basis 
+  OK    PMC10780621 10.1126/science.264.5167.1910 | Crossref : MCM-22: A Molecular Sieve with Two Independent Multidimensional Channe (1994) | critique : mcm22:amolecularsievewithtwoindependentmultidimensionalchann (1994)
+  OK    PMC8159122 10.1021/acs.inorgchem.1c03905 | Crossref : Insight into the Growth Mechanism and Photocatalytic Behavior of Tubul (2022) | critique : insightintothegrowthmechanismandphotocatalyticbehavioroftubu (2022)
+  OK    PMC5327880 10.1021/acs.jpcc.6b12581 | Crossref : Chemical and Lattice Stability of the Tin Sulfides (2017) | critique : chemicalandlatticestabilityofthetinsulfidesphasespnma,cmcm,π (2017)
+  URL   PMC9140988 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1107/S0567739476001551 | Revised effective ionic radii and systematic studies of inte
+  OK    PMC7645746 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  DOI?  PMC9060541 source sans DOI, titre retrouve sur Crossref : 10.1016/s0921-4526(98)00474-8 (1999) | Raman spectroscopy of CdS nanocrystalline semiconductors
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/2435 | Ammonium metavanadate (UN 2859, Poison ; PAC-1 0,01 mg/m3)
+  URL   PMC6409700 source web sans DOI, a ouvrir a la main : https://research.engineering.ucdavis.edu/ncnc/wp-content/uploads/sites/11/2013/05/Sylgard_184_data_sheet.pdf | Sylgard 184 Silicone Elastomer — product information (Dow Co
+  URL   PMC9475401 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/3469 | FERRIC NITRATE — Chemical Datasheet
+  URL   PMC4829567 source web sans DOI, a ouvrir a la main : https://perfqws.sigmaaldrich.com/US/en/product/aldrich/336262 | Sodium stannate trihydrate, produit 336262 (fiche fournisseu
+  OK    PMC5466191 10.1007/s00253-008-1628-6 | Crossref : Growth and laccase production by Pleurotus ostreatus in submerged and  (2008) | critique : growthandlaccaseproductionbypleurotusostreatusinsubmergedand (2008)
+  OK    PMC9059895 10.1038/s41467-023-44664-3 | Crossref : Dual-plasmonic Au@Cu7S4 yolk@shell nanocrystals for photocatalytic hyd (2024) | critique : dualplasmonicau@cu7s4yolk@shellnanocrystalsforphotocatalytic (2024)
+  OK    PMC9316793 10.1021/acs.chemmater.7b04446 | Crossref : Artifacts and Errors Associated with the Ubiquitous Presence of Fluore (2018) | critique : artifactsanderrorsassociatedwiththeubiquitouspresenceoffluor (2018)
+  OK    PMC3293091 10.1016/j.elecom.2006.03.021 | Crossref : Hydrothermal synthesis of lithium iron phosphate (2006) | critique : hydrothermalsynthesisoflithiumironphosphate (2006)
+  OK    PMC10870029 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  URL   PMC10342551 source web sans DOI, a ouvrir a la main : https://orca.cardiff.ac.uk/6180 | Nitruration sous NH3/Ar de nano-TiO2 (synthèse hydrothermale
+  OK    PMC9078232 10.1039/B800274F | Crossref : Graphitic carbon nitride materials: variation of structure and morphol (2008) | critique : graphiticcarbonnitridematerials:variationofstructureandmorph (2008)
+  URL   PMC11266555 source web sans DOI, a ouvrir a la main : https://homogenizers.net/products/q700-sonicator | Q700 Sonicator (fiche produit : 700 W, 20 kHz, amplitude 1-1
+  OK    PMC9043841 10.1021/ja502379c | Crossref : Nickel–Iron Oxyhydroxide Oxygen-Evolution Electrocatalysts: The Role o (2014) | critique : nickelironoxyhydroxideoxygenevolutionelectrocatalysts:therol (2014)
+  URL   PMC6104471 source web sans DOI, a ouvrir a la main : https://physics.nist.gov/PhysRefData/XrayTrans/ | X-ray Transition Energies Database (Cu Kα1 = 1,540 56 Å)
+  OK    PMC10754887 10.1016/S0008-6223(02)00279-8 | Crossref : Understanding chemical reactions between carbons and NaOH and KOH (2003) | critique : understandingchemicalreactionsbetweencarbonsandnaohandkoh:an (2003)
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/Ammonium-metavanadate | Ammonium metavanadate, CID 516859 — section Solubility (HSDB
+  OK    PMC6409700 10.1021/acs.nanolett.5b02404 | Crossref : Fast Anion-Exchange in Highly Luminescent Nanocrystals of Cesium Lead  (2015) | critique : fastanionexchangeinhighlyluminescentnanocrystalsofcesiumlead (2015)
+  OK    PMC9631917 10.1002/anie.201207199 | Crossref : Photocatalytic Reduction of CO <sub>2</sub> on TiO <sub>2</sub> and Ot (2013) | critique : photocatalyticreductionofco2ontio2andothersemiconductors (2013)
+  URL   PMC3920662 source web sans DOI, a ouvrir a la main : https://en.wikipedia.org/wiki/Silver_oxide | Silver oxide (encyclopédie ; Ksp AgOH 1,52e-8 à 20 °C, d'apr
+  URL   PMC5327880 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1063/1.447218 | Electron–electron and electron-hole interactions in small se
+  OK    PMC9078232 10.1016/j.cej.2016.04.079 | Crossref : On the comparison of pseudo-first order and pseudo-second order rate l (2016) | critique : onthecomparisonofpseudofirstorderandpseudosecondorderratelaw (2016)
+  OK    PMC5452520 10.6028/NBS.NSRDS.7 | Crossref : High temperature properties and decomposition of inorganic salts : (1966) | critique : hightemperaturepropertiesanddecompositionofinorganicsalts,pa (1966)
+  OK    PMC10574157 10.1039/C5MH00260E | Crossref : The evolution of ‘sol–gel’ chemistry as a technique for materials synt (2016) | critique : theevolutionofsolgelchemistryasatechniqueformaterialssynthes (2016)
+  URL   PMC5466191 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/technical-documents/protocol/protein-biology/enzyme-activity-assays/enzymatic-assay-of-laccase | Enzymatic Assay of Laccase (EC 1.10.3.2)
+  OK    PMC7518261 10.1021/acsnano.7b08357 | Crossref : Role of Acid–Base Equilibria in the Size, Shape, and Phase Control of  (2018) | critique : roleofacidbaseequilibriainthesize,shape,andphasecontrolofces (2018)
+  DOI?  PMC10460902 source sans DOI, titre retrouve sur Crossref : 10.3390/nano12010121 (2021) | g-C3N4: Properties, Pore Modifications, and Photocatalytic A
+  OK    PMC8125239 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  DOI?  PMC8125239 source sans DOI, titre retrouve sur Crossref : 10.2478/achi-2014-0001 (2014) | Influence of type of precursors on the sol-gel synthesis of 
+  OK    PMC6409700 10.1039/C9TC01130G | Crossref : Light diffusing, down-converting perovskite-on-polymer microspheres (2019) | critique : lightdiffusing,downconvertingperovskiteonpolymermicrospheres (2019)
+  OK    PMC11752637 10.1016/S0927-7757(00)00556-2 | Crossref : The surface chemistry of amorphous silica. Zhuravlev model (2000) | critique : thesurfacechemistryofamorphoussilica.zhuravlevmodel (2000)
+  URL   PMC8708305 source web sans DOI, a ouvrir a la main : https://etheses.bham.ac.uk/id/eprint/11379/7/Rosser2021PhD.pdf | Oxidation and spallation of austenitic stainless steels for 
+  URL   PMC5466191 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/j.bbabio.2007.06.004 | Infrared spectroscopy of proteins
+  OK    PMC7033158 10.1021/ed084p322 | Crossref : Synthesis and Study of Silver Nanoparticles (2007) | critique : synthesisandstudyofsilvernanoparticles (2007)
+  URL   PMC10342551 source web sans DOI, a ouvrir a la main : https://janaf.nist.gov/tables/O-043.html | NIST-JANAF Thermochemical Tables, TiO2 (rutile) — ΔfG°(298,1
+  URL   PMC11752637 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/C9NR10939K | A non-surfactant self-templating strategy for mesoporous sil
+  OK    PMC9866506 10.1016/j.susc.2021.121894 | Crossref : On the wrong assignment of the XPS O1s signal at 531–532 eV attributed (2021) | critique : onthewrongassignmentofthexpso1ssignalat531532evattributedtoo (2021)
+  OK    PMC10342551 10.37188/OPE.20223011.1317 | Crossref : Simplified calculation of indentation contact deformation of monocryst (2022) | critique : simplifiedcalculationofindentationcontactdeformationofmonocr (2022)
+  URL   PMC8159122 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/cgi/fluid.cgi?ID=C7732185&Action=Page | Water — Saturation properties (fluid data) : 140,66 °C → 3,6
+  OK    PMC10870029 10.1021/nl5048779 | Crossref : Nanocrystals of Cesium Lead Halide Perovskites (CsPbX <sub>3</sub> , X (2015) | critique : nanocrystalsofcesiumleadhalideperovskitescspbx3,x=cl,br,andi (2015)
+  DOI?  PMC10460902 source sans DOI, titre retrouve sur Crossref : 10.3390/ma13122756 (2020) | Influence of High Temperature Synthesis on the Structure of 
+  URL   PMC9043841 source web sans DOI, a ouvrir a la main : https://chem.echa.europa.eu/100.028.718/harmonised | fiche ECHA CHEM 100.028.718 (chlorure de cobalt) — Carc. 1B 
+  OK    PMC5452520 10.1021/jp803039p | Crossref : Stimuli-Responsive Controlled Growth of Mono- and Bidimensional Partic (2008) | critique : stimuliresponsivecontrolledgrowthofmonoandbidimensionalparti (2008)
+  OK    PMC10574157 10.1039/c1gc15386b | Crossref : Green synthesis of metal nanoparticles using plants (2011) | critique : greensynthesisofmetalnanoparticlesusingplants (2011)
+  DOI?  PMC10870029 source sans DOI, titre retrouve sur Crossref : 10.1021/cen-09118-ad25 (2013) | P3HT
+  URL   PMC6720160 source web sans DOI, a ouvrir a la main : https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8592404 | Derivatives of porphyrin, particularly chlorins and/or bacte
+  URL   PMC9631917 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/la9713816 | Formation of Titanium Oxide Nanotube
+  OK    PMC9631917 10.1021/jz900025r | Crossref : Characterization of Hydrothermally Prepared Titanate Nanotube Powders  (2009) | critique : characterizationofhydrothermallypreparedtitanatenanotubepowd (2010)
+  OK    PMC4829567 10.1039/B917103G | Crossref : The chemistry of graphene oxide (2010) | critique : thechemistryofgrapheneoxide (2010)
+  URL   PMC5466191 source web sans DOI, a ouvrir a la main : https://inis.iaea.org/records/7wb47-yap94 | Enhancement of Laccase Production by Pleurotus ostreatus Und
+  URL   PMC3293091 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/jp104466e | Mechanism for Hydrothermal Synthesis of LiFePO4 Platelets as
+  URL   PMC10293723 source web sans DOI, a ouvrir a la main : https://en.wikipedia.org/wiki/Silver_oxide | Silver oxide (infobox : Ksp(AgOH) = 1,52 × 10⁻⁸ à 20 °C ; so
+  URL   PMC13393389 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/je049577c | Solubilities of Terephthalic Acid in Dimethyl Sulfoxide + Wa
+  OK    PMC10574157 10.1039/C3EE44164D | Crossref : Pseudocapacitive oxide materials for high-rate electrochemical energy  (2014) | critique : pseudocapacitiveoxidematerialsforhighrateelectrochemicalener (2014)
+  URL   PMC9140988 source web sans DOI, a ouvrir a la main : https://arxiv.org/pdf/1908.01637 | Tailoring Properties of Magneto-Optical Photonic Crystals (Y
+  URL   PMC6104471 source web sans DOI, a ouvrir a la main : https://b2b.sigmaaldrich.com/US/en/product/aldrich/534102 | Methylamine solution 33 wt. % in absolute ethanol (fiche pro
+  OK    PMC10754887 10.1021/acsenergylett.6b00594 | Crossref : Nickel-Rich Layered Cathode Materials for Automotive Lithium-Ion Batte (2016) | critique : nickelrichlayeredcathodematerialsforautomotivelithiumionbatt (2017)
+  OK    PMC6104471 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  OK    PMC6104471 10.1021/acsnano.7b08357 | Crossref : Role of Acid–Base Equilibria in the Size, Shape, and Phase Control of  (2018) | critique : roleofacidbaseequilibriainthesize,shape,andphasecontrolofces (2018)
+  URL   PMC4829567 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/nn1006368 | Improved Synthesis of Graphene Oxide
+  OK    PMC4829567 10.3390/polym14112175 | Crossref : Recent Advances in Zinc Hydroxystannate-Based Flame Retardant Polymer  (2022) | critique : recentadvancesinzinchydroxystannatebasedflameretardantpolyme (2022)
+  OK    PMC10293723 10.1039/c1gc15386b | Crossref : Green synthesis of metal nanoparticles using plants (2011) | critique : greensynthesisofmetalnanoparticlesusingplants (2011)
+  URL   PMC8159122 source web sans DOI, a ouvrir a la main : https://www.fishersci.com/shop/products/zinc-ii-acetylacetonate-ca-25-zn-thermo-scientific/AC388770050 | Zinc(II) acetylacetonate, ca 25 % Zn, Thermo Scientific — fi
+  OK    PMC7760056 10.1126/science.1066541 (DOI cité de mémoire, non vérifié sur Crossref) | Crossref : Photoinduced Conversion of Silver Nanospheres to Nanoprisms (2001) | critique : photoinducedconversionofsilvernanospherestonanoprisms (2001)
+  OK    PMC7518261 10.1117/12.2320488 | Crossref : XPS depth profiles of organo lead halide layers and full perovskite so (2018) | critique : xpsdepthprofilesoforganoleadhalidelayersandfullperovskitesol (2018)
+  URL   PMC7518261 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1038/ncomms8586 | High-quality bulk hybrid perovskite single crystals within m
+  OK    PMC10293723 10.1039/C4AN00978A | Crossref : A rapid method to estimate the concentration of citrate capped silver  (2014) | critique : arapidmethodtoestimatetheconcentrationofcitratecappedsilvern (2014)
+  URL   PMC6104471 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/VN/en/product/sigald/210021 | Hydriodic acid 57 wt. % in H2O, stabilized (fiche produit 21
+  URL   PMC9777915 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/B517510K | Desilication: on the controlled generation of mesoporosity i
+  OK    PMC11752637 10.1039/b808881k | Crossref : Chiral HPLC for efficient resolution of enantiomers (2008) | critique : chiralhplcforefficientresolutionofenantiomers (2008)
+  DOI?  PMC5466191 source sans DOI, titre retrouve sur Crossref : 10.1021/ac0702084 (None) | Determination of Size and Concentration of Gold Nanoparticle
+  TITRE PMC10372942 10.1039/D5MR00010F | Crossref : A mechanochemical synthetic strategy of isoreticular flexible metal–or (2025) | critique : titreexactnonrelevéarticlesurlasynthèsemécanochimiquedemil88 (2025)
+  URL   PMC9866506 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/j.elspec.2004.03.004 | Determination of the V2p XPS binding energies for different 
+  DOI?  PMC6315938 source sans DOI, titre retrouve sur Crossref : 10.3390/foods11172692 (2022) | Rheological and Viscoelastic Properties of Chitosan Solution
+  URL   PMC5327880 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/ja01167a001 | Theory, Production and Mechanism of Formation of Monodispers
+  DOI?  PMC5327880 source sans DOI, titre retrouve sur Crossref : 10.1021/acsnano.8b04620 (2018) | Contact and Non-Contact Measurement of Electronic Transport 
+  DOI?  PMC6104471 source sans DOI, titre retrouve sur Crossref : 10.1021/acs.nanolett.5b02985 (2015) | Quantum Size Effect in Organometal Halide Perovskite Nanopla
+  OK    PMC7518261 10.1002/advs.201500194 | Crossref : Control of Emission Color of High Quantum Yield CH <sub>3</sub> NH <su (2015) | critique : controlofemissioncolorofhighquantumyieldch3nh3pbbr3perovskit (2015)
+  URL   PMC10342551 source web sans DOI, a ouvrir a la main : https://meetingorganizer.copernicus.org/EMC2012/EMC2012-496.pdf | Résumé EMC2012-496 (European Microscopy Congress 2012) : rec
+  URL   PMC6104471 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/acs.chemmater.6b00847 | Ruddlesden–Popper Hybrid Lead Iodide Perovskite 2D Homologou
+  URL   PMC6720160 source web sans DOI, a ouvrir a la main : https://sigmaaldrich.com/CA/en/sds/sial/t8656 | Thiourea, fiche de données de sécurité (Carc. 2 H351, Repr. 
+  OK    PMC5452520 10.1006/jcat.1995.1114 | Crossref : Sulfated Zirconia Catalysts: Characterization by TGA/DTA Mass Spectrom (1995) | critique : sulfatedzirconiacatalysts:characterizationbytga/dtamassspect (1995)
+  URL   PMC5327880 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/cr400544s | Mechanisms of nucleation and growth of nanoparticles in solu
+  DOI?  PMC9060541 source sans DOI, titre retrouve sur Crossref : 10.3906/kim-2009-9 (2021) | Comparative study on the effect of precursors on the morphol
+  URL   PMC13393389 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1007/s10904-025-04062-2 | Synthesis of MIL-53(Al) Metal-Organic Framework from Alumini
+  URL   PMC10342551 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1007/BF01246159 | An interlaboratory comparison of energy dispersive X-ray mic
+  URL   PMC9078232 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/Melamine | Melamine, CID 7955 (Solubility : 3.24 mg/mL at 20 °C, HSDB ;
+  URL   PMC6678425 source web sans DOI, a ouvrir a la main : https://kotobank.jp/word/%E4%BA%9C%E3%81%9B%E3%82%8C%E3%82%93%E9%85%B8-3229489 | 亜セレン酸 (selenious acid)
+  OK    PMC7760056 10.1039/c3ra44507k | Crossref : Size-controlled silver nanoparticles synthesized over the range 5–100  (2014) | critique : sizecontrolledsilvernanoparticlessynthesizedovertherange5100 (2014)
+  OK    PMC3088885 10.1103/PhysRev.99.1727 | Crossref : Infrared Spectra of Ferrites (1955) | critique : infraredspectraofferrites (1955)
+  URL   PMC10460902 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1002/adma.201404057 | Increasing the visible light absorption of graphitic carbon 
+  URL   PMC7996286 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/ | Potassium permanganate — reactivity profile
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/132/262/i6634pis.pdf | Insulin from bovine pancreas (I5500, I6634, I1882, I4011) - 
+  DOI?  PMC9475401 source sans DOI, titre retrouve sur Crossref : 10.1149/1.1544211 (2003) | Lithium iron(II) phospho-olivines prepared by a novel carbot
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://www.merckmillipore.com/deepweb/assets/sigmaaldrich/product/documents/236/219/h7020pis.pdf | Hydrochloric acid (H7020) - Product Information Sheet
+  URL   PMC10754887 source web sans DOI, a ouvrir a la main : https://www.mdpi.com/2079-4991/12/20/3610 (texte lu sur https://pmc.ncbi.nlm.nih.gov/articles/PMC9611263) | Electrochemical Performance of Layer-Structured Ni0.8Co0.1Mn
+  URL   PMC9777915 source web sans DOI, a ouvrir a la main : https://www.tcichemicals.com/PH/en/p/F0087 | Fast Red A (Acid Red 88), fiche produit F0087
+  DOI?  PMC6720160 source sans DOI, titre retrouve sur Crossref : 10.1016/j.jlumin.2020.117541 (2020) | Synthesis, structural and fluorescence optimization of terna
+  URL   PMC10574157 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/ | CAMEO Chemicals (nitrate de fer(III), nitrate de nickel : ox
+  OK    PMC11752637 10.1016/0021-9797(68)90272-5 | Crossref : Controlled growth of monodisperse silica spheres in the micron size ra (1968) | critique : controlledgrowthofmonodispersesilicaspheresinthemicronsizera (1968)
+  URL   PMC10754887 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1515/pac-2014-1117 | Physisorption of gases, with special reference to the evalua
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://pubs.kist.re.kr/handle/201004/146458 | Surface-analysis of lanthanum-modified cobalt catalysts (inv
+  OK    PMC9060541 10.1039/D0RA09421H | Crossref : Crystalline phase regulation of anatase–rutile TiO <sub>2</sub> for th (2020) | critique : crystallinephaseregulationofanataserutiletio2fortheenhanceme (2020)
+  OK    PMC9475401 10.1149/1.1837571 | Crossref : Phospho‐olivines as Positive‐Electrode Materials for Rechargeable Lith (1997) | critique : phosphoolivinesaspositiveelectrodematerialsforrechargeableli (1997)
+  DOI?  PMC10870029 source sans DOI, titre retrouve sur Crossref : 10.1002/aelm.202400241 (2024) | Ion migration and space charge zones in metal halide perovsk
+  OK    PMC6409700 10.1126/science.aag2700 | Crossref : Quantum dot–induced phase stabilization of α-CsPbI <sub>3</sub> perovs (2016) | critique : quantumdotinducedphasestabilizationofαcspbi3perovskiteforhig (2016)
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://www.drugfuture.com/Pharmacopoeia/EP7/DATA/0838E.PDF | Insulin, human (Insulinum humanum), monographie 0838
+  OK    PMC8159122 10.1088/1468-6996/10/1/013001 | Crossref : Hydrothermal growth of ZnO nanostructures (2009) | critique : hydrothermalgrowthofznonanostructures (2009)
+  URL   PMC4829567 source web sans DOI, a ouvrir a la main : https://rruff.info/uploads/BSFMC90_32.pdf | Etude des hydroxystannates CaSn(OH)6 et ZnSn(OH)6 par diffra
+  URL   PMC11752637 source web sans DOI, a ouvrir a la main : https://patents.google.com/patent/US5684191 | Process for the combined synthesis of betaine and choline ch
+  OK    PMC13393389 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  OK    PMC11752637 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  OK    PMC10405785 10.1063/1.2196057 | Crossref : General equation for the determination of the crystallite size La of n (2006) | critique : generalequationforthedeterminationofthecrystallitesizelaofna (2006)
+  DOI?  PMC7996286 source sans DOI, titre retrouve sur Crossref : 10.1039/c6nr03846h (2016) | Chemical reactivity of graphene oxide towards amines elucida
+  URL   PMC6678425 source web sans DOI, a ouvrir a la main : https://arxiv.org/pdf/2604.00636 | Spontaneous structural reconstructions and properties of ult
+  URL   PMC11266555 source web sans DOI, a ouvrir a la main : https://pubs.rsc.org/en/content/articlehtml/2020/cp/d0cp02411b | Use of scavenger agents in heterogeneous photocatalysis: tru
+  OK    PMC9366981 10.1126/science.279.5350.548 | Crossref : Triblock Copolymer Syntheses of Mesoporous Silica with Periodic 50 to  (1998) | critique : triblockcopolymersynthesesofmesoporoussilicawithperiodic50to (1998)
+  URL   PMC6409700 source web sans DOI, a ouvrir a la main : https://stars.library.ucf.edu/etd2020/790 | Ultra-stable, Highly Luminescent Perovskite-polymer Composit
+  OK    PMC9078232 10.1039/d2ra03337b | Crossref : Exploring the evolution patterns of melem from thermal synthesis of me (2022) | critique : exploringtheevolutionpatternsofmelemfromthermalsynthesisofme (2022)
+  OK    PMC9685500 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  URL   PMC7033158 source web sans DOI, a ouvrir a la main : https://www.phys.ksu.edu/personal/sor/publications/1992/borohydride.pdf | Borohydride Reductions of Metal Ions. A New Understanding of
+  URL   PMC5466191 source web sans DOI, a ouvrir a la main : https://www.intechopen.com/chapters/51477 | Characterization of the Solid-State and Liquid Fermentation 
+  URL   PMC10460902 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1002/adfm.201200922 | Graphene-Like Carbon Nitride Nanosheets for Improved Photoca
+  URL   PMC9475401 source web sans DOI, a ouvrir a la main : https://chemicalbook.com/CASEN_13453-80-0.htm | Lithium dihydrogen phosphate (CAS 13453-80-0)
+  OK    PMC3088885 10.1007/s10973-008-9687-6 | Crossref : Preparation of FexOy/SiO2 nanocomposites by thermal decomposition of s (2009) | critique : preparationoffexoy/sio2nanocompositesbythermaldecompositiono (2009)
+  URL   PMC9078232 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC8070965 | Comparison of Graphitic Carbon Nitrides Synthetized from Mel
+  URL   PMC9366981 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/0021-9797(68)90272-5 | Controlled growth of monodisperse silica spheres in the micr
+  OK    PMC9140988 10.1021/cm970165f | Crossref : Influence of Complexing Agents and pH on Yttrium−Iron Garnet Synthesiz (1997) | critique : influenceofcomplexingagentsandphonyttriumirongarnetsynthesiz (1997)
+  OK    PMC5521283 10.1007/s10853-010-5113-0 | Crossref : Review of the anatase to rutile phase transformation (2010) | critique : reviewoftheanatasetorutilephasetransformation (2011)
+  OK    PMC10780621 10.1021/cr020060i | Crossref : The Hydrothermal Synthesis of Zeolites: History and Development from t (2003) | critique : thehydrothermalsynthesisofzeolites:historyanddevelopmentfrom (2003)
+  URL   PMC3088885 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/S0304-8853(01)00151-2 | Magnetic properties of nanocrystalline CoFe2O4 powders prepa
+  URL   PMC7760056 source web sans DOI, a ouvrir a la main : https://www.mdpi.com/1422-0067/26/13/6222 | Green Synthesis of Silver Nanoparticles Using Plant Extracts
+  URL   PMC7996286 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/6137 | L-Methionine (CID 6137), Chemical and Physical Properties — 
+  URL   PMC4848276 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/Caffeic-Acid | Caffeic Acid, CID 689043 (Merck Index cité)
+  URL   PMC7760056 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC2809371 | Extraction, Characterization, Stability and Biological Activ
+  URL   PMC7645746 source web sans DOI, a ouvrir a la main : https://hims.uva.nl/content/news/2018/11/rigid-metal-organic-framework-as-a-molecular-sieve-for-ethylene.html (DOI non vérifié) | Molecular Sieving of Ethane from Ethylene through the Molecu
+  URL   PMC6409700 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC11891859 | Transition from Light-Induced Phase Reconstruction to Halide
+  OK    PMC5521283 10.1021/j100045a026 | Crossref : Size Effects on the Photophysical Properties of Colloidal Anatase TiO2 (1995) | critique : sizeeffectsonthephotophysicalpropertiesofcolloidalanatasetio (1995)
+  URL   PMC9777915 source web sans DOI, a ouvrir a la main : https://nemi.gov/methods/method_summary/4708 | Standard Methods 4500-NO3− E: Nitrate in Water After Cadmium
+  URL   PMC10754887 source web sans DOI, a ouvrir a la main : https://www.sciencedirect.com/science/article/pii/0167577X90900035 | Glycine-nitrate combustion synthesis of oxide ceramic powder
+  URL   PMC9078232 source web sans DOI, a ouvrir a la main : https://documentation.oci-global.com/wp-content/uploads/2022/07/OCI-Nitrogen-MelaminebyOCI-Safety-Data-Sheet-GPH-GPH-LD-SLP-Melafine-CA.pdf | Melamine – Safety Data Sheet (Thermal decomposition generate
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : https://midsis.rempec.org/en/find-chemical/ethylene-glycol | Ethylene glycol (viscosité cinématique 15.05 cSt à 25 °C ; m
+  OK    PMC9078232 10.1039/c9ra08922e | Crossref : One-step, high-yield synthesis of g-C <sub>3</sub> N <sub>4</sub> nano (2019) | critique : onestep,highyieldsynthesisofgc3n4nanosheetsforenhancedvisibl (2019)
+  OK    PMC6409700 10.1002/adma.201603964 | Crossref : Ultrastable, Highly Luminescent Organic–Inorganic Perovskite–Polymer C (2016) | critique : ultrastable,highlyluminescentorganicinorganicperovskitepolym (2016)
+  OK    PMC10293723 10.3390/nano10040638 | Crossref : Synthesis of Biogenic Silver Nanoparticles (AgCl-NPs) Using a Pulicari (2020) | critique : synthesisofbiogenicsilvernanoparticlesagclnpsusingapulicaria (2020)
+  OK    PMC7033158 10.1021/am1004943 | Crossref : Vibrational Spectroscopic Characterization of Hematite, Maghemite, and (2010) | critique : vibrationalspectroscopiccharacterizationofhematite,maghemite (2010)
+  OK    PMC9078232 10.1016/j.watres.2017.04.014 | Crossref : Mistakes and inconsistencies regarding adsorption of contaminants from (2017) | critique : mistakesandinconsistenciesregardingadsorptionofcontaminantsf (2017)
+  OK    PMC10324055 10.1016/j.cej.2016.04.079 | Crossref : On the comparison of pseudo-first order and pseudo-second order rate l (2016) | critique : onthecomparisonofpseudofirstorderandpseudosecondorderratelaw (2016)
+  OK    PMC8941405 10.1016/j.micromeso.2012.02.022 (DOI repris de la bibliographie de l'article, non vérifié sur Crossref) | Crossref : Seed-induced synthesis of mesoporous ZSM-5 aggregates using tetrapropy (2012) | critique : seedinducedsynthesisofmesoporouszsm5aggregatesusingtetraprop (2012)
+  OK    PMC7645746 10.1021/jf048741x | Crossref : Novel Total Antioxidant Capacity Index for Dietary Polyphenols and Vit (2004) | critique : noveltotalantioxidantcapacityindexfordietarypolyphenolsandvi (2004)
+  URL   PMC9631917 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/cgi/fluid.cgi?ID=C7732185&Action=Page | Saturation Properties for Water (NIST Chemistry WebBook, SRD
+  OK    PMC10405785 10.1002/chem.200802097 | Crossref : Chemical and Structural Properties of Carbonaceous Products Obtained b (2009) | critique : chemicalandstructuralpropertiesofcarbonaceousproductsobtaine (2009)
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://www.thermofisher.com/jp/ja/home/materials-science/learning-center/periodic-table/lanthanide-rare-earth/lanthanum.html | Lanthanum – XPS reference (XPS Simplified, periodic table)
+  OK    PMC10372942 10.1039/C2DT32073H | Crossref : Synthesis and engineering porosity of a mixed metal Fe <sub>2</sub> Ni (2013) | critique : synthesisandengineeringporosityofamixedmetalfe2nimil88bmetal (2013)
+  OK    PMC9366981 10.1021/cm9911363 | Crossref : Morphological Control of Highly Ordered Mesoporous Silica SBA-15 (2000) | critique : morphologicalcontrolofhighlyorderedmesoporoussilicasba15 (2000)
+  URL   PMC8708305 source web sans DOI, a ouvrir a la main : https://pubmed.ncbi.nlm.nih.gov/24185759 | Origin of additional capacities in metal oxide lithium-ion b
+  URL   PMC7760056 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/4443 | SILVER NITRATE, Chemical Datasheet
+  URL   PMC10574157 source web sans DOI, a ouvrir a la main : https://research.abo.fi/en/publications/low-temperature-catalytic-oxidation-of-multi-walled-carbon-nanotu/ | Low-temperature catalytic oxidation of multi-walled carbon n
+  URL   PMC5452520 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/Sodium-Sulfate | Sodium Sulfate, CID 24436 (Chemical and Physical Properties 
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC3148055 | Pore structure and surface area of silica SBA-15: influence 
+  OK    PMC6409700 10.1002/adfm.201600109 | Crossref : CsPbX <sub>3</sub> Quantum Dots for Lighting and Displays: Room‐Temper (2016) | critique : cspbx3quantumdotsforlightinganddisplays:roomtemperaturesynth (2016)
+  OK    PMC6104471 10.1002/adfm.201600109 | Crossref : CsPbX <sub>3</sub> Quantum Dots for Lighting and Displays: Room‐Temper (2016) | critique : cspbx3quantumdotsforlightinganddisplays:roomtemperaturesynth (2016)
+  OK    PMC8941405 10.1016/j.micromeso.2009.12.009 (DOI repris de la bibliographie de l'article, non vérifié sur Crossref) | Crossref : A seed surface crystallization approach for rapid synthesis of submicr (2010) | critique : aseedsurfacecrystallizationapproachforrapidsynthesisofsubmic (2010)
+  OK    PMC9043841 10.1080/00958972.2010.492215 | Crossref : Solubility measurements of crystalline β-Ni(OH)<sub>2</sub>in aqueous  (2010) | critique : solubilitymeasurementsofcrystallineβnioh2inaqueoussolutionas (2010)
+  OK    PMC6678425 10.1016/j.carbon.2007.02.034 | Crossref : Synthesis of graphene-based nanosheets via chemical reduction of exfol (2007) | critique : synthesisofgraphenebasednanosheetsviachemicalreductionofexfo (2007)
+  URL   PMC9685500 source web sans DOI, a ouvrir a la main : https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11207428 | Cross-linked polymer modified nanoparticles (brevet US 11 20
+  OK    PMC4848276 10.1039/C5CE01014D | Crossref : Fundamental growth principles of colloidal metal nanoparticles – a new (2015) | critique : fundamentalgrowthprinciplesofcolloidalmetalnanoparticlesanew (2015)
+  URL   PMC9078232 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/report?key=CH486 | Cyanides, inorganic, solid, n.o.s. — « Acids cause the rapid
+  URL   PMC10324055 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/Terephthalic-Acid | Terephthalic Acid, CID 7489 (Chemical and Physical Propertie
+  OK    PMC8125239 10.1007/s10853-010-5113-0 | Crossref : Review of the anatase to rutile phase transformation (2010) | critique : reviewoftheanatasetorutilephasetransformation (2011)
+  OK    PMC9685500 10.1039/B611931J | Crossref : Colloidal suspensions of mercapto-functionalized nanosized mesoporous  (2007) | critique : colloidalsuspensionsofmercaptofunctionalizednanosizedmesopor (2007)
+  URL   PMC5466191 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC3031873/ | Topical Review: Polymer gel dosimetry (tableau 1, rendements
+  URL   PMC6678425 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/19326 | Hydrazine, aqueous solution, with more than 37% hydrazine (C
+  OK    PMC5466191 10.1021/acs.chemmater.7b04446 | Crossref : Artifacts and Errors Associated with the Ubiquitous Presence of Fluore (2018) | critique : artifactsanderrorsassociatedwiththeubiquitouspresenceoffluor (2018)
+  OK    PMC7033158 10.1021/es970039c | Crossref : Synthesizing Nanoscale Iron Particles for Rapid and Complete Dechlorin (1997) | critique : synthesizingnanoscaleironparticlesforrapidandcompletedechlor (1997)
+  OK    PMC6315938 10.3390/foods11111657 | Crossref : Regulating the Physicochemical Properties of Chitosan Films through Co (2022) | critique : regulatingthephysicochemicalpropertiesofchitosanfilmsthrough (2022)
+  OK    PMC10372942 10.1126/science.1116275 | Crossref : A Chromium Terephthalate-Based Solid with Unusually Large Pore Volumes (2005) | critique : achromiumterephthalatebasedsolidwithunusuallylargeporevolume (2005)
+  URL   PMC7518261 source web sans DOI, a ouvrir a la main : https://arxiv.org/abs/2505.15565 | Exciton Bohr radius of lead halide perovskites for photovolt
+  URL   PMC8708305 source web sans DOI, a ouvrir a la main : https://www.osti.gov/biblio/22773612 | Tuning of Magnetic and Optical Properties of Co0.8Zn0.2Fe2O4
+  OK    PMC6720160 10.1021/jo800424g | Crossref : An Easy Microwave-Assisted Synthesis of Sulfonamides Directly from Sul (2008) | critique : aneasymicrowaveassistedsynthesisofsulfonamidesdirectlyfromsu (2008)
+  OK    PMC9316793 10.1016/j.jcis.2022.03.039 | Crossref : Triple-emission nitrogen and boron co-doped carbon quantum dots from l (2022) | critique : tripleemissionnitrogenandboroncodopedcarbonquantumdotsfromli (2022)
+  URL   PMC13393389 source web sans DOI, a ouvrir a la main : https://nextsds.com/substances/68-12-2 | N,N-dimethylformamide (CAS 68-12-2) — classification harmoni
+  URL   PMC6678425 source web sans DOI, a ouvrir a la main : https://arxiv.org/pdf/2006.02973 | Structure and photoinduced effects in elemental chalcogens: 
+  DOI?  PMC7760056 source sans DOI, titre retrouve sur Crossref : 10.3390/ijms221910601 (2021) | Comparative Analysis of Phenolic Composition of Six Commerci
+  OK    PMC10870029 10.1039/c8na00122g | Crossref : Cell refinement of CsPbBr <sub>3</sub> perovskite nanoparticles and th (2019) | critique : cellrefinementofcspbbr3perovskitenanoparticlesandthinfilms (2019)
+  URL   PMC7033158 source web sans DOI, a ouvrir a la main : https://semspub.epa.gov/work/09/1142160.pdf | Nanoscale iron particles for environmental remediation: An o
+  OK    PMC6409700 10.1021/nl5048779 | Crossref : Nanocrystals of Cesium Lead Halide Perovskites (CsPbX <sub>3</sub> , X (2015) | critique : nanocrystalsofcesiumleadhalideperovskitescspbx3,x=cl,br,andi (2015)
+  OK    PMC6678425 10.1103/physrevb.61.14095 | Crossref : Interpretation of Raman spectra of disordered and amorphous carbon (2000) | critique : interpretationoframanspectraofdisorderedandamorphouscarbon (2000)
+  URL   PMC10405785 source web sans DOI, a ouvrir a la main : https://royalsocietypublishing.org/rspa/article/209/1097/196/6945/Crystallite-growth-in-graphitizing-and-non | Crystallite growth in graphitizing and non-graphitizing carb
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://inis.iaea.org/records/taqvs-t0s76 | Phase diagram of the V2O5 - Fe2O3 system (formation de FeVO4
+  OK    PMC9366981 10.3390/pharmaceutics10020057 | Crossref : Impact of Particle Size and Polydispersity Index on the Clinical Appli (2018) | critique : impactofparticlesizeandpolydispersityindexontheclinicalappli (2018)
+  OK    PMC9475401 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/2-%28dimethylamino%29ethanol | 2-(Dimethylamino)ethanol, CID 7902 (pKa = 9.3, dossier ECHA)
+  ECHEC PMC7996286 source sans DOI ni URL et titre introuvable sur Crossref : PMC10529665 | comparaison avec PMC10529665 (billes d'alginate de calcium, 2 % d'alginate)
+  URL   PMC10574157 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1149/2.0201505jes | To Be or Not To Be Pseudocapacitive?
+  OK    PMC3477086 10.1021/ja00008a004 | Crossref : Semiconductor clusters in the sol-gel process: quantized aggregation,  (1991) | critique : semiconductorclustersinthesolgelprocess:quantizedaggregation (1991)
+  OK    PMC3293091 10.1149/1.1837571 | Crossref : Phospho‐olivines as Positive‐Electrode Materials for Rechargeable Lith (1997) | critique : phosphoolivinesaspositiveelectrodematerialsforrechargeableli (1997)
+  OK    PMC7996286 10.1016/j.progpolymsci.2011.06.003 | Crossref : Alginate: Properties and biomedical applications (2012) | critique : alginate:propertiesandbiomedicalapplications (2012)
+  OK    PMC9078232 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  URL   PMC9631917 source web sans DOI, a ouvrir a la main : https://www.sciencedirect.com/topics/materials-science/titanate | Titanate – an overview (ScienceDirect Topics, extrait de Kuk
+  DOI?  PMC9316793 source sans DOI, titre retrouve sur Crossref : 10.1021/ac5001338 (2014) | Synthesis-Modification Integration: One-Step Fabrication of 
+  DOI?  PMC7645746 source sans DOI, titre retrouve sur Crossref : 10.1021/jf990489j (2000) | Effect of pH on the stability of plant phenolic compounds
+  URL   PMC5452520 source web sans DOI, a ouvrir a la main : https://patents.google.com/patent/US3672825A/en | US3672825A, Process for preparing basic zirconium sulfates a
+  TITRE PMC11266555 10.1021/ja983333t | Crossref : A Bulky Benzoate Ligand for Modeling the Carboxylate-Rich Active Sites (1998) | critique : fromcondensedlanthanidecoordinationsolidstomicroporousframew (1999)
+  OK    PMC4848276 10.1039/DF9511100055 | Crossref : A study of the nucleation and growth processes in the synthesis of col (1951) | critique : astudyofthenucleationandgrowthprocessesinthesynthesisofcollo (1951)
+  OK    PMC10780621 10.1126/science.aaa6760 | Crossref : Crystallization by particle attachment in synthetic, biogenic, and geo (2015) | critique : crystallizationbyparticleattachmentinsynthetic,biogenic,andg (2015)
+  OK    PMC3920662 10.1039/c3ra44507k | Crossref : Size-controlled silver nanoparticles synthesized over the range 5–100  (2014) | critique : sizecontrolledsilvernanoparticlessynthesizedovertherange5100 (2014)
+  OK    PMC7518261 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  OK    PMC6104471 10.1021/acsnano.5b01154 | Crossref : Brightly Luminescent and Color-Tunable Colloidal CH <sub>3</sub> NH <s (2015) | critique : brightlyluminescentandcolortunablecolloidalch3nh3pbx3x=br,i, (2015)
+  OK    PMC10460902 10.1038/nmat2317 | Crossref : A metal-free polymeric photocatalyst for hydrogen production from wate (2008) | critique : ametalfreepolymericphotocatalystforhydrogenproductionfromwat (2009)
+  OK    PMC13393389 10.1002/chem.200305413 | Crossref : A Rationale for the Large Breathing of the Porous Aluminum Terephthala (2004) | critique : arationaleforthelargebreathingoftheporousaluminumterephthala (2004)
+  URL   PMC10293723 source web sans DOI, a ouvrir a la main : https://medlibrary.org/lib/rx/meds/ciprofloxacin-46/page/3/ | Ciprofloxacin — prescribing information, section Susceptibil
+  OK    PMC9866506 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  URL   PMC7033158 source web sans DOI, a ouvrir a la main : https://products.evonik.com/assets/or/ld/AEROXIDE_TiO2_P_25_TDS_EN_EN_TDS_PV_52043891_en_GB_WORLD.pdf | AEROXIDE TiO2 P 25, Technical Data Sheet (BET 35-65 m²/g)
+  OK    PMC9685500 10.1021/acs.chemmater.7b04446 | Crossref : Artifacts and Errors Associated with the Ubiquitous Presence of Fluore (2018) | critique : artifactsanderrorsassociatedwiththeubiquitouspresenceoffluor (2018)
+  URL   PMC3088885 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/3469 | Ferric nitrate — Chemical Datasheet (reactivity profile : st
+  URL   PMC6720160 source web sans DOI, a ouvrir a la main : https://www.researchgate.net/profile/Krzysztof-Zamojc-2/publication/310602513_The_Development_of_13-Diphenylisobenzofuran_as_a_Highly_Selective_Probe_for_the_Detection_and_Quantitative_Determination_of_Hydrogen_Peroxide/links/5899ce914585158bf6f85ca5/The-Development-of-1-3-Diphenylisobenzofuran-as-a-Highly-Selective-Probe-for-the-Detection-and-Quantitative-Determination-of-Hydrogen-Peroxide.pdf | The Development of 1,3-Diphenylisobenzofuran as a Highly Sel
+  OK    PMC6409700 10.1021/jacs.7b01409 | Crossref : Ligand Mediated Transformation of Cesium Lead Bromide Perovskite Nanoc (2017) | critique : ligandmediatedtransformationofcesiumleadbromideperovskitenan (2017)
+  OK    PMC10460902 10.1038/s41598-022-17940-3 | Crossref : Synthesis of vacant graphitic carbon nitride in argon atmosphere and i (2022) | critique : synthesisofvacantgraphiticcarbonnitrideinargonatmosphereandi (2022)
+  URL   PMC9060541 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/2813 | Carbon disulfide — Chemical Datasheet (Reactivity Profile, d
+  OK    PMC3293091 10.1021/jz2008209 | Crossref : In Situ Hydrothermal Synthesis of LiFePO<sub>4</sub> Studied by Synchr (2011) | critique : insituhydrothermalsynthesisoflifepo4studiedbysynchrotronxray (2011)
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/product/aldrich/523925 | Poly(acrylic acid) solution, average Mw ~100,000, 35 wt. % i
+  OK    PMC9059895 10.1063/1.555805 | Crossref : Critical Review of rate constants for reactions of hydrated electrons, (1988) | critique : criticalreviewofrateconstantsforreactionsofhydratedelectrons (1988)
+  URL   PMC10372942 source web sans DOI, a ouvrir a la main : https://opentextbc.ca/introductorychemistry/?p=7987 | Appendix C: Solubility Constants for Compounds at 25 °C (don
+  URL   PMC7996286 source web sans DOI, a ouvrir a la main : https://vinar.vin.bg.ac.rs/handle/123456789/3345 | A consideration of the correct calculation of thermodynamic 
+  URL   PMC3477086 source web sans DOI, a ouvrir a la main : https://diverdi.colostate.edu/C372/experiments/ZnO%20nanoparticle%20growth%20kinetics/references/j_phys_chem_b_1998_v102_p5566.pdf (résumé lu via moteur de recherche ; PDF non ouvert, hôte bloqué ; DOI à vérifier sur Crossref) | Synthesis and Growth of ZnO Nanoparticles
+  URL   PMC8941405 source web sans DOI, a ouvrir a la main : https://en.wikipedia.org/wiki/Zinc_nitrate | Zinc nitrate (infobox : hexahydrate 184,3 g/100 mL d'eau à 2
+  OK    PMC6409700 10.1021/acsnano.7b08357 | Crossref : Role of Acid–Base Equilibria in the Size, Shape, and Phase Control of  (2018) | critique : roleofacidbaseequilibriainthesize,shape,andphasecontrolofces (2018)
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC10157664 | Synthesis and Characterization of Ferric Vanadate Nanorods f
+  OK    PMC7023346 10.1021/la702649v | Crossref : Low-Temperature Synthesis and Photocatalytic Activity of TiO<sub>2</su (2008) | critique : lowtemperaturesynthesisandphotocatalyticactivityoftio2pillar (2008)
+  OK    PMC7023346 10.1021/am403849q | Crossref : Laccase–Polyacrylonitrile Nanofibrous Membrane: Highly Immobilized, St (2013) | critique : laccasepolyacrylonitrilenanofibrousmembrane:highlyimmobilize (2013)
+  OK    PMC7996286 10.1021/nn1006368 | Crossref : Improved Synthesis of Graphene Oxide (2010) | critique : improvedsynthesisofgrapheneoxide (2010)
+  OK    PMC10293723 10.1039/c8dt01152d | Crossref : Plant extracts as green reductants for the synthesis of silver nanopar (2018) | critique : plantextractsasgreenreductantsforthesynthesisofsilvernanopar (2018)
+  URL   PMC9685500 source web sans DOI, a ouvrir a la main : https://anais-siiepe.ufpel.edu.br/2020/CE_03262.pdf | Funcionalização de sílica com APTES — atribuição das bandas 
+  DOI?  PMC11752637 source sans DOI, titre retrouve sur Crossref : 10.1016/j.cej.2016.04.079 (2016) | On the comparison of pseudo-first order and pseudo-second or
+  URL   PMC3293091 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/cgi/cbook.cgi?ID=C111466&Mask=4 | Ethanol, 2,2'-oxybis- (diethylene glycol) — Phase change dat
+  URL   PMC5466191 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.5897/AJB11.2233 | Partial purification and characterization of ligninolytic en
+  OK    PMC7023346 10.1021/cr00099a003 | Crossref : The sol-gel process (1990) | critique : thesolgelprocess (1990)
+  OK    PMC7645746 10.1016/j.molliq.2018.10.048 | Crossref : A critical review of the estimation of the thermodynamic parameters on (2019) | critique : acriticalreviewoftheestimationofthethermodynamicparameterson (2019)
+  ECHEC PMC9475401 source sans DOI ni URL et titre introuvable sur Crossref : DOI non vérifié ; référence vue dans https://link.springer.com/article/10.1134/S1023193511090151 | Lithium iron(II) phospho-olivines prepared by a novel carbothermal reduction method
+  OK    PMC7996286 10.1021/ja01539a017 | Crossref : Preparation of Graphitic Oxide (1958) | critique : preparationofgraphiticoxide (1958)
+  OK    PMC9777915 10.1016/j.progpolymsci.2006.06.001 | Crossref : Chitin and chitosan: Properties and applications (2006) | critique : chitinandchitosan:propertiesandapplications (2006)
+  OK    PMC5452520 10.1002/adma.200401080 | Crossref : Anatase and Rutile TiO<sub>2</sub> Macrocellular Foams: Air–Liquid Foa (2005) | critique : anataseandrutiletio2macrocellularfoams:airliquidfoamingsolge (2005)
+  DOI?  PMC10574157 source sans DOI, titre retrouve sur Crossref : 10.1063/5.0053985 (2021) | Gamma irradiated nanostructured NiFe2O4: Effect of gamma-pho
+  DOI?  PMC5327880 source sans DOI, titre retrouve sur Crossref : 10.1063/1.3675880 (2012) | Band-structure, optical properties, and defect physics of th
+  URL   PMC6409700 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC8706401 | Solubility of Hybrid Halide Perovskites in DMF and DMSO
+  OK    PMC9316793 10.1007/s10086-010-1166-6 | Crossref : Revisiting the mechanism of β-O-4 bond cleavage during acidolysis of l (2011) | critique : revisitingthemechanismofβo4bondcleavageduringacidolysisoflig (2011)
+  OK    PMC7760056 10.1021/ja029267j | Crossref : Completely “Green” Synthesis and Stabilization of Metal Nanoparticles (2003) | critique : completelygreensynthesisandstabilizationofmetalnanoparticles (2003)
+  OK    PMC10870029 10.1021/acsnano.7b08357 | Crossref : Role of Acid–Base Equilibria in the Size, Shape, and Phase Control of  (2018) | critique : roleofacidbaseequilibriainthesize,shape,andphasecontrolofces (2018)
+  URL   PMC10293723 source web sans DOI, a ouvrir a la main : https://researchportal.bath.ac.uk/en/publications/characterization-and-effect-of-extraction-solvents-on-the-yield-a/ | Characterization and effect of extraction solvents on the yi
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://pubs.rsc.org/en/content/articlehtml/2026/ra/d5ra08658b | titre non lu : pérovskites LaCoO3 dopées supportées sur ZrO2
+  OK    PMC4829567 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  OK    PMC4829567 10.1007/s40820-015-0075-z | Crossref : Facile Synthesis of Porous Zn–Sn–O Nanocubes and Their Electrochemical (2015) | critique : facilesynthesisofporousznsnonanocubesandtheirelectrochemical (2016)
+  URL   PMC9043841 source web sans DOI, a ouvrir a la main : https://echa.europa.eu/legislation-obligation/-/obligations/100.028.858 | nickel dichloride (CAS 7718-54-9) — classification CLP harmo
+  OK    PMC7518261 10.1021/acsnano.5b06295 | Crossref : Highly Dynamic Ligand Binding and Light Absorption Coefficient of Cesi (2016) | critique : highlydynamicligandbindingandlightabsorptioncoefficientofcsp (2016)
+  URL   PMC10754887 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/materials-science-and-engineering/batteries-supercapacitors-and-fuel-cells/lib-couette-taylor-flow-reactor | High-Energy Lithium-Ion Batteries (note technique : producti
+  OK    PMC5521283 10.1364/JOSA.55.001205 | Crossref : Interspecimen Comparison of the Refractive Index of Fused Silica*,† (1965) | critique : interspecimencomparisonoftherefractiveindexoffusedsilica (1965)
+  OK    PMC10460902 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  OK    PMC6104471 10.1351/pac-rep-10-09-31 | Crossref : Standards for photoluminescence quantum yield measurements in solution (2011) | critique : standardsforphotoluminescencequantumyieldmeasurementsinsolut (2011)
+  OK    PMC9475401 10.3390/molecules26247641 | Crossref : Synthesis of Fe2+ Substituted High-Performance LiMn1−xFexPO4/C (x = 0, (2021) | critique : synthesisoffe2+substitutedhighperformancelimn1−xfexpo4/cx=0, (2021)
+  OK    PMC9060541 10.15227/orgsyn.026.0034 | Crossref : ETHYLENE THIOUREA (1946) | critique : ethylenethiourea[2imidazolidinethione] (1946)
+  URL   PMC8708305 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1016/j.corsci.2023.110959 | The influence of oxygen partial pressure on the base oxide o
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/N-Methyldiethanolamine | N-Methyldiethanolamine, CID 7767 (pKa 8.52 de l'acide conjug
+  URL   PMC7023346 source web sans DOI, a ouvrir a la main : https://www.beilstein-journals.org/bjnano/articles/9/36 | Photocatalytic and adsorption properties of TiO2-pillared mo
+  URL   PMC10405785 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1002/advs.201901316 | Evolution and synthesis of carbon dots: From carbon dots to 
+  OK    PMC4848276 10.1021/ac502053s | Crossref : In Situ Determination of Colloidal Gold Concentrations with UV–Vis Spe (2014) | critique : insitudeterminationofcolloidalgoldconcentrationswithuvvisspe (2014)
+  OK    PMC10324055 10.1021/ja983577d | Crossref : From Condensed Lanthanide Coordination Solids to Microporous Framework (1999) | critique : fromcondensedlanthanidecoordinationsolidstomicroporousframew (1999)
+  OK    PMC9866506 10.1016/j.apsusc.2007.09.063 | Crossref : Analysis of XPS spectra of Fe2+ and Fe3+ ions in oxide materials (2008) | critique : analysisofxpsspectraoffe2+andfe3+ionsinoxidematerials (2008)
+  URL   PMC3477086 source web sans DOI, a ouvrir a la main : https://en.wikipedia.org/wiki/Lithium_hydroxide | Lithium hydroxide (infobox : solubilité dans l'éthanol 2,36 
+  OK    PMC11752637 10.1016/0022-3093(88)90187-1 | Crossref : Preparation of monodisperse silica particles: Control of size and mass (1988) | critique : preparationofmonodispersesilicaparticles:controlofsizeandmas (1988)
+  OK    PMC10324055 10.1016/j.watres.2017.04.014 | Crossref : Mistakes and inconsistencies regarding adsorption of contaminants from (2017) | critique : mistakesandinconsistenciesregardingadsorptionofcontaminantsf (2017)
+  OK    PMC10870029 10.1039/c6cc01088a | Crossref : On the crystal structure of colloidally prepared CsPbBr <sub>3</sub> q (2016) | critique : onthecrystalstructureofcolloidallypreparedcspbbr3quantumdots (2016)
+  URL   PMC6409700 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1021/acsnano.5b06295 | Highly Dynamic Ligand Binding and Light Absorption Coefficie
+  URL   PMC10405785 source web sans DOI, a ouvrir a la main : https://www.techinstro.com/wp-content/uploads/2015/08/HYDROTHERMAL-DATA-SHEET.pdf | Hydrothermal Autoclave Reactor (data sheet : Teflon-lined, s
+  URL   PMC8941405 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/98 | Ammonium nitrate — Chemical Datasheet (oxydant fort ; décomp
+  URL   PMC7996286 source web sans DOI, a ouvrir a la main : https://hal.sorbonne-universite.fr/hal-01311325 | On the comparison of pseudo-first order and pseudo-second or
+  URL   PMC9043841 source web sans DOI, a ouvrir a la main : https://www.sciencedirect.com/science/article/abs/pii/S0360319910001692 | Preparation of nickel oxyhydroxide by a new electrolysis met
+  URL   PMC9685500 source web sans DOI, a ouvrir a la main : https://agris.fao.org/search/en/providers/122535/records/65df305263b8185d9cab7f86 (notice ; DOI non vérifié) | Nuclear-Targeted Drug Delivery of TAT Peptide-Conjugated Mon
+  URL   PMC11266555 source web sans DOI, a ouvrir a la main : https://www.atsdr.cdc.gov/ToxProfiles/tp126-c4.pdf | Toxicological Profile for Ammonia, chapitre 4 (Chemical and 
+  URL   PMC5521283 source web sans DOI, a ouvrir a la main : https://www.sshade.eu/data/mineral/MINER_anatase | Mineral phase: anatase (nω 2.561, nε 2.488, d'après le Handb
+  OK    PMC9866506 10.1039/c3ta12821k | Crossref : Hydrothermally grown porous FeVO <sub>4</sub> nanorods and their integ (2014) | critique : hydrothermallygrownporousfevo4nanorodsandtheirintegrationasa (2014)
+  URL   PMC8159122 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/cgi/cbook.cgi?ID=C64175&Mask=4 | Ethanol — Phase change data (Antoine parameters, 364,8–513,9
+  URL   PMC8941405 source web sans DOI, a ouvrir a la main : https://www.osti.gov/biblio/672467 | Structure and density of active Zn species in Zn/H-ZSM5 prop
+  URL   PMC9059895 source web sans DOI, a ouvrir a la main : https://chem.libretexts.org/Bookshelves/Analytical_Chemistry/Supplemental_Modules_(Analytical_Chemistry)/Analytical_Sciences_Digital_Library/Courseware/Analytical_Electrochemistry%3A_Potentiometry/03_Potentiometric_Theory/04_Reference_Electrodes | Reference Electrodes (Analytical Electrochemistry: Potentiom
+  OK    PMC3088885 10.1063/1.1616655 | Crossref : Unusually high coercivity and critical single-domain size of nearly mo (2003) | critique : unusuallyhighcoercivityandcriticalsingledomainsizeofnearlymo (2003)
+  OK    PMC10405785 10.1021/acsami.6b07807 | Crossref : Precisely Controllable Core–Shell Ag@Carbon Dots Nanoparticles: Applic (2016) | critique : preciselycontrollablecoreshellag@carbondotsnanoparticles:app (2016)
+  URL   PMC3920662 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/a900568d | The sonochemical preparation of amorphous silver nanoparticl
+  URL   PMC9078232 source web sans DOI, a ouvrir a la main : http://www.xpsfitting.com/2012/12/strontium.html | XPS Reference Pages: Strontium (écart du doublet Sr 3d5/2–3d
+  OK    PMC9777915 10.1016/j.jhazmat.2008.11.045 | Crossref : Nitrate removal from aqueous solutions by cross-linked chitosan beads  (2009) | critique : nitrateremovalfromaqueoussolutionsbycrosslinkedchitosanbeads (2009)
+  OK    PMC8708305 10.1038/35035045 | Crossref : Nano-sized transition-metal oxides as negative-electrode materials for (2000) | critique : nanosizedtransitionmetaloxidesasnegativeelectrodematerialsfo (2000)
+  OK    PMC10460902 10.1149/1.1856988 (DOI non vérifié : Crossref bloqué) ; https://arxiv.org/pdf/2109.04219 | Crossref : Trends in the Exchange Current for Hydrogen Evolution (2005) | critique : trendsintheexchangecurrentforhydrogenevolution (2005)
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : http://www.handbookofmineralogy.org/pdfs/herzenbergite.pdf | Herzenbergite SnS (Pbnm, a = 4.3291, b = 11.1923, c = 3.9838
+  OK    PMC5452520 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  OK    PMC5452520 10.1021/cm035258d | Crossref : Role of the Surface State and Structural Feature in the Thermoreversib (2004) | critique : roleofthesurfacestateandstructuralfeatureinthethermoreversib (2004)
+  OK    PMC5521283 10.1016/S0022-3093(87)80333-2 | Crossref : Hydrolysis of titanium alkoxides: Modification of the molecular precur (1987) | critique : hydrolysisoftitaniumalkoxides:modificationofthemolecularprec (1987)
+  URL   PMC7645746 source web sans DOI, a ouvrir a la main : https://cameo.mfa.org/wiki/Congo_red | Congo red
+  DOI?  PMC7518261 source sans DOI, titre retrouve sur Crossref : 10.1364/pfe.2015.pw2e.3 (2015) | Brightly Luminescent and Color-Tunable Colloidal CH3NH3PbX3 
+  OK    PMC10460902 10.1039/B800274F | Crossref : Graphitic carbon nitride materials: variation of structure and morphol (2008) | critique : graphiticcarbonnitridematerials:variationofstructureandmorph (2008)
+  URL   PMC9777915 source web sans DOI, a ouvrir a la main : https://agris.fao.org/search/en/records/65dfb4804c5aef494fe47121 | Performance of oxalic acid-chitosan/alumina ceramic biocompo
+  URL   PMC6409700 source web sans DOI, a ouvrir a la main : https://www.caplinq.com/index.php?cid%5B0%5D=5797&lang=en&option=com_filecabinet&productId=8769&task=download&tmpl=component | SYLGARD 184 Silicone Elastomer — Technical Data Sheet
+  DOI?  PMC10405785 source sans DOI, titre retrouve sur Crossref : 10.3390/molecules28031451 (2023) | Rational Design of Nitrogen-Doped Carbon Dots for ... (N 1s 
+  OK    PMC10754887 10.1016/j.jpowsour.2013.01.063 | Crossref : Comparison of the structural and electrochemical properties of layered (2013) | critique : comparisonofthestructuralandelectrochemicalpropertiesoflayer (2013)
+  URL   PMC3477086 source web sans DOI, a ouvrir a la main : https://journals.iucr.org/c/issues/2015/03/00/fn3187/fn3187fig4.html | Acta Crystallographica Section C, article fn3187, figure 4 (
+  URL   PMC10780621 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1515/pac-2014-1117 | Physisorption of gases, with special reference to the evalua
+  OK    PMC5466191 10.1039/DF9511100055 | Crossref : A study of the nucleation and growth processes in the synthesis of col (1951) | critique : astudyofthenucleationandgrowthprocessesinthesynthesisofcollo (1951)
+  OK    PMC9059895 10.1039/C2CS35241A | Crossref : Cation exchange on the nanoscale: an emerging technique for new materi (2013) | critique : cationexchangeonthenanoscale:anemergingtechniquefornewmateri (2013)
+  OK    PMC11266555 10.1016/S0010-8545(00)80455-5 | Crossref : Relationships between the carbon-oxygen stretching frequencies of carb (1980) | critique : relationshipsbetweenthecarbonoxygenstretchingfrequenciesofca (1980)
+  URL   PMC4848276 source web sans DOI, a ouvrir a la main : https://www.inchem.org/documents/iarc/vol56/03-caff.html | Caffeic Acid (IARC Summary & Evaluation, Volume 56, 1993) — 
+  OK    PMC11266555 10.1063/1.555843 | Crossref : Reduction Potentials of One-Electron Couples Involving Free Radicals i (1989) | critique : reductionpotentialsofoneelectroncouplesinvolvingfreeradicals (1989)
+  OK    PMC9866506 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  URL   PMC11752637 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/1112 | Methyl isocyanate — Chemical Datasheet
+  URL   PMC9366981 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1515/pac-2014-1117 | Physisorption of gases, with special reference to the evalua
+  URL   PMC7023346 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/product/sigma/38429 | Laccase from Trametes versicolor, powder, light brown, ≥0.5 
+  TITRE PMC10342551 10.1007/BF01174044 | Crossref : Thermodynamic and experimental study of CVD of non-stoichiometric tita (1988) | critique : dépôtcvddetinnonstœchiométriqueàpartirdeticl4n2h2rapportn/ti (1988)
+  OK    PMC7996286 10.1016/j.watres.2017.04.014 | Crossref : Mistakes and inconsistencies regarding adsorption of contaminants from (2017) | critique : mistakesandinconsistenciesregardingadsorptionofcontaminantsf (2017)
+  URL   PMC4848276 source web sans DOI, a ouvrir a la main : https://www.brookhaveninstruments.com/wp-content/uploads/2019/11/NanoBrook-90Plus-PALS.pdf | NanoBrook 90Plus PALS — specifications (sizing range 1 nm to
+  OK    PMC8941405 10.1021/cr020060i | Crossref : The Hydrothermal Synthesis of Zeolites: History and Development from t (2003) | critique : thehydrothermalsynthesisofzeolites:historyanddevelopmentfrom (2003)
+  URL   PMC6678425 source web sans DOI, a ouvrir a la main : https://www.johnmorrisgroup.co.nz/parr-microwave-acid-digestion-vessel-45ml-ptfe-cup-cover-250c-1200psig-2 | Microwave acid digestion vessel, 45 mL, incl. PTFE cup w/cov
+  OK    PMC10405785 10.1351/pac-rep-10-09-31 | Crossref : Standards for photoluminescence quantum yield measurements in solution (2011) | critique : standardsforphotoluminescencequantumyieldmeasurementsinsolut (2011)
+  OK    PMC4829567 10.1371/journal.pone.0156246 | Crossref : Synthesis and Behavior of Cetyltrimethyl Ammonium Bromide Stabilized Z (2016) | critique : synthesisandbehaviorofcetyltrimethylammoniumbromidestabilize (2016)
+  OK    PMC8941405 10.1016/S1387-1811(00)00242-0 (bibliographie de l'article ; texte non consulté) | Crossref : The nucleation period for crystallization of colloidal TPA-silicalite- (2000) | critique : thenucleationperiodforcrystallizationofcolloidaltpasilicalit (2000)
+  DOI?  PMC10324055 source sans DOI, titre retrouve sur Crossref : 10.3390/su17051862 (2025) | Cerium as an Efficient Coagulant for Phosphorus Removal
+  URL   PMC11266555 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/chemistry/fluid/ | NIST Chemistry WebBook, SRD 69 : Water, saturation propertie
+  OK    PMC5452520 10.1016/S1387-1811(99)00147-X | Crossref : Sulfated zirconia and its modified versions as promising catalysts for (1999) | critique : sulfatedzirconiaanditsmodifiedversionsaspromisingcatalystsfo (1999)
+  OK    PMC10372942 10.1039/C3CE41453A | Crossref : Direct synthesis and mechanism of the formation of mixed metal Fe2Ni-M (2013) | critique : directsynthesisandmechanismoftheformationofmixedmetalfe2nimi (2013)
+  URL   PMC7033158 source web sans DOI, a ouvrir a la main : https://bioresources.cnr.ncsu.edu/wp-content/uploads/2023/09/BioRes_18_4_7460_Zhang_YZGGWKXS_Self_N_Doped_Biochar_Soybean_Carboniz_22806.pdf | Self-N-doped biochar from soybean carbonization… adsorption 
+  URL   PMC6720160 source web sans DOI, a ouvrir a la main : https://shimadzu.com/an/products/molecular-spectroscopy/fluorescence/fluorescence-spectroscopy/rf-6000/spec.html | RF-6000 Spectrofluorophotometer - Specs (source lumineuse : 
+  URL   PMC8159122 source web sans DOI, a ouvrir a la main : https://b2b-in.vwr.com/store/product/25211809/null | Methyl orange (C.I. 13025), AnalaR NORMAPUR ACS, Reag. Ph. E
+  OK    PMC9685500 10.1021/acsami.3c07938 | Crossref : Heteroatom-Doped Carbon Quantum Dots and Polymer Composite as Dual-Mod (2023) | critique : heteroatomdopedcarbonquantumdotsandpolymercompositeasdualmod (2023)
+  OK    PMC4848276 10.1186/s11671-016-1776-z | Crossref : Catalytic reduction of 4-nitrophenol with gold nanoparticles synthesiz (2017) | critique : catalyticreductionof4nitrophenolwithgoldnanoparticlessynthes (2017)
+  DOI?  PMC7760056 source sans DOI, titre retrouve sur Crossref : 10.1021/acsomega.3c01261 (2023) | Analysis of Crystallographic Structures and Properties of Si
+  OK    PMC7023346 10.1039/C6RA00220J | Crossref : Laccase immobilized on PAN/O-MMT composite nanofibers support for subs (2016) | critique : laccaseimmobilizedonpan/ommtcompositenanofiberssupportforsub (2016)
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/documents/108/221/i0259pis.pdf | Insulin human (I0259) - Product Information Sheet
+  OK    PMC3920662 10.1088/0256-307X/30/1/018103 | Crossref : Characterization of Modified Tapioca Starch in Atmospheric Argon Plasm (2013) | critique : characterizationofmodifiedtapiocastarchinatmosphericargonpla (2013)
+  OK    PMC4829567 10.1103/physrevb.61.14095 | Crossref : Interpretation of Raman spectra of disordered and amorphous carbon (2000) | critique : interpretationoframanspectraofdisorderedandamorphouscarbon (2000)
+  OK    PMC5452520 10.1006/jcat.1996.0284 | Crossref : FTIR Studies on the Acidity of Sulfated Zirconia Prepared by Thermolys (1996) | critique : ftirstudiesontheacidityofsulfatedzirconiapreparedbythermolys (1996)
+  OK    PMC10293723 10.1039/c3ra44507k | Crossref : Size-controlled silver nanoparticles synthesized over the range 5–100  (2014) | critique : sizecontrolledsilvernanoparticlessynthesizedovertherange5100 (2014)
+  OK    PMC10870029 10.1021/acsnano.5b06295 | Crossref : Highly Dynamic Ligand Binding and Light Absorption Coefficient of Cesi (2016) | critique : highlydynamicligandbindingandlightabsorptioncoefficientofces (2016)
+  URL   PMC3293091 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/8537 | DIETHYLENE GLYCOL — Chemical Datasheet
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/product/sial/t58300 | Triethanolamine reagent grade, 98 % (densité 1.124 g/mL à 25
+  OK    PMC5521283 10.1002/jrs.1250070606 | Crossref : Raman spectrum of anatase, TiO <sub>2</sub> (1978) | critique : ramanspectrumofanatase,tio2 (1978)
+  URL   PMC9777915 source web sans DOI, a ouvrir a la main : https://www.spectroscopyonline.com/view/diamond-atr-ftir-study-of-nitriles | Diamond ATR-FTIR Study of Nitriles
+  DOI?  PMC10754887 source sans DOI, titre retrouve sur Crossref : 10.3390/nano10050868 (2020) | Sn-Doping and Li2SnO3 Nano-Coating Layer Co-Modified (cathod
+  URL   PMC9043841 source web sans DOI, a ouvrir a la main : https://ui.adsabs.harvard.edu/abs/2002AmMin..87..623K/abstract | Infrared and Raman study of interlayer anions CO3 2−, NO3−, 
+  OK    PMC7518261 10.1021/ja4109209 | Crossref : Nontemplate Synthesis of CH <sub>3</sub> NH <sub>3</sub> PbBr <sub>3</ (2014) | critique : nontemplatesynthesisofch3nh3pbbr3perovskitenanoparticles (2014)
+  OK    PMC10754887 10.1021/acs.chemrev.6b00279 | Crossref : Solution Combustion Synthesis of Nanoscale Materials (2016) | critique : solutioncombustionsynthesisofnanoscalematerials (2016)
+  OK    PMC8708305 10.1149/1.1467947 | Crossref : On the Origin of the Extra Electrochemical Capacity Displayed by MO/Li (2002) | critique : ontheoriginoftheextraelectrochemicalcapacitydisplayedbymo/li (2002)
+  URL   PMC6315938 source web sans DOI, a ouvrir a la main : https://webbook.nist.gov/cgi/fluid.cgi?ID=C7732185&Action=Load&Type=SatP&TUnit=C&TLow=30&THigh=80&TInc=10 | Saturation Properties for Water (NIST Chemistry WebBook, SRD
+  OK    PMC7518261 10.1021/acs.jpclett.5b01309 | Crossref : Infrared Spectroscopic Study of Vibrational Modes in Methylammonium Le (2015) | critique : infraredspectroscopicstudyofvibrationalmodesinmethylammonium (2015)
+  OK    PMC3920662 10.1016/0041-624X(96)00036-4 | Crossref : Sonochemical reduction processes in aqueous colloidal systems (1996) | critique : sonochemicalreductionprocessesinaqueouscolloidalsystems (1996)
+  OK    PMC6315938 10.1016/0376-7388(95)00102-I | Crossref : The solution-diffusion model: a review (1995) | critique : thesolutiondiffusionmodel:areview (1995)
+  URL   PMC10405785 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1007/s12274-014-0644-3 | The photoluminescence mechanism in carbon dots (graphene qua
+  URL   PMC10405785 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/D0GC00998A | Recent advances in hydrothermal carbonisation: from tailored
+  OK    PMC6104471 10.3791/60114 | Crossref : Facile Synthesis of Colloidal Lead Halide Perovskite Nanoplatelets via (2019) | critique : facilesynthesisofcolloidalleadhalideperovskitenanoplateletsv (2019)
+  OK    PMC9078232 10.1098/rsos.220494 | Crossref : Liquid–liquid phase reaction between crystal violet and sodium hydroxi (2022) | critique : liquidliquidphasereactionbetweencrystalvioletandsodiumhydrox (2022)
+  URL   PMC7760056 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/c1gc15386b | Green synthesis of metal nanoparticles using plants
+  OK    PMC9316793 10.1103/physrevb.61.14095 | Crossref : Interpretation of Raman spectra of disordered and amorphous carbon (2000) | critique : interpretationoframanspectraofdisorderedandamorphouscarbon (2000)
+  OK    PMC9059895 10.1021/jp072683b | Crossref : Solvothermal Synthesis of CdS Nanowires for Photocatalytic Hydrogen an (2007) | critique : solvothermalsynthesisofcdsnanowiresforphotocatalytichydrogen (2007)
+  URL   PMC9366981 source web sans DOI, a ouvrir a la main : https://chemistry.mdma.ch/hiveboard/rhodium/pdf/chemical-data/prop_aq.pdf | Concentrative properties of aqueous solutions: density, refr
+  URL   PMC6315938 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC8780162/ | Study of a Waste Kaolin as Raw Material for Mullite Ceramics
+  OK    PMC9866506 10.1007/s12613-024-2845-4 | Crossref : Phase equilibria relations in the V2O5-rich part of the Fe2O3-TiO2-V2O (2024) | critique : phaseequilibriarelationsinthev2o5richpartofthefe2o3tio2v2o5s (2024)
+  URL   PMC11752637 source web sans DOI, a ouvrir a la main : https://ebuah.uah.es/dspace/handle/10017/60293 | Enantiomeric separation of sulfoxaflor by electrokinetic chr
+  OK    PMC3920662 10.1021/ja029267j | Crossref : Completely “Green” Synthesis and Stabilization of Metal Nanoparticles (2003) | critique : completelygreensynthesisandstabilizationofmetalnanoparticles (2003)
+  OK    PMC10870029 10.1021/jacs.7b01409 | Crossref : Ligand Mediated Transformation of Cesium Lead Bromide Perovskite Nanoc (2017) | critique : ligandmediatedtransformationofcesiumleadbromideperovskitenan (2017)
+  URL   PMC10405785 source web sans DOI, a ouvrir a la main : https://www.parrinst.com/products/sample-preparation/acid-digestion/applications/hydrothermal-synthesis | Hydrothermal Synthesis (acid digestion vessels 4744-4748 : v
+  OK    PMC10780621 10.1023/A:1019154304344 | Crossref : Synthesis of all-silica and high-silica molecular sieves in fluoride m (1999) | critique : synthesisofallsilicaandhighsilicamolecularsievesinfluorideme (1999)
+  OK    PMC7996286 10.1039/B917103G | Crossref : The chemistry of graphene oxide (2010) | critique : thechemistryofgrapheneoxide (2010)
+  URL   PMC5452520 source web sans DOI, a ouvrir a la main : https://www.usp.org/sites/default/files/usp/document/harmonization/gen-chapter/m99026267porosimetrybymercury_intrusion.pdf | <267> Porosimetry by Mercury Intrusion (les vides entre part
+  OK    PMC7518261 10.1351/pac-rep-10-09-31 | Crossref : Standards for photoluminescence quantum yield measurements in solution (2011) | critique : standardsforphotoluminescencequantumyieldmeasurementsinsolut (2011)
+  URL   PMC3477086 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1039/c1ce05733b | Optical investigation on cadmium-doped zinc oxide nanopartic
+  URL   PMC3477086 source web sans DOI, a ouvrir a la main : https://www.nj.gov/health/eoh/rtkweb/documents/fs/0306.pdf | Hazardous Substance Fact Sheet: Cadmium Acetate
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://pmc.ncbi.nlm.nih.gov/articles/PMC4898043/table/t1-ijn-11-2531 | tableau 1 d'un article PMC (Int. J. Nanomedicine, vol. 11, p
+  URL   PMC8159122 source web sans DOI, a ouvrir a la main : https://amyd.quimica.unam.mx/pluginfile.php/7703/mod_resource/content/1/Autoclaves%20Parr.pdf | Operating Instructions No. 249M — Parr Acid Digestion Bombs
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://doaj.org/article/6e742371afb141c68682bb279afb3792 | titre non lu (notice DOAJ : synthèse sol–gel aqueuse de LaCo
+  URL   PMC8125239 source web sans DOI, a ouvrir a la main : https://avesis.itu.edu.tr/yayin/3a544d44-3255-4936-a9d0-08ed1205605c/interference-of-hydrogen-peroxide-on-the-standard-cod-test | Interference of hydrogen peroxide on the standard COD test
+  URL   PMC9866506 source web sans DOI, a ouvrir a la main : https://arxiv.org/pdf/1609.06095 | Microwave-assisted hydrothermal synthesis of NH4V3O8 microcr
+  OK    PMC9631917 10.1002/jrs.1250070606 | Crossref : Raman spectrum of anatase, TiO <sub>2</sub> (1978) | critique : ramanspectrumofanatase,tio2 (1978)
+  URL   PMC7518261 source web sans DOI, a ouvrir a la main : https://arxiv.org/abs/2204.05556 | The Role of Phase Stabilization and Surface Orientation in 4
+  OK    PMC3920662 10.1016/j.mex.2017.08.003 | Crossref : Disequilibrium calorimetry for determination of ultrasonic power in so (2017) | critique : disequilibriumcalorimetryfordeterminationofultrasonicpowerin (2017)
+  URL   PMC7033158 DOI hors Crossref mais connu de doi.org, titre a controler a la main : 10.1515/pac-2014-1117 | Physisorption of gases, with special reference to the evalua
+  OK    PMC9366981 10.1021/ja974025i | Crossref : Nonionic Triblock and Star Diblock Copolymer and Oligomeric Surfactant (1998) | critique : nonionictriblockandstardiblockcopolymerandoligomericsurfacta (1998)
+  OK    PMC8941405 10.1515/pac-2014-1117 | Crossref : Physisorption of gases, with special reference to the evaluation of su (2015) | critique : physisorptionofgases,withspecialreferencetotheevaluationofsu (2015)
+  OK    PMC7033158 10.1021/acsomega.3c01261 | Crossref : Analysis of Crystallographic Structures and Properties of Silver Nanop (2023) | critique : analysisofcrystallographicstructuresandpropertiesofsilvernan (2023)
+  DOI?  PMC9078232 source sans DOI, titre retrouve sur Crossref : 10.6028/nbs.nsrds.30 (1969) | High Temperature Properties and Decomposition of Inorganic S
+  URL   PMC10405785 source web sans DOI, a ouvrir a la main : https://pubchem.ncbi.nlm.nih.gov/compound/1,2-ETHANEDIAMINE | Ethylenediamine, CID 3301 (description CAMEO Chemicals)
+  OK    PMC9043841 10.1016/0920-5861(91)80068-K | Crossref : Hydrotalcite-type anionic clays: Preparation, properties and applicati (1991) | critique : hydrotalcitetypeanionicclays:preparation,propertiesandapplic (1991)
+  URL   PMC9060541 source web sans DOI, a ouvrir a la main : https://vtechworks.lib.vt.edu/bitstreams/69a0e93d-d5db-4db7-a29e-a2e8d124ab17/download | Infrared reflectivity and lattice fundamentals in anatase Ti
+  OK    PMC5327880 10.1021/ja906804f | Crossref : Synthesis of SnS Quantum Dots (2009) | critique : synthesisofsnsquantumdotscommunicationantérieureb25:ligandsé (2009)
+  URL   PMC9316793 source web sans DOI, a ouvrir a la main : https://fishersci.ie/shop/products/3-aminophenylboronic-acid-monohydrate-98-thermo-scientific/p-3756821 | 3-Aminophenylboronic acid monohydrate, 98 %, Thermo Scientif
+  URL   PMC5327880 source web sans DOI, a ouvrir a la main : https://cameochemicals.noaa.gov/chemical/9084 | Sodium sulfide, anhydrous — Reactivity profile (H2S au conta
+  OK    PMC11266555 10.1021/ja01167a001 | Crossref : Theory, Production and Mechanism of Formation of Monodispersed Hydroso (1950) | critique : theory,productionandmechanismofformationofmonodispersedhydro (1950)
+  URL   PMC8941405 source web sans DOI, a ouvrir a la main : https://www.sigmaaldrich.com/US/en/product/sial/13404 | Sodium aluminate, technical (produit 13404) : Al2O3 50–56 %,
+5 anomalie(s)

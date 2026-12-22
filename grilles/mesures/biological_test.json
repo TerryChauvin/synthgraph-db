@@ -1,0 +1,305 @@
+{
+  "nom": "biological_test",
+  "nom_fr": "Essais biologiques in vitro : activité antibactérienne et antifongique, cytotoxicité, hémolyse, activité antioxydante",
+  "famille": "Essais fonctionnels : biologie in vitro",
+  "definition": "Le matériau (poudre dispersée, extrait, surface ou disque imprégné) est mis en contact avec des micro-organismes ou des cellules dans des conditions de culture définies, puis on mesure une réponse : croissance bactérienne (concentration minimale inhibitrice par dilution, diamètre de zone d'inhibition par diffusion, réduction logarithmique sur surface), viabilité cellulaire (MTT, XTT, résazurine, rouge neutre), hémolyse ou piégeage de radicaux (DPPH, ABTS). Les résultats dépendent de la souche ou de la lignée, de l'inoculum, du milieu, du mode d'exposition, des témoins et des interférences entre nanomatériaux et lecture colorimétrique.",
+  "perimetre": "Inclus : CMI, CMB, diffusion en gélose (disque, puits), essais de surface (ISO 22196, JIS Z 2801), courbes de croissance, inhibition de biofilm, cytotoxicité (ISO 10993-5), hémolyse, essais antioxydants, essais antifongiques. Exclus : les essais in vivo (hors corpus), la bioactivité par immersion en SBF (SBF_immersion), la libération d'un principe actif (release_test), l'imagerie des bactéries seule (SEM).",
+  "reglages": [
+    {
+      "nom": "assay_method",
+      "libelle": "Méthode d'essai (microdilution en bouillon, dilution en gélose, diffusion en disque ou en puits, ISO 22196, MTT, XTT, hémolyse, DPPH)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La diffusion en gélose est qualitative : le diamètre de zone dépend de la diffusion de l'agent dans la gélose, faible pour des nanoparticules ; la dilution donne une CMI quantitative (Balouiri et al.). Une « activité antibactérienne » sans méthode n'est pas comparable. Citée dans les 41 mesures v2.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "standard",
+      "libelle": "Norme ou protocole de référence suivi (CLSI M07, CLSI M02, ISO 22196, ISO 10993-5)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les normes fixent milieu, inoculum, incubation, lecture et souches de contrôle ; un essai « selon CLSI » se refait sans autre précision, un essai « adapté » doit dire ce qui change.",
+      "sources": [
+        "R1",
+        "R5",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "organism_or_cell_line",
+      "libelle": "Souche ou lignée cellulaire avec sa référence de collection (ATCC, DSM) et son origine",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La sensibilité varie fortement entre Gram positif et Gram négatif, entre souches d'une même espèce (souches de référence ou isolats cliniques résistants) et entre lignées cellulaires (cancéreuses, fibroblastes, ostéoblastes). Sans numéro de collection, l'essai ne se reproduit pas. Citée dans 33 mesures v2 sur 36.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "inoculum",
+      "libelle": "Inoculum : densité (échelle McFarland, UFC/mL), phase de croissance, volume",
+      "unite": "UFC/mL",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La CMI augmente avec la densité de l'inoculum (effet inoculum) ; la norme CLSI M07 et le protocole de Wiegand et al. fixent une densité standardisée (≈ 5 × 10⁵ UFC/mL en microdilution) préparée à partir d'une culture en phase exponentielle. Vu hors grille dans 5 mesures v2.",
+      "sources": [
+        "R4",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cell_seeding_density",
+      "libelle": "Cytotoxicité : densité d'ensemencement des cellules, durée d'adhésion avant exposition",
+      "unite": "cellules/puits",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Le signal MTT est proportionnel au nombre de cellules métaboliquement actives ; une densité trop forte atteint la confluence et masque la toxicité, trop faible rend le signal bruité.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "test_medium",
+      "libelle": "Milieu de culture (Mueller-Hinton, LB, DMEM + % de sérum) et additifs",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La composition du milieu change la croissance et la biodisponibilité de l'agent : les ions phosphate et chlorure précipitent Ag+, les protéines du sérum forment une couronne sur les nanoparticules et modulent leur toxicité. Les normes imposent le Mueller-Hinton pour la CMI. Vu hors grille dans 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "exposure_mode",
+      "libelle": "Mode d'exposition (dispersion du matériau, extrait selon ISO 10993-12, contact direct, surface) et préparation de la dispersion (ultrasons, dispersant)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Un extrait, un contact direct et une dispersion de nanoparticules ne mesurent pas la même chose (ISO 10993-5) ; l'agglomération et la sédimentation des nanoparticules changent la dose réellement reçue par les cellules.",
+      "sources": [
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "concentration_range",
+      "libelle": "Gamme de concentrations testées (et dilutions successives)",
+      "unite": "µg/mL",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une CMI ou une CI50 n'a de sens qu'à l'intérieur de la gamme testée ; une gamme trop étroite donne « CMI > x ». Citée dans 29 mesures v2 sur 35.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "tested_material_dose",
+      "libelle": "Quantité de matériau par disque, par puits ou par surface (diffusion, surface)",
+      "unite": "µg",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "En diffusion, le diamètre de zone dépend de la charge du disque ; en essai de surface, de la teneur en agent dans le matériau. Vu hors grille dans 9 mesures v2.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "incubation_conditions",
+      "libelle": "Incubation : température, durée, atmosphère (CO2 5 %, aérobie), agitation, obscurité ou lumière",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La CMI se lit après 16–20 h à 35 °C pour la plupart des bactéries aérobies (CLSI M07) ; les essais de cytotoxicité durent 24 à 72 h ; une activité photo-induite exige de déclarer l'éclairement. Citées dans 38 mesures v2 sur 40.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "control_treatments",
+      "libelle": "Témoins : négatif (sans matériau, support seul), positif (antibiotique de référence, agent cytotoxique), solvant, souches de contrôle qualité",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le témoin positif valide la sensibilité de l'essai, le témoin du support ou du solvant (DMSO, ligand libre, précurseur) montre ce qui ne revient pas au matériau ; les normes exigent des souches de contrôle qualité.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "assay_interference_control",
+      "libelle": "Contrôles d'interférence du matériau avec la lecture (puits sans cellules avec matériau, adsorption du colorant, absorbance propre)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Les nanoparticules adsorbent les colorants et les réactifs, absorbent ou diffusent la lumière et peuvent réduire elles-mêmes le MTT ; Kroll et al. recommandent des puits sans cellules contenant le matériau pour soustraire ces artefacts. Rarement fait, alors qu'une « viabilité » de 120 % en est souvent le signe.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "material_sterilization",
+      "libelle": "Stérilisation ou décontamination du matériau avant essai (autoclave, UV, éthanol, filtration)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Une contamination microbienne fausse les essais cellulaires ; la stérilisation peut modifier le matériau (agrégation à l'autoclave, oxydation aux UV) et doit être déclarée.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "viability_calculation",
+      "libelle": "Lecture et calcul : longueur d'onde, soustraction du blanc, normalisation au témoin non traité, définition de la CMI ou de la CI50, mesure de zone (diamètre total ou net)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "La viabilité est rapportée au témoin non traité après soustraction du blanc ; la CMI est la plus faible concentration sans croissance visible (Wiegand et al.) ; un diamètre de zone peut inclure ou non le disque. La définition change la valeur rapportée.",
+      "sources": [
+        "R4",
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Répétitions techniques et biologiques (cultures ou expériences indépendantes)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Trois puits d'une même suspension ne sont pas trois expériences ; ISO 22196 demande au moins des triples, et les différences entre matériaux ne s'interprètent qu'avec des répétitions biologiques. Absentes dans 8 mesures v2 sur 34.",
+      "sources": [
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "statistical_test",
+      "libelle": "Traitement statistique (test, seuil de signification, correction pour comparaisons multiples)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les différences de viabilité de quelques pour-cent ne sont significatives qu'avec un test approprié ; le test et le nombre de répétitions doivent accompagner les étoiles de signification.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "antibacterial",
+      "libelle": "Activité antibactérienne ou antifongique (CMI, CMB, zone d'inhibition, réduction logarithmique)",
+      "unite": "µg/mL ; mm ; log",
+      "comment": "CMI : plus faible concentration sans croissance visible ; CMB : plus faible concentration tuant 99,9 % de l'inoculum ; réduction log = log(témoin) − log(traité) après 24 h (ISO 22196).",
+      "sources": [
+        "R1",
+        "R4",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "biological",
+      "libelle": "Viabilité cellulaire, CI50, taux d'hémolyse, activité antioxydante",
+      "unite": "% ; µg/mL",
+      "comment": "Viabilité = (A_traité − A_blanc)/(A_témoin − A_blanc) ; un matériau est réputé non cytotoxique si la viabilité reste ≥ 70 % du témoin (critère de l'ISO 10993-5 pour les extraits) ; CI50 par ajustement d'une courbe dose-réponse.",
+      "sources": [
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "recommandation",
+      "citation": "CLSI M07-Ed12, Methods for Dilution Antimicrobial Susceptibility Tests for Bacteria That Grow Aerobically, 12e édition, Clinical and Laboratory Standards Institute, 2024.",
+      "doi": null,
+      "url": "https://clsi.org/shop/standards/m07/",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Méthodes de référence de la CMI par macrodilution, microdilution en bouillon et dilution en gélose : milieux, inoculum, incubation, souches de contrôle qualité. La diffusion en gélose relève de CLSI M02."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "ISO 10993-5:2009, Biological evaluation of medical devices — Part 5: Tests for in vitro cytotoxicity (confirmée en 2022).",
+      "doi": null,
+      "url": "https://committee.iso.org/standard/36406.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Essais de cytotoxicité in vitro par extrait, contact direct ou indirect, sur cellules de mammifère ; critères d'évaluation (morphologie, MTT, XTT, rouge neutre, formation de colonies)."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Balouiri M., Sadiki M., Ibnsouda S. K., Methods for in vitro evaluating antimicrobial activity: A review, Journal of Pharmaceutical Analysis 6 (2016) 71–79.",
+      "doi": "10.1016/j.jpha.2015.11.005",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5762448",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue des méthodes antimicrobiennes (diffusion en disque ou en puits, dilution, cytométrie, bioluminescence) avec leurs avantages et limites ; la diffusion est qualitative et dépend de la diffusion de l'agent dans la gélose."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Wiegand I., Hilpert K., Hancock R. E. W., Agar and broth dilution methods to determine the minimal inhibitory concentration (MIC) of antimicrobial substances, Nature Protocols 3 (2008) 163–175.",
+      "doi": "10.1038/nprot.2007.521",
+      "url": "https://www.nature.com/articles/nprot.2007.521",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Protocole détaillé de la CMI en gélose et en microplaque : préparation de l'inoculum standardisé, gamme de dilutions, lecture de la plus petite concentration sans croissance visible."
+    },
+    {
+      "id": "R5",
+      "type": "norme",
+      "citation": "ISO 22196:2011, Measurement of antibacterial activity on plastics and other non-porous surfaces, 2e édition, 2011.",
+      "doi": null,
+      "url": "https://webstore.ansi.org/standards/iso/iso221962011",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Activité antibactérienne d'une surface traitée : inoculum couvert d'un film, 24 h en atmosphère humide, comparaison en log de réduction à une surface non traitée, en triple ; exclut textiles (ISO 20743) et photocatalyseurs (ISO 27447)."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Kroll A., Pillukat M. H., Hahn D., Schnekenburger J., Current in vitro methods in nanoparticle risk assessment: limitations and challenges, European Journal of Pharmaceutics and Biopharmaceutics 72 (2009) 370–377.",
+      "doi": "10.1016/j.ejpb.2008.08.009",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre que les nanoparticules interfèrent avec les essais de cytotoxicité (adsorption des réactifs, absorbance et fluorescence propres, activité catalytique) et recommande des témoins sans cellules et la validation des essais."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

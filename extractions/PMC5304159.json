@@ -119,7 +119,7 @@
      "not_stated": [
       "supplier"
      ],
-     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M"
+     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10^−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M"
     },
     {
      "name": "hexamethylenetetramine (HMT)",
@@ -132,7 +132,7 @@
      "not_stated": [
       "supplier"
      ],
-     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M"
+     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10^−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M"
     },
     {
      "name": "boric acid",
@@ -178,7 +178,7 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolve zinc nitrate hexahydrate and HMT in deionized water to make 40 mL of precursor solution at 0.05 M.",
-     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M",
+     "quote": "zinc nitrate hexahydrate (Zn(NO3)2·6H2O) and hexamethylenetetramine (HMT, C6H12N4) were exactly weighed using a analytical balance with an accuracy of 10^−4 g, and were dissolved in deionized water, producing precursor solution of 40 mL at a concentration of 0.05 M",
      "parameters": [
       {
        "name": "volume",
@@ -197,7 +197,7 @@
       {
        "type": "analytical balance",
        "detail": "accuracy of 10−4 g",
-       "quote": "were exactly weighed using a analytical balance with an accuracy of 10−4 g"
+       "quote": "were exactly weighed using a analytical balance with an accuracy of 10^−4 g"
       }
      ],
      "not_stated": [
@@ -927,7 +927,7 @@
      "result": "asymmetric I–V curve showing rectification; unsaturated reverse current",
      "instrument": "digital source meter (Keithley, 2400)",
      "conditions": "accuracy of 10−12 A",
-     "quote": "The I–V characteristics of the heterojunction were measured using a digital source meter (Keithley, 2400) with an accuracy of 10−12 A"
+     "quote": "The I–V characteristics of the heterojunction were measured using a digital source meter (Keithley, 2400) with an accuracy of 10^−12 A"
     }
    ],
    "outcomes": [

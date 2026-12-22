@@ -1,0 +1,131 @@
+{
+  "nom": "room_temperature_crystallization",
+  "nom_fr": "Cristallisation en solution à l'ambiante (MOF, COF, polymères de coordination)",
+  "famille": "Voies en solution à pression ambiante",
+  "definition": "Cristallisation d'un réseau de coordination ou covalent par simple mélange des précurseurs en solution, à une température d'au plus 40 °C, sans enceinte fermée (ZIF-8 ou HKUST-1 à l'ambiante, COF à l'interface).",
+  "perimetre": "Inclus : mélange direct, diffusion lente, interface liquide-liquide, avec ou sans modulateur. Exclus : la synthèse en autoclave (solvothermal), le chauffage à reflux (solution_reflux), l'auto-assemblage de tensioactifs (self_assembly).",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "add",
+    "age",
+    "stir"
+  ],
+  "parametres": [
+    {
+      "nom": "metal_precursor",
+      "libelle": "Sel métallique et état d'hydratation",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "linker",
+      "libelle": "Ligand organique",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "metal_linker_ratio",
+      "libelle": "Rapport molaire métal / ligand",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "modulator",
+      "libelle": "Modulateur (acide monocarboxylique, base) et quantité",
+      "unite": "équivalents",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant ou mélange",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration des précurseurs",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de cristallisation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de cristallisation",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_order",
+      "libelle": "Ordre d'ajout des solutions",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation pendant la cristallisation",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "stir",
+      "justification": "À rédiger et à sourcer (grille créée par la décision v2.1).",
+      "sources": [],
+      "sans_source": true,
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [],
+  "effets_parametres": [],
+  "statut": "a_rediger",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

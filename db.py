@@ -57,7 +57,15 @@ def connect():
             ("papers", "si_status", "TEXT"), ("papers", "si_files", "INTEGER"),
             ("papers", "critic_status", "TEXT NOT NULL DEFAULT 'none'"),
             ("characterizations", "char_key", "TEXT"), ("outcomes", "measured_by", "INTEGER"),
-            ("outcomes", "measured_status", "TEXT")):
+            ("outcomes", "measured_status", "TEXT"),
+            # format 4 (v2.1, décisions du 14/12/2026)
+            ("outcomes", "unit_inferred", "INTEGER"), ("outcomes", "semi_quantitative", "INTEGER"),
+            ("parameters", "unit_inferred", "INTEGER"), ("char_settings", "unit_inferred", "INTEGER"),
+            ("route_variations", "unit_inferred", "INTEGER"),
+            ("characterizations", "scope", "TEXT NOT NULL DEFAULT 'route'"),
+            ("characterizations", "linked_key", "TEXT"), ("characterizations", "overrides_key", "TEXT"),
+            ("not_stated", "why", "TEXT"),
+            ("synthesis_routes", "supplier", "TEXT"), ("synthesis_routes", "supplier_quote", "TEXT")):
         if column not in [r[1] for r in con.execute(f"PRAGMA table_info({table})")]:
             con.execute(f"ALTER TABLE {table} ADD COLUMN {column} {decl}")
     if "param_score" not in [r[1] for r in con.execute("PRAGMA table_info(papers)")]:

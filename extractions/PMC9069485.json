@@ -347,13 +347,13 @@
     },
     {
      "property": "Warburg_coefficient_sigma",
-     "quote": "SnS2 | 630.32 | 1.00 × 10−16",
+     "quote": "SnS2 | 630.32 | 1.00 × 10^−16",
      "value_num": 630.32,
      "unit": "Ω cm2 s−1/2"
     },
     {
      "property": "Li_diffusion_coefficient_after_10_cycles",
-     "quote": "SnS2 | 630.32 | 1.00 × 10−16",
+     "quote": "SnS2 | 630.32 | 1.00 × 10^−16",
      "value_num": 1e-16,
      "unit": "cm2 s−1"
     },
@@ -798,13 +798,13 @@
     },
     {
      "property": "Warburg_coefficient_sigma",
-     "quote": "SGP | 19.89 | 3.64 × 10−13",
+     "quote": "SGP | 19.89 | 3.64 × 10^−13",
      "value_num": 19.89,
      "unit": "Ω cm2 s−1/2"
     },
     {
      "property": "Li_diffusion_coefficient_after_10_cycles",
-     "quote": "SGP | 19.89 | 3.64 × 10−13",
+     "quote": "SGP | 19.89 | 3.64 × 10^−13",
      "value_num": 3.64e-13,
      "unit": "cm2 s−1"
     },

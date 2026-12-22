@@ -476,49 +476,49 @@
      "property": "EIS_Rs_initial",
      "value_num": 3.333,
      "unit": "Ω",
-     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10−12"
+     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10^−12"
     },
     {
      "property": "EIS_Rct_initial",
      "value_num": 40.887,
      "unit": "Ω",
-     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10−12"
+     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10^−12"
     },
     {
      "property": "Warburg_coefficient_initial",
      "value_num": 120.246,
      "unit": "Ω·s−1/2",
-     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10−12"
+     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10^−12"
     },
     {
      "property": "Li_diffusion_coefficient_initial",
      "value_text": "6.05 × 10−12",
      "unit": "cm2·s−1/2",
-     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10−12"
+     "quote": "Initial MS/CN | 3.333 | 40.887 | 120.246 | 6.05 × 10^−12"
     },
     {
      "property": "EIS_Rs_200th_cycle",
      "value_num": 4.279,
      "unit": "Ω",
-     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10−10"
+     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10^−10"
     },
     {
      "property": "EIS_Rct_200th_cycle",
      "value_num": 35.017,
      "unit": "Ω",
-     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10−10"
+     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10^−10"
     },
     {
      "property": "Warburg_coefficient_200th_cycle",
      "value_num": 26.333,
      "unit": "Ω·s−1/2",
-     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10−10"
+     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10^−10"
     },
     {
      "property": "Li_diffusion_coefficient_200th_cycle",
      "value_text": "1.26 × 10−10",
      "unit": "cm2·s−1/2",
-     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10−10"
+     "quote": "200th MS/CN | 4.279 | 35.017 | 26.333 | 1.26 × 10^−10"
     },
     {
      "property": "electrode_morphology_after_200_cycles",
@@ -672,49 +672,49 @@
      "property": "EIS_Rs_initial",
      "value_num": 4.651,
      "unit": "Ω",
-     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10−13"
+     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10^−13"
     },
     {
      "property": "EIS_Rct_initial",
      "value_num": 60.017,
      "unit": "Ω",
-     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10−13"
+     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10^−13"
     },
     {
      "property": "Warburg_coefficient_initial",
      "value_num": 311.06,
      "unit": "Ω·s−1/2",
-     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10−13"
+     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10^−13"
     },
     {
      "property": "Li_diffusion_coefficient_initial",
      "value_text": "9.05 × 10−13",
      "unit": "cm2·s−1/2",
-     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10−13"
+     "quote": "Initial MS | 4.651 | 60.017 | 311.060 | 9.05 × 10^−13"
     },
     {
      "property": "EIS_Rs_200th_cycle",
      "value_num": 4.424,
      "unit": "Ω",
-     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10−12"
+     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10^−12"
     },
     {
      "property": "EIS_Rct_200th_cycle",
      "value_num": 33.025,
      "unit": "Ω",
-     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10−12"
+     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10^−12"
     },
     {
      "property": "Warburg_coefficient_200th_cycle",
      "value_num": 99.283,
      "unit": "Ω·s−1/2",
-     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10−12"
+     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10^−12"
     },
     {
      "property": "Li_diffusion_coefficient_200th_cycle",
      "value_text": "8.88 × 10−12",
      "unit": "cm2·s−1/2",
-     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10−12"
+     "quote": "200th MS | 4.424 | 33.025 | 99.283 | 8.88 × 10^−12"
     },
     {
      "property": "electrode_morphology_after_200_cycles",

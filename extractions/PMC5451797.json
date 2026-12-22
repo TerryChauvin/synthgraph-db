@@ -545,7 +545,7 @@
      "property": "CPE_capacitance",
      "value_num": 1.89e-05,
      "unit": "F · sn−1",
-     "quote": "CPE for capacitance of electrode | CPE | 1.89×10−5 | 1.90×10−6 | F · sn−1"
+     "quote": "CPE for capacitance of electrode | CPE | 1.89×10^−5 | 1.90×10^−6 | F · sn−1"
     },
     {
      "property": "Rw_Warburg_impedance",
@@ -741,7 +741,7 @@
      "property": "CPE_capacitance",
      "value_num": 1.9e-06,
      "unit": "F · sn−1",
-     "quote": "CPE for capacitance of electrode | CPE | 1.89×10−5 | 1.90×10−6 | F · sn−1"
+     "quote": "CPE for capacitance of electrode | CPE | 1.89×10^−5 | 1.90×10^−6 | F · sn−1"
     },
     {
      "property": "Rw_Warburg_impedance",

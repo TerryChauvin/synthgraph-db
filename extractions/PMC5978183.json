@@ -476,7 +476,7 @@
     },
     {
      "property": "single_particle_electrical_conductivity",
-     "quote": "The electrical conductivity of the as-prepared LNMO was thus determined as (1.1 ± 0.8) × 10−4 S/cm",
+     "quote": "The electrical conductivity of the as-prepared LNMO was thus determined as (1.1 ± 0.8) × 10^−4 S/cm",
      "value_text": "(1.1 ± 0.8) × 10−4 S/cm"
     },
     {
@@ -675,7 +675,7 @@
    "outcomes": [
     {
      "property": "single_particle_electrical_conductivity",
-     "quote": "It exhibited an electrical conductivity of (1.3 ± 1.0) ×·10−3 S/cm",
+     "quote": "It exhibited an electrical conductivity of (1.3 ± 1.0) ×·10^−3 S/cm",
      "value_text": "(1.3 ± 1.0) ×·10−3 S/cm"
     },
     {

@@ -232,7 +232,7 @@
     {
      "action": "heat",
      "description": "Synthèse hydrothermale assistée par micro-ondes, sans agitation.",
-     "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W.",
+     "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W.",
      "parameters": [
       {
        "name": "temperature",
@@ -249,18 +249,18 @@
       {
        "name": "pressure",
        "value_text": "1.72 × 106 Pa",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       },
       {
        "name": "power",
        "value_num": 150,
        "unit": "W",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       },
       {
        "name": "stirring_speed",
        "value_text": "without stirring",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       }
      ],
      "equipment": [
@@ -706,7 +706,7 @@
     {
      "action": "heat",
      "description": "Synthèse hydrothermale assistée par micro-ondes, sans agitation.",
-     "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W.",
+     "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W.",
      "parameters": [
       {
        "name": "temperature",
@@ -723,18 +723,18 @@
       {
        "name": "pressure",
        "value_text": "1.72 × 106 Pa",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       },
       {
        "name": "power",
        "value_num": 150,
        "unit": "W",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       },
       {
        "name": "stirring_speed",
        "value_text": "without stirring",
-       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 106 Pa and power of 150 W."
+       "quote": "The temperature and time of the synthesis were adjusted, and the synthesis was carried out without stirring at a pressure of 1.72 × 10^6 Pa and power of 150 W."
       }
      ],
      "equipment": [

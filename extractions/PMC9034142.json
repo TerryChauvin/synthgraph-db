@@ -1196,7 +1196,7 @@
     "morphology": "dried drop-cast film on silicon"
    },
    "method": "drop-casting of the NP sol mixed with RhB on a silicon wafer",
-   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
    "scale": null,
    "yield": null,
    "not_stated": [
@@ -1210,13 +1210,13 @@
      "role": "intermediate",
      "amount": 10,
      "unit": "μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     },
     {
      "name": "rhodamine B",
      "formula": "C28H31ClN2O3",
      "role": "analyte",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
      "amount_text": "an equal volume",
      "supplier": "Merck (Germany)",
      "supplier_quote": "Silver nitrate (AgNO3, 99.92% pure), chloroauric acid (HAuCl4·3H2O, 99.99%), trisodium citrate (TSC, Na3C6H5O7·2H2O, 99%), rhodamine B (RhB, C28H31ClN2O3), and polyvinyl pyrrolidone (PVP, molar weight (MW) 29 000 g mol−1) were all purchased from Merck (Germany).",
@@ -1240,7 +1240,7 @@
      "name": "distilled water",
      "formula": "H2O",
      "role": "solvent",
-     "quote": "A series of RhB solutions with concentrations from 10−5 to 10−11 M have been prepared in advance through diluting proportionally by distilled water.",
+     "quote": "A series of RhB solutions with concentrations from 10^−5 to 10^−11 M have been prepared in advance through diluting proportionally by distilled water.",
      "purity": "Doubly distilled",
      "supplier_quote": "Doubly distilled water was used in all aqueous solutions and rinsing procedures to clean all glassware prior to use.",
      "not_stated": [
@@ -1254,11 +1254,11 @@
      "order": 1,
      "action": "dilute",
      "description": "Dilute rhodamine B proportionally with distilled water to a series from 10−5 to 10−11 M, prepared in advance.",
-     "quote": "A series of RhB solutions with concentrations from 10−5 to 10−11 M have been prepared in advance through diluting proportionally by distilled water.",
+     "quote": "A series of RhB solutions with concentrations from 10^−5 to 10^−11 M have been prepared in advance through diluting proportionally by distilled water.",
      "parameters": [
       {
        "name": "concentration",
-       "quote": "A series of RhB solutions with concentrations from 10−5 to 10−11 M have been prepared in advance through diluting proportionally by distilled water.",
+       "quote": "A series of RhB solutions with concentrations from 10^−5 to 10^−11 M have been prepared in advance through diluting proportionally by distilled water.",
        "value_text": "10−5 to 10−11 M"
       }
      ],
@@ -1321,11 +1321,11 @@
      "order": 4,
      "action": "mix",
      "description": "Mix 10 μl of NP sol with an equal volume of RhB solution.",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
      "parameters": [
       {
        "name": "concentration",
-       "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+       "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
        "value_text": "10−11 to 10−5 M"
       }
      ],
@@ -1388,78 +1388,78 @@
    "outcomes": [
     {
      "property": "EF_1650_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 850000
     },
     {
      "property": "EF_1528_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 390000
     },
     {
      "property": "EF_1507_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 380000
     },
     {
      "property": "EF_1358_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 360000
     },
     {
      "property": "EF_1281_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 240000
     },
     {
      "property": "EF_1200_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 100000
     },
     {
      "property": "EF_621_cm-1_RhB_10-5_M",
-     "quote": "Ag3Au | 8.5 × 105 | 3.9 × 105 | 3.8 × 105 | 3.6 × 105 | 2.4 × 105 | 1.0 × 105 | 1.11 × 105",
+     "quote": "Ag3Au | 8.5 × 10^5 | 3.9 × 10^5 | 3.8 × 10^5 | 3.6 × 10^5 | 2.4 × 10^5 | 1.0 × 10^5 | 1.11 × 10^5",
      "value_num": 111000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-6_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 6400000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-7_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 33000000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-8_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 44000000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-9_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 800000000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-10_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 3000000000
     },
     {
      "property": "EF_1650_cm-1_RhB_10-11_M",
-     "quote": "RhB (M) | 10−5 | 10−6 | 10−7 | 10−8 | 10−9 | 10−10 | 10−11 EF value | 8.5 × 105 | 6.4 × 106 | 3.3 × 107 | 4.4 × 107 | 8 × 108 | 3 × 109 | 2 × 1010",
+     "quote": "RhB (M) | 10^−5 | 10^−6 | 10^−7 | 10^−8 | 10^−9 | 10^−10 | 10^−11 EF value | 8.5 × 10^5 | 6.4 × 10^6 | 3.3 × 10^7 | 4.4 × 10^7 | 8 × 10^8 | 3 × 10^9 | 2 × 10^10",
      "value_num": 20000000000
     },
     {
      "property": "SERS_intensity_1650_cm-1_RhB_10-5_M",
-     "quote": "For the 10−5 M RhB solution, the signal intensity was very strong (about 35 000 a.u.).",
+     "quote": "For the 10^−5 M RhB solution, the signal intensity was very strong (about 35 000 a.u.).",
      "value_num": 35000,
      "unit": "a.u."
     },
     {
      "property": "SERS_intensity_1650_cm-1_RhB_10-11_M",
-     "quote": "Even at a RhB concentration down to 10−11 M, the fairly strong SERS signal intensity was still distinguishable (about 1000 a.u., inset of Fig. 9a)",
+     "quote": "Even at a RhB concentration down to 10^−11 M, the fairly strong SERS signal intensity was still distinguishable (about 1000 a.u., inset of Fig. 9a)",
      "value_num": 1000,
      "unit": "a.u."
     },
@@ -1486,25 +1486,25 @@
     },
     {
      "property": "RSD_1650_cm-1_spot_to_spot_RhB_10-11_M",
-     "quote": "and the analyzing concentration of RhB was 10−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 1010. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b)",
+     "quote": "and the analyzing concentration of RhB was 10^−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 10^10. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b)",
      "value_num": 3.1,
      "unit": "%"
     },
     {
      "property": "SERS_intensity_1650_cm-1_as_prepared_substrate_RhB_10-11_M",
-     "quote": "and the analyzing concentration of RhB was 10−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 1010. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
+     "quote": "and the analyzing concentration of RhB was 10^−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 10^10. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
      "value_num": 1600,
      "unit": "a.u."
     },
     {
      "property": "SERS_intensity_1650_cm-1_after_1_year_storage_RhB_10-11_M",
-     "quote": "and the analyzing concentration of RhB was 10−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 1010. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
+     "quote": "and the analyzing concentration of RhB was 10^−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 10^10. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
      "value_num": 1300,
      "unit": "a.u."
     },
     {
      "property": "SERS_intensity_retained_after_1_year_RhB_10-11_M",
-     "quote": "and the analyzing concentration of RhB was 10−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 1010. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
+     "quote": "and the analyzing concentration of RhB was 10^−11 M. The histogram of the SERS intensity in Fig. 10a shown no significant variations in the EF, and the observed EF was ∼2 × 10^10. The relative standard deviation (RSD) value calculated from the SERS signal intensity at the prominent peak of 1650 cm−1 from different spots was 3.1% (Fig. 10b), revealing reproducible and accurate data. The high spot-to-spot reproducibility may result from the uniformity of the hotspots. When a solution was dropped on a substrate, the nanoparticles in the solution were favorably deposited in the edge region at higher concentration than in the central region, which is called the coffee ring effect. However, the tiny shape droplets could be very effective and convenient to generate a uniform distribution of the Ag/Au NPs/RhB mixture on the substrate. From the observed results, it can be concluded that the Ag3Au NPs sample demonstrated a highly sensitive and reproducible SERS response with relatively low RSD value. On the other hand, Fig. 10c exhibits the SERS spectra of RhB molecules adsorbed on the Ag3Au alloy NPs substrates before and after storage for 1 year at room temperature. The Raman signal intensity of the 1650 cm−1 peak slightly decreased from about 1600 a.u. for an as-prepared substrate to 1300 a.u. after 1 year, supporting that nearly 80% SERS intensity can be maintained during this storage",
      "value_num": 80,
      "unit": "%"
     }
@@ -1524,7 +1524,7 @@
     "phase": null,
     "morphology": "dried drop-cast film on silicon"
    },
-   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
    "succeeded": true,
    "reagents": [
     {
@@ -1533,7 +1533,7 @@
      "role": "intermediate",
      "amount": 10,
      "unit": "μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "variations": [
@@ -1541,43 +1541,43 @@
      "parameter": "Ag3Au NPs sol",
      "value_text": "replaced by AgNPs sol",
      "parent_value": "10 μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "outcomes": [
     {
      "property": "EF_1650_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 680000
     },
     {
      "property": "EF_1528_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 270000
     },
     {
      "property": "EF_1507_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 300000
     },
     {
      "property": "EF_1358_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 270000
     },
     {
      "property": "EF_1281_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 180000
     },
     {
      "property": "EF_1200_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 100000
     },
     {
      "property": "EF_621_cm-1_RhB_10-5_M",
-     "quote": "Ag | 6.8 × 105 | 2.7 × 105 | 3.0 × 105 | 2.7 × 105 | 1.8 × 105 | 1.0 × 105 | 1.41 × 105",
+     "quote": "Ag | 6.8 × 10^5 | 2.7 × 10^5 | 3.0 × 10^5 | 2.7 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 1.41 × 10^5",
      "value_num": 141000
     }
    ]
@@ -1593,7 +1593,7 @@
     "phase": null,
     "morphology": "dried drop-cast film on silicon"
    },
-   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
    "succeeded": true,
    "reagents": [
     {
@@ -1602,7 +1602,7 @@
      "role": "intermediate",
      "amount": 10,
      "unit": "μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "variations": [
@@ -1610,43 +1610,43 @@
      "parameter": "Ag3Au NPs sol",
      "value_text": "replaced by AuNPs sol",
      "parent_value": "10 μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "outcomes": [
     {
      "property": "EF_1650_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_num": 640000
     },
     {
      "property": "EF_1528_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_num": 650000
     },
     {
      "property": "EF_1507_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_num": 240000
     },
     {
      "property": "EF_1358_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_num": 220000
     },
     {
      "property": "EF_1281_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_num": 140000
     },
     {
      "property": "EF_1200_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_text": "7.3 × 104"
     },
     {
      "property": "EF_621_cm-1_RhB_10-5_M",
-     "quote": "Au | 6.4 × 105 | 6.5 × 105 | 2.4 × 105 | 2.2 × 105 | 1.4 × 105 | 7.3 × 104 | 6.61 × 104",
+     "quote": "Au | 6.4 × 10^5 | 6.5 × 10^5 | 2.4 × 10^5 | 2.2 × 10^5 | 1.4 × 10^5 | 7.3 × 10^4 | 6.61 × 10^4",
      "value_text": "6.61 × 104"
     }
    ]
@@ -1662,7 +1662,7 @@
     "phase": null,
     "morphology": "dried drop-cast film on silicon"
    },
-   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
    "succeeded": true,
    "reagents": [
     {
@@ -1671,7 +1671,7 @@
      "role": "intermediate",
      "amount": 10,
      "unit": "μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "variations": [
@@ -1679,43 +1679,43 @@
      "parameter": "Ag3Au NPs sol",
      "value_text": "replaced by AgAu NPs sol",
      "parent_value": "10 μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "outcomes": [
     {
      "property": "EF_1650_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 760000
     },
     {
      "property": "EF_1528_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 300000
     },
     {
      "property": "EF_1507_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 300000
     },
     {
      "property": "EF_1358_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 280000
     },
     {
      "property": "EF_1281_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 180000
     },
     {
      "property": "EF_1200_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_num": 100000
     },
     {
      "property": "EF_621_cm-1_RhB_10-5_M",
-     "quote": "AgAu | 7.6 × 105 | 3.0 × 105 | 3.0 × 105 | 2.8 × 105 | 1.8 × 105 | 1.0 × 105 | 9.81 × 104",
+     "quote": "AgAu | 7.6 × 10^5 | 3.0 × 10^5 | 3.0 × 10^5 | 2.8 × 10^5 | 1.8 × 10^5 | 1.0 × 10^5 | 9.81 × 10^4",
      "value_text": "9.81 × 104"
     }
    ]
@@ -1731,7 +1731,7 @@
     "phase": null,
     "morphology": "dried drop-cast film on silicon"
    },
-   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)",
+   "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)",
    "succeeded": true,
    "reagents": [
     {
@@ -1740,7 +1740,7 @@
      "role": "intermediate",
      "amount": 10,
      "unit": "μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "variations": [
@@ -1748,43 +1748,43 @@
      "parameter": "Ag3Au NPs sol",
      "value_text": "replaced by AgAu3 NPs sol",
      "parent_value": "10 μl",
-     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10−11 to 10−5 M)"
+     "quote": "the nanomaterial-based substrates were prepared by mixing 10 μl of AgNPs, AuNPs, and Ag/Au alloy NPs sol with an equal volume of probe molecules (RhB) at the desired concentration (10^−11 to 10^−5 M)"
     }
    ],
    "outcomes": [
     {
      "property": "EF_1650_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_num": 740000
     },
     {
      "property": "EF_1528_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_num": 280000
     },
     {
      "property": "EF_1507_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_num": 290000
     },
     {
      "property": "EF_1358_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_num": 250000
     },
     {
      "property": "EF_1281_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_num": 160000
     },
     {
      "property": "EF_1200_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_text": "8.8 × 104"
     },
     {
      "property": "EF_621_cm-1_RhB_10-5_M",
-     "quote": "AgAu3 | 7.4 × 105 | 2.8 × 105 | 2.9 × 105 | 2.5 × 105 | 1.6 × 105 | 8.8 × 104 | 9.21 × 104",
+     "quote": "AgAu3 | 7.4 × 10^5 | 2.8 × 10^5 | 2.9 × 10^5 | 2.5 × 10^5 | 1.6 × 10^5 | 8.8 × 10^4 | 9.21 × 10^4",
      "value_text": "9.21 × 104"
     }
    ]
@@ -1810,7 +1810,7 @@
    "type": "comparaison_branches",
    "route": null,
    "text": "Quand la fraction d'or augmente, la bande plasmon se déplace de 396 nm (Ag) à 433, 480 et 509 nm (Ag3Au, AgAu, AgAu3) puis 530 nm (Au) et la taille TEM des alliages passe d'environ 40 à 50 puis 60 nm. En SERS à 10−5 M, le facteur d'exaltation à 1650 cm−1 vaut 6.8 × 105 (Ag), 8.5 × 105 (Ag3Au), 7.6 × 105 (AgAu), 7.4 × 105 (AgAu3) et 6.4 × 105 (Au) : l'optimum est atteint pour Ag3Au.",
-   "quote": "The largest Raman activity achieved at the Ag3Au alloy NP-based substrate with an analytical enhancement factor of 8.5 × 105 was higher than the counterparts made of Ag or Au."
+   "quote": "The largest Raman activity achieved at the Ag3Au alloy NP-based substrate with an analytical enhancement factor of 8.5 × 10^5 was higher than the counterparts made of Ag or Au."
   },
   {
    "type": "tendance_observee",
@@ -1867,7 +1867,7 @@
    "type": "limite_reproductibilite",
    "route": "SERS_Ag3Au",
    "text": "La figure 8c (intensité SERS à 1650 cm−1 des cinq substrats, histogramme en perspective) n'a pas pu être lue de façon fiable et n'est pas reprise ; la préparation des solutions de RhB est seulement dite « diluées proportionnellement par l'eau distillée », et le volume total déposé n'est pas donné.",
-   "quote": "A series of RhB solutions with concentrations from 10−5 to 10−11 M have been prepared in advance through diluting proportionally by distilled water."
+   "quote": "A series of RhB solutions with concentrations from 10^−5 to 10^−11 M have been prepared in advance through diluting proportionally by distilled water."
   },
   {
    "type": "limite_reproductibilite",

@@ -477,7 +477,7 @@
     {
      "property": "intrinsic_stacking_fault_probability_alpha_prime",
      "value_num": 0.14,
-     "quote": "Moreover, from the Rietveld refinement, it is possible to evidence that, among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10–3) and twin faults (β, 4·10–4), indicating the absence of planes in the ABCABC sequence (Table 3S)."
+     "quote": "Moreover, from the Rietveld refinement, it is possible to evidence that, among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10^–3) and twin faults (β, 4·10^–4), indicating the absence of planes in the ABCABC sequence (Table 3S)."
     },
     {
      "property": "plasmon_peak_position",
@@ -494,12 +494,12 @@
     {
      "property": "extrinsic_stacking_fault_probability_alpha_second",
      "value_text": "7·10–3",
-     "quote": "among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10–3) and twin faults (β, 4·10–4)"
+     "quote": "among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10^–3) and twin faults (β, 4·10^–4)"
     },
     {
      "property": "twin_fault_probability_beta",
      "value_text": "4·10–4",
-     "quote": "among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10–3) and twin faults (β, 4·10–4)"
+     "quote": "among the stacking faults, the intrinsic (α’, 0.14) are more prominent than the extrinsic (α”, 7·10^–3) and twin faults (β, 4·10^–4)"
     },
     {
      "property": "crystallite_size_ratio_111_200",
@@ -889,63 +889,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.413,
      "unit": "Å",
-     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10-6 | 7(1) | 7(1)"
+     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10^-6 | 7(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 76.0,
      "unit": "% w/w",
-     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10-6 | 7(1) | 7(1)"
+     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10^-6 | 7(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "1∙10-6",
-     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10-6 | 7(1) | 7(1)"
+     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10^-6 | 7(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 7.0,
      "value_text": "7(1)",
      "unit": "nm",
-     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10-6 | 7(1) | 7(1)"
+     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10^-6 | 7(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 7.0,
      "value_text": "7(1)",
      "unit": "nm",
-     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10-6 | 7(1) | 7(1)"
+     "quote": "Ag@Co1 | 0.5 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.413 | 76 | 1∙10^-6 | 7(1) | 7(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.089,
      "unit": "Å",
-     "quote": "Ag FCC | 4.089 | 24 | 2∙10-3 | 19(2) | 20(5)"
+     "quote": "Ag FCC | 4.089 | 24 | 2∙10^-3 | 19(2) | 20(5)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 24.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.089 | 24 | 2∙10-3 | 19(2) | 20(5)"
+     "quote": "Ag FCC | 4.089 | 24 | 2∙10^-3 | 19(2) | 20(5)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "2∙10-3",
-     "quote": "Ag FCC | 4.089 | 24 | 2∙10-3 | 19(2) | 20(5)"
+     "quote": "Ag FCC | 4.089 | 24 | 2∙10^-3 | 19(2) | 20(5)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 19.0,
      "value_text": "19(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 24 | 2∙10-3 | 19(2) | 20(5)"
+     "quote": "Ag FCC | 4.089 | 24 | 2∙10^-3 | 19(2) | 20(5)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 20.0,
      "value_text": "20(5)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 24 | 2∙10-3 | 19(2) | 20(5)"
+     "quote": "Ag FCC | 4.089 | 24 | 2∙10^-3 | 19(2) | 20(5)"
     },
     {
      "property": "morphology",
@@ -1010,7 +1010,7 @@
      "result": "silver/cobalt ferrite weight fractions from Rietveld (Table 1)",
      "instrument": "Seifert X3000 Cu Kα radiation (1.5418 Å)",
      "conditions": "Cu Kα 1.5418 Å; calibration of peak position and instrumental width with powder LaB6 from NIST; Rietveld refinement with MAUD (CIF COD IDs 9008459, 1509145, 1533163, 1010369 for Ag fcc, Ag hcp, cobalt ferrite, spinel iron oxide)",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     }
    ],
    "outcomes": [
@@ -1018,63 +1018,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.45,
      "unit": "Å",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 48.0,
      "unit": "% w/w",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "8∙10-3",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 6.0,
      "value_text": "6(1)",
      "unit": "nm",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 5.0,
      "value_text": "5(1)",
      "unit": "nm",
-     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co2 | 0.25 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.450 | 48 | 8∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.1,
      "unit": "Å",
-     "quote": "Ag FCC | 4.100 | 52 | 6∙10-7 | 15(1) | 15(4)"
+     "quote": "Ag FCC | 4.100 | 52 | 6∙10^-7 | 15(1) | 15(4)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 52.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.100 | 52 | 6∙10-7 | 15(1) | 15(4)"
+     "quote": "Ag FCC | 4.100 | 52 | 6∙10^-7 | 15(1) | 15(4)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "6∙10-7",
-     "quote": "Ag FCC | 4.100 | 52 | 6∙10-7 | 15(1) | 15(4)"
+     "quote": "Ag FCC | 4.100 | 52 | 6∙10^-7 | 15(1) | 15(4)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 15.0,
      "value_text": "15(1)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.100 | 52 | 6∙10-7 | 15(1) | 15(4)"
+     "quote": "Ag FCC | 4.100 | 52 | 6∙10^-7 | 15(1) | 15(4)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 15.0,
      "value_text": "15(4)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.100 | 52 | 6∙10-7 | 15(1) | 15(4)"
+     "quote": "Ag FCC | 4.100 | 52 | 6∙10^-7 | 15(1) | 15(4)"
     },
     {
      "property": "free_CoFe2O4_vs_Ag@Co1",
@@ -1110,63 +1110,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.436,
      "unit": "Å",
-     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10-3 | 8(1) | 6(1)"
+     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10^-3 | 8(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 25.0,
      "unit": "% w/w",
-     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10-3 | 8(1) | 6(1)"
+     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10^-3 | 8(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "5∙10-3",
-     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10-3 | 8(1) | 6(1)"
+     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10^-3 | 8(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 8.0,
      "value_text": "8(1)",
      "unit": "nm",
-     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10-3 | 8(1) | 6(1)"
+     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10^-3 | 8(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 6.0,
      "value_text": "6(1)",
      "unit": "nm",
-     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10-3 | 8(1) | 6(1)"
+     "quote": "Ag@Co3 | 0.125 | 5 | 5 | 0 | 140 | CoFe2O4 | 8.436 | 25 | 5∙10^-3 | 8(1) | 6(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.09,
      "unit": "Å",
-     "quote": "Ag FCC | 4.090 | 75 | 1∙10-5 | 20(1) | 18(5)"
+     "quote": "Ag FCC | 4.090 | 75 | 1∙10^-5 | 20(1) | 18(5)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 75.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.090 | 75 | 1∙10-5 | 20(1) | 18(5)"
+     "quote": "Ag FCC | 4.090 | 75 | 1∙10^-5 | 20(1) | 18(5)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "1∙10-5",
-     "quote": "Ag FCC | 4.090 | 75 | 1∙10-5 | 20(1) | 18(5)"
+     "quote": "Ag FCC | 4.090 | 75 | 1∙10^-5 | 20(1) | 18(5)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 20.0,
      "value_text": "20(1)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.090 | 75 | 1∙10-5 | 20(1) | 18(5)"
+     "quote": "Ag FCC | 4.090 | 75 | 1∙10^-5 | 20(1) | 18(5)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 18.0,
      "value_text": "18(5)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.090 | 75 | 1∙10-5 | 20(1) | 18(5)"
+     "quote": "Ag FCC | 4.090 | 75 | 1∙10^-5 | 20(1) | 18(5)"
     },
     {
      "property": "relative_fraction_of_cobalt_ferrite",
@@ -1204,63 +1204,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.405,
      "unit": "Å",
-     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10-3 | 9(1) | 7(1)"
+     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10^-3 | 9(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 28.0,
      "unit": "% w/w",
-     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10-3 | 9(1) | 7(1)"
+     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10^-3 | 9(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "4∙10-3",
-     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10-3 | 9(1) | 7(1)"
+     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10^-3 | 9(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 9.0,
      "value_text": "9(1)",
      "unit": "nm",
-     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10-3 | 9(1) | 7(1)"
+     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10^-3 | 9(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 7.0,
      "value_text": "7(1)",
      "unit": "nm",
-     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10-3 | 9(1) | 7(1)"
+     "quote": "Ag@Co4 | 0.125 | 5 | 5 | 0 | 180 | CoFe2O4 | 8.405 | 28 | 4∙10^-3 | 9(1) | 7(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.089,
      "unit": "Å",
-     "quote": "Ag FCC | 4.089 | 72 | 2∙10-5 | 26(1) | 25(2)"
+     "quote": "Ag FCC | 4.089 | 72 | 2∙10^-5 | 26(1) | 25(2)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 72.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.089 | 72 | 2∙10-5 | 26(1) | 25(2)"
+     "quote": "Ag FCC | 4.089 | 72 | 2∙10^-5 | 26(1) | 25(2)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "2∙10-5",
-     "quote": "Ag FCC | 4.089 | 72 | 2∙10-5 | 26(1) | 25(2)"
+     "quote": "Ag FCC | 4.089 | 72 | 2∙10^-5 | 26(1) | 25(2)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 26.0,
      "value_text": "26(1)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 72 | 2∙10-5 | 26(1) | 25(2)"
+     "quote": "Ag FCC | 4.089 | 72 | 2∙10^-5 | 26(1) | 25(2)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 25.0,
      "value_text": "25(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 72 | 2∙10-5 | 26(1) | 25(2)"
+     "quote": "Ag FCC | 4.089 | 72 | 2∙10^-5 | 26(1) | 25(2)"
     },
     {
      "property": "free_CoFe2O4_vs_Ag@Co3",
@@ -1302,63 +1302,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.39,
      "unit": "Å",
-     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10-3 | 12(1) | 10(2)"
+     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10^-3 | 12(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 24.0,
      "unit": "% w/w",
-     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10-3 | 12(1) | 10(2)"
+     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10^-3 | 12(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "4∙10-3",
-     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10-3 | 12(1) | 10(2)"
+     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10^-3 | 12(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 12.0,
      "value_text": "12(1)",
      "unit": "nm",
-     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10-3 | 12(1) | 10(2)"
+     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10^-3 | 12(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 10.0,
      "value_text": "10(2)",
      "unit": "nm",
-     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10-3 | 12(1) | 10(2)"
+     "quote": "Ag@Co5 | 0.125 | 5 | 5 | 0 | 200 | CoFe2O4 | 8.390 | 24 | 4∙10^-3 | 12(1) | 10(2)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.089,
      "unit": "Å",
-     "quote": "Ag FCC | 4.089 | 76 | 1∙10-4 | 28(2) | 31(6)"
+     "quote": "Ag FCC | 4.089 | 76 | 1∙10^-4 | 28(2) | 31(6)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 76.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.089 | 76 | 1∙10-4 | 28(2) | 31(6)"
+     "quote": "Ag FCC | 4.089 | 76 | 1∙10^-4 | 28(2) | 31(6)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "1∙10-4",
-     "quote": "Ag FCC | 4.089 | 76 | 1∙10-4 | 28(2) | 31(6)"
+     "quote": "Ag FCC | 4.089 | 76 | 1∙10^-4 | 28(2) | 31(6)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 28.0,
      "value_text": "28(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 76 | 1∙10-4 | 28(2) | 31(6)"
+     "quote": "Ag FCC | 4.089 | 76 | 1∙10^-4 | 28(2) | 31(6)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 31.0,
      "value_text": "31(6)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 76 | 1∙10-4 | 28(2) | 31(6)"
+     "quote": "Ag FCC | 4.089 | 76 | 1∙10^-4 | 28(2) | 31(6)"
     },
     {
      "property": "heterostructure_homogeneity_vs_Ag@Co8",
@@ -1482,63 +1482,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.47,
      "unit": "Å",
-     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 25.0,
      "unit": "% w/w",
-     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "2∙10-3",
-     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 6.0,
      "value_text": "6(1)",
      "unit": "nm",
-     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 5.0,
      "value_text": "5(1)",
      "unit": "nm",
-     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10-3 | 6(1) | 5(1)"
+     "quote": "Ag@Co6 | 0.125 | 10 | 10 | 0 | 140 | CoFe2O4 | 8.470 | 25 | 2∙10^-3 | 6(1) | 5(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.096,
      "unit": "Å",
-     "quote": "Ag FCC | 4.096 | 75 | 6∙10-8 | 22(2) | 18(3)"
+     "quote": "Ag FCC | 4.096 | 75 | 6∙10^-8 | 22(2) | 18(3)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 75.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.096 | 75 | 6∙10-8 | 22(2) | 18(3)"
+     "quote": "Ag FCC | 4.096 | 75 | 6∙10^-8 | 22(2) | 18(3)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "6∙10-8",
-     "quote": "Ag FCC | 4.096 | 75 | 6∙10-8 | 22(2) | 18(3)"
+     "quote": "Ag FCC | 4.096 | 75 | 6∙10^-8 | 22(2) | 18(3)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 22.0,
      "value_text": "22(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.096 | 75 | 6∙10-8 | 22(2) | 18(3)"
+     "quote": "Ag FCC | 4.096 | 75 | 6∙10^-8 | 22(2) | 18(3)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 18.0,
      "value_text": "18(3)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.096 | 75 | 6∙10-8 | 22(2) | 18(3)"
+     "quote": "Ag FCC | 4.096 | 75 | 6∙10^-8 | 22(2) | 18(3)"
     },
     {
      "property": "free_ferrite_NPs_vs_Ag@Co3",
@@ -1580,63 +1580,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.437,
      "unit": "Å",
-     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10-3 | 9(1) | 6(1)"
+     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10^-3 | 9(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 30.0,
      "unit": "% w/w",
-     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10-3 | 9(1) | 6(1)"
+     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10^-3 | 9(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "5∙10-3",
-     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10-3 | 9(1) | 6(1)"
+     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10^-3 | 9(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 9.0,
      "value_text": "9(1)",
      "unit": "nm",
-     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10-3 | 9(1) | 6(1)"
+     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10^-3 | 9(1) | 6(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 6.0,
      "value_text": "6(1)",
      "unit": "nm",
-     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10-3 | 9(1) | 6(1)"
+     "quote": "Ag@Co7 | 0.125 | 10 | 10 | 0 | 180 | CoFe2O4 | 8.437 | 30 | 5∙10^-3 | 9(1) | 6(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.092,
      "unit": "Å",
-     "quote": "Ag FCC | 4.092 | 70 | 7∙10-6 | 24(2) | 23(5)"
+     "quote": "Ag FCC | 4.092 | 70 | 7∙10^-6 | 24(2) | 23(5)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 70.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.092 | 70 | 7∙10-6 | 24(2) | 23(5)"
+     "quote": "Ag FCC | 4.092 | 70 | 7∙10^-6 | 24(2) | 23(5)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "7∙10-6",
-     "quote": "Ag FCC | 4.092 | 70 | 7∙10-6 | 24(2) | 23(5)"
+     "quote": "Ag FCC | 4.092 | 70 | 7∙10^-6 | 24(2) | 23(5)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 24.0,
      "value_text": "24(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.092 | 70 | 7∙10-6 | 24(2) | 23(5)"
+     "quote": "Ag FCC | 4.092 | 70 | 7∙10^-6 | 24(2) | 23(5)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 23.0,
      "value_text": "23(5)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.092 | 70 | 7∙10-6 | 24(2) | 23(5)"
+     "quote": "Ag FCC | 4.092 | 70 | 7∙10^-6 | 24(2) | 23(5)"
     },
     {
      "property": "size_and_ferrite_fraction_vs_Ag@Co4",
@@ -1708,63 +1708,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.418,
      "unit": "Å",
-     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10-3 | 11(1) | 7(1)"
+     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10^-3 | 11(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 34.0,
      "unit": "% w/w",
-     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10-3 | 11(1) | 7(1)"
+     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10^-3 | 11(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "6∙10-3",
-     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10-3 | 11(1) | 7(1)"
+     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10^-3 | 11(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 11.0,
      "value_text": "11(1)",
      "unit": "nm",
-     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10-3 | 11(1) | 7(1)"
+     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10^-3 | 11(1) | 7(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 7.0,
      "value_text": "7(1)",
      "unit": "nm",
-     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10-3 | 11(1) | 7(1)"
+     "quote": "Ag@Co8 | 0.125 | 10 | 10 | 0 | 200 | CoFe2O4 | 8.418 | 34 | 6∙10^-3 | 11(1) | 7(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.091,
      "unit": "Å",
-     "quote": "Ag FCC | 4.091 | 66 | 1∙10-5 | 29(2) | 20(3)"
+     "quote": "Ag FCC | 4.091 | 66 | 1∙10^-5 | 29(2) | 20(3)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 66.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.091 | 66 | 1∙10-5 | 29(2) | 20(3)"
+     "quote": "Ag FCC | 4.091 | 66 | 1∙10^-5 | 29(2) | 20(3)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "1∙10-5",
-     "quote": "Ag FCC | 4.091 | 66 | 1∙10-5 | 29(2) | 20(3)"
+     "quote": "Ag FCC | 4.091 | 66 | 1∙10^-5 | 29(2) | 20(3)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 29.0,
      "value_text": "29(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.091 | 66 | 1∙10-5 | 29(2) | 20(3)"
+     "quote": "Ag FCC | 4.091 | 66 | 1∙10^-5 | 29(2) | 20(3)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 20.0,
      "value_text": "20(3)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.091 | 66 | 1∙10-5 | 29(2) | 20(3)"
+     "quote": "Ag FCC | 4.091 | 66 | 1∙10^-5 | 29(2) | 20(3)"
     },
     {
      "property": "morphology",
@@ -1900,63 +1900,63 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.391,
      "unit": "Å",
-     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10-3 | 10(1) | 9(1)"
+     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10^-3 | 10(1) | 9(1)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 42.0,
      "unit": "% w/w",
-     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10-3 | 10(1) | 9(1)"
+     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10^-3 | 10(1) | 9(1)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "3∙10-3",
-     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10-3 | 10(1) | 9(1)"
+     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10^-3 | 10(1) | 9(1)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 10.0,
      "value_text": "10(1)",
      "unit": "nm",
-     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10-3 | 10(1) | 9(1)"
+     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10^-3 | 10(1) | 9(1)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 9.0,
      "value_text": "9(1)",
      "unit": "nm",
-     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10-3 | 10(1) | 9(1)"
+     "quote": "Ag@Co9 | 0.125 | 10 | 10 | 0 | 220 | CoFe2O4 | 8.391 | 42 | 3∙10^-3 | 10(1) | 9(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.089,
      "unit": "Å",
-     "quote": "Ag FCC | 4.089 | 58 | 1∙10-4 | 80(10) | 30(7)"
+     "quote": "Ag FCC | 4.089 | 58 | 1∙10^-4 | 80(10) | 30(7)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 58.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.089 | 58 | 1∙10-4 | 80(10) | 30(7)"
+     "quote": "Ag FCC | 4.089 | 58 | 1∙10^-4 | 80(10) | 30(7)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "1∙10-4",
-     "quote": "Ag FCC | 4.089 | 58 | 1∙10-4 | 80(10) | 30(7)"
+     "quote": "Ag FCC | 4.089 | 58 | 1∙10^-4 | 80(10) | 30(7)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 80.0,
      "value_text": "80(10)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 58 | 1∙10-4 | 80(10) | 30(7)"
+     "quote": "Ag FCC | 4.089 | 58 | 1∙10^-4 | 80(10) | 30(7)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 30.0,
      "value_text": "30(7)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 58 | 1∙10-4 | 80(10) | 30(7)"
+     "quote": "Ag FCC | 4.089 | 58 | 1∙10^-4 | 80(10) | 30(7)"
     },
     {
      "property": "silver_size_dispersity",
@@ -2012,62 +2012,62 @@
      "property": "CoFe2O4_cell_parameter_a",
      "value_num": 8.396,
      "unit": "Å",
-     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10-5 | 6(1) | 10(2)"
+     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10^-5 | 6(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_weight_fraction",
      "value_num": 41.0,
      "unit": "% w/w",
-     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10-5 | 6(1) | 10(2)"
+     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10^-5 | 6(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_microstrain",
      "value_text": "7∙10-5",
-     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10-5 | 6(1) | 10(2)"
+     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10^-5 | 6(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_crystallite_size_D_XRD",
      "value_num": 6.0,
      "value_text": "6(1)",
      "unit": "nm",
-     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10-5 | 6(1) | 10(2)"
+     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10^-5 | 6(1) | 10(2)"
     },
     {
      "property": "CoFe2O4_particle_size_D_TEM_V",
      "value_num": 10.0,
      "value_text": "10(2)",
      "unit": "nm",
-     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10-5 | 6(1) | 10(2)"
+     "quote": "Ag@Co10 | 0.125 | 10 | 10 | 0.1 | 200 | CoFe2O4 | 8.396 | 41 | 7∙10^-5 | 6(1) | 10(2)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.089,
      "unit": "Å",
-     "quote": "Ag FCC | 4.089 | 59 | 3∙10-6 | > 100 | 100(20)"
+     "quote": "Ag FCC | 4.089 | 59 | 3∙10^-6 | > 100 | 100(20)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 59.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.089 | 59 | 3∙10-6 | > 100 | 100(20)"
+     "quote": "Ag FCC | 4.089 | 59 | 3∙10^-6 | > 100 | 100(20)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "3∙10-6",
-     "quote": "Ag FCC | 4.089 | 59 | 3∙10-6 | > 100 | 100(20)"
+     "quote": "Ag FCC | 4.089 | 59 | 3∙10^-6 | > 100 | 100(20)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_text": "> 100",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 59 | 3∙10-6 | > 100 | 100(20)"
+     "quote": "Ag FCC | 4.089 | 59 | 3∙10^-6 | > 100 | 100(20)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 100.0,
      "value_text": "100(20)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.089 | 59 | 3∙10-6 | > 100 | 100(20)"
+     "quote": "Ag FCC | 4.089 | 59 | 3∙10^-6 | > 100 | 100(20)"
     },
     {
      "property": "silver_particle_size",
@@ -2104,7 +2104,7 @@
      "role": "precursor",
      "amount": 0.125,
      "unit": "mmol",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)",
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)",
      "not_stated": [
       "purity",
       "supplier",
@@ -2117,63 +2117,63 @@
      "property": "Fe3O4_cell_parameter_a",
      "value_num": 8.397,
      "unit": "Å",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)"
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)"
     },
     {
      "property": "Fe3O4_weight_fraction",
      "value_num": 32.0,
      "unit": "% w/w",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)"
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)"
     },
     {
      "property": "Fe3O4_microstrain",
      "value_text": "2∙10-3",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)"
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)"
     },
     {
      "property": "Fe3O4_crystallite_size_D_XRD",
      "value_num": 10.0,
      "value_text": "10(1)",
      "unit": "nm",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)"
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)"
     },
     {
      "property": "Fe3O4_particle_size_D_TEM_V",
      "value_num": 7.0,
      "value_text": "7(1)",
      "unit": "nm",
-     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10-3 | 10(1) | 7(1)"
+     "quote": "Ag@Fe1 | 0.125 | 10 | 10 | 0 | 200 | Fe3O4 | 8.397 | 32 | 2∙10^-3 | 10(1) | 7(1)"
     },
     {
      "property": "Ag_fcc_cell_parameter_a",
      "value_num": 4.092,
      "unit": "Å",
-     "quote": "Ag FCC | 4.092 | 68 | 1∙10-6 | 20(2) | 21(2)"
+     "quote": "Ag FCC | 4.092 | 68 | 1∙10^-6 | 20(2) | 21(2)"
     },
     {
      "property": "Ag_fcc_weight_fraction",
      "value_num": 68.0,
      "unit": "% w/w",
-     "quote": "Ag FCC | 4.092 | 68 | 1∙10-6 | 20(2) | 21(2)"
+     "quote": "Ag FCC | 4.092 | 68 | 1∙10^-6 | 20(2) | 21(2)"
     },
     {
      "property": "Ag_fcc_microstrain",
      "value_text": "1∙10-6",
-     "quote": "Ag FCC | 4.092 | 68 | 1∙10-6 | 20(2) | 21(2)"
+     "quote": "Ag FCC | 4.092 | 68 | 1∙10^-6 | 20(2) | 21(2)"
     },
     {
      "property": "Ag_fcc_crystallite_size_D_XRD",
      "value_num": 20.0,
      "value_text": "20(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.092 | 68 | 1∙10-6 | 20(2) | 21(2)"
+     "quote": "Ag FCC | 4.092 | 68 | 1∙10^-6 | 20(2) | 21(2)"
     },
     {
      "property": "Ag_fcc_particle_size_D_TEM_V",
      "value_num": 21.0,
      "value_text": "21(2)",
      "unit": "nm",
-     "quote": "Ag FCC | 4.092 | 68 | 1∙10-6 | 20(2) | 21(2)"
+     "quote": "Ag FCC | 4.092 | 68 | 1∙10^-6 | 20(2) | 21(2)"
     },
     {
      "property": "heterostructure_quality_vs_Ag@Co8",

@@ -82,12 +82,12 @@
      "name": "deionized water (adjustment to pH 1)",
      "formula": "H2O",
      "role": "solvent",
-     "purity": "3.0 × 10−7 ohm−1 · cm−1",
+     "purity": "3.0 × 10^−7 ohm−1 · cm−1",
      "not_stated": [
       "amount",
       "supplier"
      ],
-     "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10−7 ohm−1 · cm−1, Lab Manager ™)."
+     "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10^−7 ohm−1 · cm−1, Lab Manager ™)."
     },
     {
      "name": "deionized water (washing)",
@@ -256,11 +256,11 @@
      "order": 6,
      "action": "adjust_ph",
      "description": "Adjust the mixture to pH 1 by adding deionized water.",
-     "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10−7 ohm−1 · cm−1, Lab Manager ™).",
+     "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10^−7 ohm−1 · cm−1, Lab Manager ™).",
      "parameters": [
       {
        "name": "ph",
-       "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10−7 ohm−1 · cm−1, Lab Manager ™).",
+       "quote": "The mixture subsequently was adjusted to pH 1 by the addition of deionized water (3.0 × 10^−7 ohm−1 · cm−1, Lab Manager ™).",
        "value_num": 1
       }
      ],
@@ -664,36 +664,36 @@
     },
     {
      "property": "Pb_pseudo_second_order_qe",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6",
      "value_num": 220.5,
      "unit": "mg/g"
     },
     {
      "property": "Zn_pseudo_second_order_qe",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6",
      "value_num": 199.6,
      "unit": "mg/g"
     },
     {
      "property": "Pb_pseudo_second_order_k2",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351",
      "value_num": 0.245,
      "unit": "g/mg min"
     },
     {
      "property": "Zn_pseudo_second_order_k2",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351",
      "value_num": 0.1351,
      "unit": "g/mg min"
     },
     {
      "property": "Pb_pseudo_second_order_R2",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351 R2 | 0.9998 | 0.9998",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351 R2 | 0.9998 | 0.9998",
      "value_num": 0.9998
     },
     {
      "property": "Zn_pseudo_second_order_R2",
-     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 104 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351 R2 | 0.9998 | 0.9998",
+     "quote": "Table 5 Determined kinetic parameters for the adsorption of Pb(II) and Zn(II) on GO, Conditions: pH = 5.5; T = 298 K; into an aqueous solution of initial concentration 25 mg L−1. Model | Parameters | Adsorbate | | Pb (II) | Zn (II) Pseudo-first order | qe (mg/g) | 196.7 | 169.6 K1 × 10^4 (1/min) | 4.5406 | 2.3402 R2 | 0.9560 | 0.9341 Pseudo-second order | qe (mg/g) | 220.5 | 199.6 K2 (g/mg min) | 0.2450 | 0.1351 R2 | 0.9998 | 0.9998",
      "value_num": 0.9998
     },
     {

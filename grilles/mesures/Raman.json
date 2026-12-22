@@ -1,0 +1,336 @@
+{
+  "nom": "Raman",
+  "nom_fr": "Spectroscopie Raman (micro-Raman)",
+  "famille": "Spectroscopies vibrationnelles",
+  "definition": "Un laser monochromatique excite l'échantillon ; une petite fraction de la lumière diffusée a perdu (Stokes) ou gagné (anti-Stokes) l'énergie d'un mode de vibration qui fait varier la polarisabilité. Le spectre, en déplacement Raman (cm−1), identifie les phases (empreinte des oxydes polymorphes), renseigne sur l'ordre des carbones (bandes D et G), le nombre de couches d'un matériau 2D, les contraintes et le dopage. La mesure se fait le plus souvent sous microscope, sur un spot de l'ordre du micromètre, ce qui la rend locale et sensible à l'échauffement par le laser.",
+  "perimetre": "Inclus : Raman dispersif sous microscope, Raman à transformée de Fourier (1064 nm), Raman résonant, cartographie Raman, Raman en température. Exclus : diffusion Raman exaltée de surface (SERS) quand elle sert d'essai de détection d'un analyte (à traiter comme essai), photoluminescence enregistrée sur un spectromètre Raman (grille PL), infrarouge (grille FTIR).",
+  "reglages": [
+    {
+      "nom": "instrument_model",
+      "libelle": "Spectromètre (fabricant, modèle), réseau et détecteur",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Le réseau (traits par mm) et la focale fixent la dispersion et la résolution ; le détecteur fixe la réponse spectrale, d'où des intensités relatives différentes d'un appareil à l'autre, que l'ASTM E2911 propose de corriger. Le modèle est presque toujours donné, le réseau rarement.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "excitation_wavelength",
+      "libelle": "Longueur d'onde du laser d'excitation",
+      "unite": "nm",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Dans les carbones, la position de la bande D et le rapport ID/IG dépendent de l'énergie du laser (le rapport varie en E_L^−4 pour un même taux de défauts selon Cançado et coll.) ; dans les semi-conducteurs, une excitation proche de la bande interdite rend la diffusion résonante et change les intensités relatives et l'échauffement. Une excitation visible sur un matériau luminescent peut noyer le spectre dans la fluorescence. Donnée dans 7 mesures v2 sur 9.",
+      "sources": [
+        "R2",
+        "R3",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "laser_power",
+      "libelle": "Puissance du laser sur l'échantillon (après filtres) et densité de puissance",
+      "unite": "mW",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les poudres nanométriques et les oxydes conduisent mal la chaleur : un spot de 1 µm et quelques mW peuvent les échauffer de plusieurs centaines de degrés. Alim et coll. attribuent à l'échauffement local, et non au confinement des phonons, des glissements jusqu'à 14 cm−1 vers le rouge sur des nanocristaux de ZnO ; l'échauffement peut aussi transformer une phase (anatase en rutile, oxydation d'un sulfure). Les auteurs de référence sur le graphène travaillent sous 1 mW pour l'éviter. La puissance n'est donnée que dans 3 mesures v2 sur 9.",
+      "sources": [
+        "R7",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "objective_magnification",
+      "libelle": "Objectif (grossissement, ouverture numérique) et taille du spot",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "L'objectif fixe la taille du spot (environ 1 µm avec un ×100) et donc la densité de puissance à puissance égale, ainsi que le volume sondé ; un ×50 longue distance diffuse la puissance sur une aire plus grande. Sans lui, la puissance seule ne permet pas d'estimer l'échauffement. Donné dans 2 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_standard",
+      "libelle": "Étalonnage en nombre d'onde (silicium à 520,7 cm−1, raies de lampe, étalons ASTM E1840)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Les articles interprètent des glissements de quelques cm−1 (contrainte, dopage, taille, substitution) ; sans étalonnage récent de l'axe en nombre d'onde, une dérive de l'appareil de la même ampleur est indiscernable de l'effet. ASTM E1840 fournit des déplacements de référence de composés purs, utiles quand la longueur d'onde exacte du laser est incertaine. Presque jamais rapporté.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "intensity_axis_correction",
+      "libelle": "Correction de la réponse spectrale en intensité (étalons NIST SRM 224x, lampe étalonnée)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La transmission de l'optique et l'efficacité du détecteur varient avec la longueur d'onde : deux appareils donnent des rapports d'intensités différents pour le même échantillon. ASTM E2911 décrit la correction avec les verres fluorescents du NIST. Elle compte quand on compare des rapports de bandes éloignées (ID/IG et I2D/IG) entre laboratoires.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "spectral_resolution",
+      "libelle": "Résolution spectrale (réseau, fente)",
+      "unite": "cm⁻¹",
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Une résolution de 1 à 4 cm−1 suffit pour la plupart des bandes de solides ; une résolution plus grossière élargit les bandes fines, ce qui fausse les largeurs à mi-hauteur utilisées comme indicateurs d'ordre ou de taille, et empêche de séparer D' de G dans les carbones.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wavenumber_range",
+      "libelle": "Plage de déplacement Raman enregistrée",
+      "unite": "cm⁻¹",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les modes de réseau des oxydes et des chalcogénures sont souvent sous 200 cm−1, accessibles seulement avec des filtres de réjection adaptés ; la bande 2D des carbones (vers 2700 cm−1), indispensable pour compter les couches, est hors d'une fenêtre centrée sur 1000–1800 cm−1. La plage dit ce que l'absence d'une bande signifie.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "exposure_time",
+      "libelle": "Temps d'acquisition par spectre",
+      "unite": "s",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le temps d'exposition fixe le signal recueilli, mais aussi la dose reçue : un matériau photosensible ou fragile (MOF, polymère, oxyde de graphène) peut évoluer pendant l'acquisition. Il est donné dans 3 mesures v2 (hors grille).",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "number_of_scans",
+      "libelle": "Nombre d'accumulations par spectre",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'accumulation améliore le rapport signal sur bruit et permet de supprimer les rayons cosmiques par comparaison des acquisitions ; elle multiplie aussi la dose. Avec le temps d'exposition, elle conditionne la détection des bandes faibles (D' et D3 dans les carbones, phases minoritaires).",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre de points ou de zones mesurés (cartographie)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le spot de 1 µm ne voit qu'une infime partie d'une poudre ou d'un film : un rapport ID/IG ou une phase minoritaire varie d'un point à l'autre. Un spectre unique présenté comme représentatif ne dit rien de la dispersion ; la moyenne et l'écart-type sur plusieurs points, ou une carte, le disent. Rarement donné.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation (poudre pressée, dépôt sur lame ou substrat, film transféré, encapsulation)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Le substrat (Si/SiO2, verre, métal) ajoute ses bandes et module les intensités des matériaux 2D par interférences ; une poudre compactée évacue mieux la chaleur qu'une poudre lâche. Pour les matériaux sensibles à l'air, l'encapsulation évite l'oxydation photo-induite.",
+      "sources": [
+        "R3",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure (ambiante ou platine chauffante/refroidie)",
+      "unite": "K",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les positions et largeurs des bandes varient avec la température (anharmonicité) ; une mesure en température sert aussi à étalonner l'échauffement par le laser. Le rapport anti-Stokes/Stokes donne la température locale réelle, souvent plus élevée que la consigne.",
+      "sources": [
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "spectral_processing",
+      "libelle": "Traitements (soustraction du fond de fluorescence, suppression des rayons cosmiques, normalisation)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Le fond de fluorescence, souvent important pour les carbones dopés et les matériaux organiques, se soustrait par un polynôme ou une ligne de base dont le choix change les aires et les rapports de bandes. La normalisation (sur G, sur la bande la plus forte) conditionne les comparaisons d'intensité entre échantillons.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Décomposition des bandes (nombre de bandes, formes lorentzienne, gaussienne ou BWF, hauteurs ou aires)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le rapport ID/IG peut être un rapport de hauteurs ou d'aires, et la région 1000–1700 cm−1 des carbones désordonnés se décompose en deux à cinq bandes selon les auteurs ; ces choix changent nettement la valeur, si bien que deux rapports publiés ne se comparent qu'à méthode égale. Ferrari et Robertson définissent les paramètres à extraire (positions, largeurs, rapport d'intensité) et leur lien avec la structure. L'ajustement est rarement décrit.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "déconvolution ou rapport d'intensités (ID/IG…) rapporté"
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "raman_band",
+      "libelle": "Bande Raman (position, attribution)",
+      "unite": "cm−1",
+      "comment": "Position du maximum ou du centre ajusté, rapportée à l'axe étalonné ; attribution par comparaison aux spectres de référence de la phase. Hypothèses : axe étalonné, pas de glissement par échauffement laser (contrôle à plusieurs puissances), pas de contrainte du substrat.",
+      "sources": [
+        "R5",
+        "R7"
+      ]
+    },
+    {
+      "nom": "raman_ID_IG",
+      "libelle": "Rapport d'intensité des bandes D et G des carbones",
+      "unite": null,
+      "comment": "Rapport des hauteurs ou des aires des bandes D (vers 1350 cm−1) et G (vers 1580–1600 cm−1) après décomposition. Pour un graphite nanocristallin, la taille de cristallite La se tire d'une relation empirique inversement proportionnelle au rapport, à une constante qui dépend de la longueur d'onde ; pour le graphène, la distance entre défauts LD dépend aussi de E_L (Cançado et coll. 2011). Dans les carbones très désordonnés, la relation s'inverse (trajectoire d'amorphisation de Ferrari et Robertson) : un même rapport correspond à deux niveaux de désordre.",
+      "sources": [
+        "R1",
+        "R3",
+        "R4"
+      ]
+    },
+    {
+      "nom": "FWHM",
+      "libelle": "Largeur à mi-hauteur d'une bande Raman",
+      "unite": "cm−1",
+      "comment": "Largeur de la composante ajustée, élargie par la résolution de l'appareil. Elle sert d'indicateur de désordre (largeur de G) ou de taille (confinement) ; un élargissement symétrique peut venir de l'échauffement, un élargissement asymétrique du confinement ou du couplage électron-phonon.",
+      "sources": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "nom": "phase",
+      "libelle": "Phase identifiée par son empreinte Raman",
+      "unite": null,
+      "comment": "Présence des bandes caractéristiques d'un polymorphe (anatase, rutile ; phases de MoS2 ; carbonates) comparées à des spectres de référence. Locale (spot de 1 µm) et sensible aux phases mal cristallisées que la diffraction ne voit pas ; l'échauffement laser peut créer la phase observée.",
+      "sources": [
+        "R7",
+        "R4"
+      ]
+    },
+    {
+      "nom": "crystallinity",
+      "libelle": "Degré d'ordre ou de cristallinité tiré du Raman",
+      "unite": null,
+      "comment": "Qualitatif ou semi-quantitatif : largeur et position de G, rapport ID/IG, présence de la bande 2D pour les carbones. Hypothèse d'un modèle d'ordre adapté au régime (nanocristallin ou amorphe) selon Ferrari et Robertson.",
+      "sources": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "nom": "thickness_layers",
+      "libelle": "Nombre de couches d'un matériau 2D",
+      "unite": "couches",
+      "comment": "Forme et largeur de la bande 2D, rapport I2D/IG pour le graphène ; écart entre deux modes pour les dichalcogénures. Hypothèses : même longueur d'onde que l'étalonnage, effet du substrat et du dopage contrôlé ; Pimenta et coll. résument l'identification monocouche/multicouche.",
+      "sources": [
+        "R4"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Ferrari A. C., Robertson J., Interpretation of Raman spectra of disordered and amorphous carbon, Physical Review B 61 (2000) 14095–14107.",
+      "doi": "10.1103/PhysRevB.61.14095",
+      "url": "https://link.aps.org/doi/10.1103/PhysRevB.61.14095",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Modèle en trois étapes reliant positions, intensités et largeurs des bandes D et G à l'ordre des carbones ; référence de l'interprétation de ID/IG."
+    },
+    {
+      "id": "R2",
+      "type": "article_effet",
+      "citation": "Ferrari A. C., Robertson J., Resonant Raman spectroscopy of disordered, amorphous, and diamondlike carbon, Physical Review B 64 (2001) 075414.",
+      "doi": "10.1103/PhysRevB.64.075414",
+      "url": "https://www-g.eng.cam.ac.uk/nms/publications/pdf/Ferrari_PRB2001.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Dispersion des bandes avec la longueur d'onde d'excitation (785 à 229 nm) : montre que position de D et rapport ID/IG dépendent du laser."
+    },
+    {
+      "id": "R3",
+      "type": "article_effet",
+      "citation": "Cançado L. G., Jorio A., Martins Ferreira E. H., Stavale F., Achete C. A., Capaz R. B., Moutinho M. V. O., Lombardo A., Kulmala T. S., Ferrari A. C., Quantifying defects in graphene via Raman spectroscopy at different excitation energies, Nano Letters 11 (2011) 3190–3196.",
+      "doi": "10.1021/nl201432g",
+      "url": "https://www-g.eng.cam.ac.uk/nms/publications/pdf/cancado_2011_NL.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Relation entre ID/IG, densité de défauts et énergie du laser ; mesures à environ 1 mW pour éviter l'échauffement, spot d'environ 1 µm avec un ×100."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Pimenta M. A., Dresselhaus G., Dresselhaus M. S., Cançado L. G., Jorio A., Saito R., Studying disorder in graphite-based systems by Raman spectroscopy, Physical Chemistry Chemical Physics 9 (2007) 1276–1291.",
+      "doi": "10.1039/b613962k",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17347700",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des bandes D, D' et G' (2D), de la relation empirique entre taille de cristallite et rapport d'intensité, et de l'identification monocouche/multicouche. Pas de handbook Raman en accès libre trouvé pour les matériaux en général."
+    },
+    {
+      "id": "R5",
+      "type": "norme",
+      "citation": "ASTM E1840-96(2022), Standard Guide for Raman Shift Standards for Spectrometer Calibration, ASTM International, 2022.",
+      "doi": "10.1520/E1840-96R22",
+      "url": "https://store.astm.org/e1840-96r22.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Déplacements Raman de référence de composés purs (moyennes de sept laboratoires) pour étalonner l'axe en nombre d'onde."
+    },
+    {
+      "id": "R6",
+      "type": "norme",
+      "citation": "ASTM E2911-23, Standard Guide for Relative Intensity Correction of Raman Spectrometers, ASTM International, 2023.",
+      "doi": null,
+      "url": "https://store.astm.org/e2911-23.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Correction de la réponse spectrale en intensité avec les étalons NIST SRM 2241 à 2246 ou une source étalonnée, et validation de la correction."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Alim K. A., Fonoberov V. A., Shamsa M., Balandin A. A., Micro-Raman investigation of optical phonons in ZnO nanocrystals, Journal of Applied Physics 97 (2005) 124313.",
+      "doi": "10.1063/1.1944222",
+      "url": "https://www.osti.gov/biblio/20711770",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre qu'un laser UV même peu puissant échauffe fortement des nanocristaux de ZnO (glissements jusqu'à 14 cm−1) et que ces glissements ne viennent pas du confinement ; l'excitation non résonante n'échauffe pas notablement."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -159,7 +159,7 @@
     "morphology": "film on n-GaN"
    },
    "method": "DC reactive sputtering of TiN on n-GaN, N2/Ar 3:15 sccm",
-   "quote": "we deposited TiN films on Si-doped n-GaN (3 × 1017 cm−3 dopant density, 1-μm thick) using different N2/Ar sputtering gas ratios",
+   "quote": "we deposited TiN films on Si-doped n-GaN (3 × 10^17 cm−3 dopant density, 1-μm thick) using different N2/Ar sputtering gas ratios",
    "scale": null,
    "yield": null,
    "not_stated": [
@@ -171,7 +171,7 @@
      "name": "Si-doped n-GaN",
      "formula": "GaN",
      "role": "substrate",
-     "quote": "we deposited TiN films on Si-doped n-GaN (3 × 1017 cm−3 dopant density, 1-μm thick) using different N2/Ar sputtering gas ratios"
+     "quote": "we deposited TiN films on Si-doped n-GaN (3 × 10^17 cm−3 dopant density, 1-μm thick) using different N2/Ar sputtering gas ratios"
     },
     {
      "name": "Ti/Al/Ti/Au multilayer",
@@ -415,12 +415,12 @@
     {
      "property": "rectification_serie",
      "value_text": "good rectification characteristics",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     },
     {
      "property": "reverse_leakage_current_serie",
      "value_text": "approximately 10−5 A",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     }
    ],
    "missing_fields": [
@@ -533,12 +533,12 @@
     {
      "property": "rectification_serie",
      "value_text": "good rectification characteristics",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     },
     {
      "property": "reverse_leakage_current_serie",
      "value_text": "approximately 10−5 A",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     }
    ]
   },
@@ -603,12 +603,12 @@
     {
      "property": "rectification_serie",
      "value_text": "good rectification characteristics",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     },
     {
      "property": "reverse_leakage_current_serie",
      "value_text": "approximately 10−5 A",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     }
    ]
   },
@@ -666,12 +666,12 @@
     {
      "property": "rectification_serie",
      "value_text": "good rectification characteristics",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     },
     {
      "property": "reverse_leakage_current_serie",
      "value_text": "approximately 10−5 A",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     }
    ]
   },
@@ -736,12 +736,12 @@
     {
      "property": "rectification_serie",
      "value_text": "good rectification characteristics",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     },
     {
      "property": "reverse_leakage_current_serie",
      "value_text": "approximately 10−5 A",
-     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10−5 A"
+     "quote": "The I-V curves of the other TiN contact samples are comparable to each other, showing good rectification characteristics and a reverse leakage current of approximately 10^−5 A"
     }
    ]
   },
@@ -1681,7 +1681,7 @@
    "type": "tendance_observee",
    "route": "HFET_800C_10min",
    "text": "Un recuit prolongé de la grille TiN/W/Au à 800 °C augmente la résistance de feuille de la grille (d'environ 0,47 à 0,67 Ω/□ à 10 min ; la durée correspondant à 0,47 n'est pas précisée) et le courant de fuite inverse de grille (d'environ 10−5 à 10−4 A).",
-   "quote": "However, as shown in Figure 4b, the gate reverse leakage current increased from approximately 10−5 to approximately 10−4 A with prolong annealing."
+   "quote": "However, as shown in Figure 4b, the gate reverse leakage current increased from approximately 10^−5 to approximately 10^−4 A with prolong annealing."
   },
   {
    "type": "conclusion_auteurs",

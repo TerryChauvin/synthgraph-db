@@ -1,0 +1,202 @@
+{
+  "nom": "rheometry",
+  "nom_fr": "Rhéométrie rotative et oscillatoire (viscosité, modules viscoélastiques, seuil d'écoulement)",
+  "famille": "Propriétés d'écoulement des dispersions, gels et pâtes",
+  "definition": "Un rhéomètre impose une vitesse de cisaillement (ou une contrainte) à l'échantillon placé dans une géométrie connue (cône-plan, plan-plan, cylindres coaxiaux) et mesure le couple (ou la vitesse). En écoulement continu, on obtient la viscosité en fonction de la vitesse de cisaillement ; en oscillation, les modules de conservation G′ et de perte G″ en fonction de l'amplitude et de la fréquence, d'où le domaine viscoélastique linéaire, le caractère gel ou liquide et le seuil d'écoulement. Les mesures sont sensibles au glissement aux parois, à l'évaporation, à l'histoire de cisaillement et aux limites de couple et d'inertie de l'appareil.",
+  "perimetre": "Inclus : courbes d'écoulement, balayages en amplitude et en fréquence, fluage et recouvrance, thixotropie, suivi de gélification en temps ou en température, encres d'impression, suspensions de nanofeuillets, hydrogels. Exclus : les essais mécaniques sur solides (mechanical_test), la viscosité capillaire d'une solution de polymère pour la masse molaire (chromatography_ms ou mesure dédiée).",
+  "reglages": [
+    {
+      "nom": "rheology_test_mode",
+      "libelle": "Type d'essai (écoulement continu, balayage d'amplitude, balayage de fréquence, fluage, rampe de température, thixotropie)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Chaque essai donne une grandeur différente : la viscosité d'écoulement continu et la viscosité complexe d'oscillation ne coïncident que pour certains fluides (règle de Cox-Merz) ; un module G′ n'a de sens que dans le domaine linéaire repéré par un balayage d'amplitude.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "specimen_geometry",
+      "libelle": "Géométrie de mesure (cône-plan : diamètre, angle ; plan-plan : diamètre, entrefer ; Couette) et état de surface",
+      "unite": "mm",
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La géométrie fixe le champ de cisaillement (homogène en cône-plan, variable en plan-plan) et le volume ; un entrefer trop faible devant la taille des particules ou des agrégats fausse la mesure, et des surfaces lisses favorisent le glissement aux parois des suspensions et des gels. Citée dans la mesure v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "scan_range",
+      "libelle": "Domaine balayé (vitesses de cisaillement, fréquences, amplitudes) et nombre de points",
+      "unite": "s⁻¹ ; rad/s",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Aux faibles vitesses, le couple mesuré peut tomber sous la résolution de l'appareil et créer un faux rhéofluidifiant ; aux fortes vitesses, inertie, instabilités et éjection de l'échantillon créent un faux rhéoépaississant (Ewoldt et al.). Le domaine doit rester dans les limites de l'appareil. Cité dans la mesure v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "strain_amplitude",
+      "libelle": "Amplitude de déformation ou de contrainte des essais oscillatoires et domaine linéaire repéré",
+      "unite": "%",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Au-delà du domaine viscoélastique linéaire, G′ et G″ dépendent de l'amplitude et la structure du gel est détruite ; le balayage en fréquence doit se faire à une amplitude choisie dans ce domaine.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "mesure oscillatoire"
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure et régulation (Peltier, bain)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La viscosité des liquides baisse de quelques pour-cent par degré ; la gélification thermosensible (gélatine, poloxamères) se produit sur quelques degrés. Citée dans la mesure v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass_concentration",
+      "libelle": "Concentration ou fraction volumique de l'échantillon (et milieu)",
+      "unite": "% massique",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La viscosité d'une suspension croît très fortement à l'approche de la fraction d'empilement ; celle d'une dispersion de nanofeuillets dépend aussi de leur taille et de leur exfoliation. Citée dans la mesure v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "preshear_protocol",
+      "libelle": "Mise en place et histoire de cisaillement (précisaillement, temps de repos, chargement)",
+      "unite": "s",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "Les matériaux thixotropes gardent la mémoire du chargement ; un précisaillement suivi d'un repos fixé efface cette histoire et rend les essais répétables.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "evaporation_control",
+      "libelle": "Limitation de l'évaporation (piège à solvant, huile de garde, couvercle)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'évaporation au bord de la géométrie forme une peau qui augmente le couple et fausse G′ dans le temps, surtout en plan-plan et pour les essais longs ; Ewoldt et al. la classent parmi les artefacts courants.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "equilibration_interval",
+      "libelle": "Durée de mesure par point (temps d'intégration, critère de régime stationnaire)",
+      "unite": "s",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "En écoulement, un point lu avant le régime stationnaire sous-estime ou surestime la viscosité d'un fluide structuré ; à basse fréquence, plusieurs cycles sont nécessaires.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_model",
+      "libelle": "Rhéomètre (type à contrainte ou à déformation imposée, couple minimal, inertie)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Les limites basses de couple et l'inertie de l'appareil définissent la fenêtre de mesure valable ; Ewoldt et al. proposent de tracer ces limites sur les courbes pour repérer les données hors fenêtre.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Modèle ajusté (loi de puissance, Herschel-Bulkley, Cross, Carreau) et domaine d'ajustement",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Indice d'écoulement, consistance et seuil d'écoulement dépendent du modèle et du domaine ; un seuil tiré d'un ajustement Herschel-Bulkley et un seuil tiré du croisement G′ = G″ ne sont pas la même grandeur.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "viscosity",
+      "libelle": "Viscosité (à vitesse de cisaillement donnée, à cisaillement nul)",
+      "unite": "Pa·s",
+      "comment": "η = τ/γ̇ au régime stationnaire ; viscosité à cisaillement nul par extrapolation d'un modèle (Cross, Carreau).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "viscoelastic_modulus",
+      "libelle": "Modules de conservation G′ et de perte G″ (et tan δ)",
+      "unite": "Pa",
+      "comment": "Réponse en oscillation dans le domaine linéaire, à fréquence et amplitude déclarées ; gel si G′ > G″ et peu dépendant de la fréquence.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "yield_stress",
+      "libelle": "Seuil d'écoulement",
+      "unite": "Pa",
+      "comment": "Ajustement Herschel-Bulkley de la courbe d'écoulement, fin du domaine linéaire ou croisement G′ = G″ en balayage d'amplitude ; préciser la méthode.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Mezger T. G., The Rheology Handbook: for users of rotational and oscillatory rheometers, 5e édition, Vincentz Network, 2020.",
+      "doi": "10.1515/9783748603702",
+      "url": "https://oeaw.ac.at/resources/Record/9783748603702",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Manuel de référence des essais rotatifs et oscillatoires : géométries de mesure, balayages en amplitude et en fréquence, domaine viscoélastique linéaire, fluage et relaxation, guide de choix des essais."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Ewoldt R. H., Johnston M. T., Caretta L. M., Experimental challenges of shear rheology: how to avoid bad data, in Spagnolie S. (dir.), Complex Fluids in Biological Systems, Springer, 2015.",
+      "doi": "10.1007/978-1-4939-2065-5_6",
+      "url": "https://ewoldt.mechanical.illinois.edu/files/2025/08/Ewoldt-PREPRINT-Springer-Chapter-Experimental-rheology-challenges-2014-07-25ErrataMarked-vB.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Montre comment la résolution de l'appareil à faible vitesse et les écoulements non idéaux à forte vitesse font apparaître à tort un comportement rhéofluidifiant ou rhéoépaississant ; limites de couple, d'inertie, de glissement et d'évaporation."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

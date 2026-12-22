@@ -288,7 +288,7 @@
     {
      "property": "dark_toxicity_on_S_aureus_in_vitro",
      "value_text": "the C-DOTS by themselves decreased the bacterial population in 102 CFU/mL",
-     "quote": "The group “0 J/cm2” corresponds to the bacteria + C-DOTS system, where it was observed that the C-DOTS by themselves decreased the bacterial population in 102 CFU/mL."
+     "quote": "The group “0 J/cm2” corresponds to the bacteria + C-DOTS system, where it was observed that the C-DOTS by themselves decreased the bacterial population in 10^2 CFU/mL."
     },
     {
      "property": "dose_parameter_reduction_on_doubling_concentration",
@@ -298,12 +298,12 @@
     {
      "property": "in_vivo_S_aureus_load_day7_aPDT_group",
      "value_text": "in the order of 102 CFU/mL, resulting in a reduction of 104 log CFU/mL",
-     "quote": "whereas the C-DOTS + light group showed in the order of 102 CFU/mL, resulting in a reduction of 104 log CFU/mL"
+     "quote": "whereas the C-DOTS + light group showed in the order of 10^2 CFU/mL, resulting in a reduction of 10^4 log CFU/mL"
     },
     {
      "property": "in_vivo_S_aureus_load_day7_control_groups",
      "value_text": "1 × 106 CFU/mL",
-     "quote": "The control groups (no treatment, light, and C-DOTS) showed 1 × 106 CFU/mL"
+     "quote": "The control groups (no treatment, light, and C-DOTS) showed 1 × 10^6 CFU/mL"
     },
     {
      "property": "in_vivo_wound_healing_day7_aPDT_group",

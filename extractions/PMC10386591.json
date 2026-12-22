@@ -1038,35 +1038,35 @@
     },
     {
      "property": "NBB_removal_pH3_irradiation_90min",
-     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
+     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10^−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
      "value_num": 28,
      "unit": "%",
      "from_figure": "Fig. 7"
     },
     {
      "property": "NBB_removal_pH5_irradiation_90min",
-     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
+     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10^−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
      "value_num": 47,
      "unit": "%",
      "from_figure": "Fig. 7"
     },
     {
      "property": "NBB_removal_pH7_irradiation_90min",
-     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
+     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10^−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
      "value_num": 89,
      "unit": "%",
      "from_figure": "Fig. 7"
     },
     {
      "property": "NBB_removal_pH9_irradiation_90min",
-     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
+     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10^−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
      "value_num": 61,
      "unit": "%",
      "from_figure": "Fig. 7"
     },
     {
      "property": "NBB_removal_pH11_irradiation_90min",
-     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
+     "quote": "Figure 7 Effect of initial pH on the degradation of NBB using solar light/rGO-ZnS nanoparticles: [NBB] = 2 × 10^−4 mol/L, rGO-ZnS nanoparticles = 2 g/L, airflow rate = 8.1 mL s−1, irradiation time = 90 min, Isolar = 1250 × 100 ± 100 lux.",
      "value_num": 59,
      "unit": "%",
      "from_figure": "Fig. 7"
@@ -1103,13 +1103,13 @@
     },
     {
      "property": "NBB_degradation_initial_concentration_1e-4_mol_per_L",
-     "quote": "Degradation is reduced from 95.1% to 42.8% as dye concentration rises from 1 to 4 × 10−4 mol/L.",
+     "quote": "Degradation is reduced from 95.1% to 42.8% as dye concentration rises from 1 to 4 × 10^−4 mol/L.",
      "value_num": 95.1,
      "unit": "%"
     },
     {
      "property": "NBB_degradation_initial_concentration_4e-4_mol_per_L",
-     "quote": "Degradation is reduced from 95.1% to 42.8% as dye concentration rises from 1 to 4 × 10−4 mol/L.",
+     "quote": "Degradation is reduced from 95.1% to 42.8% as dye concentration rises from 1 to 4 × 10^−4 mol/L.",
      "value_num": 42.8,
      "unit": "%"
     },
@@ -1163,12 +1163,12 @@
     },
     {
      "property": "Langmuir_Hinshelwood_K1",
-     "quote": "For deterioration, K1 and K2 are determined to have values of 1.318 × 103 M−1 and 2.120 × 10−5 Mm−1, respectively.",
+     "quote": "For deterioration, K1 and K2 are determined to have values of 1.318 × 10^3 M−1 and 2.120 × 10^−5 Mm−1, respectively.",
      "value_text": "1.318 × 103 M−1"
     },
     {
      "property": "Langmuir_Hinshelwood_K2",
-     "quote": "For deterioration, K1 and K2 are determined to have values of 1.318 × 103 M−1 and 2.120 × 10−5 Mm−1, respectively.",
+     "quote": "For deterioration, K1 and K2 are determined to have values of 1.318 × 10^3 M−1 and 2.120 × 10^−5 Mm−1, respectively.",
      "value_text": "2.120 × 10−5 Mm−1"
     },
     {
@@ -1656,7 +1656,7 @@
    "type": "tendance_observee",
    "route": "rGO-ZnS-13.3",
    "text": "Conditions des essais avec pièges à radicaux (Table 1) : NBB 2 × 10−4 mol/L, catalyseur 2 g/L, pH 9 (voir doute sur le pH), 90 min d'irradiation, 5 mmol de piège ; la dégradation passe de 88,7 % sans piège à 63,5 % (alcool isopropylique), 52,1 % (éthanol) et 38,2 % (benzoquinone).",
-   "quote": "Table 1 — [NBB] = 2 × 10−4 mol/L, Catalyst suspended = 2 g/L, pH = 9, irradiation time = 90 min, [scavengers] = 5 mmol."
+   "quote": "Table 1 — [NBB] = 2 × 10^−4 mol/L, Catalyst suspended = 2 g/L, pH = 9, irradiation time = 90 min, [scavengers] = 5 mmol."
   },
   {
    "type": "tendance_observee",

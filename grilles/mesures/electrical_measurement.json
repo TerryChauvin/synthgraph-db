@@ -1,0 +1,225 @@
+{
+  "nom": "electrical_measurement",
+  "nom_fr": "Mesures électriques en courant continu : résistance de couche, résistivité, conductivité, effet Hall",
+  "famille": "Électricité du solide",
+  "definition": "On fait passer un courant connu dans un film, une pastille ou un échantillon massif et l'on mesure une tension entre des contacts. La méthode à quatre pointes alignées et la méthode de van der Pauw éliminent les résistances de contact et donnent la résistance de couche, convertie en résistivité par l'épaisseur ; des facteurs de correction tiennent compte de la taille finie de l'échantillon. Sous champ magnétique, la tension de Hall donne le type, la concentration et la mobilité des porteurs. Les résultats dépendent de la géométrie, de la qualité des contacts, de l'épaisseur utilisée, de la température et de l'atmosphère.",
+  "perimetre": "Inclus : mesures à deux ou quatre pointes, van der Pauw, effet Hall, conductivité en fonction de la température, mesures sur pastilles pressées et films ; mesures I-V d'un échantillon sans dispositif. Exclus : l'impédance alternative (impedance_spectroscopy), les mesures en cellule électrochimique (electrochemistry), les caractéristiques d'un dispositif fini (transistor, photodétecteur, cellule : device_test), la résistance de couche par méthode sans contact (micro-onde, térahertz), signalée comme alternative par Naftaly et al.",
+  "reglages": [
+    {
+      "nom": "probe_configuration",
+      "libelle": "Méthode (deux pointes, quatre pointes alignées, van der Pauw, barre de Hall, mesure sans contact)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La mesure à deux pointes inclut les résistances de contact et de fils, qui peuvent dominer pour un échantillon conducteur ; les méthodes à quatre contacts les éliminent. La méthode fixe aussi les facteurs de correction applicables. Citée dans la mesure v2.",
+      "sources": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "specimen_geometry",
+      "libelle": "Géométrie de l'échantillon (forme, dimensions latérales) et position des contacts",
+      "unite": "mm",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La résistance de couche d'un échantillon fini se calcule avec un facteur de correction qui dépend du rapport entre l'espacement des pointes et les dimensions de l'échantillon (Smits) ; la méthode de van der Pauw exige des contacts petits, en périphérie, sur un échantillon sans trou.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "probe_spacing",
+      "libelle": "Espacement des pointes et rayon de leurs extrémités",
+      "unite": "mm",
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "La relation ρs = (π/ln 2)·V/I ne vaut que pour un film mince infini ; dès que l'épaisseur ou la taille de l'échantillon n'est pas grande devant l'espacement, un facteur de correction fondé sur cet espacement est nécessaire.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "thickness_used",
+      "libelle": "Épaisseur utilisée pour passer de la résistance de couche à la résistivité, et sa méthode de mesure (profilomètre, coupe MEB, micromètre)",
+      "unite": "nm",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "ρ = Rs·t : une épaisseur mal mesurée (rugosité, porosité du film) se reporte entièrement sur la conductivité ; sur une pastille pressée, la porosité abaisse la conductivité apparente. Citée dans la mesure v2.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "electrode_contacts",
+      "libelle": "Contacts : nature (Au, Ag, In, pâte d'argent), dépôt, caractère ohmique vérifié (I-V linéaire)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Un contact redresseur (barrière de Schottky) rend la tension non proportionnelle au courant et fausse la résistivité, surtout sur les semi-conducteurs peu dopés ; on vérifie la linéarité I-V dans les deux sens de courant avant la mesure.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "source_current",
+      "libelle": "Courant injecté (ou tension appliquée) et inversion de polarité",
+      "unite": "A",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Un courant trop fort échauffe l'échantillon et change sa résistance ; l'inversion de polarité élimine les tensions thermoélectriques. Le courant conditionne aussi le rapport signal/bruit pour les échantillons très résistifs.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "geometric_correction_factor",
+      "libelle": "Facteurs de correction appliqués (taille finie, épaisseur, position) et leur source",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Smits a tabulé les facteurs pour des échantillons rectangulaires et circulaires ; leur omission peut surestimer la résistance de couche de plusieurs dizaines de pour-cent sur un petit échantillon. Il faut dire lequel est appliqué.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure (et programme si σ(T))",
+      "unite": "K",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La conductivité d'un semi-conducteur ou d'un conducteur ionique dépend exponentiellement de la température ; celle d'un métal varie linéairement. Une valeur sans température n'est pas comparable. Citée dans la mesure v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère et humidité de mesure (air, vide, gaz inerte)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les oxydes semi-conducteurs, les polymères conducteurs et les matériaux carbonés échangent de l'oxygène ou de l'eau avec l'air, ce qui change leur conductivité de surface ; c'est le principe même des capteurs de gaz.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "magnetic_field",
+      "libelle": "Effet Hall : champ magnétique appliqué et inversion de champ",
+      "unite": "T",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La tension de Hall est proportionnelle au champ ; l'inversion du champ et du courant élimine la tension de désalignement des contacts. Sans le champ, la concentration et la mobilité ne se calculent pas.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": false,
+      "applicable_if": "mesure d'effet Hall"
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation : pressage d'une pastille (pression, densité relative), film (substrat, recuit), nettoyage",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "La conductivité d'une pastille pressée de poudre est dominée par les contacts entre grains et augmente avec la pression de pressage ; celle d'un film dépend du substrat et du recuit. Ces informations sont nécessaires pour comparer des valeurs.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "resistivity",
+      "libelle": "Résistance de couche ou résistivité",
+      "unite": "Ω/□ ; Ω·cm",
+      "comment": "Quatre pointes : Rs = (π/ln 2)·(V/I)·F avec le facteur de correction F ; van der Pauw : exp(−πRA/Rs) + exp(−πRB/Rs) = 1 ; ρ = Rs·t.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "conductivity",
+      "libelle": "Conductivité électrique",
+      "unite": "S/cm",
+      "comment": "σ = 1/ρ ; sur une pastille poreuse, conductivité apparente non corrigée de la porosité sauf mention.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "carrier_transport",
+      "libelle": "Type, concentration et mobilité des porteurs (effet Hall)",
+      "unite": "cm⁻³ ; cm²/(V·s)",
+      "comment": "Coefficient de Hall RH = VH·t/(I·B), n = 1/(e·RH) (un seul type de porteur), mobilité µ = σ·|RH| ; le signe de RH donne le type.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "activation_energy",
+      "libelle": "Énergie d'activation de la conduction",
+      "unite": "eV",
+      "comment": "Pente de ln σ en fonction de 1/T sur un domaine sans transition.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "Smits F. M., Measurement of sheet resistivities with the four-point probe, Bell System Technical Journal 37 (1958) 711–718.",
+      "doi": "10.1002/j.1538-7305.1958.tb03883.x",
+      "url": "https://www.nokia.com/bell-labs/publications-and-media/publications/measurement-of-sheet-resistivities-with-the-four-point-probe",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Facteurs de correction géométrique de la sonde à quatre pointes pour des échantillons rectangulaires et circulaires de taille finie."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "van der Pauw L. J., A method of measuring specific resistivity and Hall effect of discs of arbitrary shape, Philips Research Reports 13 (1958) 1–9.",
+      "doi": null,
+      "url": null,
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Méthode de van der Pauw : résistivité et effet Hall d'un échantillon plat de forme quelconque à partir de deux résistances, à condition que l'épaisseur soit uniforme et petite devant les dimensions latérales et que les contacts soient petits et en périphérie."
+    },
+    {
+      "id": "R3",
+      "type": "article_effet",
+      "citation": "Naftaly M. et al., Sheet resistance measurements of conductive thin films: a comparison of techniques, Electronics 10 (2021) 960.",
+      "doi": "10.3390/electronics10080960",
+      "url": "https://www.mdpi.com/2079-9292/10/8/960",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Compare sonde à quatre pointes, résonateur micro-onde et spectroscopie térahertz sur les mêmes films minces : les résistances de couche concordent quand chaque méthode est bien appliquée."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

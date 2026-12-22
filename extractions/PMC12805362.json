@@ -470,7 +470,7 @@
      "property": "average_Li_diffusion_coefficient_GITT",
      "value_num": 5.38e-11,
      "unit": "cm2 s−1",
-     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10−11 and 6.12 × 10−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
+     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10^−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10^−11 and 6.12 × 10^−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
     },
     {
      "property": "discharge_capacity_at_0.1C",
@@ -503,38 +503,38 @@
     {
      "property": "S_oxidation_CV",
      "value_num": 0.042,
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "Li_diffusion_coefficient_CV_oxidation",
      "value_text": "1.26 × 10−11",
      "unit": "cm2 s−1",
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "S_reduction_CV",
      "value_num": -0.035,
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "Li_diffusion_coefficient_CV_reduction",
      "value_text": "8.72 × 10−12",
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "b_value_oxidation",
      "value_num": 0.53,
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "b_value_reduction",
      "value_num": 0.53,
-     "quote": "LFP-W | 0.042 | 1.26 × 10−11 | −0.035 | 8.72 × 10−12 | 0.53 | 0.53"
+     "quote": "LFP-W | 0.042 | 1.26 × 10^−11 | −0.035 | 8.72 × 10^−12 | 0.53 | 0.53"
     },
     {
      "property": "EIS_Rs",
      "value_num": 10.24,
-     "quote": "LFP-W | 10.24 | 49.52 | 8.58 × 10−10"
+     "quote": "LFP-W | 10.24 | 49.52 | 8.58 × 10^−10"
     },
     {
      "property": "EIS_Rct",
@@ -545,7 +545,7 @@
     {
      "property": "Li_diffusion_coefficient_EIS",
      "value_text": "8.58 × 10−10",
-     "quote": "LFP-W | 10.24 | 49.52 | 8.58 × 10−10"
+     "quote": "LFP-W | 10.24 | 49.52 | 8.58 × 10^−10"
     },
     {
      "property": "anodic_peak_potential_CV_vs_Li",
@@ -759,7 +759,7 @@
      "property": "average_Li_diffusion_coefficient_GITT",
      "value_num": 6.12e-11,
      "unit": "cm2 s−1",
-     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10−11 and 6.12 × 10−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
+     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10^−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10^−11 and 6.12 × 10^−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
     },
     {
      "property": "discharge_capacity_at_0.1C",
@@ -792,37 +792,37 @@
     {
      "property": "S_oxidation_CV",
      "value_num": 0.116,
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "Li_diffusion_coefficient_CV_oxidation",
      "value_text": "9.61 × 10−11",
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "S_reduction_CV",
      "value_num": -0.097,
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "Li_diffusion_coefficient_CV_reduction",
      "value_text": "6.70 × 10−11",
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "b_value_oxidation",
      "value_num": 0.62,
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "b_value_reduction",
      "value_num": 0.64,
-     "quote": "LFP-E | 0.116 | 9.61 × 10−11 | −0.097 | 6.70 × 10−11 | 0.62 | 0.64"
+     "quote": "LFP-E | 0.116 | 9.61 × 10^−11 | −0.097 | 6.70 × 10^−11 | 0.62 | 0.64"
     },
     {
      "property": "EIS_Rs",
      "value_num": 8.77,
-     "quote": "LFP-E | 8.77 | 19.65 | 3.59 × 10−9"
+     "quote": "LFP-E | 8.77 | 19.65 | 3.59 × 10^−9"
     },
     {
      "property": "EIS_Rct",
@@ -833,7 +833,7 @@
     {
      "property": "Li_diffusion_coefficient_EIS",
      "value_text": "3.59 × 10−9",
-     "quote": "LFP-E | 8.77 | 19.65 | 3.59 × 10−9"
+     "quote": "LFP-E | 8.77 | 19.65 | 3.59 × 10^−9"
     },
     {
      "property": "anodic_peak_potential_CV_vs_Li",
@@ -1319,7 +1319,7 @@
      "property": "average_Li_diffusion_coefficient_GITT",
      "value_num": 2.25e-10,
      "unit": "cm2 s−1",
-     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10−11 and 6.12 × 10−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
+     "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10^−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10^−11 and 6.12 × 10^−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
     },
     {
      "property": "capacitive_contribution_0.1_to_0.8_mV_s-1",
@@ -1356,38 +1356,38 @@
     {
      "property": "S_oxidation_CV",
      "value_num": 0.128,
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "Li_diffusion_coefficient_CV_oxidation",
      "value_text": "11.7 × 10−11",
      "unit": "cm2 s−1",
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "S_reduction_CV",
      "value_num": -0.108,
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "Li_diffusion_coefficient_CV_reduction",
      "value_text": "8.30 × 10−11",
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "b_value_oxidation",
      "value_num": 0.7,
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "b_value_reduction",
      "value_num": 0.72,
-     "quote": "LFP-EW | 0.128 | 11.7 × 10−11 | −0.108 | 8.30 × 10−11 | 0.70 | 0.72"
+     "quote": "LFP-EW | 0.128 | 11.7 × 10^−11 | −0.108 | 8.30 × 10^−11 | 0.70 | 0.72"
     },
     {
      "property": "EIS_Rs",
      "value_num": 3.11,
-     "quote": "LFP-EW | 3.11 | 18.37 | 4.00 × 10−9"
+     "quote": "LFP-EW | 3.11 | 18.37 | 4.00 × 10^−9"
     },
     {
      "property": "EIS_Rct",
@@ -1398,7 +1398,7 @@
     {
      "property": "Li_diffusion_coefficient_EIS",
      "value_text": "4.00 × 10−9",
-     "quote": "LFP-EW | 3.11 | 18.37 | 4.00 × 10−9"
+     "quote": "LFP-EW | 3.11 | 18.37 | 4.00 × 10^−9"
     },
     {
      "property": "anodic_peak_potential_CV_vs_Li",
@@ -1801,7 +1801,7 @@
    "type": "tendance_observee",
    "route": null,
    "text": "Les trois méthodes de mesure du coefficient de diffusion du lithium (CV, EIS, GITT) classent les échantillons dans le même ordre, LFP-EW > LFP-E > LFP-W, mais leurs valeurs diffèrent de plus d'un ordre de grandeur selon la méthode (par exemple 11,7 × 10−11 par CV contre 4,00 × 10−9 cm2 s−1 par EIS pour LFP-EW).",
-   "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10−11 and 6.12 × 10−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
+   "quote": "The LFP-EW sample displayed the highest diffusion coefficient with an average value of 2.25 × 10^−10 cm2 s−1 across the whole charging and discharging cycles, while the other two samples demonstrated an approximately similar, but lower average value of 5.38 × 10^−11 and 6.12 × 10^−11 cm2 s−1 for the LFP-W and LFP-E samples, respectively, which agrees with the EIS and CV results."
   },
   {
    "type": "conclusion_auteurs",

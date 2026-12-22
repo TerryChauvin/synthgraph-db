@@ -2446,13 +2446,13 @@
     },
     {
      "property": "carrier_concentration_Mix_all",
-     "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 1018 cm−3, and 0.83 Ω cm.",
+     "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 10^18 cm−3, and 0.83 Ω cm.",
      "value_num": 5.64e+18,
      "unit": "cm−3"
     },
     {
      "property": "resistivity_Mix_all",
-     "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 1018 cm−3, and 0.83 Ω cm.",
+     "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 10^18 cm−3, and 0.83 Ω cm.",
      "value_num": 0.83,
      "unit": "Ω cm"
     }
@@ -2685,7 +2685,7 @@
    "type": "conclusion_auteurs",
    "route": "CdS_mix_all",
    "text": "Les auteurs retiennent le film « tout ensemble » recuit à 250 °C comme le meilleur : porteurs de 5,64 × 1018 cm−3 et résistivité de 0,83 Ω cm.",
-   "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 1018 cm−3, and 0.83 Ω cm."
+   "quote": "(CdS + Ag + MPA + Salvia dye) sample after 250 °C displayed the maximal carrier concentration and the least resistivity with 5.64 × 10^18 cm−3, and 0.83 Ω cm."
   },
   {
    "type": "limite_reproductibilite",

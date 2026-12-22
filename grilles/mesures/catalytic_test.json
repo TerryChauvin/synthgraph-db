@@ -1,0 +1,470 @@
+{
+  "nom": "catalytic_test",
+  "nom_fr": "Essai catalytique ou photocatalytique (phase liquide ou gazeuse, en lot ou en continu)",
+  "famille": "Essais fonctionnels : catalyse",
+  "definition": "Le matériau est mis en contact avec un ou plusieurs réactifs dans un réacteur (lot agité, lit fixe traversé, photoréacteur) à température, pression et, pour la photocatalyse, éclairement contrôlés ; on dose réactifs et produits au cours du temps ou en sortie. On en tire conversion, sélectivité, rendement, vitesse, fréquence de rotation (TOF) et stabilité. Ces grandeurs ne mesurent une propriété du catalyseur que si l'essai est en régime cinétique (sans limitation de transfert de chaleur et de matière), si les blancs sont faits et si le bilan de matière est bouclé ; en photocatalyse, la vitesse dépend autant du réacteur et de la lampe que du matériau.",
+  "perimetre": "Inclus : catalyse hétérogène en phase gaz ou liquide, catalyse homogène ou supportée en lot, photocatalyse (dégradation de polluants, production de H2, réduction de CO2), photo-Fenton et activation de persulfate, tests de recyclage. Exclus : l'électrocatalyse en cellule (electrochemistry) ; l'adsorption sans transformation (adsorption_test), qu'il faut pourtant mesurer à l'obscurité avant toute photocatalyse ; la caractérisation de l'acidité (TPD_TPR).",
+  "reglages": [
+    {
+      "nom": "reactor_type",
+      "libelle": "Réacteur (lot agité, autoclave, lit fixe, photoréacteur : géométrie, matériau, fenêtre, distance à la lampe)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "En lit fixe on mesure une conversion en fonction du temps de contact, en lot une évolution dans le temps ; en photocatalyse, la géométrie (épaisseur de suspension, fenêtre en quartz ou en verre, distance) fixe la fraction de photons absorbés. Kisch et Bahnemann soulignent qu'une vitesse photocatalytique dépend du réacteur et ne se compare pas d'un laboratoire à l'autre.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "catalyst_mass",
+      "libelle": "Masse ou dose de catalyseur (g/L en suspension, mg en lit fixe) et teneur en phase active",
+      "unite": "g/L",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La vitesse globale est proportionnelle à la masse tant que le régime est cinétique ; en photocatalyse, au-delà d'une dose optimale, la suspension diffuse la lumière et la vitesse sature. La teneur en phase active est nécessaire pour la normalisation par site. Citée dans 31 mesures v2 sur 37.",
+      "sources": [
+        "R5",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pretreatment",
+      "libelle": "Prétraitement ou activation du catalyseur avant l'essai (réduction, calcination, séchage, conditionnement)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Un catalyseur métallique supporté non réduit avant l'essai n'a pas la même phase active ; un photocatalyseur non lavé garde des résidus organiques qui se dégradent aussi. Vu hors grille dans 10 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactant_concentration",
+      "libelle": "Concentration initiale du substrat ou composition de l'alimentation (pressions partielles)",
+      "unite": "mg/L",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La vitesse dépend de la concentration (ordre de réaction) ; un taux de dégradation de 95 % en 60 min n'a de sens qu'à concentration initiale donnée, et une concentration trop faible flatte le résultat. Citée dans 31 mesures v2 sur 37.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reaction_solvent",
+      "libelle": "Solvant ou milieu réactionnel (eau, tampon, solvant organique) et additifs",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Le solvant change la solubilité des réactifs (O2, H2), la compétition à l'adsorption et la sélectivité ; en photocatalyse de H2, l'agent sacrificiel (méthanol, triéthanolamine) fournit les électrons et doit être traité comme un réactif. Vu hors grille dans 4 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "réaction en phase liquide"
+    },
+    {
+      "nom": "oxidant",
+      "libelle": "Oxydant ou co-réactif (H2O2, persulfate, TBHP, O2) : nature et quantité",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "En oxydation catalytique ou en procédé de type Fenton, l'oxydant est un réactif et sa quantité borne la conversion ; un essai sans oxydant (blanc) montre ce qui revient au catalyseur. Vu hors grille dans 12 mesures v2, c'est le réglage hors grille le plus fréquent de la technique.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "réaction d'oxydation"
+    },
+    {
+      "nom": "reaction_volume",
+      "libelle": "Volume réactionnel (ou débit et volume de lit en continu)",
+      "unite": "mL",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Avec la masse et la concentration, il fixe la quantité de substrat par gramme de catalyseur et donc la vitesse spécifique ; en photocatalyse, le volume éclairé et le volume total peuvent différer. Cité dans 29 mesures v2 sur 37.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reaction_temperature",
+      "libelle": "Température de réaction (et sa mesure dans le milieu ou le lit)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La vitesse suit une loi d'Arrhenius ; en photocatalyse, la lampe échauffe le milieu de plusieurs degrés si le réacteur n'est pas thermostaté, ce qui accélère aussi la réaction en solution. Absente dans 14 mesures v2 sur 37.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reaction_pressure",
+      "libelle": "Pression totale et pressions partielles (gaz, autoclave)",
+      "unite": "bar",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Pour une hydrogénation, une oxydation par O2 ou une réaction en phase gaz, la pression fixe la concentration du réactif gazeux et la vitesse ; elle manque souvent quand le gaz est « bullé ».",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "réaction en phase gaz ou sous pression"
+    },
+    {
+      "nom": "space_velocity",
+      "libelle": "Lit fixe : débit d'alimentation et vitesse spatiale (GHSV, WHSV) ou temps de contact",
+      "unite": "h⁻¹",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "En continu, la conversion dépend du temps de contact ; une conversion sans vitesse spatiale n'est pas une activité. Pour comparer des vitesses intrinsèques, il faut se placer à faible conversion (régime différentiel).",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "réacteur à écoulement"
+    },
+    {
+      "nom": "reaction_time",
+      "libelle": "Durée de l'essai et instants de prélèvement",
+      "unite": "min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La conversion et la sélectivité évoluent dans le temps (produits secondaires, désactivation) ; une valeur à un seul instant ne permet ni constante de vitesse ni comparaison. Absente dans 12 mesures v2 sur 37.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "agitation",
+      "libelle": "Agitation (vitesse, type) en lot",
+      "unite": "rpm",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "En suspension, une agitation insuffisante limite le transfert de matière vers les grains et la vitesse mesurée devient celle de la diffusion ; on le vérifie en montrant que la vitesse ne change plus quand on agite plus. Vu hors grille dans 8 mesures v2.",
+      "sources": [
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "light_intensity",
+      "libelle": "Photocatalyse : lampe (type, puissance électrique), spectre, filtres (coupure < 420 nm…), irradiance ou flux photonique au niveau de l'échantillon",
+      "unite": "mW/cm²",
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La vitesse photocatalytique est proportionnelle au flux de photons absorbés à faible éclairement ; la puissance électrique de la lampe ne dit rien de l'irradiance reçue. Un essai « sous lumière visible » sans filtre de coupure peut être dû aux UV de la lampe. Absente ou incomplète dans 19 mesures v2 sur 37 ; Hoque et Guzman et l'éditorial de Buriak et al. en font l'élément à déclarer en premier.",
+      "sources": [
+        "R2",
+        "R6",
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "essai photocatalytique (sous lumière)"
+    },
+    {
+      "nom": "photon_flux_measurement",
+      "libelle": "Photocatalyse : mesure du flux photonique (actinométrie, radiomètre, puissance-mètre) pour le rendement quantique apparent",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Le rendement quantique apparent (molécules converties par photon incident) rend comparables des essais faits dans des réacteurs différents ; il exige un flux photonique mesuré à la longueur d'onde de l'essai.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dark_adsorption_time",
+      "libelle": "Photocatalyse : durée d'équilibre d'adsorption à l'obscurité avant éclairement et quantité adsorbée",
+      "unite": "min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Un colorant adsorbé disparaît de la solution sans être dégradé ; sans équilibre d'adsorption à l'obscurité et sans le dire, une partie de la « dégradation » est de l'adsorption. La norme ISO 10678 prévoit ce conditionnement.",
+      "sources": [
+        "R7",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "essai photocatalytique"
+    },
+    {
+      "nom": "solution_ph",
+      "libelle": "pH du milieu (initial, ajusté, final)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le pH change la charge de surface du catalyseur et la spéciation du substrat, donc l'adsorption et la vitesse ; il évolue pendant une dégradation. Vu hors grille dans 3 mesures v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "control_experiments",
+      "libelle": "Essais témoins : sans catalyseur, sans lumière, support seul, sans oxydant, catalyseur de référence",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La photolyse directe d'un colorant, la décomposition thermique de H2O2 ou l'activité du support peuvent expliquer une partie de la conversion ; Bligaard et al. recommandent aussi un catalyseur de référence commun (P25 en photocatalyse) pour situer les résultats.",
+      "sources": [
+        "R1",
+        "R2",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "transport_limitation_test",
+      "libelle": "Vérification du régime cinétique (critère de Madon-Boudart, variation de taille de grain ou d'agitation, critère de Weisz-Prater)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Une vitesse limitée par le transfert de matière ou de chaleur n'est pas une propriété du catalyseur ; Madon et Boudart montrent que la vitesse par site doit rester la même pour des catalyseurs de teneurs différentes. Rarement fait dans les articles de matériaux, il est indispensable pour une TOF.",
+      "sources": [
+        "R5",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "radical_scavenger",
+      "libelle": "Photocatalyse : pièges à espèces actives (nature, concentration)",
+      "unite": "mM",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les pièges (isopropanol pour •OH, benzoquinone pour O2•−, EDTA pour les trous) servent à identifier l'espèce active ; leur concentration et l'absence d'effet propre (absorption de lumière, réaction directe) doivent être données. Vu hors grille dans 2 mesures v2.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "concentration_assay",
+      "libelle": "Dosage (UV-visible et longueur d'onde, HPLC, GC, COT) et préparation des prélèvements (filtration, centrifugation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le suivi par absorbance d'un colorant ne mesure que la disparition du chromophore, pas la minéralisation ; un intermédiaire absorbant à la même longueur d'onde fausse le taux. La filtration du prélèvement retire le catalyseur mais peut adsorber le substrat. Cité dans 33 mesures v2 sur 37.",
+      "sources": [
+        "R2",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "internal_standard",
+      "libelle": "Étalon interne et étalonnage des produits (GC, HPLC)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La conversion et la sélectivité tirées de l'aire des pics exigent des facteurs de réponse étalonnés ; un étalon interne corrige les variations d'injection. Vu hors grille dans 4 mesures v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "performance_metric_definition",
+      "libelle": "Définition et formule des grandeurs (conversion, sélectivité sur base carbone, rendement, TOF, vitesse de production) et bilan carbone",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "La sélectivité peut être calculée sur la base des produits détectés ou du réactif converti ; sans bilan carbone, une sélectivité de 100 % peut cacher des produits non détectés ou un dépôt de coke. Boudart définit la TOF par site et distingue le rendement spatio-temporel par site.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "active_site_quantification",
+      "libelle": "Comptage des sites pour la TOF (chimisorption, dispersion, teneur métallique par ICP, titrage)",
+      "unite": "µmol/g",
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "La TOF dépend entièrement du nombre de sites supposé : rapportée au métal total, elle sous-estime l'activité par site de surface ; rapportée à une dispersion mesurée, elle s'en approche. La méthode de comptage doit être dite.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "regeneration_procedure",
+      "libelle": "Recyclage : récupération du catalyseur, lavage, séchage ou recalcination entre cycles, nombre de cycles, perte de masse",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Une activité stable sur cinq cycles n'a de sens que si la masse récupérée et le traitement entre cycles sont dits ; la lixiviation de la phase active (dosage du filtrat, test de filtration à chaud) distingue catalyse hétérogène et homogène.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre d'essais répétés et barres d'erreur",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les vitesses photocatalytiques varient de plusieurs pour-cent d'un essai à l'autre (position de la lampe, vieillissement) ; Hoque et Guzman comptent la reproductibilité parmi les quatre éléments à rapporter.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "catalytic_performance",
+      "libelle": "Conversion, sélectivité, rendement, vitesse de production, TOF",
+      "unite": "% ; µmol/(g·h) ; s⁻¹",
+      "comment": "Conversion = (n0 − n)/n0 ; sélectivité = n(produit)·νC/Σ ; TOF = vitesse molaire/nombre de sites (Boudart) ; préciser temps, conversion et base de normalisation.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "kinetics_fit",
+      "libelle": "Constante de vitesse apparente et ordre",
+      "unite": "min⁻¹",
+      "comment": "Ajustement de ln(C0/C) = k·t (pseudo-premier ordre, Langmuir-Hinshelwood à faible concentration) ou d'une loi d'ordre n ; dépend du réacteur, de la dose et de l'éclairement.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "activation_energy",
+      "libelle": "Énergie d'activation apparente",
+      "unite": "kJ/mol",
+      "comment": "Pente d'Arrhenius de ln k en fonction de 1/T en régime cinétique vérifié.",
+      "sources": [
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "apparent_quantum_yield",
+      "libelle": "Rendement quantique apparent",
+      "unite": "%",
+      "comment": "Nombre de molécules converties (× nombre d'électrons requis) divisé par le nombre de photons incidents à la longueur d'onde donnée, mesuré par actinométrie ou radiométrie.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "retention_stability",
+      "libelle": "Stabilité au recyclage ou en continu",
+      "unite": "%",
+      "comment": "Activité au cycle n ou après t heures rapportée à l'activité initiale, avec dosage de la lixiviation.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "thermodynamic_parameter",
+      "libelle": "Grandeurs d'activation (ΔH‡, ΔS‡) ou thermodynamiques de réaction",
+      "unite": "kJ/mol",
+      "comment": "Ajustement d'Eyring ou de van't Hoff sur des constantes mesurées à plusieurs températures.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Bligaard T., Bullock R. M., Campbell C. T. et al., Toward benchmarking in catalysis science: best practices, challenges, and opportunities, ACS Catalysis 6 (2016) 2590–2602.",
+      "doi": "10.1021/acscatal.6b00183",
+      "url": "https://escholarship.org/uc/item/0q38h3cr",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Perspective sur la comparaison équitable des catalyseurs (hétérogènes, moléculaires, électrocatalyse) : mesures en régime cinétique, normalisation par site, matériaux de référence, documentation et partage des données."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Hoque M. A., Guzman M. I., Photocatalytic activity: experimental features to report in heterogeneous photocatalysis, Materials (2018).",
+      "doi": null,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213138/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Liste des éléments à déclarer en photocatalyse : caractérisation du matériau, évaluation de l'activité (source, irradiance, géométrie, témoins), stabilité et reproductibilité, mécanisme ; relève les incohérences courantes de la littérature."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Boudart M., Turnover rates in heterogeneous catalysis, Chemical Reviews 95 (1995) 661–666.",
+      "doi": null,
+      "url": "https://typeset.io/pdf/turnover-rates-in-heterogeneous-catalysis-1ibj8wwjqm.pdf",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Définit la fréquence de rotation (TOF, s−1) rapportée au nombre de sites et la distingue du rendement spatio-temporel par site ; souligne que le comptage des sites doit être explicite."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Kisch H., Bahnemann D., Best practice in photocatalysis: comparing rates or apparent quantum yields?, Journal of Physical Chemistry Letters (2015).",
+      "doi": null,
+      "url": null,
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Plaide pour comparer des rendements quantiques apparents (molécules converties par photon incident) plutôt que des vitesses, qui dépendent du réacteur et de la lampe."
+    },
+    {
+      "id": "R5",
+      "type": "fondateur",
+      "citation": "Madon R. J., Boudart M., Experimental criterion for the absence of artifacts in the measurement of rates of heterogeneous catalytic reactions, Industrial & Engineering Chemistry Fundamentals 21 (1982) 438–447.",
+      "doi": "10.1021/i100008a022",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Critère de Madon-Boudart : la vitesse par site doit rester la même pour des catalyseurs de teneurs en phase active différentes, faute de quoi des limitations de transfert de chaleur ou de matière faussent la mesure."
+    },
+    {
+      "id": "R6",
+      "type": "revue",
+      "citation": "Buriak J. M., Kamat P. V., Schanze K. S., Best practices for reporting on heterogeneous photocatalysis, ACS Applied Materials & Interfaces 6 (2014) 11815–11816.",
+      "doi": "10.1021/am504389z",
+      "url": null,
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Éditorial de revue fixant ce qu'un article de photocatalyse hétérogène doit déclarer (source lumineuse, essais témoins, rendement quantique) pour être évalué."
+    },
+    {
+      "id": "R7",
+      "type": "norme",
+      "citation": "ISO 10678:2010, détermination de l'activité photocatalytique de surfaces en milieu aqueux par dégradation du bleu de méthylène (remplacée par l'édition 2024).",
+      "doi": null,
+      "url": "https://www.iso.org/standard/46019.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Essai normalisé de dégradation du bleu de méthylène sous UV : conditionnement à l'obscurité, irradiance UV fixée, suivi en absorbance ; exclut l'activité sous lumière visible."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

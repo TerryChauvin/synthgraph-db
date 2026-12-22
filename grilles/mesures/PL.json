@@ -1,0 +1,549 @@
+{
+  "nom": "PL",
+  "nom_fr": "Photoluminescence (spectres stationnaires, excitation, déclins résolus en temps, rendement quantique)",
+  "famille": "Spectroscopies électroniques d'émission",
+  "definition": "L'échantillon est excité par une lumière d'énergie supérieure à sa bande interdite ou à sa transition d'absorption ; on enregistre la lumière réémise en fonction de la longueur d'onde (spectre d'émission), de la longueur d'onde d'excitation à émission fixée (spectre d'excitation), ou du temps après une impulsion (déclin, durée de vie). Le rendement quantique est le rapport des photons émis aux photons absorbés, mesuré relativement à un étalon ou de façon absolue en sphère d'intégration. La photoluminescence sert à caractériser les émetteurs (nanocristaux, boîtes de carbone, luminophores dopés, pérovskites), les défauts et la recombinaison des porteurs, et à construire des sondes de détection par extinction ou exaltation de la fluorescence.",
+  "perimetre": "Inclus : PL en solution, en film et sur poudre, PLE, déclins par comptage de photons uniques corrélé en temps (TCSPC) ou caméra à balayage de fente, rendement quantique relatif et absolu, PL en température, essais de détection fondés sur la fluorescence (la mesure de PL et son étalonnage). Exclus : spectroscopie de particules uniques (grille single_particle_spectroscopy), électroluminescence et essais de dispositifs (device_test), absorption transitoire, Raman.",
+  "reglages": [
+    {
+      "nom": "instrument_model",
+      "libelle": "Spectrofluorimètre ou montage (fabricant, modèle, détecteur, monochromateurs)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "La réponse spectrale du détecteur et des réseaux varie fortement, surtout au-delà de 700 nm où beaucoup de photomultiplicateurs perdent leur sensibilité ; sans correction, la forme et le maximum d'une émission rouge ou proche infrarouge changent d'un appareil à l'autre. Lakowicz consacre un chapitre à l'instrumentation et à ces corrections. Le modèle est souvent donné, le détecteur rarement.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "excitation_wavelength",
+      "libelle": "Longueur d'onde d'excitation",
+      "unite": "nm",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Pour les boîtes de carbone et beaucoup d'émetteurs hétérogènes, le maximum d'émission dépend de la longueur d'onde d'excitation ; pour les luminophores dopés, l'excitation choisit le centre excité ; le rendement quantique se rapporte à une excitation donnée. Sans elle, ni le spectre ni le rendement ne se reproduisent. Elle est donnée dans 45 mesures v2 sur 67.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "excitation_source",
+      "libelle": "Source d'excitation (lampe Xe, laser continu ou pulsé, LED) et filtres",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "instrument",
+      "justification": "Une lampe Xe filtrée par un monochromateur et un laser n'excitent pas avec la même densité de puissance : sous laser, les nanocristaux et les pérovskites peuvent passer en régime multiexcitonique ou subir une photo-activation ou une photo-dégradation. Les filtres de coupure évitent que l'ordre deux du réseau ou la diffusion du laser ne soient pris pour une émission. Cité dans 5 mesures v2 (hors grille).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "laser_power",
+      "libelle": "Puissance ou densité de puissance (fluence par impulsion) d'excitation",
+      "unite": "mW/cm² ou µJ/cm²",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'intensité, la forme et la dynamique de l'émission dépendent de la densité d'excitation dès que plusieurs porteurs coexistent (recombinaison Auger, recombinaison bimoléculaire, saturation des défauts) ; un déclin mesuré à forte fluence est plus rapide qu'à faible fluence. Essentiel sous excitation laser pulsée ; rarement donné.",
+      "sources": [
+        "R1",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wavelength_range",
+      "libelle": "Plage d'émission (ou d'excitation) enregistrée",
+      "unite": "nm",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le rendement quantique et les coordonnées chromatiques s'intègrent sur toute l'émission ; un spectre coupé tôt (filtre, limite du détecteur) sous-estime l'émission large ou les queues de défauts. Donnée dans 7 mesures v2 sur 67 seulement.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "spectral_resolution",
+      "libelle": "Largeurs de fente d'excitation et d'émission (bandes passantes)",
+      "unite": "nm",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les fentes fixent à la fois l'intensité mesurée et la largeur apparente des raies : comparer des intensités entre échantillons n'a de sens qu'à fentes égales, et la largeur à mi-hauteur d'une raie fine (lanthanides, pérovskites) est élargie par une fente large. Rarement donné.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "emission_correction",
+      "libelle": "Correction spectrale de l'émission (et de l'excitation) pour la réponse de l'appareil",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Un spectre non corrigé est déformé par la réponse du monochromateur et du détecteur : maximum déplacé, émission rouge sous-estimée. Le calcul d'un rendement quantique relatif suppose des spectres corrigés de l'échantillon et de l'étalon ; Würth et coll. et le rapport IUPAC de Brouwer placent cette correction parmi les premières sources d'erreur. Elle n'est presque jamais mentionnée.",
+      "sources": [
+        "R3",
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Forme de l'échantillon (solution, dispersion, film, poudre) et préparation",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La même substance émet différemment en solution diluée, en film ou en poudre (agrégation, extinction par concentration, réabsorption, diffusion). Pour un solide, la mesure se fait en face avant et le rendement relatif à un étalon en solution n'a pas de sens : il faut une sphère d'intégration. La forme est donnée dans 12 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "concentration",
+      "libelle": "Concentration ou absorbance de l'échantillon à la longueur d'onde d'excitation",
+      "unite": "mg/mL ou absorbance",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Au-delà d'une absorbance d'environ 0,1 en cuve de 1 cm, l'effet de filtre interne (absorption de l'excitation à l'entrée, réabsorption de l'émission) rend l'intensité non proportionnelle à la concentration et déplace le maximum vers le rouge. Les protocoles de rendement relatif demandent des solutions diluées d'absorbances comparables pour l'échantillon et l'étalon. Donnée dans 10 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "échantillon en solution ou en dispersion"
+    },
+    {
+      "nom": "dispersant",
+      "libelle": "Solvant ou milieu (avec indice de réfraction si rendement relatif)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Le solvant change la position (solvatochromie), l'intensité et la durée de vie ; dans le calcul du rendement relatif, le rapport des carrés des indices de réfraction de l'échantillon et de l'étalon intervient directement (facteur (1,50/1,33)² ≈ 1,26 entre le toluène et l'eau). Souvent implicite.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "échantillon en solution ou en dispersion"
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Dégazage ou atmosphère (O2 retiré, argon, air)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "L'oxygène dissous éteint les états triplets et les émissions de longue durée de vie (phosphorescence, complexes métalliques, certains défauts) : rendement et durée de vie peuvent changer d'un ordre de grandeur entre une solution aérée et dégazée. Lakowicz traite l'oxygène comme extincteur collisionnel type.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure",
+      "unite": "K",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'extinction thermique réduit le rendement et la durée de vie quand la température monte, et les raies se rétrécissent à basse température ; les luminophores et les pérovskites y sont particulièrement sensibles. Sans indication, l'ambiante est supposée ; donnée dans 14 mesures v2 sur 67.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "quantum_yield_method",
+      "libelle": "Méthode du rendement quantique (relative à un étalon ou absolue en sphère d'intégration)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "La méthode relative compare l'émission intégrée de l'échantillon et d'un étalon de rendement connu, à absorbance et excitation données ; la méthode absolue (de Mello et coll.) compte en sphère les photons d'excitation absorbés et les photons émis et convient aux solides, aux films et aux échantillons diffusants. Würth et coll. estiment qu'une incertitude de 5 à 10 % est accessible avec un protocole soigné ; sans protocole, l'écart peut être bien plus grand. Méthode donnée dans 4 mesures v2 (hors grille).",
+      "sources": [
+        "R3",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "rendement quantique rapporté"
+    },
+    {
+      "nom": "quantum_yield_standard",
+      "libelle": "Étalon de rendement quantique (nature, solvant, valeur de rendement retenue)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "Le rendement relatif est proportionnel au rendement attribué à l'étalon ; le rapport IUPAC de Brouwer ne retient que trois étalons bien établis et signale que beaucoup d'étalons courants ont des valeurs incertaines (sulfate de quinine selon l'acide, rhodamine 6G, fluorescéine selon le pH). L'étalon doit absorber et émettre dans la même région que l'échantillon. Essentiel quand la méthode relative est utilisée.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "rendement quantique rapporté"
+    },
+    {
+      "nom": "lifetime_technique",
+      "libelle": "Technique de mesure des déclins (TCSPC, caméra à balayage de fente, déclin par lampe pulsée)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "La résolution temporelle et la fenêtre accessible dépendent de la technique : le TCSPC résout des déclins de quelques dizaines de ps à quelques µs, une lampe flash pulsée sert aux durées de vie de la ms des lanthanides. Une durée de vie proche de la réponse de l'appareil n'est fiable qu'après déconvolution. Rarement précisé hors des articles de spectroscopie.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "durée de vie de luminescence mesurée"
+    },
+    {
+      "nom": "excitation_repetition_rate",
+      "libelle": "Fréquence de répétition des impulsions d'excitation",
+      "unite": "MHz",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'intervalle entre impulsions doit dépasser plusieurs fois la durée de vie la plus longue, sinon l'émission résiduelle s'accumule et la composante lente est mal mesurée (repliement du déclin). En TCSPC, le taux de comptage doit rester faible devant la fréquence de répétition pour éviter l'effet d'empilement qui raccourcit les déclins.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "detection_wavelength",
+      "libelle": "Longueur d'onde (ou bande) d'émission suivie pour le déclin",
+      "unite": "nm",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Dans un ensemble polydisperse ou un matériau à plusieurs centres émetteurs, la durée de vie varie le long de la bande d'émission ; un déclin mesuré au maximum, sur le flanc rouge ou intégré sur toute l'émission ne donne pas la même valeur. Souvent omise.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "spectre d'excitation ou durée de vie mesuré"
+    },
+    {
+      "nom": "instrument_response_function",
+      "libelle": "Réponse instrumentale (largeur, mode de mesure) et déconvolution",
+      "unite": "ps",
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La réponse instrumentale, mesurée sur une solution diffusante, se convolue avec le déclin ; sans reconvolution, une composante courte de durée comparable à la réponse est surestimée. Elle conditionne la plus petite durée de vie publiable.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "fitting",
+      "libelle": "Ajustement des déclins (nombre d'exponentielles, domaine, χ², définition de la durée de vie moyenne)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "La plupart des matériaux donnent des déclins multiexponentiels ; la durée de vie « moyenne » peut être pondérée par les amplitudes (Σaiτi/Σai) ou par les intensités (Σaiτi²/Σaiτi), qui diffèrent souvent d'un facteur 2 ou plus. Sillen et Engelborghs montrent laquelle utiliser selon le calcul visé (constante radiative, extinction). Une durée de vie moyenne sans sa définition n'est pas comparable.",
+      "sources": [
+        "R5",
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "durée de vie ou déconvolution de spectre rapportée"
+    },
+    {
+      "nom": "solution_ph",
+      "libelle": "pH du milieu (sondes et essais de détection)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "La protonation des groupes de surface des boîtes de carbone et des colorants modifie l'intensité et la position de l'émission, et la complexation d'un ion analysé dépend du pH ; une sonde étalonnée à un pH ne s'applique pas à un autre. Cité dans 3 mesures v2 (hors grille).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "contact_time",
+      "libelle": "Temps d'incubation entre ajout de l'analyte et mesure",
+      "unite": "min",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "L'extinction ou l'exaltation par un analyte peut demander plusieurs minutes pour s'établir (diffusion, complexation, agrégation) ; une droite d'étalonnage mesurée à un autre délai ne s'applique pas. Cité dans 3 mesures v2 (hors grille).",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "concentration_range",
+      "libelle": "Concentrations d'analyte testées pour l'étalonnage",
+      "unite": "mol/L",
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "La plage testée borne le domaine linéaire et la limite de détection annoncés : une limite de détection extrapolée bien en dessous de la plus petite concentration mesurée n'est pas démontrée. Citée dans 8 mesures v2 (hors grille).",
+      "sources": [
+        "R7",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre de répétitions (blancs et étalons)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "Une limite de détection en 3σ/S demande l'écart-type du blanc ou des résidus sur un nombre de mesures déclaré ; sans lui, la valeur peut être arbitrairement basse. Currie souligne le rôle central du blanc.",
+      "sources": [
+        "R7",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "PL_emission_peak",
+      "libelle": "Maximum d'émission",
+      "unite": "nm",
+      "comment": "Lecture du maximum du spectre corrigé à une excitation donnée. Hypothèses : spectre corrigé de la réponse de l'appareil, pas d'effet de filtre interne (absorbance faible), excitation précisée pour les émetteurs dont l'émission dépend de l'excitation.",
+      "sources": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "nom": "PL_excitation_peak",
+      "libelle": "Maximum du spectre d'excitation",
+      "unite": "nm",
+      "comment": "Intensité à émission fixée en fonction de la longueur d'onde d'excitation, corrigée de l'intensité de la lampe ; elle doit ressembler au spectre d'absorption si un seul émetteur est en jeu.",
+      "sources": [
+        "R1"
+      ]
+    },
+    {
+      "nom": "PL_intensity",
+      "libelle": "Intensité de photoluminescence (absolue ou relative)",
+      "unite": "unité arbitraire ou relative",
+      "comment": "Intensité au maximum ou intégrée ; ne se compare qu'à appareil, fentes, excitation, concentration et géométrie égaux. Une hausse ou une baisse d'intensité entre échantillons n'est pas un rendement quantique.",
+      "sources": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "nom": "FWHM",
+      "libelle": "Largeur à mi-hauteur de l'émission",
+      "unite": "nm ou meV",
+      "comment": "Lue sur le spectre corrigé ; élargie par la fente d'émission et, pour un ensemble, par la polydispersité (élargissement inhomogène). La conversion nm → meV dépend de la longueur d'onde.",
+      "sources": [
+        "R1"
+      ]
+    },
+    {
+      "nom": "quantum_yield",
+      "libelle": "Rendement quantique de photoluminescence",
+      "unite": "%",
+      "comment": "Relatif : Φ = Φref·(F/Fref)·(Aref/A)·(n²/nref²), avec F l'émission intégrée corrigée, A l'absorbance à l'excitation (faible), n l'indice du solvant. Absolu (sphère d'intégration) : photons émis divisés par photons absorbés, tirés de trois mesures (sphère vide, échantillon hors faisceau, échantillon dans le faisceau) selon de Mello et coll. Hypothèses : étalon fiable (Brouwer), spectres corrigés, réabsorption négligeable.",
+      "sources": [
+        "R2",
+        "R3",
+        "R4"
+      ]
+    },
+    {
+      "nom": "PL_lifetime",
+      "libelle": "Durée de vie de photoluminescence",
+      "unite": "ns",
+      "comment": "Ajustement du déclin (après reconvolution avec la réponse instrumentale) par une somme d'exponentielles I(t) = Σai·exp(−t/τi) ; rapporter chaque τi avec son amplitude et la définition de la moyenne (amplitude ou intensité). Hypothèse : régime de faible excitation, sans empilement ni repliement.",
+      "sources": [
+        "R5",
+        "R1"
+      ]
+    },
+    {
+      "nom": "recombination_rate",
+      "libelle": "Constantes de désexcitation radiative et non radiative",
+      "unite": "s−1",
+      "comment": "kr = Φ/τ et knr = (1 − Φ)/τ, en supposant un seul état émetteur ; pour un déclin multiexponentiel, la durée de vie moyenne pondérée par les amplitudes est celle qui convient selon Sillen et Engelborghs. Dérivée de deux mesures : ses hypothèses s'additionnent.",
+      "sources": [
+        "R5",
+        "R1"
+      ]
+    },
+    {
+      "nom": "fluorescence_quenching",
+      "libelle": "Extinction de la fluorescence par un analyte (F/F0, constante de Stern-Volmer)",
+      "unite": "L/mol",
+      "comment": "F0/F = 1 + KSV[Q] dans le cas d'une extinction dynamique ou statique simple ; comparer F0/F et τ0/τ distingue extinction dynamique (les deux varient) et statique (la durée de vie ne change pas). Un effet de filtre interne de l'analyte (absorption à l'excitation ou à l'émission) imite une extinction et doit être corrigé.",
+      "sources": [
+        "R1"
+      ]
+    },
+    {
+      "nom": "limit_of_detection",
+      "libelle": "Limite de détection d'une sonde fluorescente",
+      "unite": "mol/L",
+      "comment": "3σ/S ou 3,3σ/S, avec σ l'écart-type du blanc (nombre de répétitions donné) ou des résidus et S la pente dans le domaine linéaire (Currie ; ICH Q2(R2)).",
+      "sources": [
+        "R7",
+        "R8"
+      ]
+    },
+    {
+      "nom": "limit_of_quantification",
+      "libelle": "Limite de quantification",
+      "unite": "mol/L",
+      "comment": "10σ/S ou rapport signal sur bruit de 10 ; mêmes hypothèses que la limite de détection.",
+      "sources": [
+        "R8",
+        "R7"
+      ]
+    },
+    {
+      "nom": "linear_range",
+      "libelle": "Domaine linéaire de la réponse",
+      "unite": "mol/L",
+      "comment": "Plage où F0/F (ou F) varie linéairement avec la concentration ; à justifier par les résidus, et à borner par les concentrations réellement mesurées.",
+      "sources": [
+        "R8"
+      ]
+    },
+    {
+      "nom": "analytical_sensitivity",
+      "libelle": "Sensibilité (pente de l'étalonnage)",
+      "unite": "L/mol",
+      "comment": "Pente de la réponse en fonction de la concentration dans le domaine linéaire.",
+      "sources": [
+        "R8",
+        "R7"
+      ]
+    },
+    {
+      "nom": "analytical_recovery",
+      "libelle": "Taux de recouvrement en échantillon réel",
+      "unite": "%",
+      "comment": "Concentration trouvée sur concentration ajoutée dans une matrice dopée (eau, sérum, forme galénique), avec le nombre de répétitions et l'écart-type relatif.",
+      "sources": [
+        "R8"
+      ]
+    },
+    {
+      "nom": "interference_tolerance",
+      "libelle": "Tolérance aux espèces interférentes",
+      "unite": "rapport molaire",
+      "comment": "Concentration maximale d'une espèce coexistante qui change le signal de moins d'un seuil donné par l'auteur ; le seuil doit être précisé.",
+      "sources": [
+        "R8"
+      ]
+    },
+    {
+      "nom": "emission_color_metrics",
+      "libelle": "Coordonnées chromatiques CIE, température de couleur",
+      "unite": null,
+      "comment": "Calculées à partir du spectre d'émission corrigé et des fonctions colorimétriques CIE 1931 ; un spectre non corrigé ou tronqué donne des coordonnées fausses. Norme CIE non consultée dans ce lot (à compléter).",
+      "sources": [
+        "R3"
+      ]
+    },
+    {
+      "nom": "retention_stability",
+      "libelle": "Stabilité de l'émission (photostabilité, stockage, cycles)",
+      "unite": "%",
+      "comment": "Intensité (ou rendement) après irradiation, stockage ou cycles rapportée à la valeur initiale, à appareil et réglages identiques ; préciser la dose ou la durée.",
+      "sources": [
+        "R1"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "handbook",
+      "citation": "Lakowicz J. R., Principles of Fluorescence Spectroscopy, 3e édition, Springer, 2006.",
+      "doi": "10.1007/978-0-387-46312-4",
+      "url": "https://www.springer.com/gb/book/9780387312781",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence : instrumentation, correction des spectres, effets de solvant, durées de vie (TCSPC, déconvolution), extinction (Stern-Volmer, oxygène), rendement quantique. Sert de fond pour toute la grille."
+    },
+    {
+      "id": "R2",
+      "type": "recommandation",
+      "citation": "Brouwer A. M., Standards for photoluminescence quantum yield measurements in solution (IUPAC Technical Report), Pure and Applied Chemistry 83 (2011) 2213–2228.",
+      "doi": "10.1351/PAC-REP-10-09-31",
+      "url": "https://publications.iupac.org/pac/83/12/2213/index.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Rapport technique IUPAC : sources d'erreur des mesures de rendement, exigences pour un étalon, trois étalons bien établis, six vérifiés, et nombreux étalons d'usage dont la valeur est incertaine."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Würth C., Grabolle M., Pauli J., Spieles M., Resch-Genger U., Relative and absolute determination of fluorescence quantum yields of transparent samples, Nature Protocols 8 (2013) 1535–1550.",
+      "doi": "10.1038/nprot.2013.087",
+      "url": "https://opus4.kobv.de/opus4-bam/files/29420/Relative+and+absolute+determination+of+fluorescence+quantum+yields+of+transparent+samples_Postprint.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Protocole détaillé des mesures relative (spectrofluorimètre) et absolue (sphère étalonnée), sources d'incertitude, huit étalons candidats de 350 à 950 nm ; incertitude de 5 à 10 % accessible."
+    },
+    {
+      "id": "R4",
+      "type": "fondateur",
+      "citation": "de Mello J. C., Wittmann H. F., Friend R. H., An improved experimental determination of external photoluminescence quantum efficiency, Advanced Materials 9 (1997) 230–232.",
+      "doi": "10.1002/adma.19970090308",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Méthode de la sphère d'intégration à détection résolue spectralement, adaptée aux films minces, aux faibles déplacements de Stokes et aux échantillons diffusants."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Sillen A., Engelborghs Y., The correct use of « average » fluorescence parameters, Photochemistry and Photobiology 67 (1998) 475–486.",
+      "doi": null,
+      "url": "https://lirias.kuleuven.be/54753",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Distingue les durées de vie moyennes pondérées par les intensités et par les amplitudes, et indique laquelle employer pour l'extinction, le transfert d'énergie et la constante radiative."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Nair G., Zhao J., Bawendi M. G., Biexciton quantum yield of single semiconductor nanocrystals from photon statistics, Nano Letters 11 (2011) 1136–1140.",
+      "doi": "10.1021/nl104054t",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278281",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Montre que l'émission des multiexcitons des nanocristaux a un rendement propre (biexciton), d'où la dépendance des mesures à la densité d'excitation."
+    },
+    {
+      "id": "R7",
+      "type": "recommandation",
+      "citation": "Currie L. A., Nomenclature in evaluation of analytical methods including detection and quantification capabilities (IUPAC Recommendations 1995), Pure and Applied Chemistry 67 (1995) 1699–1723.",
+      "doi": "10.1351/pac199567101699",
+      "url": "https://publications.iupac.org/pac/67/10/1699/index.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Définitions IUPAC des limites de détection et de quantification et du rôle du blanc."
+    },
+    {
+      "id": "R8",
+      "type": "norme",
+      "citation": "ICH Q2(R2), Validation of analytical procedures, International Council for Harmonisation, adoptée en 2023 (en vigueur dans l'Union européenne depuis le 14 juin 2024).",
+      "doi": null,
+      "url": "https://www.ema.europa.eu/nl/ich-q2r2-validation-analytical-procedures-scientific-guideline",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Validation d'une méthode d'analyse : linéarité, domaine, exactitude (recouvrement), fidélité, spécificité, limites de détection et de quantification."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

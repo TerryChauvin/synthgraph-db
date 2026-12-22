@@ -453,12 +453,12 @@
    "outcomes": [
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "Next, the conductivity of the materials prepared by solid-state synthesis, starting from the glassy phase 1.5Li2S–0.5P2S5–LiI (~ 1.2×10−3 S cm−1), was determined.",
+     "quote": "Next, the conductivity of the materials prepared by solid-state synthesis, starting from the glassy phase 1.5Li2S–0.5P2S5–LiI (~ 1.2×10^−3 S cm−1), was determined.",
      "value_text": "~ 1.2×10−3 S cm−1"
     },
     {
      "property": "room_temperature_ionic_conductivity_pristine_EIS",
-     "quote": "However, the room-temperature conductivities were increased (2.6 × 10−3 and 3.5 × 10−3 S cm−1 vs 1.1 × 10−3 S cm−1).",
+     "quote": "However, the room-temperature conductivities were increased (2.6 × 10^−3 and 3.5 × 10^−3 S cm−1 vs 1.1 × 10^−3 S cm−1).",
      "value_text": "1.1 × 10−3 S cm−1"
     },
     {
@@ -475,7 +475,7 @@
     },
     {
      "property": "resistance_in_situ_room_temperature_170MPa",
-     "quote": "As can be seen from the pTR-diagram in Fig. 4, the sample showed a resistance of 76 Ω (170 MPa, ~ 1.96 t) at room temperature, corresponding to 1.1 × 10−3 S cm−1.",
+     "quote": "As can be seen from the pTR-diagram in Fig. 4, the sample showed a resistance of 76 Ω (170 MPa, ~ 1.96 t) at room temperature, corresponding to 1.1 × 10^−3 S cm−1.",
      "value_num": 76,
      "unit": "Ω"
     }
@@ -672,7 +672,7 @@
      "result": "conductivité à température ambiante de 4.2×10−6 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10−6 S cm−1 (175 °C) to 2.3×10−6 S cm−1 (250 °C)."
+     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10^−6 S cm−1 (175 °C) to 2.3×10^−6 S cm−1 (250 °C)."
     }
    ],
    "outcomes": [
@@ -683,7 +683,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10−6 S cm−1 (175 °C) to 2.3×10−6 S cm−1 (250 °C).",
+     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10^−6 S cm−1 (175 °C) to 2.3×10^−6 S cm−1 (250 °C).",
      "value_num": 4.2e-06,
      "unit": "S cm−1"
     },
@@ -735,7 +735,7 @@
      "result": "conductivité à température ambiante de 1.7×10−5 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "The maximum value of 1.7×10−5 S cm−1, similar to what has been reported in the original study, was achieved at 200 °C."
+     "quote": "The maximum value of 1.7×10^−5 S cm−1, similar to what has been reported in the original study, was achieved at 200 °C."
     }
    ],
    "outcomes": [
@@ -746,7 +746,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "The maximum value of 1.7×10−5 S cm−1, similar to what has been reported in the original study, was achieved at 200 °C.",
+     "quote": "The maximum value of 1.7×10^−5 S cm−1, similar to what has been reported in the original study, was achieved at 200 °C.",
      "value_num": 1.7e-05,
      "unit": "S cm−1"
     },
@@ -793,7 +793,7 @@
      "result": "conductivité à température ambiante de 2.3×10−6 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10−6 S cm−1 (175 °C) to 2.3×10−6 S cm−1 (250 °C)."
+     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10^−6 S cm−1 (175 °C) to 2.3×10^−6 S cm−1 (250 °C)."
     }
    ],
    "outcomes": [
@@ -805,7 +805,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10−6 S cm−1 (175 °C) to 2.3×10−6 S cm−1 (250 °C).",
+     "quote": "For the material prepared through the solvent-based approach, the conductivity varied from 4.2×10^−6 S cm−1 (175 °C) to 2.3×10^−6 S cm−1 (250 °C).",
      "value_num": 2.3e-06,
      "unit": "S cm−1"
     },
@@ -955,7 +955,7 @@
      "result": "conductivité à température ambiante de 6.6×10−4 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "In agreement with previous reports, annealing at 175 °C already led to a decrease to 6.6×10−4 S cm−1."
+     "quote": "In agreement with previous reports, annealing at 175 °C already led to a decrease to 6.6×10^−4 S cm−1."
     }
    ],
    "outcomes": [
@@ -966,7 +966,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "In agreement with previous reports, annealing at 175 °C already led to a decrease to 6.6×10−4 S cm−1.",
+     "quote": "In agreement with previous reports, annealing at 175 °C already led to a decrease to 6.6×10^−4 S cm−1.",
      "value_num": 0.00066,
      "unit": "S cm−1"
     },
@@ -1017,13 +1017,13 @@
      "result": "conductivité à température ambiante de 1.5×10−4 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10−4 and 6.4×10−5 S cm−1 at 200 and 250 °C, respectively."
+     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10^−4 and 6.4×10^−5 S cm−1 at 200 and 250 °C, respectively."
     }
    ],
    "outcomes": [
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10−4 and 6.4×10−5 S cm−1 at 200 and 250 °C, respectively.",
+     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10^−4 and 6.4×10^−5 S cm−1 at 200 and 250 °C, respectively.",
      "value_num": 0.00015,
      "unit": "S cm−1"
     },
@@ -1075,7 +1075,7 @@
      "result": "conductivité à température ambiante de 6.4×10−5 S cm−1 (pastille comprimée)",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV; poudre (120 mg) comprimée 2 min à 440 MPa entre deux tiges d'acier inoxydable de 10 mm ; pression de 63 MPa (0.5 t) maintenue pendant la mesure; ajustement R1(R2Q2)Q3 (EC-Lab)",
-     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10−4 and 6.4×10−5 S cm−1 at 200 and 250 °C, respectively."
+     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10^−4 and 6.4×10^−5 S cm−1 at 200 and 250 °C, respectively."
     }
    ],
    "outcomes": [
@@ -1093,7 +1093,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10−4 and 6.4×10−5 S cm−1 at 200 and 250 °C, respectively.",
+     "quote": "This trend continued with increasing temperature, leading to conductivities of 1.5×10^−4 and 6.4×10^−5 S cm−1 at 200 and 250 °C, respectively.",
      "value_num": 6.4e-05,
      "unit": "S cm−1"
     },
@@ -1239,7 +1239,7 @@
      "result": "conductivité à température ambiante de 2.6×10−3 S cm−1",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV ; mesure directement dans la presse après recuit et refroidissement à température ambiante ; R déterminée par l'intersection d'un ajustement linéaire avec l'axe des x",
-     "quote": "Here, by far the highest conductivities of 2.6×10−3 S cm−1 (175 °C) and 3.5×10−3 S cm−1 (200 °C) were achieved."
+     "quote": "Here, by far the highest conductivities of 2.6×10^−3 S cm−1 (175 °C) and 3.5×10^−3 S cm−1 (200 °C) were achieved."
     },
     {
      "technique": "EIS dépendant de la température (Arrhenius)",
@@ -1257,7 +1257,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "Here, by far the highest conductivities of 2.6×10−3 S cm−1 (175 °C) and 3.5×10−3 S cm−1 (200 °C) were achieved.",
+     "quote": "Here, by far the highest conductivities of 2.6×10^−3 S cm−1 (175 °C) and 3.5×10^−3 S cm−1 (200 °C) were achieved.",
      "value_text": "2.6×10−3 S cm−1"
     },
     {
@@ -1312,7 +1312,7 @@
      "result": "conductivité à température ambiante de 3.5×10−3 S cm−1",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV ; mesure directement dans la presse après recuit et refroidissement à température ambiante ; R déterminée par l'intersection d'un ajustement linéaire avec l'axe des x",
-     "quote": "Here, by far the highest conductivities of 2.6×10−3 S cm−1 (175 °C) and 3.5×10−3 S cm−1 (200 °C) were achieved."
+     "quote": "Here, by far the highest conductivities of 2.6×10^−3 S cm−1 (175 °C) and 3.5×10^−3 S cm−1 (200 °C) were achieved."
     }
    ],
    "outcomes": [
@@ -1323,7 +1323,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "Here, by far the highest conductivities of 2.6×10−3 S cm−1 (175 °C) and 3.5×10−3 S cm−1 (200 °C) were achieved.",
+     "quote": "Here, by far the highest conductivities of 2.6×10^−3 S cm−1 (175 °C) and 3.5×10^−3 S cm−1 (200 °C) were achieved.",
      "value_text": "3.5×10−3 S cm−1"
     },
     {
@@ -1382,7 +1382,7 @@
      "result": "énergie d'activation de 0.48 eV",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "échantillon refroidi à température ambiante après chauffage dans la presse",
-     "quote": "In contrast, a significantly higher activation energy of 0.48 eV and a much lower room-temperature conductivity of 7.3 × 10−5 S cm−1 were obtained for the sample crystallized at 250 °C."
+     "quote": "In contrast, a significantly higher activation energy of 0.48 eV and a much lower room-temperature conductivity of 7.3 × 10^−5 S cm−1 were obtained for the sample crystallized at 250 °C."
     },
     {
      "technique": "DSC (comparaison)",
@@ -1396,7 +1396,7 @@
      "result": "conductivité à température ambiante de 7.3×10−5 S cm−1",
      "instrument": "SP-200 potentiostat (BioLogic)",
      "conditions": "0.1 Hz à 7 MHz, amplitude 20 mV ; mesure directement dans la presse après recuit et refroidissement à température ambiante ; R déterminée par l'intersection d'un ajustement linéaire avec l'axe des x",
-     "quote": "A value of 7.3×10−5 S cm−1 was determined for the crystalline Li4PS4I (250 °C), which is virtually identical to that of the solid-state synthesis."
+     "quote": "A value of 7.3×10^−5 S cm−1 was determined for the crystalline Li4PS4I (250 °C), which is virtually identical to that of the solid-state synthesis."
     }
    ],
    "outcomes": [
@@ -1419,7 +1419,7 @@
     },
     {
      "property": "room_temperature_ionic_conductivity",
-     "quote": "A value of 7.3×10−5 S cm−1 was determined for the crystalline Li4PS4I (250 °C), which is virtually identical to that of the solid-state synthesis.",
+     "quote": "A value of 7.3×10^−5 S cm−1 was determined for the crystalline Li4PS4I (250 °C), which is virtually identical to that of the solid-state synthesis.",
      "value_num": 7.3e-05,
      "unit": "S cm−1"
     },
@@ -1431,7 +1431,7 @@
     },
     {
      "property": "activation_energy_conduction",
-     "quote": "In contrast, a significantly higher activation energy of 0.48 eV and a much lower room-temperature conductivity of 7.3 × 10−5 S cm−1 were obtained for the sample crystallized at 250 °C.",
+     "quote": "In contrast, a significantly higher activation energy of 0.48 eV and a much lower room-temperature conductivity of 7.3 × 10^−5 S cm−1 were obtained for the sample crystallized at 250 °C.",
      "value_num": 0.48,
      "unit": "eV"
     },

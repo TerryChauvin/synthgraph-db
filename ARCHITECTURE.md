@@ -6,7 +6,7 @@ Comment la base est construite : qui lance quoi, ce que lit chaque agent et d'o�
 
 **Légende des schémas** : noir = orchestrateur (la session Claude Code qui pilote), bleu = script Python, jaune = agent (LLM), gris = document ou donnée.
 
-Ce document décrit la **v1** : le pipeline qui a produit les 500 publications de cette base. Une v2 (vocabulaire contrôlé, grilles par action et par technique) est en évaluation dans le dépôt de travail.
+Ce document décrit la **v1** : le pipeline qui a produit les 500 publications de cette base. La suite (vocabulaire contrôlé, grilles) est décrite dans [la méthodologie V2.1](docs/methodologie_v2_1.md).
 
 1. [v1 — Le pipeline en un coup d'œil](#1-v1--le-pipeline-en-un-coup-dœil)
 2. [v1 — Le déroulé complet : qui lance quoi](#2-v1--le-déroulé-complet--qui-lance-quoi)
@@ -219,7 +219,7 @@ Cliquer sur un programme pour voir sa description, comment le lancer et ses fonc
 
 ### Socle commun
 
-<details><summary><b><a href="db.py"><code>db.py</code></a></b> — Chemins du projet, connexion SQLite (crée le schéma), normalisation du texte commune aux articles et aux citations. <i>(93 lignes, 6 fonctions)</i></summary>
+<details><summary><b><a href="db.py"><code>db.py</code></a></b> — Chemins du projet, connexion SQLite (crée le schéma), normalisation du texte commune aux articles et aux citations. <i>(101 lignes, 6 fonctions)</i></summary>
 
 ```text
 Acces commun a la base et au corpus.
@@ -245,7 +245,7 @@ def connect()
 
 Active aussi les clés étrangères et ajoute les colonnes apparues depuis la création de la base.
 
-<a href="db.py#L34-L68">Voir le code, lignes 34 à 68</a>
+<a href="db.py#L34-L76">Voir le code, lignes 34 à 76</a>
 
 </details>
 
@@ -255,7 +255,7 @@ Active aussi les clés étrangères et ajoute les colonnes apparues depuis la cr
 def now()
 ```
 
-<a href="db.py#L71-L73">Voir le code, lignes 71 à 73</a>
+<a href="db.py#L79-L81">Voir le code, lignes 79 à 81</a>
 
 </details>
 
@@ -265,7 +265,7 @@ def now()
 def norm(s)
 ```
 
-<a href="db.py#L76-L78">Voir le code, lignes 76 à 78</a>
+<a href="db.py#L84-L86">Voir le code, lignes 84 à 86</a>
 
 </details>
 
@@ -275,7 +275,7 @@ def norm(s)
 def load_text(pmcid)
 ```
 
-<a href="db.py#L81-L85">Voir le code, lignes 81 à 85</a>
+<a href="db.py#L89-L93">Voir le code, lignes 89 à 93</a>
 
 </details>
 
@@ -285,7 +285,7 @@ def load_text(pmcid)
 def section_at(raw, pos)
 ```
 
-<a href="db.py#L88-L93">Voir le code, lignes 88 à 93</a>
+<a href="db.py#L96-L101">Voir le code, lignes 96 à 101</a>
 
 </details>
 
@@ -375,7 +375,7 @@ def main()
 
 </details>
 
-<details><summary><b><a href="sections.py"><code>sections.py</code></a></b> — Convertit le XML JATS en texte plat (corpus/text), note l&#x27;article et le met en file. <i>(208 lignes, 10 fonctions)</i></summary>
+<details><summary><b><a href="sections.py"><code>sections.py</code></a></b> — Convertit le XML JATS en texte plat (corpus/text), note l&#x27;article et le met en file. <i>(242 lignes, 13 fonctions)</i></summary>
 
 ```text
 JATS XML -> texte normalise (corpus/text/<PMCID>.txt), puis mise en file.
@@ -414,13 +414,43 @@ def group_rids(rid, text)
 
 </details>
 
+<details><summary><code>caret</code> — &#x27;^&#x27; a inserer avant le contenu de l&#x27;element &lt;sup&gt; si c&#x27;est l&#x27;exposant d&#x27;une puissance de dix.</summary>
+
+```python
+def caret(prev, sup)
+```
+
+<a href="sections.py#L58-L61">Voir le code, lignes 58 à 61</a>
+
+</details>
+
+<details><summary><code>full_text</code> — Tout le texte d&#x27;un element (comme itertext), puissances de dix marquees.</summary>
+
+```python
+def full_text(el)
+```
+
+<a href="sections.py#L64-L79">Voir le code, lignes 64 à 79</a>
+
+</details>
+
+<details><summary><code>walk</code> — (pas de docstring)</summary>
+
+```python
+def walk(e)
+```
+
+<a href="sections.py#L68-L76">Voir le code, lignes 68 à 76</a>
+
+</details>
+
 <details><summary><code>flat</code> — Texte d&#x27;un element, en ignorant les renvois bibliographiques.</summary>
 
 ```python
 def flat(el, skip_refs=True)
 ```
 
-<a href="sections.py#L50-L72">Voir le code, lignes 50 à 72</a>
+<a href="sections.py#L82-L106">Voir le code, lignes 82 à 106</a>
 
 </details>
 
@@ -430,7 +460,7 @@ def flat(el, skip_refs=True)
 def walk(e)
 ```
 
-<a href="sections.py#L54-L69">Voir le code, lignes 54 à 69</a>
+<a href="sections.py#L86-L103">Voir le code, lignes 86 à 103</a>
 
 </details>
 
@@ -440,7 +470,7 @@ def walk(e)
 def table_lines(tw)
 ```
 
-<a href="sections.py#L75-L87">Voir le code, lignes 75 à 87</a>
+<a href="sections.py#L109-L121">Voir le code, lignes 109 à 121</a>
 
 </details>
 
@@ -450,7 +480,7 @@ def table_lines(tw)
 def walk_body(el, lines, depth=0)
 ```
 
-<a href="sections.py#L90-L115">Voir le code, lignes 90 à 115</a>
+<a href="sections.py#L124-L149">Voir le code, lignes 124 à 149</a>
 
 </details>
 
@@ -460,7 +490,7 @@ def walk_body(el, lines, depth=0)
 def convert(pmcid)
 ```
 
-<a href="sections.py#L118-L158">Voir le code, lignes 118 à 158</a>
+<a href="sections.py#L152-L192">Voir le code, lignes 152 à 192</a>
 
 </details>
 
@@ -470,7 +500,7 @@ def convert(pmcid)
 def param_score(text)
 ```
 
-<a href="sections.py#L169-L173">Voir le code, lignes 169 à 173</a>
+<a href="sections.py#L203-L207">Voir le code, lignes 203 à 207</a>
 
 </details>
 
@@ -480,7 +510,7 @@ def param_score(text)
 def rescore(con)
 ```
 
-<a href="sections.py#L176-L183">Voir le code, lignes 176 à 183</a>
+<a href="sections.py#L210-L217">Voir le code, lignes 210 à 217</a>
 
 </details>
 
@@ -490,7 +520,7 @@ def rescore(con)
 def main()
 ```
 
-<a href="sections.py#L186-L204">Voir le code, lignes 186 à 204</a>
+<a href="sections.py#L220-L238">Voir le code, lignes 220 à 238</a>
 
 </details>
 
@@ -632,7 +662,7 @@ def main()
 
 ### 2. Contrôler et charger
 
-<details><summary><b><a href="load.py"><code>load.py</code></a></b> — Garde-fou : valide une extraction JSON (citations exactes, grille, cohérence) puis la charge en base. <i>(785 lignes, 21 fonctions)</i></summary>
+<details><summary><b><a href="load.py"><code>load.py</code></a></b> — Garde-fou : valide une extraction JSON (citations exactes, grille, cohérence) puis la charge en base. <i>(1034 lignes, 33 fonctions)</i></summary>
 
 ```text
 Validation et chargement d'une extraction (extractions/<PMCID>.json) dans la base.
@@ -659,7 +689,7 @@ python -I load.py load  PMC1234567     # validation puis insertion (remplace l'e
 def expected_slots(action)
 ```
 
-<a href="load.py#L44-L49">Voir le code, lignes 44 à 49</a>
+<a href="load.py#L45-L50">Voir le code, lignes 45 à 50</a>
 
 </details>
 
@@ -669,7 +699,7 @@ def expected_slots(action)
 def to_si(name, value, unit)
 ```
 
-<a href="load.py#L62-L79">Voir le code, lignes 62 à 79</a>
+<a href="load.py#L66-L88">Voir le code, lignes 66 à 88</a>
 
 </details>
 
@@ -679,7 +709,17 @@ def to_si(name, value, unit)
 def number_forms(v)
 ```
 
-<a href="load.py#L82-L107">Voir le code, lignes 82 à 107</a>
+<a href="load.py#L91-L125">Voir le code, lignes 91 à 125</a>
+
+</details>
+
+<details><summary><code>number_in_words</code> — v2.1 (C6) : nombre écrit en lettres (« three times », « twice »).</summary>
+
+```python
+def number_in_words(v, q)
+```
+
+<a href="load.py#L133-L138">Voir le code, lignes 133 à 138</a>
 
 </details>
 
@@ -689,7 +729,7 @@ def number_forms(v)
 class Checker
 ```
 
-<a href="load.py#L110-L164">Voir le code, lignes 110 à 164</a>
+<a href="load.py#L141-L198">Voir le code, lignes 141 à 198</a>
 
 </details>
 
@@ -699,7 +739,7 @@ class Checker
 def __init__(self, pmcid)
 ```
 
-<a href="load.py#L112-L117">Voir le code, lignes 112 à 117</a>
+<a href="load.py#L143-L148">Voir le code, lignes 143 à 148</a>
 
 </details>
 
@@ -709,7 +749,7 @@ def __init__(self, pmcid)
 def err(self, where, msg)
 ```
 
-<a href="load.py#L119-L121">Voir le code, lignes 119 à 121</a>
+<a href="load.py#L150-L152">Voir le code, lignes 150 à 152</a>
 
 </details>
 
@@ -719,7 +759,7 @@ def err(self, where, msg)
 def warn(self, where, msg)
 ```
 
-<a href="load.py#L123-L125">Voir le code, lignes 123 à 125</a>
+<a href="load.py#L154-L156">Voir le code, lignes 154 à 156</a>
 
 </details>
 
@@ -729,7 +769,7 @@ def warn(self, where, msg)
 def quote(self, where, obj, required=True)
 ```
 
-<a href="load.py#L127-L148">Voir le code, lignes 127 à 148</a>
+<a href="load.py#L158-L182">Voir le code, lignes 158 à 182</a>
 
 </details>
 
@@ -739,7 +779,7 @@ def quote(self, where, obj, required=True)
 def number(self, where, obj, key='value_num')
 ```
 
-<a href="load.py#L150-L164">Voir le code, lignes 150 à 164</a>
+<a href="load.py#L184-L198">Voir le code, lignes 184 à 198</a>
 
 </details>
 
@@ -751,7 +791,7 @@ def validate(pmcid, data)
 
 Structure des voies et des branches, citations exactes, grille de reproductibilité, valeurs physiquement possibles, annotations obligatoires. Renvoie le carnet et l&#x27;ordre des voies.
 
-<a href="load.py#L167-L416">Voir le code, lignes 167 à 416</a>
+<a href="load.py#L201-L470">Voir le code, lignes 201 à 470</a>
 
 </details>
 
@@ -761,7 +801,7 @@ Structure des voies et des branches, citations exactes, grille de reproductibili
 def source(r, key)
 ```
 
-<a href="load.py#L204-L208">Voir le code, lignes 204 à 208</a>
+<a href="load.py#L238-L242">Voir le code, lignes 238 à 242</a>
 
 </details>
 
@@ -771,7 +811,17 @@ def source(r, key)
 def vocab_index()
 ```
 
-<a href="load.py#L423-L429">Voir le code, lignes 423 à 429</a>
+<a href="load.py#L477-L483">Voir le code, lignes 477 à 483</a>
+
+</details>
+
+<details><summary><code>vocab_match</code> — (nom officiel, manière) : manière = exact, synonyme ou prefixe ; (None, None) si absent.</summary>
+
+```python
+def vocab_match(typ, name, prefix_ok=False)
+```
+
+<a href="load.py#L486-L500">Voir le code, lignes 486 à 500</a>
 
 </details>
 
@@ -781,7 +831,7 @@ def vocab_index()
 def vocab_name(typ, name, prefix_ok=False)
 ```
 
-<a href="load.py#L432-L445">Voir le code, lignes 432 à 445</a>
+<a href="load.py#L503-L505">Voir le code, lignes 503 à 505</a>
 
 </details>
 
@@ -791,17 +841,87 @@ def vocab_name(typ, name, prefix_ok=False)
 def action_slots(action)
 ```
 
-<a href="load.py#L448-L453">Voir le code, lignes 448 à 453</a>
+<a href="load.py#L508-L513">Voir le code, lignes 508 à 513</a>
 
 </details>
 
-<details><summary><code>validate_v3</code> — Contrôles de l&#x27;architecture v2 : noms du vocabulaire, grille par technique, réglages structurés, lien résultat → mesure, « non cité » suspects (avertissements).</summary>
+<details><summary><code>route_methods</code> — Méthodes de la voie, héritées du parent pour une branche.</summary>
+
+```python
+def route_methods(r, by_label)
+```
+
+<a href="load.py#L534-L540">Voir le code, lignes 534 à 540</a>
+
+</details>
+
+<details><summary><code>slots_v21</code> — v2.1 (C1, T1) : {case: condition applicable_if ou None} pour une étape ; cases de l&#x27;action (enrichies) et paramètres essentiels des grilles des méthodes de la voie rattachés à cette action.</summary>
+
+```python
+def slots_v21(methods, action)
+```
+
+<a href="load.py#L543-L557">Voir le code, lignes 543 à 557</a>
+
+</details>
+
+<details><summary><code>check_not_applicable</code> — v2.1 (T1, C4) : cases « sans objet ». Une chaîne seule n&#x27;est admise que pour une case dont la grille donne une condition (applicable_if) ; sinon {&quot;name&quot;: …, &quot;why&quot;: &quot;&lt;raison&gt;&quot;}.</summary>
+
+```python
+def check_not_applicable(c, where, obj, slots)
+```
+
+<a href="load.py#L560-L572">Voir le code, lignes 560 à 572</a>
+
+</details>
+
+<details><summary><code>validate_v3</code> — Contrôles de l&#x27;architecture v2 (format 3) et v2.1 (format 4) : noms du vocabulaire, grille par technique, réglages structurés, lien résultat → mesure, « non cité » suspects (avertissements).</summary>
 
 ```python
 def validate_v3(c, data, order, by_label)
 ```
 
-<a href="load.py#L474-L570">Voir le code, lignes 474 à 570</a>
+<a href="load.py#L584-L776">Voir le code, lignes 584 à 776</a>
+
+</details>
+
+<details><summary><code>nom</code> — Nom officiel ; obsolète : erreur au format 4, avertissement au format 3 ; préfixe : avertissement au format 4.</summary>
+
+```python
+def nom(typ, n, where, prefix_ok=False)
+```
+
+<a href="load.py#L598-L607">Voir le code, lignes 598 à 607</a>
+
+</details>
+
+<details><summary><code>unit_inferred</code> — (pas de docstring)</summary>
+
+```python
+def unit_inferred(where, obj)
+```
+
+<a href="load.py#L609-L618">Voir le code, lignes 609 à 618</a>
+
+</details>
+
+<details><summary><code>figure</code> — (pas de docstring)</summary>
+
+```python
+def figure(where, obj)
+```
+
+<a href="load.py#L620-L622">Voir le code, lignes 620 à 622</a>
+
+</details>
+
+<details><summary><code>check_char</code> — (pas de docstring)</summary>
+
+```python
+def check_char(wc, ch, owner)
+```
+
+<a href="load.py#L636-L690">Voir le code, lignes 636 à 690</a>
 
 </details>
 
@@ -811,7 +931,7 @@ def validate_v3(c, data, order, by_label)
 def completeness(route, by_label)
 ```
 
-<a href="load.py#L573-L600">Voir le code, lignes 573 à 600</a>
+<a href="load.py#L779-L806">Voir le code, lignes 779 à 806</a>
 
 </details>
 
@@ -821,7 +941,7 @@ def completeness(route, by_label)
 def inherited(key)
 ```
 
-<a href="load.py#L575-L580">Voir le code, lignes 575 à 580</a>
+<a href="load.py#L781-L786">Voir le code, lignes 781 à 786</a>
 
 </details>
 
@@ -831,7 +951,27 @@ def inherited(key)
 def material_id(con, m)
 ```
 
-<a href="load.py#L603-L614">Voir le code, lignes 603 à 614</a>
+<a href="load.py#L809-L820">Voir le code, lignes 809 à 820</a>
+
+</details>
+
+<details><summary><code>na_row</code> — (name, status, why) d&#x27;une case sans objet (v2.1, C4).</summary>
+
+```python
+def na_row(e)
+```
+
+<a href="load.py#L823-L825">Voir le code, lignes 823 à 825</a>
+
+</details>
+
+<details><summary><code>light_element</code> — Décision 31 : teneur EDS d&#x27;un élément léger (C, N, O, B, F), semi-quantitative (ISO 22309).</summary>
+
+```python
+def light_element(o)
+```
+
+<a href="load.py#L828-L834">Voir le code, lignes 828 à 834</a>
 
 </details>
 
@@ -843,7 +983,7 @@ def insert(con, pmcid, data, order, c)
 
 Les doutes déjà tranchés par l&#x27;orchestrateur sont conservés.
 
-<a href="load.py#L617-L755">Voir le code, lignes 617 à 755</a>
+<a href="load.py#L837-L1004">Voir le code, lignes 837 à 1004</a>
 
 </details>
 
@@ -853,7 +993,17 @@ Les doutes déjà tranchés par l&#x27;orchestrateur sont conservés.
 def q(obj, required=True)
 ```
 
-<a href="load.py#L635-L637">Voir le code, lignes 635 à 637</a>
+<a href="load.py#L855-L857">Voir le code, lignes 855 à 857</a>
+
+</details>
+
+<details><summary><code>insert_char</code> — (pas de docstring)</summary>
+
+```python
+def insert_char(rid, o, scope)
+```
+
+<a href="load.py#L861-L882">Voir le code, lignes 861 à 882</a>
 
 </details>
 
@@ -863,7 +1013,7 @@ def q(obj, required=True)
 def main()
 ```
 
-<a href="load.py#L758-L781">Voir le code, lignes 758 à 781</a>
+<a href="load.py#L1007-L1030">Voir le code, lignes 1007 à 1030</a>
 
 </details>
 
@@ -1383,7 +1533,7 @@ def main()
 
 </details>
 
-<details><summary><b><a href="sources_check.py"><code>sources_check.py</code></a></b> — Vérifie contre Crossref les DOI cités par la critique scientifique. <i>(133 lignes, 5 fonctions)</i></summary>
+<details><summary><b><a href="sources_check.py"><code>sources_check.py</code></a></b> — Vérifie contre Crossref les DOI cités par la critique scientifique. <i>(148 lignes, 5 fonctions)</i></summary>
 
 ```text
 Verifie contre Crossref les DOI cites par le critique scientifique (titre et annee).
@@ -1412,7 +1562,7 @@ python -I sources_check.py --palier 2 10     # 10 sources tirees au hasard dans 
 def sources(con, where, args)
 ```
 
-<a href="sources_check.py#L26-L39">Voir le code, lignes 26 à 39</a>
+<a href="sources_check.py#L29-L42">Voir le code, lignes 29 à 42</a>
 
 </details>
 
@@ -1422,7 +1572,7 @@ def sources(con, where, args)
 def simplify(title)
 ```
 
-<a href="sources_check.py#L42-L48">Voir le code, lignes 42 à 48</a>
+<a href="sources_check.py#L45-L51">Voir le code, lignes 45 à 51</a>
 
 </details>
 
@@ -1432,7 +1582,7 @@ def simplify(title)
 def check(doi)
 ```
 
-<a href="sources_check.py#L51-L60">Voir le code, lignes 51 à 60</a>
+<a href="sources_check.py#L54-L73">Voir le code, lignes 54 à 73</a>
 
 </details>
 
@@ -1442,7 +1592,7 @@ def check(doi)
 def lookup(title)
 ```
 
-<a href="sources_check.py#L63-L72">Voir le code, lignes 63 à 72</a>
+<a href="sources_check.py#L76-L85">Voir le code, lignes 76 à 85</a>
 
 </details>
 
@@ -1452,7 +1602,7 @@ def lookup(title)
 def main()
 ```
 
-<a href="sources_check.py#L75-L129">Voir le code, lignes 75 à 129</a>
+<a href="sources_check.py#L88-L144">Voir le code, lignes 88 à 144</a>
 
 </details>
 
@@ -1608,6 +1758,695 @@ def main()
 ```
 
 <a href="echantillon.py#L46-L80">Voir le code, lignes 46 à 80</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="graphe.py"><code>graphe.py</code></a></b> — Schémas Mermaid d&#x27;une publication : chaque voie et ses branches. <i>(99 lignes, 5 fonctions)</i></summary>
+
+```text
+Graphe precurseurs -> etapes (parametres) -> materiau pour chaque voie d'une publication.
+
+    python -I graphe.py PMC1234567     # ecrit graphes/PMC1234567.html (diagrammes Mermaid)
+
+Une voie de base = un diagramme (reactifs, etapes avec leurs parametres, materiau obtenu) ;
+ses branches = un second diagramme (ce qui change par rapport au parent).
+```
+
+**Lancer**
+
+```bash
+python -I graphe.py PMC1234567     # ecrit graphes/PMC1234567.html (diagrammes Mermaid)
+```
+
+**Fonctions**
+
+<details><summary><code>lab</code> — Texte sur pour un libelle Mermaid.</summary>
+
+```python
+def lab(s, n=70)
+```
+
+<a href="graphe.py#L18-L22">Voir le code, lignes 18 à 22</a>
+
+</details>
+
+<details><summary><code>val</code> — (pas de docstring)</summary>
+
+```python
+def val(r)
+```
+
+<a href="graphe.py#L25-L27">Voir le code, lignes 25 à 27</a>
+
+</details>
+
+<details><summary><code>route_graph</code> — (pas de docstring)</summary>
+
+```python
+def route_graph(con, r)
+```
+
+<a href="graphe.py#L30-L50">Voir le code, lignes 30 à 50</a>
+
+</details>
+
+<details><summary><code>branch_graph</code> — (pas de docstring)</summary>
+
+```python
+def branch_graph(con, r)
+```
+
+<a href="graphe.py#L53-L66">Voir le code, lignes 53 à 66</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="graphe.py#L75-L95">Voir le code, lignes 75 à 95</a>
+
+</details>
+
+</details>
+
+### 5. Vocabulaire et grilles (V2, V2.1)
+
+<details><summary><b><a href="vocab.py"><code>vocab.py</code></a></b> — Vocabulaire contrôlé de la v2 : recherche, ajout de noms par les agents, fusion. <i>(382 lignes, 20 fonctions)</i></summary>
+
+```text
+Vocabulaire contrôlé de l'architecture v2 : chercher, ajouter, fusionner, produire le contexte des agents.
+
+    python3 -I vocab.py construire                         # vocabulaire/vocabulaire.json depuis vocabulaire/initial.py
+    python3 -I vocab.py contexte                           # vocabulaire/contexte_agents.md (version courte donnée aux agents)
+    python3 -I vocab.py cherche PMCID "<termes>" [--type T] # 5 entrées les plus proches (officiel + ajouts en attente)
+    python3 -I vocab.py ajoute PMCID --type T --nom N --definition "…" [--cases "a,b"] [--reglages "a,b"]
+                                    [--techniques "A,B"] [--unite U] --ecarte "nom1: raison; nom2: raison"
+    python3 -I vocab.py attente                            # ajouts en attente, avec quasi-doublons
+    python3 -I vocab.py fusion [--renomme "ancien=nouveau" ...] [--decisions F.json]   # promotion des ajouts (orchestrateur, à chaque palier)
+
+Types : methode, action, parametre, propriete, technique, reglage.
+Les ajouts d'un agent vont dans vocabulaire/ajouts/<PMCID>.json (un fichier par publication : pas de conflit
+d'écriture entre agents parallèles) ; `cherche` les lit tous, ils sont donc visibles tout de suite.
+Un ajout est refusé sans recherche préalable du même type pour la même publication, ou si un nom proche
+(score >= SEUIL) n'est pas écarté avec une raison dans --ecarte.
+```
+
+**Lancer**
+
+```bash
+python3 -I vocab.py construire                         # vocabulaire/vocabulaire.json depuis vocabulaire/initial.py
+python3 -I vocab.py contexte                           # vocabulaire/contexte_agents.md (version courte donnée aux agents)
+python3 -I vocab.py cherche PMCID "<termes>" [--type T] # 5 entrées les plus proches (officiel + ajouts en attente)
+python3 -I vocab.py ajoute PMCID --type T --nom N --definition "…" [--cases "a,b"] [--reglages "a,b"]
+python3 -I vocab.py attente                            # ajouts en attente, avec quasi-doublons
+python3 -I vocab.py fusion [--renomme "ancien=nouveau" ...] [--decisions F.json]   # promotion des ajouts (orchestrateur, à chaque palier)
+```
+
+**Fonctions**
+
+<details><summary><code>norm</code> — (pas de docstring)</summary>
+
+```python
+def norm(s)
+```
+
+<a href="vocab.py#L33-L34">Voir le code, lignes 33 à 34</a>
+
+</details>
+
+<details><summary><code>charger_officiel</code> — (pas de docstring)</summary>
+
+```python
+def charger_officiel()
+```
+
+<a href="vocab.py#L37-L40">Voir le code, lignes 37 à 40</a>
+
+</details>
+
+<details><summary><code>charger_ajouts</code> — (pas de docstring)</summary>
+
+```python
+def charger_ajouts()
+```
+
+<a href="vocab.py#L43-L50">Voir le code, lignes 43 à 50</a>
+
+</details>
+
+<details><summary><code>toutes_entrees</code> — (pas de docstring)</summary>
+
+```python
+def toutes_entrees()
+```
+
+<a href="vocab.py#L53-L55">Voir le code, lignes 53 à 55</a>
+
+</details>
+
+<details><summary><code>index_noms</code> — {type: {nom normalisé ou synonyme: nom}} pour les contrôles de load.py.</summary>
+
+```python
+def index_noms()
+```
+
+<a href="vocab.py#L58-L66">Voir le code, lignes 58 à 66</a>
+
+</details>
+
+<details><summary><code>score</code> — (pas de docstring)</summary>
+
+```python
+def score(requete, e)
+```
+
+<a href="vocab.py#L69-L76">Voir le code, lignes 69 à 76</a>
+
+</details>
+
+<details><summary><code>chercher</code> — (pas de docstring)</summary>
+
+```python
+def chercher(requete, typ=None, n=5)
+```
+
+<a href="vocab.py#L79-L82">Voir le code, lignes 79 à 82</a>
+
+</details>
+
+<details><summary><code>fmt</code> — (pas de docstring)</summary>
+
+```python
+def fmt(e)
+```
+
+<a href="vocab.py#L85-L98">Voir le code, lignes 85 à 98</a>
+
+</details>
+
+<details><summary><code>journal</code> — (pas de docstring)</summary>
+
+```python
+def journal(pmcid)
+```
+
+<a href="vocab.py#L101-L102">Voir le code, lignes 101 à 102</a>
+
+</details>
+
+<details><summary><code>cmd_construire</code> — (pas de docstring)</summary>
+
+```python
+def cmd_construire()
+```
+
+<a href="vocab.py#L105-L134">Voir le code, lignes 105 à 134</a>
+
+</details>
+
+<details><summary><code>cmd_contexte</code> — (pas de docstring)</summary>
+
+```python
+def cmd_contexte()
+```
+
+<a href="vocab.py#L137-L177">Voir le code, lignes 137 à 177</a>
+
+</details>
+
+<details><summary><code>court</code> — (pas de docstring)</summary>
+
+```python
+def court(d, n=60)
+```
+
+<a href="vocab.py#L147-L149">Voir le code, lignes 147 à 149</a>
+
+</details>
+
+<details><summary><code>cmd_cherche</code> — (pas de docstring)</summary>
+
+```python
+def cmd_cherche(pmcid, requete, typ)
+```
+
+<a href="vocab.py#L180-L187">Voir le code, lignes 180 à 187</a>
+
+</details>
+
+<details><summary><code>cmd_ajoute</code> — (pas de docstring)</summary>
+
+```python
+def cmd_ajoute(pmcid, args)
+```
+
+<a href="vocab.py#L190-L238">Voir le code, lignes 190 à 238</a>
+
+</details>
+
+<details><summary><code>opt</code> — (pas de docstring)</summary>
+
+```python
+def opt(k, req=False)
+```
+
+<a href="vocab.py#L191-L196">Voir le code, lignes 191 à 196</a>
+
+</details>
+
+<details><summary><code>cmd_attente</code> — (pas de docstring)</summary>
+
+```python
+def cmd_attente()
+```
+
+<a href="vocab.py#L241-L250">Voir le code, lignes 241 à 250</a>
+
+</details>
+
+<details><summary><code>renomme_extractions</code> — Applique les renommages (nom exact, ou nom suivi d&#x27;un suffixe `_…`) aux extractions d&#x27;un dossier.</summary>
+
+```python
+def renomme_extractions(dossier, ren)
+```
+
+<a href="vocab.py#L253-L291">Voir le code, lignes 253 à 291</a>
+
+</details>
+
+<details><summary><code>nv</code> — (pas de docstring)</summary>
+
+```python
+def nv(x)
+```
+
+<a href="vocab.py#L255-L263">Voir le code, lignes 255 à 263</a>
+
+</details>
+
+<details><summary><code>cmd_fusion</code> — Promeut les ajouts en attente.</summary>
+
+```python
+def cmd_fusion(args)
+```
+
+--renomme ancien=nouveau : fusionne un ajout dans un nom existant ou promu (devient synonyme). --decisions F.json : {&quot;renomme&quot;: {ancien: nouveau}, &quot;refuse&quot;: {nom: raison}, &quot;redefinit&quot;: {nom: définition},                       &quot;etend_techniques&quot;: {propriété: [techniques]}, &quot;extractions&quot;: &quot;dossier&quot;} ;                       les renommages sont aussi appliqués aux extractions du dossier donné.
+
+<a href="vocab.py#L294-L355">Voir le code, lignes 294 à 355</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="vocab.py#L358-L378">Voir le code, lignes 358 à 378</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="vocab_v2_1.py"><code>vocab_v2_1.py</code></a></b> — Intègre les grilles V2.1 au vocabulaire contrôlé. <i>(188 lignes, 2 fonctions)</i></summary>
+
+```text
+Vocabulaire version 3 (format v2.1) : intègre les grilles de référence et les décisions du 14/12/2026.
+
+    python3 -I vocab_v2_1.py        # vocabulaire/vocabulaire.json version 2 -> 3, puis contexte_agents.md
+
+- Chaque nom des grilles (`grilles/methodes`, `grilles/mesures`) entre dans le vocabulaire, défini par son libellé.
+- Méthode : `parametres_v21` = paramètres essentiels de sa grille (nom, étape, applicable_if).
+- Technique : `reglages_v21` = réglages essentiels de sa grille (nom, applicable_if).
+- Action : `cases_v21` = cases enrichies des actions courantes (décision C1).
+- Noms renommés ou scindés : l'ancien nom reste, marqué `obsolete` avec `remplace_par` (les extractions au format 3
+  restent lisibles ; au format 4, `load.py` refuse un nom obsolète).
+Idempotent : ne fait rien si la version 3 est déjà là.
+```
+
+**Lancer**
+
+```bash
+python3 -I vocab_v2_1.py        # vocabulaire/vocabulaire.json version 2 -> 3, puis contexte_agents.md
+```
+
+**Fonctions**
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="vocab_v2_1.py#L97-L184">Voir le code, lignes 97 à 184</a>
+
+</details>
+
+<details><summary><code>ajoute</code> — (pas de docstring)</summary>
+
+```python
+def ajoute(typ, nom, definition, **kw)
+```
+
+<a href="vocab_v2_1.py#L105-L115">Voir le code, lignes 105 à 115</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="grilles/rendre.py"><code>rendre.py</code></a></b> — Pages lisibles des 88 grilles, index et paramètres communs. <i>(231 lignes, 12 fonctions)</i></summary>
+
+```text
+Pages lisibles des grilles sur GitHub, à partir des JSON (qui restent la source).
+
+    python3 -I grilles/rendre.py
+
+Écrit grilles/README.md, un index par famille (résumés et toutes les sources), une page par grille (statut, validation et
+sources en tête) et parametres_communs.md. Résumés et classement : resumes_grilles.py. Relancer ensuite
+docs/traduction/traduire.py pour les versions anglaise et espagnole.
+```
+
+**Lancer**
+
+```bash
+python3 -I grilles/rendre.py
+```
+
+**Fonctions**
+
+<details><summary><code>charger</code> — (pas de docstring)</summary>
+
+```python
+def charger(nom, chemin)
+```
+
+<a href="grilles/rendre.py#L18-L22">Voir le code, lignes 18 à 22</a>
+
+</details>
+
+<details><summary><code>esc</code> — (pas de docstring)</summary>
+
+```python
+def esc(s)
+```
+
+<a href="grilles/rendre.py#L47-L48">Voir le code, lignes 47 à 48</a>
+
+</details>
+
+<details><summary><code>pl</code> — (pas de docstring)</summary>
+
+```python
+def pl(n, mot)
+```
+
+<a href="grilles/rendre.py#L51-L52">Voir le code, lignes 51 à 52</a>
+
+</details>
+
+<details><summary><code>lien</code> — (pas de docstring)</summary>
+
+```python
+def lien(r)
+```
+
+<a href="grilles/rendre.py#L55-L58">Voir le code, lignes 55 à 58</a>
+
+</details>
+
+<details><summary><code>verif</code> — (pas de docstring)</summary>
+
+```python
+def verif(r)
+```
+
+<a href="grilles/rendre.py#L61-L62">Voir le code, lignes 61 à 62</a>
+
+</details>
+
+<details><summary><code>niveaux</code> — (pas de docstring)</summary>
+
+```python
+def niveaux(d, k)
+```
+
+<a href="grilles/rendre.py#L65-L67">Voir le code, lignes 65 à 67</a>
+
+</details>
+
+<details><summary><code>page</code> — (pas de docstring)</summary>
+
+```python
+def page(d, k, resume)
+```
+
+<a href="grilles/rendre.py#L70-L118">Voir le code, lignes 70 à 118</a>
+
+</details>
+
+<details><summary><code>table</code> — (pas de docstring)</summary>
+
+```python
+def table(items)
+```
+
+<a href="grilles/rendre.py#L97-L105">Voir le code, lignes 97 à 105</a>
+
+</details>
+
+<details><summary><code>sources</code> — Sources dédoublonnées : même DOI ou même début de citation = une seule entrée.</summary>
+
+```python
+def sources(grilles)
+```
+
+<a href="grilles/rendre.py#L121-L138">Voir le code, lignes 121 à 138</a>
+
+</details>
+
+<details><summary><code>index</code> — (pas de docstring)</summary>
+
+```python
+def index(k, G, S)
+```
+
+<a href="grilles/rendre.py#L141-L182">Voir le code, lignes 141 à 182</a>
+
+</details>
+
+<details><summary><code>court</code> — Nom français sans la parenthèse ni le détail après « : ».</summary>
+
+```python
+def court(d)
+```
+
+<a href="grilles/rendre.py#L185-L187">Voir le code, lignes 185 à 187</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="grilles/rendre.py#L190-L227">Voir le code, lignes 190 à 227</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="docs/traduction/traduire.py"><code>traduire.py</code></a></b> — Génère les pages anglaises et espagnoles depuis le français. <i>(204 lignes, 17 fonctions)</i></summary>
+
+```text
+Traduction des pages Markdown par segments.
+python3 -I docs/traduction/traduire.py extraire   -> segments français sans traduction (id, texte)
+python3 -I docs/traduction/traduire.py ecrire     -> écrit README.md, README.es.md, docs/en/ et docs/es/
+Les pages anglaises et espagnoles ne se corrigent jamais à la main : corriger i18n/*.tsv, puis « ecrire ».
+Traductions : i18n/*.tsv, une ligne « id<TAB>en<TAB>es ». L'id est l'empreinte du texte français.
+```
+
+**Lancer**
+
+```bash
+python3 -I docs/traduction/traduire.py extraire   -> segments français sans traduction (id, texte)
+python3 -I docs/traduction/traduire.py ecrire     -> écrit README.md, README.es.md, docs/en/ et docs/es/
+```
+
+**Fonctions**
+
+<details><summary><code>cible</code> — (pas de docstring)</summary>
+
+```python
+def cible(page, lang)
+```
+
+<a href="docs/traduction/traduire.py#L23-L25">Voir le code, lignes 23 à 25</a>
+
+</details>
+
+<details><summary><code>hid</code> — (pas de docstring)</summary>
+
+```python
+def hid(t)
+```
+
+<a href="docs/traduction/traduire.py#L27-L27">Voir le code, lignes 27 à 27</a>
+
+</details>
+
+<details><summary><code>urls</code> — Remplace les adresses des liens par leur rang.</summary>
+
+```python
+def urls(t)
+```
+
+<a href="docs/traduction/traduire.py#L29-L33">Voir le code, lignes 29 à 33</a>
+
+</details>
+
+<details><summary><code>f</code> — (pas de docstring)</summary>
+
+```python
+def f(m)
+```
+
+<a href="docs/traduction/traduire.py#L32-L32">Voir le code, lignes 32 à 32</a>
+
+</details>
+
+<details><summary><code>BIB</code> — (pas de docstring)</summary>
+
+```python
+def BIB(x)
+```
+
+<a href="docs/traduction/traduire.py#L64-L66">Voir le code, lignes 64 à 66</a>
+
+</details>
+
+<details><summary><code>segments</code> — Parcourt la page ; tr(segment, genre) rend le texte de remplacement.</summary>
+
+```python
+def segments(txt, tr)
+```
+
+<a href="docs/traduction/traduire.py#L68-L94">Voir le code, lignes 68 à 94</a>
+
+</details>
+
+<details><summary><code>neutre</code> — Rien à traduire : code, nombres, images, noms de fichiers.</summary>
+
+```python
+def neutre(t)
+```
+
+<a href="docs/traduction/traduire.py#L96-L99">Voir le code, lignes 96 à 99</a>
+
+</details>
+
+<details><summary><code>dico</code> — (pas de docstring)</summary>
+
+```python
+def dico()
+```
+
+<a href="docs/traduction/traduire.py#L101-L109">Voir le code, lignes 101 à 109</a>
+
+</details>
+
+<details><summary><code>slug</code> — (pas de docstring)</summary>
+
+```python
+def slug(t)
+```
+
+<a href="docs/traduction/traduire.py#L111-L113">Voir le code, lignes 111 à 113</a>
+
+</details>
+
+<details><summary><code>noms_grilles</code> — Nom de chaque grille tel que traduit dans le README : le même partout.</summary>
+
+```python
+def noms_grilles(d)
+```
+
+<a href="docs/traduction/traduire.py#L115-L126">Voir le code, lignes 115 à 126</a>
+
+</details>
+
+<details><summary><code>f</code> — (pas de docstring)</summary>
+
+```python
+def f(s, g)
+```
+
+<a href="docs/traduction/traduire.py#L119-L124">Voir le code, lignes 119 à 124</a>
+
+</details>
+
+<details><summary><code>barre</code> — Choix de la langue, en tête de chaque page.</summary>
+
+```python
+def barre(p, lang)
+```
+
+<a href="docs/traduction/traduire.py#L128-L135">Voir le code, lignes 128 à 135</a>
+
+</details>
+
+<details><summary><code>sans_barre</code> — (pas de docstring)</summary>
+
+```python
+def sans_barre(t)
+```
+
+<a href="docs/traduction/traduire.py#L137-L137">Voir le code, lignes 137 à 137</a>
+
+</details>
+
+<details><summary><code>titres</code> — (pas de docstring)</summary>
+
+```python
+def titres(txt)
+```
+
+<a href="docs/traduction/traduire.py#L139-L145">Voir le code, lignes 139 à 145</a>
+
+</details>
+
+<details><summary><code>f</code> — (pas de docstring)</summary>
+
+```python
+def f(s, g)
+```
+
+<a href="docs/traduction/traduire.py#L153-L156">Voir le code, lignes 153 à 156</a>
+
+</details>
+
+<details><summary><code>f</code> — (pas de docstring)</summary>
+
+```python
+def f(s, g)
+```
+
+<a href="docs/traduction/traduire.py#L165-L175">Voir le code, lignes 165 à 175</a>
+
+</details>
+
+<details><summary><code>lien</code> — (pas de docstring)</summary>
+
+```python
+def lien(u)
+```
+
+<a href="docs/traduction/traduire.py#L180-L193">Voir le code, lignes 180 à 193</a>
 
 </details>
 
@@ -1923,7 +2762,7 @@ def spearman(x, y)
 
 </details>
 
-<details><summary><b><a href="analyses/build_architecture.py"><code>build_architecture.py</code></a></b> — Génère ARCHITECTURE.md : schémas du pipeline et explication de chaque programme. <i>(470 lignes, 8 fonctions)</i></summary>
+<details><summary><b><a href="analyses/build_architecture.py"><code>build_architecture.py</code></a></b> — Génère ARCHITECTURE.md : schémas du pipeline et explication de chaque programme. <i>(473 lignes, 8 fonctions)</i></summary>
 
 ```text
 Génère ARCHITECTURE.md : schémas du pipeline (Mermaid) et explication de chaque programme et fonction.
@@ -1949,7 +2788,7 @@ python3 -I analyses/build_architecture.py   → ARCHITECTURE.md
 def agent(i, title, pairs, act, scripts, out)
 ```
 
-<a href="analyses/build_architecture.py#L176-L186">Voir le code, lignes 176 à 186</a>
+<a href="analyses/build_architecture.py#L179-L189">Voir le code, lignes 179 à 189</a>
 
 </details>
 
@@ -1959,7 +2798,7 @@ def agent(i, title, pairs, act, scripts, out)
 def publies()
 ```
 
-<a href="analyses/build_architecture.py#L321-L327">Voir le code, lignes 321 à 327</a>
+<a href="analyses/build_architecture.py#L324-L330">Voir le code, lignes 324 à 330</a>
 
 </details>
 
@@ -1969,7 +2808,7 @@ def publies()
 def lire(path)
 ```
 
-<a href="analyses/build_architecture.py#L330-L340">Voir le code, lignes 330 à 340</a>
+<a href="analyses/build_architecture.py#L333-L343">Voir le code, lignes 333 à 343</a>
 
 </details>
 
@@ -1979,7 +2818,7 @@ def lire(path)
 def mermaid(code)
 ```
 
-<a href="analyses/build_architecture.py#L343-L345">Voir le code, lignes 343 à 345</a>
+<a href="analyses/build_architecture.py#L346-L348">Voir le code, lignes 346 à 348</a>
 
 </details>
 
@@ -1989,7 +2828,7 @@ def mermaid(code)
 def programme(path, lien=True)
 ```
 
-<a href="analyses/build_architecture.py#L348-L370">Voir le code, lignes 348 à 370</a>
+<a href="analyses/build_architecture.py#L351-L373">Voir le code, lignes 351 à 373</a>
 
 </details>
 
@@ -2001,7 +2840,7 @@ def main()
 
 Dans la vitrine publique (ou avec --vitrine), le fichier ne décrit que la v1 et les programmes publiés.
 
-<a href="analyses/build_architecture.py#L373-L466">Voir le code, lignes 373 à 466</a>
+<a href="analyses/build_architecture.py#L376-L469">Voir le code, lignes 376 à 469</a>
 
 </details>
 
@@ -2011,7 +2850,7 @@ Dans la vitrine publique (ou avec --vitrine), le fichier ne décrit que la v1 et
 def ancre(t)
 ```
 
-<a href="analyses/build_architecture.py#L386-L390">Voir le code, lignes 386 à 390</a>
+<a href="analyses/build_architecture.py#L389-L393">Voir le code, lignes 389 à 393</a>
 
 </details>
 
@@ -2021,21 +2860,22 @@ def ancre(t)
 def h2(t)
 ```
 
-<a href="analyses/build_architecture.py#L392-L394">Voir le code, lignes 392 à 394</a>
+<a href="analyses/build_architecture.py#L395-L397">Voir le code, lignes 395 à 397</a>
 
 </details>
 
 </details>
 
-<details><summary><b><a href="analyses/build_site.py"><code>build_site.py</code></a></b> — Graphiques SVG, page docs/index.html et blocs « Analyse » des README. <i>(492 lignes, 18 fonctions)</i></summary>
+<details><summary><b><a href="analyses/build_site.py"><code>build_site.py</code></a></b> — Graphiques SVG, page docs/index.html et blocs « Analyse » de la méthodologie V1. <i>(494 lignes, 18 fonctions)</i></summary>
 
 ```text
 Vitrine du dépôt : graphiques SVG (docs/img/), page à onglets FR/EN pour GitHub Pages (docs/index.html)
-et blocs « Analyse » des README. Tout vient des jeux de données de docs/audit_contenu/data/ (produits par
+et blocs « Analyse » de docs/methodologie_v1.md. Tout vient des jeux de données de docs/audit_contenu/data/ (produits par
 analyses/audit_contenu.py, audit_parametres.py, audit_verification.py, compare_blind.py) : relancer après toute mise à jour.
 
 Usage : python3 -I analyses/build_site.py
-Sorties : docs/img/<graphique>_<fr|en>.svg ; docs/index.html ; blocs entre <!-- SITE:... --> dans README.md et README.fr.md.
+Sorties : docs/img/<graphique>_<fr|en>.svg ; docs/index.html ; blocs entre <!-- SITE:... --> dans docs/methodologie_v1.md
+(relancer ensuite docs/traduction/traduire.py pour les pages anglaise et espagnole).
 Sans dépendance (SVG écrit à la main). Le texte est écrit une fois, rendu en HTML et en Markdown.
 ```
 
@@ -2047,7 +2887,7 @@ Sans dépendance (SVG écrit à la main). Le texte est écrit une fois, rendu en
 def n(x, lg, dec=0)
 ```
 
-<a href="analyses/build_site.py#L62-L65">Voir le code, lignes 62 à 65</a>
+<a href="analyses/build_site.py#L63-L66">Voir le code, lignes 63 à 66</a>
 
 </details>
 
@@ -2057,7 +2897,7 @@ def n(x, lg, dec=0)
 def p(x, lg, dec=1)
 ```
 
-<a href="analyses/build_site.py#L66-L69">Voir le code, lignes 66 à 69</a>
+<a href="analyses/build_site.py#L67-L70">Voir le code, lignes 67 à 70</a>
 
 </details>
 
@@ -2067,7 +2907,7 @@ def p(x, lg, dec=1)
 def esc(s)
 ```
 
-<a href="analyses/build_site.py#L80-L82">Voir le code, lignes 80 à 82</a>
+<a href="analyses/build_site.py#L81-L83">Voir le code, lignes 81 à 83</a>
 
 </details>
 
@@ -2077,7 +2917,7 @@ def esc(s)
 def frame(w, h, title, sub, body, standalone)
 ```
 
-<a href="analyses/build_site.py#L84-L88">Voir le code, lignes 84 à 88</a>
+<a href="analyses/build_site.py#L85-L89">Voir le code, lignes 85 à 89</a>
 
 </details>
 
@@ -2087,7 +2927,7 @@ def frame(w, h, title, sub, body, standalone)
 def trunc(s, k)
 ```
 
-<a href="analyses/build_site.py#L90-L92">Voir le code, lignes 90 à 92</a>
+<a href="analyses/build_site.py#L91-L93">Voir le code, lignes 91 à 93</a>
 
 </details>
 
@@ -2097,7 +2937,7 @@ def trunc(s, k)
 def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None)
 ```
 
-<a href="analyses/build_site.py#L94-L103">Voir le code, lignes 94 à 103</a>
+<a href="analyses/build_site.py#L95-L104">Voir le code, lignes 95 à 104</a>
 
 </details>
 
@@ -2107,7 +2947,7 @@ def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None)
 def stacked(items, series, title, sub, standalone, w=760, labw=230)
 ```
 
-<a href="analyses/build_site.py#L105-L121">Voir le code, lignes 105 à 121</a>
+<a href="analyses/build_site.py#L106-L122">Voir le code, lignes 106 à 122</a>
 
 </details>
 
@@ -2117,7 +2957,7 @@ def stacked(items, series, title, sub, standalone, w=760, labw=230)
 def charts(lg, standalone, small=False)
 ```
 
-<a href="analyses/build_site.py#L124-L170">Voir le code, lignes 124 à 170</a>
+<a href="analyses/build_site.py#L125-L171">Voir le code, lignes 125 à 171</a>
 
 </details>
 
@@ -2127,7 +2967,7 @@ def charts(lg, standalone, small=False)
 def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None)
 ```
 
-<a href="analyses/build_site.py#L129-L131">Voir le code, lignes 129 à 131</a>
+<a href="analyses/build_site.py#L130-L132">Voir le code, lignes 130 à 132</a>
 
 </details>
 
@@ -2137,7 +2977,7 @@ def bars(items, title, sub, standalone, w=760, labw=230, fmt=None, vmax=None)
 def stacked(items, series, title, sub, standalone, w=760, labw=230)
 ```
 
-<a href="analyses/build_site.py#L132-L134">Voir le code, lignes 132 à 134</a>
+<a href="analyses/build_site.py#L133-L135">Voir le code, lignes 133 à 135</a>
 
 </details>
 
@@ -2147,7 +2987,7 @@ def stacked(items, series, title, sub, standalone, w=760, labw=230)
 def content(lg)
 ```
 
-<a href="analyses/build_site.py#L173-L294">Voir le code, lignes 173 à 294</a>
+<a href="analyses/build_site.py#L174-L295">Voir le code, lignes 174 à 295</a>
 
 </details>
 
@@ -2157,7 +2997,7 @@ def content(lg)
 def inline_md(s)
 ```
 
-<a href="analyses/build_site.py#L297-L301">Voir le code, lignes 297 à 301</a>
+<a href="analyses/build_site.py#L298-L302">Voir le code, lignes 298 à 302</a>
 
 </details>
 
@@ -2167,7 +3007,7 @@ def inline_md(s)
 def picture(light, dark, alt, width=None)
 ```
 
-<a href="analyses/build_site.py#L303-L307">Voir le code, lignes 303 à 307</a>
+<a href="analyses/build_site.py#L304-L308">Voir le code, lignes 304 à 308</a>
 
 </details>
 
@@ -2177,7 +3017,7 @@ def picture(light, dark, alt, width=None)
 def render_md(blocks, lg, svgs, base='###', prefix='docs/img/', fold=False)
 ```
 
-<a href="analyses/build_site.py#L309-L331">Voir le code, lignes 309 à 331</a>
+<a href="analyses/build_site.py#L310-L332">Voir le code, lignes 310 à 332</a>
 
 </details>
 
@@ -2187,7 +3027,7 @@ def render_md(blocks, lg, svgs, base='###', prefix='docs/img/', fold=False)
 def render_html(blocks, lg, svgs)
 ```
 
-<a href="analyses/build_site.py#L333-L347">Voir le code, lignes 333 à 347</a>
+<a href="analyses/build_site.py#L334-L348">Voir le code, lignes 334 à 348</a>
 
 </details>
 
@@ -2197,7 +3037,7 @@ def render_html(blocks, lg, svgs)
 def captions(lg)
 ```
 
-<a href="analyses/build_site.py#L420-L431">Voir le code, lignes 420 à 431</a>
+<a href="analyses/build_site.py#L421-L432">Voir le code, lignes 421 à 432</a>
 
 </details>
 
@@ -2207,7 +3047,7 @@ def captions(lg)
 def visual_md(lg, code, small)
 ```
 
-<a href="analyses/build_site.py#L433-L455">Voir le code, lignes 433 à 455</a>
+<a href="analyses/build_site.py#L434-L456">Voir le code, lignes 434 à 456</a>
 
 </details>
 
@@ -2217,7 +3057,7 @@ def visual_md(lg, code, small)
 def main()
 ```
 
-<a href="analyses/build_site.py#L457-L489">Voir le code, lignes 457 à 489</a>
+<a href="analyses/build_site.py#L458-L491">Voir le code, lignes 458 à 491</a>
 
 </details>
 
@@ -2545,6 +3385,134 @@ def main()
 
 </details>
 
+<details><summary><b><a href="analyses/compare_critiques_v1_v2.py"><code>compare_critiques_v1_v2.py</code></a></b> — Compare les critiques de fidélité v1 et v2. <i>(56 lignes, 2 fonctions)</i></summary>
+
+```text
+Compare les critiques de fidélité de la v1 (critiques/<PMCID>.json, faites sur l'extraction v1 avant correction)
+et de la v2 (critiques_v2/<PMCID>.json, sur l'extraction v2 en une passe).
+
+Usage : python3 -I analyses/compare_critiques_v1_v2.py  → audits/v2/critiques_v1_v2.md
+```
+
+**Fonctions**
+
+<details><summary><code>load</code> — (pas de docstring)</summary>
+
+```python
+def load(path)
+```
+
+<a href="analyses/compare_critiques_v1_v2.py#L13-L19">Voir le code, lignes 13 à 19</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="analyses/compare_critiques_v1_v2.py#L22-L52">Voir le code, lignes 22 à 52</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="analyses/compare_v1_v2.py"><code>compare_v1_v2.py</code></a></b> — Compare les extractions v1 et v2. <i>(234 lignes, 7 fonctions)</i></summary>
+
+```text
+Comparaison des extractions v1 (extractions/, pipeline complet : extraction + 2 critiques + correction) et v2
+(extractions_v2/, architecture v2 : une extraction au format 3 avec vocabulaire contrôlé).
+
+    python3 -I analyses/compare_v1_v2.py            # publications de audits/v2/tirage.json ayant une v2
+    → docs/audit_contenu/data/compare_v1_v2.json et audits/v2/comparaison_v1_v2.md
+
+Mesures par publication et en total : volumes (voies, étapes, paramètres, résultats, mesures, réglages,
+littérature, calculs, cases « non cité »), couverture des nombres de l'article (analyses/couverture_valeurs.py),
+normalisation des noms (part dans le vocabulaire), grille de mesure, lien résultat → mesure, concordance des
+valeurs (analyses/compare_blind.py : v1 prise comme référence), noms ajoutés au vocabulaire, jetons.
+```
+
+**Lancer**
+
+```bash
+python3 -I analyses/compare_v1_v2.py            # publications de audits/v2/tirage.json ayant une v2
+```
+
+**Fonctions**
+
+<details><summary><code>in_vocab</code> — (pas de docstring)</summary>
+
+```python
+def in_vocab(typ, name, prefix=False)
+```
+
+<a href="analyses/compare_v1_v2.py#L29-L36">Voir le code, lignes 29 à 36</a>
+
+</details>
+
+<details><summary><code>volumes</code> — (pas de docstring)</summary>
+
+```python
+def volumes(d)
+```
+
+<a href="analyses/compare_v1_v2.py#L39-L80">Voir le code, lignes 39 à 80</a>
+
+</details>
+
+<details><summary><code>all_values</code> — (valeur, unité normalisée, sorte) de tous les nombres extraits : paramètres, quantités, résultats, réglages, littérature.</summary>
+
+```python
+def all_values(d)
+```
+
+<a href="analyses/compare_v1_v2.py#L83-L105">Voir le code, lignes 83 à 105</a>
+
+</details>
+
+<details><summary><code>value_recall</code> — Part des valeurs de A retrouvées dans B (même valeur à 2 %, même unité si same_unit), sans tenir compte du nom.</summary>
+
+```python
+def value_recall(A, B, same_unit=True)
+```
+
+<a href="analyses/compare_v1_v2.py#L108-L118">Voir le code, lignes 108 à 118</a>
+
+</details>
+
+<details><summary><code>tokens</code> — (pas de docstring)</summary>
+
+```python
+def tokens()
+```
+
+<a href="analyses/compare_v1_v2.py#L121-L127">Voir le code, lignes 121 à 127</a>
+
+</details>
+
+<details><summary><code>manquantes</code> — (pas de docstring)</summary>
+
+```python
+def manquantes(p)
+```
+
+<a href="analyses/compare_v1_v2.py#L130-L142">Voir le code, lignes 130 à 142</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="analyses/compare_v1_v2.py#L145-L230">Voir le code, lignes 145 à 230</a>
+
+</details>
+
+</details>
+
 <details><summary><b><a href="analyses/couverture_valeurs.py"><code>couverture_valeurs.py</code></a></b> — Nombres du texte absents de l&#x27;extraction (valeurs possiblement manquées). <i>(161 lignes, 8 fonctions)</i></summary>
 
 ```text
@@ -2704,6 +3672,77 @@ def main()
 ```
 
 <a href="analyses/delta_complement.py#L55-L89">Voir le code, lignes 55 à 89</a>
+
+</details>
+
+</details>
+
+<details><summary><b><a href="analyses/grilles_v2.py"><code>grilles_v2.py</code></a></b> — Remplissage des grilles de la v2. <i>(149 lignes, 5 fonctions)</i></summary>
+
+```text
+Tableau de travail des grilles v2 : méthodes de synthèse, actions et leurs cases, techniques de mesure,
+réglages attendus et propriétés mesurées, avec leur usage réel dans les extractions v2.
+
+    python3 -I analyses/grilles_v2.py   →  audits/v2/grilles_v2.md
+
+Lit vocabulaire/vocabulaire.json (noms, définitions, cases, réglages, techniques) et extractions_v2/*.json.
+```
+
+**Lancer**
+
+```bash
+python3 -I analyses/grilles_v2.py   →  audits/v2/grilles_v2.md
+```
+
+**Fonctions**
+
+<details><summary><code>noms</code> — (pas de docstring)</summary>
+
+```python
+def noms(t)
+```
+
+<a href="analyses/grilles_v2.py#L18-L19">Voir le code, lignes 18 à 19</a>
+
+</details>
+
+<details><summary><code>base</code> — Nom du vocabulaire dont `nom` est le nom exact ou le nom suivi d&#x27;un suffixe.</summary>
+
+```python
+def base(t, nom)
+```
+
+<a href="analyses/grilles_v2.py#L22-L25">Voir le code, lignes 22 à 25</a>
+
+</details>
+
+<details><summary><code>origine</code> — (pas de docstring)</summary>
+
+```python
+def origine(t, n)
+```
+
+<a href="analyses/grilles_v2.py#L28-L30">Voir le code, lignes 28 à 30</a>
+
+</details>
+
+<details><summary><code>court</code> — (pas de docstring)</summary>
+
+```python
+def court(s, n=110)
+```
+
+<a href="analyses/grilles_v2.py#L33-L35">Voir le code, lignes 33 à 35</a>
+
+</details>
+
+<details><summary><code>main</code> — (pas de docstring)</summary>
+
+```python
+def main()
+```
+
+<a href="analyses/grilles_v2.py#L38-L145">Voir le code, lignes 38 à 145</a>
 
 </details>
 

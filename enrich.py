@@ -50,7 +50,7 @@ def parse(pmcid):
 
 def flat_all(el):
     """Texte complet d'un element (y compris ce que sections.flat ignore)."""
-    return db.norm("".join(el.itertext()))
+    return db.norm(sections.full_text(el))
 
 
 def captions_and_footnotes(root):

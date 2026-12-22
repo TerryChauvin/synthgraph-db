@@ -1,0 +1,320 @@
+{
+  "nom": "biomineralization",
+  "nom_fr": "Biominéralisation et minéralisation biomimétique",
+  "famille": "Voies liquides à pression ambiante (précipitation, réduction et dépôt en solution)",
+  "definition": "Formation d'un minéral (apatite et autres phosphates de calcium, carbonate de calcium, silice, oxydes de fer) dans des conditions proches des conditions physiologiques, soit par un système biologique (cellules, bactéries, enzymes, protéines, matrice de collagène), soit par une solution métastable qui imite un fluide biologique (fluide corporel simulé, SBF) sur un substrat ou un gabarit. La sursaturation est faible et la nucléation hétérogène, guidée par la chimie de surface du substrat, par des macromolécules ou par des précurseurs amorphes ; les produits sont des couches d'apatite carbonatée, des composites minéral-matrice et des particules de morphologie contrôlée. Domaine : 20–40 °C, pH 7–7,6, pression atmosphérique, durées de quelques heures à plusieurs semaines.",
+  "perimetre": "Inclus : revêtement biomimétique d'apatite par trempage dans un SBF (simple ou concentré), minéralisation intra- et extrafibrillaire du collagène (dont le procédé par précurseur liquide induit par un polymère), précipitation de carbonate de calcium induite par des bactéries ou des enzymes (uréase), minéralisation dans des cellules ou des hydrogels. Exclus : l'essai de bioactivité par immersion dans un SBF d'un matériau déjà fait (technique de mesure SBF_immersion, pas une synthèse), la précipitation d'hydroxyapatite par une base à pH élevé (precipitation), la voie hydrothermale ou sol-gel, la synthèse par extrait de plante réducteur (green_synthesis).",
+  "etapes_types": [
+    "polish",
+    "etch",
+    "functionalize",
+    "dissolve",
+    "adjust_ph",
+    "add",
+    "transfer",
+    "age",
+    "wash",
+    "dry"
+  ],
+  "parametres": [
+    {
+      "nom": "mineralizing_solution",
+      "libelle": "Solution minéralisante (type de SBF ou recette, concentrations ioniques, ordre de dissolution)",
+      "unite": "mmol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Les recettes de SBF diffèrent (SBF « corrigé » de Kokubo, SBF révisé, solutions sans tampon, milieux de culture) par leurs concentrations en Ca²⁺, HPO4²⁻, HCO3⁻ et Mg²⁺, ce qui change la sursaturation vis-à-vis de l'apatite et la vitesse de dépôt ; l'ordre de dissolution des sels et l'ajustement du pH à 36,5 °C évitent une précipitation pendant la préparation. Les articles écrivent souvent « SBF préparé selon Kokubo » sans dire quelle version.",
+      "sources": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solution_concentration_factor",
+      "libelle": "Facteur de concentration de la solution (1×, 1,5×, 5×, 10× SBF)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Les revêtements biomimétiques rapides utilisent des solutions plusieurs fois plus concentrées que le plasma pour déposer une couche en heures plutôt qu'en semaines : la phase déposée (apatite, phosphate octocalcique, phosphate amorphe), sa cristallinité et son adhérence changent avec ce facteur. Les procédés en deux étapes enchaînent une solution concentrée de germination puis une solution de croissance.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "buffer",
+      "libelle": "Tampon (Tris/HCl, HEPES, aucun) et concentration",
+      "unite": "mmol/L",
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "Le tampon maintient le pH près de 7,4 ; le Tris complexe faiblement le calcium et son pKa dépend fortement de la température, l'HEPES se comporte autrement, et une solution non tamponnée dérive par perte de CO2. Changer de tampon change le dépôt. Souvent sous-entendu par la recette.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ph",
+      "libelle": "pH de la solution (et température à laquelle il est ajusté)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "adjust_ph",
+      "justification": "La sursaturation vis-à-vis de l'apatite croît très vite avec le pH : quelques dixièmes d'unité au-dessus de 7,4 suffisent à provoquer une précipitation homogène dans la solution au lieu d'un dépôt sur le substrat. Le pH doit être ajusté à la température d'usage (36,5 °C pour le SBF), ce que les articles précisent rarement.",
+      "sources": [
+        "R2",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Substrat ou gabarit (métal, verre bioactif, polymère, collagène, hydrogel, cellules)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "transfer",
+      "justification": "La nucléation hétérogène dépend des groupes de surface (Ti–OH, Si–OH, carboxylates, phosphates) et de la charge : sans groupe fonctionnel adapté, un métal ou un polymère ne se couvre pas en solution diluée. Pour un gabarit organique (fibrilles de collagène), sa nature, sa densité et son état de réticulation conditionnent la minéralisation intrafibrillaire.",
+      "sources": [
+        "R1",
+        "R5",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_cleaning",
+      "libelle": "Prétraitement du substrat (polissage, décapage, traitement alcalin et thermique, fonctionnalisation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "etch",
+      "justification": "Le traitement du titane par NaOH concentré puis chauffage, ou une fonctionnalisation par groupes carboxyle ou phosphate, crée les sites qui déclenchent la nucléation de l'apatite ; sans ce prétraitement, le même substrat reste nu dans le même SBF. Les concentrations, températures et durées de ces traitements sont à relever comme une étape à part entière.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "growth_modifier",
+      "libelle": "Additif de contrôle (polyaspartate, protéines non collagéniques, citrate, Mg²⁺) et concentration",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "dissolve",
+      "justification": "Un polyélectrolyte acide (polyaspartate) stabilise un précurseur amorphe liquide qui s'infiltre dans les fibrilles de collagène avant de cristalliser : c'est ce qui permet la minéralisation intrafibrillaire ; Mg²⁺ et le citrate inhibent ou orientent la cristallisation. Essentiel quand présent, avec sa masse molaire et sa concentration.",
+      "sources": [
+        "R5",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "biological_agent",
+      "libelle": "Agent biologique (souche bactérienne, lignée cellulaire, enzyme : nature, concentration, milieu de culture)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "add",
+      "justification": "Quand la minéralisation est induite par un organisme ou une enzyme (bactérie uréolytique, ostéoblastes, uréase), la souche ou la lignée, la densité cellulaire ou l'activité enzymatique et le milieu fixent la vitesse de production des ions et le site de dépôt. Sans objet pour un SBF seul ; essentiel pour une voie biologique.",
+      "sources": [
+        "R6",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'immersion ou d'incubation",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "La solubilité des phosphates de calcium diminue quand la température monte, donc la sursaturation augmente ; le SBF est défini à 36,5 °C, et une immersion à 37 °C contre l'ambiante change la vitesse de dépôt. Les étuves et bains doivent être précisés.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solution_volume_to_area",
+      "libelle": "Rapport volume de solution / surface de l'échantillon",
+      "unite": "mL/mm²",
+      "niveau": "essentiel",
+      "etape": "transfer",
+      "justification": "Une petite quantité de solution s'épuise en ions et son pH dérive, surtout au contact de matériaux qui libèrent des ions ; la norme et les recommandations de Kokubo fixent le volume en fonction de la surface (Vs = Sa/10, Vs en mL et Sa en mm²). Les matériaux poreux ou en poudre, de grande surface, sont hors du domaine de cette règle. Le volume est souvent donné, la surface rarement.",
+      "sources": [
+        "R2",
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée d'immersion ou d'incubation",
+      "unite": "j",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "La couche passe par une période d'induction, une nucléation puis une croissance qui l'épaissit ; quelques heures en solution concentrée, une à quatre semaines en SBF simple. La phase et la cristallinité évoluent avec la durée (phosphate amorphe puis apatite). Toujours donnée.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solution_renewal",
+      "libelle": "Renouvellement de la solution (fréquence) ou circulation",
+      "unite": "h",
+      "niveau": "essentiel",
+      "etape": "age",
+      "justification": "Renouveler la solution toutes les 24 à 48 h compense l'épuisement en calcium et phosphate et la dérive du pH ; une circulation continue (régime dynamique) se rapproche des conditions in vivo et change la couche formée. Sans cette information, une immersion de deux semaines n'est pas reproductible. Souvent omis.",
+      "sources": [
+        "R3",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Régime hydrodynamique (statique, agité, sous flux)",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "En statique, des précipités formés dans la solution se déposent sur la face supérieure de l'échantillon et peuvent être confondus avec une couche formée par nucléation de surface ; une agitation ou un flux homogénéisent la solution. La position de l'échantillon (vertical, face vers le bas) et le régime doivent être notés.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Récipient (polyéthylène, polystyrène, verre) et fermeture",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "Le verre libère du silicate et offre des sites de nucléation qui consomment les ions de la solution ; les recommandations préconisent des récipients en plastique fermés pour limiter aussi l'échange de CO2 avec l'air. Rarement précisé.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère d'incubation (air, 5 % CO2, flacon fermé)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "Le système carbonate-bicarbonate de la solution s'équilibre avec le CO2 de l'atmosphère : un flacon ouvert perd du CO2 et monte en pH, un incubateur à 5 % de CO2 le stabilise. L'atmosphère conditionne donc la carbonatation de l'apatite et la dérive du pH. Souvent implicite.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solution_monitoring",
+      "libelle": "Suivi de la solution (pH, concentrations en Ca et P au cours de l'immersion)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "age",
+      "justification": "Le suivi du pH et des concentrations en calcium et phosphate montre si la solution s'est épuisée ou a précipité dans le volume, ce qui distingue une vraie croissance de surface d'un dépôt de précipités. Il fait partie des contrôles recommandés pour interpréter une couche.",
+      "sources": [
+        "R3",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "wash_solvent",
+      "libelle": "Rinçage après retrait (eau déionisée, doux)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Un rinçage doux à l'eau déionisée retire les sels de la solution sans arracher une couche encore peu adhérente ; un rinçage vigoureux ou à l'éthanol change la masse et l'épaisseur mesurées. Souvent mentionné sans détail.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de séchage",
+      "unite": "°C",
+      "niveau": "recommande",
+      "etape": "dry",
+      "justification": "Les phosphates de calcium hydratés (phosphate octocalcique, brushite) et le phosphate amorphe se transforment ou se déshydratent au séchage à chaud ; un séchage à l'ambiante ou en dessiccateur conserve la phase formée. Les composites organiques demandent souvent une lyophilisation.",
+      "sources": [
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "T. Kokubo, H. Takadama, How useful is SBF in predicting in vivo bone bioactivity?, Biomaterials 27(15), 2907–2915, 2006.",
+      "doi": "10.1016/j.biomaterials.2006.01.017",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article de référence du SBF : composition, préparation, rapport volume/surface, corrélation entre formation d'apatite in vitro et bioactivité in vivo ; base de la solution minéralisante et des conditions d'immersion. Sa portée prédictive est discutée (Bohner et coll.)."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "ISO 23317:2025, Implants for surgery — In vitro evaluation for apatite-forming ability of implant materials, Organisation internationale de normalisation, 2025 (remplace ISO 23317:2014).",
+      "doi": null,
+      "url": "https://www.iso.org/standard/82119.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Norme de préparation du SBF et d'essai de formation d'apatite sur matériaux massifs ; exclut les matériaux poreux et particulaires. Seules les notices de catalogue ont été vues."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "F. Baino, S. Yamaguchi, The use of simulated body fluid (SBF) for assessing materials bioactivity in the context of tissue engineering: review and challenges, Biomimetics 5(4), 57, 2020.",
+      "doi": "10.3390/biomimetics5040057",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709622",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre des formulations de SBF et des paramètres d'essai (formulation, circulation, renouvellement, géométrie, tampon) et de leurs effets ; source principale pour les paramètres de solution et de régime."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "P. Habibovic, F. Barrère, C. A. van Blitterswijk, K. de Groot, P. Layrolle, Biomimetic hydroxyapatite coating on metal implants, Journal of the American Ceramic Society 85(3), 517–522, 2002.",
+      "doi": "10.1111/j.1151-2916.2002.tb00126.x",
+      "url": "https://ris.utwente.nl/ws/portalfiles/portal/6566497/Habibovic02biomimetic.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revêtement biomimétique en deux étapes (solution sursaturée de germination puis de croissance) sur titane et tantale poreux ; source pour le facteur de concentration et le substrat. Copie en dépôt institutionnel."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "M. J. Olszta, X. Cheng, S. S. Jee, R. Kumar, Y.-Y. Kim, M. J. Kaufman, E. P. Douglas, L. B. Gower, Bone structure and formation: a new perspective, Materials Science and Engineering R: Reports 58(3–5), 77–116, 2007.",
+      "doi": "10.1016/j.mser.2007.05.001",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de la minéralisation du collagène et du procédé par précurseur liquide induit par un polymère (PILP) : rôle du gabarit et des additifs polyanioniques dans la minéralisation intrafibrillaire."
+    },
+    {
+      "id": "R6",
+      "type": "revue",
+      "citation": "S. V. Dorozhkin, Calcium orthophosphates (CaPO4): occurrence and properties, Progress in Biomaterials 5, 9–70, 2016 (en ligne 2015).",
+      "doi": "10.1007/s40204-015-0045-z",
+      "url": null,
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en accès libre des phosphates de calcium (phases, solubilités, stabilité, biominéralisation) ; source pour les phases hydratées et les additifs."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -329,7 +329,7 @@
       "purity",
       "supplier"
      ],
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively."
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively."
     },
     {
      "name": "sulfuric acid (gelation)",
@@ -777,7 +777,7 @@
      "value_num": 5,
      "unit": "%",
      "parent_value": "10% ; SDS molar composition 7.2 × 10−4",
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively.",
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively.",
      "value_text": "5% ; SDS molar composition 3.4 × 10−4"
     }
    ],
@@ -853,7 +853,7 @@
      "value_num": 7,
      "unit": "%",
      "parent_value": "10% ; SDS molar composition 7.2 × 10−4",
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively.",
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively.",
      "value_text": "7% ; SDS molar composition 4.9 × 10−4"
     }
    ],
@@ -927,7 +927,7 @@
      "value_num": 15,
      "unit": "%",
      "parent_value": "10% ; SDS molar composition 7.2 × 10−4",
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively.",
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively.",
      "value_text": "15% ; SDS molar composition 1.4 × 10−3"
     }
    ],
@@ -992,7 +992,7 @@
      "value_num": 20,
      "unit": "%",
      "parent_value": "10% ; SDS molar composition 7.2 × 10−4",
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively.",
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively.",
      "value_text": "20% ; SDS molar composition 1.6 × 10−3"
     }
    ],
@@ -1306,7 +1306,7 @@
       "purity",
       "supplier"
      ],
-     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10−4, 4.9 × 10−4, 7.2 × 10−4, 1.4 × 10−3, and 1.6 × 10−3, respectively."
+     "quote": "The amounts of SDS used were 5%, 7%, 10%, 15%, and 20%, calculated using the relationship %SDS = (massSDS/masstotal) × 100%, corresponding to SDS molar compositions of 3.4 × 10^−4, 4.9 × 10^−4, 7.2 × 10^−4, 1.4 × 10^−3, and 1.6 × 10^−3, respectively."
     },
     {
      "name": "sulfuric acid (gelation)",

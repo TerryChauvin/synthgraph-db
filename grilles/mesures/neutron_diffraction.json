@@ -1,0 +1,324 @@
+{
+  "nom": "neutron_diffraction",
+  "nom_fr": "Diffraction des neutrons sur poudre (longueur d'onde fixe ou temps de vol)",
+  "famille": "Diffraction et diffusion des rayonnements (rayons X, neutrons)",
+  "definition": "Des neutrons thermiques (réacteur, longueur d'onde fixe sélectionnée par un monochromateur, typiquement 1–2,5 Å) ou un spectre polychromatique pulsé (source de spallation, analyse en temps de vol) sont diffusés par les noyaux de l'échantillon ; les raies de Bragg obéissent à la même loi que pour les rayons X. La longueur de diffusion varie irrégulièrement d'un élément et d'un isotope à l'autre et ne décroît pas avec l'angle : la technique localise les atomes légers (H/D, Li, O, N) à côté d'atomes lourds, distingue des voisins du tableau périodique et, par le moment magnétique du neutron, détermine les structures magnétiques. L'analyse se fait par affinement Rietveld.",
+  "perimetre": "Inclus : diffraction de poudre aux neutrons, à longueur d'onde fixe ou en temps de vol, à température ambiante, basse ou haute, sous gaz adsorbé (D2, CO2) ou in operando ; affinement Rietveld et combiné rayons X + neutrons. Exclus : la diffusion totale aux neutrons analysée en fonction de distribution de paires (rattachée à total_scattering_pdf, dont la grille vaut aussi pour les neutrons), la diffusion aux petits angles (SANS), la diffusion inélastique et quasi élastique, la diffraction sur monocristal.",
+  "reglages": [
+    {
+      "nom": "beamline",
+      "libelle": "Source et instrument : réacteur ou source de spallation, nom de l'installation et du diffractomètre (D2B, HRPD, POLARIS, BT-1, ECHIDNA…)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "L'instrument fixe la résolution (très différente entre un diffractomètre haute résolution et un instrument à fort flux), la plage de d accessible et la fonction de profil à employer dans l'affinement ; les lignes directrices de l'IUCr traitent séparément longueur d'onde fixe et temps de vol. Sans le nom de l'instrument, un lecteur ne peut retrouver ni le profil instrumental ni la plage mesurée.",
+      "sources": [
+        "N2",
+        "N4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "radiation",
+      "libelle": "Longueur d'onde (instrument à longueur d'onde fixe) ou plage de temps de vol et bancs de détecteurs (temps de vol)",
+      "unite": "Å",
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "À longueur d'onde fixe, λ convertit 2θ en d et doit être affinée ou étalonnée sur un étalon, la valeur nominale du monochromateur n'étant pas assez exacte pour des paramètres de maille absolus. En temps de vol, la conversion temps → d dépend de constantes d'étalonnage propres à chaque banc (DIFC, DIFA, ZERO). La longueur d'onde fixe aussi l'absorption, proportionnelle à λ pour la plupart des éléments (Copley).",
+      "sources": [
+        "N1",
+        "N4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "scan_range",
+      "libelle": "Plage angulaire en 2θ ou plage de d couverte (par banc en temps de vol)",
+      "unite": "° 2θ ; Å",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Les petites valeurs de d (grands angles, bancs rétrodiffusés) portent l'information sur les déplacements atomiques et les facteurs d'agitation thermique ; les grandes valeurs de d sont nécessaires aux raies magnétiques. Une plage tronquée limite le nombre de paramètres affinables indépendamment.",
+      "sources": [
+        "N4",
+        "N1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_container",
+      "libelle": "Conteneur : vanadium, aluminium, alliage Ti-Zr à diffusion nulle, silice ; diamètre et épaisseur de paroi ; montage étanche (gant, indium)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Le vanadium diffuse presque uniquement de façon incohérente et ne donne pratiquement pas de raies de Bragg, d'où son emploi courant (Copley) ; l'aluminium ou le cuivre d'un environnement échantillon ajoutent des raies qu'il faut exclure ou affiner. Le diamètre fixe la correction d'absorption et contribue à la largeur des raies. Les échantillons sensibles à l'air (hydrures, matériaux de batterie) doivent être scellés en boîte à gants, ce qui doit être dit.",
+      "sources": [
+        "N1",
+        "N8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "sample_amount",
+      "libelle": "Masse ou volume d'échantillon mesuré",
+      "unite": "g",
+      "niveau": "recommande",
+      "categorie": "échantillon",
+      "justification": "La diffusion neutronique étant faible, il faut en général plusieurs grammes de poudre (les lignes directrices de l'IUCr indiquent des échantillons nettement plus gros qu'en rayons X), ce qui contraint la synthèse ; la masse conditionne la statistique, l'absorption et la diffusion multiple. Une synthèse faite à l'échelle du milligramme et un échantillon neutronique de 5 g ne sont pas forcément le même matériau.",
+      "sources": [
+        "N4"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "isotopic_substitution",
+      "libelle": "Substitution isotopique : deutération (D au lieu de H), 7Li au lieu du lithium naturel, 11B, autres isotopes",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "L'hydrogène a une section efficace incohérente d'environ 80 barns qui crée un fond très élevé ; on deutère donc les échantillons ou on charge D2 au lieu de H2 (Copley ; Peterson et al.). Le 6Li, le 10B, le cadmium ou le gadolinium absorbent fortement et imposent un isotope enrichi ou une correction d'absorption. La composition isotopique change aussi les longueurs de diffusion à entrer dans l'affinement (Sears 1992). C'est une étape de synthèse à part entière, souvent décrite en annexe seulement.",
+      "sources": [
+        "N1",
+        "N3",
+        "N8"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température de mesure et environnement (cryostat, four, cellule sous gaz ou électrochimique), avec pression de gaz chargé",
+      "unite": "K",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "On mesure souvent à basse température (quelques kelvins) pour réduire l'agitation thermique et localiser des molécules adsorbées ou des ordres magnétiques ; les positions, les occupations et les paramètres de maille dépendent de la température. Pour une mesure sous gaz, la quantité chargée par site (par exemple D2 par métal) est la variable de l'expérience.",
+      "sources": [
+        "N8",
+        "N1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "exposure_time",
+      "libelle": "Durée d'acquisition par diagramme (ou charge de protons accumulée en temps de vol, en µA·h)",
+      "unite": "h",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "La durée fixe la statistique et donc l'incertitude sur les paramètres affinés, en particulier les occupations des atomes légers ; en temps de vol, elle s'exprime souvent en charge de protons sur la cible, à rapporter tel quel.",
+      "sources": [
+        "N4",
+        "N8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "instrument_standard",
+      "libelle": "Étalon : silicium NIST SRM 640, LaB6 (au 11B) SRM 660, Na2Ca3Al2F14 (NAC), Y2O3 ; mesure du vanadium pour la normalisation des détecteurs",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "étalonnage",
+      "justification": "L'étalon fixe la longueur d'onde (ou les constantes temps → d) et le profil instrumental ; le NIST certifie le SRM 640 pour les diffractomètres de poudre aux rayons X et aux neutrons. La mesure d'un barreau de vanadium normalise l'efficacité des détecteurs. Sans étalon, les paramètres de maille absolus ne sont pas comparables entre instruments.",
+      "sources": [
+        "N6",
+        "N1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "absorption_correction",
+      "libelle": "Correction d'absorption et de diffusion multiple (coefficient μR, modèle cylindrique)",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Pour des échantillons contenant Li, B, Cd, Gd ou beaucoup d'hydrogène, l'absorption atténue différemment les raies selon l'angle (ou la longueur d'onde en temps de vol) et biaise les facteurs d'agitation thermique et les occupations si elle n'est pas corrigée. Les lignes directrices de l'IUCr en font une étape de l'affinement.",
+      "sources": [
+        "N1",
+        "N4"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "scattering_lengths",
+      "libelle": "Longueurs de diffusion utilisées (table de Sears 1992 ou valeurs isotopiques)",
+      "unite": "fm",
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les occupations affinées sont proportionnelles au contraste de longueurs de diffusion ; deux éléments de longueurs proches (Mn −3,73 fm et Ti −3,44 fm) ne se distinguent pas, et une composition isotopique enrichie impose d'entrer des valeurs non standard. La table de référence est celle de Sears (1992), reprise par le NIST.",
+      "sources": [
+        "N3"
+      ],
+      "dans_vocabulaire": false
+    },
+    {
+      "nom": "profile_fitting",
+      "libelle": "Affinement : Rietveld seul ou combiné avec des données X, logiciel (GSAS-II, FullProf, TOPAS, Jana), fonction de profil (Gauss, pseudo-Voigt, convolution temps de vol), paramètres affinés et contraintes",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Le résultat d'un affinement neutronique dépend du modèle de départ, des contraintes (occupations liées, facteurs d'agitation communs) et de la fonction de profil propre à l'instrument ; un affinement combiné X + neutrons contraint mieux les occupations mixtes. Les lignes directrices de l'IUCr et Toby (2006) indiquent ce qu'il faut publier pour juger un affinement.",
+      "sources": [
+        "N4",
+        "N5",
+        "N7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "software",
+      "libelle": "Logiciel de réduction des données de l'installation et d'affinement",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Les données neutroniques passent par une réduction propre à l'installation (normalisation au vanadium, regroupement des détecteurs, correction de fond du conteneur) avant l'affinement ; nommer les logiciels permet de refaire l'analyse sur les données déposées.",
+      "sources": [
+        "N4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "structure_fit",
+      "libelle": "Résultat d'affinement : facteurs d'accord, positions atomiques, occupations de sites, facteurs d'agitation thermique, fractions de phases",
+      "unite": "%",
+      "comment": "Affinement Rietveld (Rietveld 1969, conçu pour les neutrons) avec les longueurs de diffusion de Sears ; les occupations des atomes légers (Li, H/D, O) sont la valeur ajoutée principale par rapport aux rayons X. Les facteurs d'accord dépendent du fond (fort pour un échantillon hydrogéné).",
+      "sources": [
+        "N5",
+        "N4",
+        "N7"
+      ]
+    },
+    {
+      "nom": "lattice_parameter",
+      "libelle": "Paramètres de maille",
+      "unite": "Å",
+      "comment": "Affinés sur tout le diagramme ; leur valeur absolue dépend de l'étalonnage de la longueur d'onde ou des constantes de temps de vol sur un étalon.",
+      "sources": [
+        "N4",
+        "N6"
+      ]
+    },
+    {
+      "nom": "phase",
+      "libelle": "Phases présentes",
+      "unite": null,
+      "comment": "Identification par les raies de Bragg nucléaires (et magnétiques) ; les raies du conteneur ou de l'environnement doivent être identifiées et exclues.",
+      "sources": [
+        "N1"
+      ]
+    },
+    {
+      "nom": "bond_length",
+      "libelle": "Longueurs de liaison et distances interatomiques, y compris vers H/D ou Li",
+      "unite": "Å",
+      "comment": "Calculées à partir des paramètres de maille et des positions affinées ; plus précises qu'aux rayons X pour les atomes légers grâce à leur longueur de diffusion comparable à celle des atomes lourds.",
+      "sources": [
+        "N1",
+        "N8"
+      ]
+    },
+    {
+      "nom": "structure_similarity",
+      "libelle": "Similitude entre modèles structuraux",
+      "unite": null,
+      "comment": "Comparaison des structures affinées (déplacements atomiques, déformation spontanée) à partir des résultats d'affinement.",
+      "sources": [
+        "N4"
+      ]
+    },
+    {
+      "nom": "magnetic",
+      "libelle": "Structure magnétique et moment par site (extension proposée de la propriété magnetic)",
+      "unite": "μB",
+      "comment": "Affinement des raies magnétiques (diffusion par le moment du neutron) ; le vocabulaire rattache aujourd'hui magnetic à la seule magnétométrie, ce rattachement est proposé ici.",
+      "sources": [
+        "N1",
+        "N5"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "N1",
+      "type": "handbook",
+      "citation": "Copley J. R. D., The Fundamentals of Neutron Powder Diffraction, NIST Recommended Practice Guide, NIST Special Publication 960-2, 2001.",
+      "doi": "10.6028/NBS.SP.960-2",
+      "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=905772",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Guide de pratique du NIST : principes, sources et instruments, absorption (Li, B, Cd, Gd), diffusion incohérente de l'hydrogène (~80 barns) et intérêt de la deutération, conteneurs en vanadium, diffraction magnétique, affinement Rietveld. Référence de fond accessible de la grille."
+    },
+    {
+      "id": "N2",
+      "type": "handbook",
+      "citation": "Kisi E. H., Howard C. J., Applications of Neutron Powder Diffraction, Oxford University Press, Oxford, 2008.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence sur la diffraction neutronique de poudre et ses applications (instruments, résolution, études in situ, structures magnétiques). Vu cité dans « Neutron diffraction: a primer » (Z. Kristallogr. 2024) avec l'année 2012 (réimpression) ; année de première édition et DOI à vérifier depuis le PC."
+    },
+    {
+      "id": "N3",
+      "type": "handbook",
+      "citation": "Sears V. F., Neutron scattering lengths and cross sections, Neutron News 3(3) (1992) 26–37 ; table reprise par le NIST Center for Neutron Research.",
+      "doi": null,
+      "url": "https://www.ncnr.nist.gov/resources/n-lengths/list.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Table de référence des longueurs de diffusion cohérente et incohérente et des sections efficaces d'absorption de tous les éléments et isotopes, utilisée par les logiciels d'affinement."
+    },
+    {
+      "id": "N4",
+      "type": "recommandation",
+      "citation": "McCusker L. B., Von Dreele R. B., Cox D. E., Louër D., Scardi P., Rietveld refinement guidelines, Journal of Applied Crystallography 32 (1999) 36–50 (Commission on Powder Diffraction de l'IUCr).",
+      "doi": "10.1107/S0021889898009856",
+      "url": "https://journals.iucr.org/j/issues/1999/01/00/gl0561/index.html",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Recommandations de l'IUCr, avec des sections propres aux neutrons à longueur d'onde fixe (géométrie Debye-Scherrer, échantillons plus gros) et en temps de vol."
+    },
+    {
+      "id": "N5",
+      "type": "fondateur",
+      "citation": "Rietveld H. M., A profile refinement method for nuclear and magnetic structures, Journal of Applied Crystallography 2 (1969) 65–71.",
+      "doi": "10.1107/S0021889869006558",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1107/S0021889869006558",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Article fondateur de l'affinement de profil, développé pour les structures nucléaires et magnétiques en diffraction neutronique."
+    },
+    {
+      "id": "N6",
+      "type": "recommandation",
+      "citation": "Black D. R., Mendenhall M. H., Henins A., Filliben J., Cline J. P., Certification of SRM 640f line position and line shape standard for powder diffraction, Powder Diffraction (2020).",
+      "doi": "10.1017/S0885715620000366",
+      "url": "https://www.nist.gov/publications/certification-srm-640f-line-position-and-line-shape-standard-powder-diffraction",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Le NIST indique que ses matériaux de référence de diffraction servent à évaluer les diffractomètres de poudre aux rayons X et aux neutrons ; certification du paramètre de maille du silicium."
+    },
+    {
+      "id": "N7",
+      "type": "revue",
+      "citation": "Toby B. H., R factors in Rietveld analysis: How good is good enough?, Powder Diffraction 21 (2006) 67–70.",
+      "doi": "10.1154/1.2179804",
+      "url": "https://www.cambridge.org/core/journals/powder-diffraction/article/r-factors-in-rietveld-analysis-how-good-is-good-enough/17439A1F889B689C495549A234D53682",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Interprétation des facteurs d'accord d'un affinement et de leur dépendance au fond et au temps de comptage."
+    },
+    {
+      "id": "N8",
+      "type": "article_effet",
+      "citation": "Peterson V. K., Liu Y., Brown C. M., Kepert C. J., Neutron powder diffraction study of D2 sorption in Cu3(1,3,5-benzenetricarboxylate)2, Journal of the American Chemical Society 128 (2006) 15578.",
+      "doi": null,
+      "url": "https://www.ncnr.nist.gov/instruments/bt1/pdf/bt1_papers_2006NDP%20study.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Exemple de protocole complet : conteneur en vanadium, longueur d'onde 2,0787 Å, plage 4–145° 2θ, chargement de D2 (et non H2, à cause de la diffusion incohérente de H) à des rapports D2/Cu donnés, mesure à 5 K ; montre l'effet de la quantité chargée sur l'occupation des sites."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

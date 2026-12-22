@@ -1,0 +1,259 @@
+{
+  "nom": "mechanical_test",
+  "nom_fr": "Essais mécaniques : traction, compression, flexion, dureté, nanoindentation",
+  "famille": "Propriétés mécaniques",
+  "definition": "On applique à une éprouvette une sollicitation contrôlée (déplacement ou force) et l'on enregistre la force et la déformation : traction, compression ou flexion jusqu'à rupture donnent module, limite d'élasticité, résistance et allongement ; l'indentation (Vickers, Berkovich) donne la dureté et, en nanoindentation instrumentée, le module réduit par la méthode d'Oliver et Pharr. Les résultats dépendent de la géométrie de l'éprouvette, de la vitesse, de l'état de surface, des défauts et de l'humidité, d'où l'intérêt des normes et des répétitions.",
+  "perimetre": "Inclus : essais quasi statiques de traction, compression, flexion trois et quatre points, cisaillement, dureté Vickers, Knoop, Brinell, Shore, nanoindentation, ténacité par indentation ou entaille, essais sur films (gonflement, traction de membranes autoportées), compression d'aérogels et de mousses. Exclus : la rhéologie des fluides et des gels mous (rheometry), l'analyse mécanique dynamique en température si elle sert à une transition thermique (à rapprocher de TGA/DSC), la tribologie.",
+  "reglages": [
+    {
+      "nom": "mechanical_test_mode",
+      "libelle": "Type d'essai (traction, compression, flexion 3 ou 4 points, dureté Vickers, nanoindentation, ténacité)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La résistance d'une céramique en flexion trois points est nettement plus élevée qu'en quatre points (ASTM C1161), car le volume sous contrainte maximale est plus petit ; une « résistance mécanique » sans mode d'essai n'est donc pas comparable. Vu hors grille (method) dans 1 mesure v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "standard",
+      "libelle": "Norme suivie (ISO 527, ASTM D638, ASTM C1161, ISO 6507, ISO 14577…)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Une norme fixe ensemble la géométrie, la vitesse, le conditionnement et le calcul ; la citer rend l'essai reproductible en une ligne. Citée dans 1 mesure v2 sur 2.",
+      "sources": [
+        "R1",
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "specimen_geometry",
+      "libelle": "Géométrie et dimensions de l'éprouvette (haltère, barreau, cylindre, film), longueur utile, portées",
+      "unite": "mm",
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "La section entre dans le calcul de la contrainte et la longueur utile dans celui de la déformation ; en flexion, les portées entrent dans la formule de la contrainte. Les effets d'échelle (volume sous contrainte) changent la résistance des matériaux fragiles. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "loading_rate",
+      "libelle": "Vitesse d'essai (déplacement de traverse, vitesse de déformation, vitesse de chargement)",
+      "unite": "mm/min",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "Les polymères et les gels sont viscoélastiques : module et résistance augmentent avec la vitesse ; les verres et oxydes subissent une propagation lente des fissures à faible vitesse en présence d'humidité. Citée dans les 2 mesures v2.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "essai de traction, compression ou flexion"
+    },
+    {
+      "nom": "sample_preparation",
+      "libelle": "Préparation des éprouvettes (moulage, découpe, usinage, polissage, chanfreinage des arêtes) et conditionnement (température, humidité, durée)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "échantillon",
+      "justification": "Les défauts de surface et d'arête amorcent la rupture des matériaux fragiles ; le polissage est indispensable en indentation ; les polymères et les matériaux hydrophiles doivent être conditionnés en humidité, qui les plastifie. Vue hors grille dans 1 mesure v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "strain_measurement",
+      "libelle": "Mesure de la déformation (extensomètre, corrélation d'images, déplacement de traverse corrigé de la complaisance)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "instrument",
+      "justification": "Le déplacement de traverse inclut la complaisance de la machine et des mors : un module calculé avec lui est sous-estimé, parfois d'un facteur important pour des matériaux rigides. La norme ISO 527 impose un extensomètre pour le module.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "essai de traction, compression ou flexion"
+    },
+    {
+      "nom": "modulus_fit_range",
+      "libelle": "Domaine de déformation ou de contrainte retenu pour le module, définition de la limite d'élasticité (0,2 %) et du critère de rupture",
+      "unite": null,
+      "niveau": "recommande",
+      "categorie": "traitement des données",
+      "justification": "Le module en traction des plastiques se calcule par la norme entre 0,05 et 0,25 % de déformation ; un autre domaine donne une autre valeur. La résistance d'une mousse ou d'un aérogel en compression n'a pas de pic de rupture : la contrainte à x % de déformation doit être définie.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "indentation_load",
+      "libelle": "Indentation : charge maximale, durée de maintien, profondeur, vitesse de charge-décharge",
+      "unite": "mN",
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La dureté dépend de la charge (effet de taille d'indentation) et le maintien laisse le fluage s'exprimer avant la décharge ; sur un film, une indentation trop profonde devant l'épaisseur fait intervenir le substrat. ISO 6507 fixe les domaines de force du Vickers.",
+      "sources": [
+        "R3",
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "indentation ou dureté"
+    },
+    {
+      "nom": "indenter_geometry",
+      "libelle": "Indenteur (Vickers, Berkovich, Knoop, sphère) et calibration de sa fonction d'aire et de la complaisance du bâti",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "étalonnage",
+      "justification": "La méthode d'Oliver et Pharr tire l'aire de contact de la profondeur via la fonction d'aire calibrée sur silice fondue ; une pointe usée non recalibrée fausse dureté et module à faible profondeur.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "indentation ou dureté"
+    },
+    {
+      "nom": "thickness_used",
+      "libelle": "Épaisseur ou section utilisée dans le calcul (film, membrane, fibre) et sa mesure",
+      "unite": "µm",
+      "niveau": "essentiel",
+      "categorie": "traitement des données",
+      "justification": "Pour un film ou une membrane, une erreur d'épaisseur se reporte directement sur la contrainte et le module ; la mesure (micromètre, MEB, profilomètre) doit être dite. Vue hors grille dans 1 mesure v2.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "film ou revêtement"
+    },
+    {
+      "nom": "measurement_temperature",
+      "libelle": "Température et humidité d'essai",
+      "unite": "°C ; %HR",
+      "niveau": "recommande",
+      "categorie": "acquisition",
+      "justification": "Le module des polymères chute près de la transition vitreuse et l'eau plastifie les polyamides, les hydrogels et les composites biosourcés ; l'humidité abaisse la résistance des verres et des oxydes (ASTM C1161).",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "replicates",
+      "libelle": "Nombre d'éprouvettes ou d'indentations et statistique (moyenne, écart-type, Weibull)",
+      "unite": null,
+      "niveau": "essentiel",
+      "categorie": "acquisition",
+      "justification": "La résistance des matériaux fragiles est dispersée et se décrit par une statistique de Weibull sur un nombre suffisant d'éprouvettes ; une valeur sur une ou deux éprouvettes ne permet pas de comparer deux matériaux. Vu hors grille dans les 2 mesures v2.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "proprietes": [
+    {
+      "nom": "elastic_modulus",
+      "libelle": "Module d'élasticité (Young, en flexion, réduit en indentation)",
+      "unite": "GPa",
+      "comment": "Pente de la partie linéaire contrainte-déformation dans le domaine déclaré ; en nanoindentation, Er = (√π/2β)·S/√A à partir de la raideur de décharge S (Oliver-Pharr), puis E avec le coefficient de Poisson supposé.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "strength",
+      "libelle": "Résistance (traction, compression, flexion) ou limite d'élasticité",
+      "unite": "MPa",
+      "comment": "Force maximale rapportée à la section ; flexion quatre points : σ = 3F(L − Li)/(2bd²) pour la configuration 1/4 ; préciser le mode et la norme.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "hardness",
+      "libelle": "Dureté (Vickers, nanoindentation)",
+      "unite": "GPa ; HV",
+      "comment": "Vickers : HV = 0,1891·F/d² (F en N, d en mm) ; nanoindentation : H = Pmax/Ac avec l'aire de contact de la fonction d'aire.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mechanical",
+      "libelle": "Autre propriété mécanique (allongement à la rupture, ténacité, énergie de rupture, module de Weibull)",
+      "unite": null,
+      "comment": "Allongement à rupture sur l'extensomètre ; ténacité par indentation ou entaille selon le modèle déclaré ; module de Weibull par ajustement des probabilités de rupture.",
+      "sources": [
+        "R2",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "norme",
+      "citation": "ISO 527-1:2019, Plastics — Determination of tensile properties — Part 1: General principles, 3e édition, 2019.",
+      "doi": null,
+      "url": "https://www.iso.org/standard/527-1",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Principes de l'essai de traction des plastiques et composites : éprouvettes normalisées, vitesse d'essai, calcul de la résistance, du module et de l'allongement."
+    },
+    {
+      "id": "R2",
+      "type": "norme",
+      "citation": "ASTM C1161-18(2023), Standard Test Method for Flexural Strength of Advanced Ceramics at Ambient Temperature, ASTM International, 2023.",
+      "doi": null,
+      "url": "https://store.astm.org/c1161-18r23.html",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Flexion trois et quatre points des céramiques sur barreaux 3 × 4 × 45–50 mm : la résistance en flexion trois points est nettement plus élevée qu'en quatre points ; l'humidité abaisse la résistance des oxydes et des verres."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "Oliver W. C., Pharr G. M., An improved technique for determining hardness and elastic modulus using load and displacement sensing indentation experiments, Journal of Materials Research 7 (1992) 1564–1583.",
+      "doi": "10.1557/JMR.1992.1564",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Méthode d'Oliver et Pharr : dureté et module réduit tirés de la courbe de décharge (raideur de contact, profondeur de contact, fonction d'aire de l'indenteur Berkovich)."
+    },
+    {
+      "id": "R4",
+      "type": "norme",
+      "citation": "ISO 6507-1:2023, Metallic materials — Vickers hardness test — Part 1: Test method, 2023.",
+      "doi": null,
+      "url": "https://scc-ccn.ca/standardsdb/standards/8184850",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Essai de dureté Vickers (diagonales de 0,020 à 1,400 mm), domaines de force ; renvoie à l'ISO 14577 pour les indentations plus petites (instrumentées)."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

@@ -294,7 +294,7 @@
     {
      "property": "charge_carrier_density_Nd",
      "value_text": "2.24 × 1025 cm–3",
-     "quote": "pristine Ni1.6Mn1.4O4(2.24 × 1025 cm–3)"
+     "quote": "pristine Ni1.6Mn1.4O4(2.24 × 10^25 cm–3)"
     },
     {
      "property": "largest_Gibbs_free_energy_difference_DFT",
@@ -650,7 +650,7 @@
     {
      "property": "charge_carrier_density_Nd",
      "value_text": "2.80 × 1026 cm–3",
-     "quote": "The N d value of Ir1/Ni1.6Mn1.4O4 (2.80 × 1026 cm–3)"
+     "quote": "The N d value of Ir1/Ni1.6Mn1.4O4 (2.80 × 10^26 cm–3)"
     },
     {
      "property": "Ir_O_coordination_number",

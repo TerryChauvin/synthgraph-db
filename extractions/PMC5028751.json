@@ -442,12 +442,12 @@
     {
      "property": "Kapp_Rh_B_mixed_6mgL_RhB_20mgL_CrVI",
      "value_text": "4.47 × 10−2 min−1",
-     "quote": "the Kapp value of Rh B and Cr(VI) achieved to the highest value, i.e. 4.47 × 10−2 min−1 for Rh B and 2.35 × 10−2 min−1 for Cr(VI), respectively"
+     "quote": "the Kapp value of Rh B and Cr(VI) achieved to the highest value, i.e. 4.47 × 10^−2 min−1 for Rh B and 2.35 × 10^−2 min−1 for Cr(VI), respectively"
     },
     {
      "property": "Kapp_Cr(VI)_mixed_6mgL_RhB_20mgL_CrVI",
      "value_text": "2.35 × 10−2 min−1",
-     "quote": "the Kapp value of Rh B and Cr(VI) achieved to the highest value, i.e. 4.47 × 10−2 min−1 for Rh B and 2.35 × 10−2 min−1 for Cr(VI), respectively"
+     "quote": "the Kapp value of Rh B and Cr(VI) achieved to the highest value, i.e. 4.47 × 10^−2 min−1 for Rh B and 2.35 × 10^−2 min−1 for Cr(VI), respectively"
     },
     {
      "property": "photocatalytic_removal_stability",

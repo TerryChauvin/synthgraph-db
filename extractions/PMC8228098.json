@@ -1427,7 +1427,7 @@
      "name": "gold",
      "formula": "Au",
      "role": "counter_electrode",
-     "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10−6 mbar).",
+     "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10^−6 mbar).",
      "not_stated": [
       "amount",
       "purity",
@@ -1673,17 +1673,17 @@
      "order": 11,
      "action": "deposit",
      "description": "Thermally evaporate the gold back contact in high vacuum.",
-     "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10−6 mbar).",
+     "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10^−6 mbar).",
      "parameters": [
       {
        "name": "layer_thickness",
-       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10−6 mbar).",
+       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10^−6 mbar).",
        "value_num": 80,
        "unit": "nm"
       },
       {
        "name": "pressure",
-       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10−6 mbar).",
+       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10^−6 mbar).",
        "value_text": "6 × 10−6 mbar"
       }
      ],
@@ -1691,7 +1691,7 @@
       {
        "type": "thermal evaporator",
        "detail": null,
-       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10−6 mbar)."
+       "quote": "Finally, an 80 nm thick gold contact was thermally evaporated on top of the spiro-OMeTAD layer to form the back contact. Evaporation was conducted in a high vacuum (6 × 10^−6 mbar)."
       }
      ],
      "not_stated": [

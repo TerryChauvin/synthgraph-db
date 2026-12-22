@@ -1,0 +1,279 @@
+6eb02e	SynthGraph	SynthGraph
+070486	Toward an atlas of materials synthesis routes	Hacia un atlas de las rutas de síntesis de materiales
+d01b7b	Goal	Objetivo
+0458fe	Connect, for each published material, **the precursors, the synthesis method, its parameters and the resulting properties**, in a single graph drawn from the scientific literature. Every value points word for word to the sentence of the article that gives it.	Conectar, para cada material publicado, **los precursores, el método de síntesis, sus parámetros y las propiedades obtenidas**, en un solo grafo extraído de la literatura científica. Cada valor remite, palabra por palabra, a la frase del artículo que lo da.
+127a59	**Fundamental rule**	**Regla fundamental**
+b54a01	By following a route of the graph, a chemist must be able to **fully repeat the synthesis** and **obtain the same properties** as in the article.	Siguiendo una ruta del grafo, un químico debe poder **rehacer por completo la síntesis** y **obtener las mismas propiedades** que en el artículo.
+cd32f8	The grids, the rules and the audits all serve this goal. When the article does not give enough information to reach it, the graph shows exactly what is missing.	Las plantillas, las reglas y las auditorías sirven todas a este objetivo. Cuando el artículo no da información suficiente para alcanzarlo, el grafo muestra exactamente lo que falta.
+7f55fd	SCIENTIFIC LITERATURE: everything comes from here	LITERATURA CIENTÍFICA: todo viene de aquí
+5cdfa9	zinc nitrate	nitrato de zinc
+646062	titanium isopropoxide	isopropóxido de titanio
+c265cd	2-methylimidazole	2-metilimidazol
+2f5e26	SbCl3 + L-cysteine	SbCl3 + L-cisteína
+ea189c	hydrothermal<br/>T, time, filling	hidrotermal<br/>T, duración, llenado
+e24e1e	sol-gel<br/>pH, molar ratio	sol-gel<br/>pH, relación molar
+580df5	room-temperature crystallization<br/>metal/ligand ratio	cristalización a temperatura ambiente<br/>relación metal/ligando
+5ea1f6	calcination<br/>T, ramp, atmosphere	calcinación<br/>T, rampa, atmósfera
+fe8442	ZnO	ZnO
+13f62e	TiO2	TiO2
+27241b	ZIF-8	ZIF-8
+359917	Sb2S3	Sb2S3
+44c24e	band gap	banda prohibida
+2fb92f	BET surface area	superficie BET
+fe77c8	phase	fase
+ae803b	capacity	capacidad
+f9fc0d	<b>Figure 1. The web of the atlas.</b> Gray: precursors; orange: methods and parameters; blue: materials; purple: properties. Illustrative diagram.	<b>Figura 1. La red del atlas.</b> Gris: precursores; naranja: métodos y parámetros; azul: materiales; violeta: propiedades. Esquema ilustrativo.
+cb5758	Why	Por qué
+d5d7fa	There is no open database that links the complete recipe, the variants tested and the properties obtained. Some recipes remain industrial secrets; the others are scattered across thousands of articles, in prose, with missing parameters. Gathering them, with proof for every value, opens several uses:	Falta una base abierta que relacione la receta completa, las variantes probadas y las propiedades obtenidas. Una parte de las recetas sigue siendo secreto industrial; las demás están dispersas en miles de artículos, en prosa, con parámetros que faltan. Reunirlas, con la prueba de cada valor, abre varios usos:
+031587	**Inverse design**: start from the target properties (band gap, surface area, capacity) and trace back to the routes and conditions that produced them.	**Diseño inverso**: partir de las propiedades buscadas (banda prohibida, superficie, capacidad) y remontar a las rutas y condiciones que las dieron.
+a8fb51	**Plan a synthesis**: suggest starting conditions for a new material from similar materials. This is what models trained on recipes extracted from the literature do ([Kononova et al., 2019](1); [Kim et al., 2020](2)), up to the autonomous laboratories that draw their first recipes from them ([Szymanski et al., 2023](3)).	**Planificar una síntesis**: proponer condiciones de partida para un material nuevo a partir de materiales parecidos. Es lo que hacen los modelos entrenados con recetas extraídas de la literatura ([Kononova et al., 2019](1); [Kim et al., 2020](2)), hasta los laboratorios autónomos que obtienen de ellos sus primeras recetas ([Szymanski et al., 2023](3)).
+b9ecea	**Less energy-intensive routes**: for the same material, compare temperature, time, solvents and atmosphere, and find the most economical route that still gives the desired result.	**Rutas que consumen menos energía**: para un mismo material, comparar temperatura, duración, disolventes y atmósfera, y localizar la ruta más sobria que todavía da el resultado buscado.
+04f39b	**Know which parameters matter**: link each variation tested by the authors to its effect on the properties.	**Saber qué parámetros cuentan**: relacionar cada variación probada por los autores con su efecto en las propiedades.
+6ed0b5	**See what articles do not say**: every missing parameter is flagged, which measures the reproducibility of the literature and shows what to ask, impute or test.	**Ver lo que los artículos no dicen**: cada parámetro ausente queda marcado, lo que mide la reproducibilidad de la literatura e indica qué preguntar, imputar o probar.
+f7520c	The rules of the project	Las reglas del proyecto
+9c0a56	To respect the fundamental rule, every piece of data rests on a quote. In the current format (V2.1), it always has one of these states:	Para respetar la regla fundamental, todo dato se apoya en una cita. En el formato actual (V2.1), siempre tiene uno de estos estados:
+d3b28a	State	Estado
+f30531	What it means	Qué significa
+e60018	How it is checked	Cómo se controla
+bdc1d8	**Stated**	**Citado**
+bb62e3	The value is in the article, with the exact sentence that gives it.	El valor figura en el artículo, con la frase exacta que lo da.
+09fecd	The code finds the sentence word for word in the text, and the number in the sentence.	El código encuentra la frase palabra por palabra en el texto, y el número en la frase.
+1839ef	**Read from a figure**	**Leído en una figura**
+b610aa	The value is read from a chart; the figure is named ("Fig. 3b").	El valor se lee en un gráfico; se nombra la figura («Fig. 3b»).
+302ff6	Figure name mandatory; the fidelity review rereads it.	Nombre de la figura obligatorio; la crítica de fidelidad lo relee.
+39637b	**Not stated**	**No citado**
+608041	The grid expects this parameter and the article does not give it. The gap is flagged, not filled.	La plantilla espera este parámetro y el artículo no lo da. El hueco se marca, no se rellena.
+5ebe1d	Every grid cell must be extracted, not stated or not applicable.	Cada casilla de la plantilla debe estar extraída, no citada o no aplicable.
+859e13	**Not applicable**	**No aplicable**
+da26b9	The question does not arise at this step: for example, the concentration of toluene added pure. Nothing is missing in the article.	La pregunta no se plantea en este paso: por ejemplo, la concentración del tolueno añadido puro. No falta nada en el artículo.
+9e87cf	Reason given, or condition provided for in the grid.	Razón indicada, o condición prevista en la plantilla.
+8710a6	**Off-grid**	**Fuera de plantilla**
+648a1d	The value is in the article, but the grid does not provide for it. It is kept, with its sentence. Example: graphite stirred at 300 rpm, in a dispersion step where the speed is not asked for.	El valor está en el artículo, pero la plantilla no lo prevé. Se conserva, con su frase. Ejemplo: el grafito agitado a 300 rpm, en un paso de dispersión donde no se pide la velocidad.
+b31ce2	Quote checked like the others. A new name must be defined.	Cita controlada como las demás. Un nombre nuevo debe definirse.
+0eae80	**Deduced, flagged**	**Deducido, señalado**
+a8d3b8	Only an obvious unit missing from the text ("calcined at 550 for 2 h").	Solo una unidad evidente ausente del texto («calcinado a 550 durante 2 h»).
+fd456f	Marked `unit_inferred`, with an open doubt.	Marcada `unit_inferred`, con una duda abierta.
+ef13e2	No value is invented or calculated in place of the author. Conversions to SI units are stored in a separate column, and interpretations (mechanism, limits) are annotations kept apart from the extracted data.	Ningún valor se inventa ni se calcula en lugar del autor. Las conversiones a unidades SI se guardan en una columna aparte, y las interpretaciones (mecanismo, límites) son anotaciones separadas de los datos extraídos.
+e1963f	Progress	Avance
+ded838	<b>V1</b> · Oct. 2026<br/>checked extraction<br/>of 500 publications	<b>V1</b> · oct. 2026<br/>extracción controlada<br/>de 500 publicaciones
+fba9bb	<b>V2</b> · Oct.–Dec. 2026<br/>grids of essential parameters,<br/>rules of the project and the graph	<b>V2</b> · oct.–dic. 2026<br/>plantillas de parámetros esenciales,<br/>reglas del proyecto y del grafo
+07c08d	<b>V2.1</b> · Dec. 2026<br/>addition of the grids<br/>for property measurements	<b>V2.1</b> · dic. 2026<br/>se añaden las plantillas<br/>de medida de las propiedades
+f8d0fb	<b>next</b><br/>complete database in V2.1,<br/>graph	<b>después</b><br/>base completa en V2.1,<br/>grafo
+570fd9	<b>Figure 2. The versions.</b>	<b>Figura 2. Las versiones.</b>
+2da600	Version	Versión
+7718af	What it does	Qué hace
+cddc49	Problem solved	Problema resuelto
+a16f78	AI agents extract each synthesis route; two independent critics reread; the code checks every quote word for word.	Agentes de IA extraen cada ruta de síntesis; dos críticas independientes releen; el código comprueba cada cita palabra por palabra.
+405d75	Recipes existed only in prose, with no verifiable value: each value now carries its quote.	Las recetas solo existían en prosa, sin valores verificables: ahora cada valor lleva su cita.
+23c9ee	Published (500 publications, version V1.0)	Publicada (500 publicaciones, versión V1.0)
+38c830	A grid of essential parameters for each synthesis method (43), a common vocabulary, written rules for the project and for the graph.	Una plantilla de parámetros esenciales para cada método de síntesis (43), un vocabulario común, reglas escritas para el proyecto y para el grafo.
+cb9a55	Methods remained generic, essential parameters undefined and names free (16,577 property names): two routes could not be compared.	Los métodos seguían siendo genéricos, los parámetros esenciales sin definir y los nombres libres (16 577 nombres de propiedades): dos rutas no se podían comparar.
+58ea1d	Vocabulary tested on 50 publications; grids and rules written afterwards	Vocabulario probado en 50 publicaciones; plantillas y reglas escritas después
+f66c58	A grid of settings for each measurement technique (45), on top of the synthesis grids; each cell is extracted, not stated or not applicable.	Una plantilla de ajustes para cada técnica de medida (45), además de las plantillas de síntesis; cada casilla está extraída, no citada o no aplicable.
+5ae3cb	A property was given without its measurement conditions: two values with the same name were not comparable.	Una propiedad se daba sin sus condiciones de medida: dos valores del mismo nombre no eran comparables.
+c5e7c6	Synthesis and measurement grids tested together on 50 publications	Plantillas de síntesis y de medida probadas juntas en 50 publicaciones
+d4bd48	**Next**	**Después**
+0af3d0	Apply V2.1 to the 500 publications, then build the graph from the validated rules.	Aplicar la V2.1 a las 500 publicaciones y luego construir el grafo a partir de las reglas validadas.
+5ae4e5	To come	Por hacer
+706e8c	Each version with its annotated examples: [the versions in detail](1).	Cada versión con sus ejemplos anotados: [las versiones en detalle](1).
+b19252	Contents of the latest version	Contenido de la última versión
+100709	**The published version is V1.0.** Download it here: [`synthgraph-db`](1).	**La versión publicada es la V1.0.** Se descarga aquí: [`synthgraph-db`](1).
+2cb552	V1.0 database	Base V1.0
+085568	Publications	Publicaciones
+d62ac1	Synthesis routes, variants included	Rutas de síntesis, variantes incluidas
+ae03bd	Different materials	Materiales diferentes
+d909d6	Quotes checked word for word	Citas comprobadas palabra por palabra
+9beaec	V2.1 is being tested on 50 publications and is not published yet. Its figures are compared with those of V1 in [quality measurement](1).	La V2.1 está en prueba con 50 publicaciones y todavía no se ha publicado. Sus cifras se comparan con las de la V1 en [la medida de la calidad](1).
+a600cc	Use the database	Usar la base
+461719	Download `synthese.db` from the [published version](1).	Descargar `synthese.db` en la [versión publicada](1).
+3159aa	Open it with an SQLite reader, for example DB Browser for SQLite, or with Python.	Abrirla con un lector de SQLite, por ejemplo DB Browser for SQLite, o con Python.
+6144cc	Follow the [chemist's guide](1): read the sheet of a synthesis, compare two variants, find what the article does not say.	Seguir la [guía del químico](1): leer la ficha de una síntesis, comparar dos variantes, encontrar lo que el artículo no dice.
+5f3c76	The database at a glance	La base de un vistazo
+d3bdec	What was studied in the publications of the published version (V1, 500 publications).	Lo que se ha estudiado en las publicaciones de la versión publicada (V1, 500 publicaciones).
+da194c	<b>Figure 3. What was studied.</b> 500 publications, V1.	<b>Figura 3. Lo que se ha estudiado.</b> 500 publicaciones, V1.
+b4ade6	Extraction quality	Calidad de la extracción
+529a88	**No untraceable quote**: the code refuses any sentence absent from the article (95,053 quotes checked).	**Ninguna cita ilocalizable**: el código rechaza toda frase ausente del artículo (95 053 citas comprobadas).
+d60e8c	**0.14% of wrong values** at full rereading in V1 (16 out of 11,285), all corrected. This rereading was done by AI agents.	**0,14 % de valores falsos** en la relectura integral de la V1 (16 de 11 285), todos corregidos. Esta relectura la hicieron agentes de IA.
+6b78b3	**Blind re-extraction** (V1, 20 publications): a second agent, without seeing the database, confirms 91.5% of the parameters and 83.6% of the results.	**Reextracción a ciegas** (V1, 20 publicaciones): un segundo agente, sin ver la base, confirma el 91,5 % de los parámetros y el 83,6 % de los resultados.
+109b6c	**Still to be measured**: blind re-extraction in V2.1, and agreement with a chemist.	**Por medir**: la reextracción a ciegas en V2.1 y la concordancia con un químico.
+278e1d	<b>Figure 4. The three versions compared.</b> "Numbers recovered": share of the numbers in the article that are found in the extraction. Some are off topic (a commercial sample, for example): 100% is not expected.	<b>Figura 4. Las tres versiones comparadas.</b> «Números recogidos»: parte de los números del artículo que se encuentran en la extracción. Algunos no vienen al caso (una muestra comercial, por ejemplo): no se espera el 100 %.
+390fa8	All the measurements and their limits: [quality measurement](1).	Todas las medidas y sus límites: [medida de la calidad](1).
+b09065	Example: a zinc MOF by sonication	Ejemplo: un MOF de zinc por sonicación
+f7ce3e	A real V2.1 route ([Heliyon, 2020](1)): each step carries its parameters, stated or marked "not stated" when the article does not give them, and each property points to the measurement that gives it.	Una ruta real de la V2.1 ([Heliyon, 2020](1)): cada paso lleva sus parámetros, citados o marcados «no citado» cuando el artículo no los da, y cada propiedad remite a la medida que la da.
+0e8a97	zinc nitrate<br/>0.12 mmol	nitrato de zinc<br/>0,12 mmol
+1b3ef8	2,6-pyridine-<br/>dicarboxylic acid 0.12 mmol	ácido 2,6-piridin-<br/>dicarboxílico 0,12 mmol
+846f5a	SDS 0.077 mmol<br/>+ hexane 8 mL	SDS 0,077 mmol<br/>+ hexano 8 mL
+781b27	<b>dissolve</b><br/>solvent: water, 21 mL<br/>stirring: ?	<b>disolver</b><br/>disolvente: agua, 21 mL<br/>agitación: ?
+990617	<b>add</b>	<b>añadir</b>
+edc3bc	<b>stir</b><br/>temperature: 85 °C<br/>time: 1 h<br/>speed: ?	<b>agitar</b><br/>temperatura: 85 °C<br/>tiempo: 1 h<br/>velocidad: ?
+5b34c3	<b>sonicate</b><br/>power: 175 W<br/>temperature: 40 °C<br/>time: 21 min<br/>frequency: ?	<b>sonicar</b><br/>potencia: 175 W<br/>temperatura: 40 °C<br/>tiempo: 21 min<br/>frecuencia: ?
+96f8cd	<b>age</b><br/>time: 30 min<br/>temperature: ?	<b>envejecer</b><br/>tiempo: 30 min<br/>temperatura: ?
+bc1132	<b>centrifuge</b><br/>speed: ?<br/>time: ?	<b>centrifugar</b><br/>velocidad: ?<br/>tiempo: ?
+899ffd	<b>wash</b><br/>with: DMF<br/>volume: ?<br/>number of washes: ?	<b>lavar</b><br/>con: DMF<br/>volumen: ?<br/>número de lavados: ?
+82c23d	Zn-MOF	Zn-MOF
+c2e108	BET 800 m²/g<br/>pores 3.4 nm	BET 800 m²/g<br/>poros 3,4 nm
+9b4352	crystallites 41 nm (XRD)<br/>particles 97 nm (SEM)	cristalitos 41 nm (DRX)<br/>partículas 97 nm (SEM)
+fcceb5	decomposition 218 °C (TGA)	descomposición 218 °C (TGA)
+03f8ae	S. aureus zone 17 mm<br/>E. coli 8.6 mm	halo S. aureus 17 mm<br/>E. coli 8,6 mm
+0ed520	<b>Figure 5. A real route, the Zn-MOF.</b> One orange box = a single action, with its parameters. "?" = not stated in the article (main cells only). Values extracted in V2.1 (PMC6994313).	<b>Figura 5. Una ruta real, el Zn-MOF.</b> Un recuadro naranja = una sola acción, con sus parámetros. «?» = no citado en el artículo (solo las casillas principales). Valores extraídos en V2.1 (PMC6994313).
+466841	Methodology of the latest version (V2.1)	Metodología de la última versión (V2.1)
+f4a753	Open access article<br/>text, tables, figures, supplementary files	Artículo de acceso abierto<br/>texto, tablas, figuras, anexos
+3c6530	The agent reads the whole article,<br/>chooses methods and techniques,<br/>writes a first draft	El agente lee todo el artículo,<br/>elige métodos y técnicas,<br/>escribe un primer borrador
+71d3e3	A program outputs the grids<br/>for these methods and techniques	Un programa saca las plantillas<br/>de esos métodos y técnicas
+ce8247	The agent fills in the grids	El agente rellena las plantillas
+5c7311	Essential parameters<br/>every cell must be filled	Parámetros esenciales<br/>cada casilla debe rellenarse
+5b4152	Recommended parameters<br/>recorded if the article gives them	Parámetros recomendados<br/>anotados si el artículo los da
+e52b83	Off-grid<br/>kept if the article gives it	Fuera de plantilla<br/>se conserva si el artículo lo da
+ff2dcc	extracted<br/>value + quote	extraído<br/>valor + cita
+fa1723	not stated<br/>the article does not say	no citado<br/>el artículo no lo dice
+039fb3	not applicable<br/>the question does not arise<br/>for this synthesis	no aplicable<br/>la pregunta no se plantea<br/>para esta síntesis
+510093	Check by the code<br/>missing quote or empty cell: refused	Control por el código<br/>cita ausente o casilla vacía: rechazo
+c9e9a8	Fidelity review,<br/>then correction	Crítica de fidelidad,<br/>luego corrección
+077fe9	Database	Base
+182852	every 50 publications	cada 50 publicaciones
+bc8f2b	Audit: the code checks the whole batch	Auditoría: el código controla todo el lote
+639be9	Audit: agents reread random values,<br/>write the report and the proposals	Auditoría: unos agentes releen valores al azar,<br/>escriben el informe y las propuestas
+76dc59	anomaly: back to the article	anomalía: vuelta al artículo
+279ce1	The human decides	El humano decide
+7a49ea	Next 50 publications	50 publicaciones siguientes
+82aec8	<b>Figure 6. The path of an article in V2.1.</b> Yellow: AI agent; blue: program; gray: article and database; green: state of a cell; purple: human decision. The audit is detailed [below](1).	<b>Figura 6. El recorrido de un artículo en V2.1.</b> Amarillo: agente de IA; azul: programa; gris: artículo y base; verde: estado de una casilla; violeta: decisión humana. La auditoría se detalla [más abajo](1).
+599df4	V2.1 brings together the grids and rules of V2 and the measurement grids. What each part solves:	La V2.1 reúne las plantillas y las reglas de la V2 y las plantillas de medida. Lo que resuelve cada pieza:
+a3f440	What it is	Qué es
+175cd9	What it solves	Qué resuelve
+1ade72	**Grids**<br/>[method grids](1)<br/>[measurement grids](2)	**Plantillas**<br/>[de método](1)<br/>[de medida](2)
+f770bc	For each of the [43 synthesis methods](1) and [45 measurement techniques](2), the list of parameters needed to repeat the operation. Each parameter has a unit, a level (essential or recommended), a justification and sources.	Para cada uno de los [43 métodos de síntesis](1) y cada una de las [45 técnicas de medida](2), la lista de los parámetros que hay que conocer para repetir la operación. Cada parámetro tiene una unidad, un nivel (esencial o recomendado), una justificación y fuentes.
+dcd83c	"Hydrothermal" did not say what to look for: we now know what a chemist must find in the article.	«Hidrotermal» no decía qué buscar: ahora se sabe lo que un químico debe encontrar en el artículo.
+ac3902	**One sheet per article**	**Una ficha por artículo**
+371061	The agent names the methods and techniques of the article; a script gives it only the relevant grids.	El agente nombra los métodos y las técnicas del artículo; un script le da solo las plantillas útiles.
+7703ea	The agent does not read all [88 grids](1), and the code flags any cell left empty.	El agente no lee las [88 plantillas](1), y el código señala toda casilla que quede vacía.
+ec6cf1	**[Written rules](1)**	**[Reglas escritas](1)**
+325f56	One name = one physical quantity; no default value; what is measured on the product is a result; each result is linked to its measurement.	Un nombre = una magnitud física; ningún valor por defecto; lo que se mide en el producto es un resultado; cada resultado se relaciona con su medida.
+5aead3	Two routes from two articles can be compared cell by cell.	Dos rutas de dos artículos se comparan casilla por casilla.
+da7d50	**A state for every cell**	**Un estado para cada casilla**
+fe143d	Extracted (with its quote), not stated or not applicable.	Extraída (con su cita), no citada o no aplicable.
+529ca6	"The article does not say it" is distinguished from "the agent did not look for it".	Se distingue «el artículo no lo dice» de «el agente no lo ha buscado».
+2ad1ec	**Measured checking**	**Una verificación medida**
+2efa25	The code refuses any untraceable quote; an independent critic rereads; the corrector handles each finding; an audit checks each batch of 50 publications.	El código rechaza toda cita ilocalizable; una crítica independiente relee; el corrector trata cada observación; una auditoría controla cada lote de 50 publicaciones.
+3b4a3f	We know how much the correction changes: 14.8% of the elements, of which 3.8% excluding additions.	Se sabe cuánto cambia la corrección: el 14,8 % de los elementos, de ellos el 3,8 % sin contar los añadidos.
+541799	The grids were written by agents, checked by script, then settled by the author in 36 decisions.	Las plantillas fueron redactadas por agentes, controladas por script y luego arbitradas por el autor en 36 decisiones.
+7d3ac5	Full methodology: [V2.1 methodology](1) · detailed rules: [rules of the database](2).	Metodología completa: [metodología V2.1](1) · reglas detalladas: [reglas de la base](2).
+95e5a0	Where the articles come from	De dónde vienen los artículos
+e2c893	The 500 publications come from **Europe PMC**: original articles, in full text and open access (Creative Commons licenses), searched by family of materials.	Las 500 publicaciones vienen de **Europe PMC**: artículos originales, en texto completo y de acceso abierto (licencias Creative Commons), buscados por familia de materiales.
+eea52f	The Europe PMC database, the choice of articles and their licenses: [sources and selection](1).	La base Europe PMC, la elección de los artículos y sus licencias: [fuentes y selección](1).
+d3039d	The audit every 50 publications	La auditoría cada 50 publicaciones
+5a286c	**Definition.** The critics reread one article at a time. The audit checks **a batch of 50 publications already in the database**, then asks the question of the fundamental rule: *with what the graph contains, can a chemist repeat these syntheses and obtain the same properties?*	**Definición.** Las críticas releen un artículo cada vez. La auditoría controla **un lote de 50 publicaciones que ya están en la base** y luego plantea la pregunta de la regla fundamental: *con lo que contiene el grafo, ¿puede un químico rehacer estas síntesis y obtener las mismas propiedades?*
+21b8e4	It produces three things:	Produce tres cosas:
+e22396	**A report**: the anomalies found, the values reread, what was corrected.	**Un informe**: las anomalías encontradas, los valores releídos, lo que se ha corregido.
+6642cf	**Proposals**: rules to add or change, exceptions, changes in the grids or the vocabulary. The human accepts or refuses them.	**Propuestas**: reglas que añadir o modificar, excepciones, cambios en las plantillas o en el vocabulario. El humano las acepta o las rechaza.
+29270b	**[The history of decisions](1)**: what the human decided, when and why.	**[El historial de las decisiones](1)**: lo que el humano ha decidido, cuándo y por qué.
+e74f6a	The full diagram, the percentages reread and the role of the human: [the audit in detail](1).	El esquema completo, los porcentajes releídos y el papel del humano: [la auditoría en detalle](1).
+e86635	The pipeline	El pipeline
+8f1e06	This pipeline is that of **V1**, which produced the 500 published publications. V2.1 keeps the same steps, but changes what the agent fills in: grids, vocabulary, state of each cell.	Este pipeline es el de la **V1**, que produjo las 500 publicaciones publicadas. La V2.1 conserva los mismos pasos, pero cambia lo que rellena el agente: plantillas, vocabulario, estado de cada casilla.
+97906c	Black: orchestrator, which launches everything. Blue: program. Yellow: AI agent. Gray: file. Green: what the step does.	Negro: orquestador, que lo lanza todo. Azul: programa. Amarillo: agente de IA. Gris: archivo. Verde: lo que hace el paso.
+1e27e8	Orchestrator<br/>Opus	Orquestador<br/>Opus
+50e831	1 · Preparation	1 · Preparación
+ab9ee3	2 · Extraction	2 · Extracción
+c253d7	3 · Loading	3 · Carga
+60963f	4a · Fidelity	4a · Fidelidad
+116eb6	4b · Science	4b · Ciencia
+a3f25d	5 · Decision	5 · Decisión
+65d459	6 · Correction	6 · Corrección
+7a2747	7 · Closing	7 · Cierre
+d879fb	8 · Audit	8 · Auditoría
+c75bb8	every 50	cada 50
+9ecba9	<b>Figure 7. Overview of the pipeline.</b>	<b>Figura 7. Vista general del pipeline.</b>
+87f48f	Each step explained, program by program: [the pipeline in detail](1).	Cada paso explicado, programa por programa: [el pipeline en detalle](1).
+fb7fb4	Structure of the project	Estructura del proyecto
+8fc1ec	Starting from the **articles**, the project separates five things: the **instructions** (what the agent must do), the **context** (what it must know), the **programs** (what the code checks), the **data** (what is produced) and the **checks** (what is verified).	A partir de los **artículos**, el proyecto separa cinco cosas: las **instrucciones** (lo que el agente debe hacer), el **contexto** (lo que debe saber), los **programas** (lo que controla el código), los **datos** (lo que se produce) y los **controles** (lo que se verifica).
+f10683	Instructions<br/>RUNBOOK, CRITIQUE,<br/>PLAUSIBILITE, PROMPT_*	Instrucciones<br/>RUNBOOK, CRITIQUE,<br/>PLAUSIBILITE, PROMPT_*
+a4b5a2	Context<br/>grilles/, vocabulaire/,<br/>references/	Contexto<br/>grilles/, vocabulaire/,<br/>references/
+b81991	Articles<br/>corpus/	Artículos<br/>corpus/
+5b7e3b	Orchestrator<br/>CLAUDE.md	Orquestador<br/>CLAUDE.md
+64acf7	Agents	Agentes
+c84654	Data<br/>extractions/, critiques/,<br/>journaux/	Datos<br/>extractions/, critiques/,<br/>journaux/
+f12857	Programs<br/>load.py, audit.py…	Programas<br/>load.py, audit.py…
+815e2e	synthese.db	synthese.db
+37cc73	Checks<br/>audits/	Controles<br/>audits/
+beb61a	<b>Figure 8. The parts of the project.</b> Black: orchestrator; yellow: AI agents; blue: programs; gray: files.	<b>Figura 8. Las piezas del proyecto.</b> Negro: orquestador; amarillo: agentes de IA; azul: programas; gris: archivos.
+e282a3	The contents of each folder and what each agent receives: [the structure in detail](1).	El contenido de cada carpeta y lo que recibe cada agente: [la estructura en detalle](1).
+0ff9bf	Limits	Límites
+646b34	**Open access articles only**: the database does not represent the whole literature.	**Solo artículos de acceso abierto**: la base no representa toda la literatura.
+148c71	**Supplementary files often missing**: a "not stated" parameter may be in a supplementary file that we could not read.	**Anexos a menudo ausentes**: un parámetro «no citado» puede estar en un anexo que no hemos podido leer.
+0fac34	**Values read from figures**: approximate, and marked as such.	**Valores leídos en figuras**: aproximados, y marcados como tales.
+03c431	**Errors in the articles kept**: they are annotated, not corrected.	**Errores de los artículos conservados**: se anotan, no se corrigen.
+4f438e	**Nothing has yet been repeated in the laboratory** from the graph.	**Todavía no se ha rehecho nada en el laboratorio** a partir del grafo.
+25cfc0	Full list: [limits and warnings](1).	Lista completa: [límites y advertencias](1).
+252c13	Going further	Para ir más lejos
+e9d1d4	I want to…	Quiero…
+fb0627	Page	Página
+db16f2	Repeat a synthesis with the database	Rehacer una síntesis con la base
+f1779c	[Chemist's guide](1)	[Guía del químico](1)
+c65d72	Know what to watch out for	Saber a qué prestar atención
+511724	[Limits and warnings](1)	[Límites y advertencias](1)
+dbca7a	Know whether the values are reliable	Saber si los valores son fiables
+eda817	[Quality measurement](1)	[Medida de la calidad](1)
+9a8869	Know what must be recorded to repeat a synthesis	Saber qué hay que anotar para rehacer una síntesis
+e4df44	[Method grids](1)	[Plantillas de método](1)
+444d06	Know what must be recorded to repeat a measurement	Saber qué hay que anotar para rehacer una medida
+9ffd0c	[Measurement grids](1)	[Plantillas de medida](1)
+6be3fd	See the parameters shared by several grids	Ver los parámetros compartidos por varias plantillas
+f8c32e	[Common parameters](1)	[Parámetros comunes](1)
+2eb3f4	Know how a grid is built and validated	Saber cómo se construye y se valida una plantilla
+ddbb7b	[Grids home](1) · [decisions on the grids](2)	[Inicio de las plantillas](1) · [decisiones sobre las plantillas](2)
+ca7021	Know what the author decided, and why	Saber qué ha decidido el autor, y por qué
+a7d986	[History of decisions](1)	[Historial de las decisiones](1)
+a9c85f	Understand the graph and the extraction rules	Entender el grafo y las reglas de extracción
+5c87a1	[Rules of the graph and of the extraction](1)	[Reglas del grafo y de la extracción](1)
+c6f52a	Understand each version	Entender cada versión
+820c75	[The versions in detail](1)	[Las versiones en detalle](1)
+d174dd	Read the full methodology	Leer la metodología completa
+4c4a3e	Know how a batch is checked	Saber cómo se controla un lote
+e2cd3e	[The audit in detail](1)	[La auditoría en detalle](1)
+4172e6	Know which program does what	Saber qué programa hace qué
+299f69	[The pipeline in detail](1)	[El pipeline en detalle](1)
+465c79	Know where the articles come from	Saber de dónde vienen los artículos
+820162	[Sources and selection](1)	[Fuentes y selección](1)
+7789cf	Find a file	Encontrar un archivo
+ca5c9e	[The structure in detail](1)	[La estructura en detalle](1)
+f36687	<b>The 43 method grids</b>	<b>Las 43 plantillas de método</b>
+3b0121	Family	Familia
+cb58b9	Grids	Plantillas
+8e33fb	In solution, at ambient pressure	En disolución, a presión ambiente
+a8c383	[Precipitation](1) · [Coprecipitation](2) · [Chemical reduction in solution](3) · [Green synthesis with a biological extract](4) · [Reflux synthesis in solution](5) · [Sonochemical synthesis](6) · [Sol-gel process](7) · [Template synthesis](8) · [Self-assembly](9) · [Solution polymerization](10) · [Biomineralization and biomimetic mineralization](11) · [Oxidation of graphite to graphene oxide](12) · [Room-temperature crystallization from solution](13)	[Precipitación](1) · [Coprecipitación](2) · [Reducción química en disolución](3) · [Síntesis llamada verde con extracto biológico](4) · [Síntesis en disolución a reflujo](5) · [Síntesis sonoquímica](6) · [Proceso sol-gel](7) · [Síntesis con molde](8) · [Autoensamblaje](9) · [Polimerización en disolución](10) · [Biomineralización y mineralización biomimética](11) · [Oxidación del grafito a óxido de grafeno](12) · [Cristalización en disolución a temperatura ambiente](13)
+1ecae4	In a closed, assisted or continuous reactor	En reactor cerrado, asistido o continuo
+679860	[Hydrothermal synthesis](1) · [Solvothermal synthesis](2) · [Microwave-assisted synthesis in solution](3) · [Synthesis in a deep eutectic solvent](4) · [Continuous flow synthesis](5)	[Síntesis hidrotermal](1) · [Síntesis solvotermal](2) · [Síntesis en disolución asistida por microondas](3) · [Síntesis en disolvente eutéctico profundo](4) · [Síntesis en flujo continuo](5)
+418f3f	Colloidal nanocrystals	Nanocristales coloidales
+9eabfc	[Hot injection](1) · [Heat-up](2) · [Thermal decomposition of precursors](3) · [Reverse microemulsion synthesis](4)	[Inyección en caliente](1) · [Calentamiento progresivo](2) · [Descomposición térmica de precursores](3) · [Síntesis en microemulsión inversa](4)
+b0ec83	Solid-state and thermal routes	Rutas sólidas y térmicas
+27544b	[Solid-state reaction](1) · [Mechanochemistry](2) · [Solution combustion synthesis](3) · [Pyrolysis and carbonization](4) · [Chemical activation](5) · [Physical activation](6) · [Thermal treatment](7)	[Reacción en estado sólido](1) · [Mecanoquímica](2) · [Síntesis por combustión en disolución](3) · [Pirólisis y carbonización](4) · [Activación química](5) · [Activación física](6) · [Tratamiento térmico](7)
+39504a	Films, deposits and fibers	Películas, depósitos y fibras
+b7da3f	[Film deposition from solution](1) · [Chemical bath deposition](2) · [Electrochemical synthesis](3) · [Electrospinning](4) · [Atomic layer deposition](5) · [Chemical vapor deposition](6) · [Physical vapor deposition](7) · [Spray pyrolysis](8)	[Depósito de película por vía líquida](1) · [Depósito en baño químico](2) · [Síntesis electroquímica](3) · [Electrohilado](4) · [Depósito de capas atómicas](5) · [Depósito químico en fase vapor](6) · [Depósito físico en fase vapor](7) · [Pirólisis de aerosol](8)
+862a1d	Physical routes	Rutas físicas
+519baa	[Laser ablation in liquid](1) · [Plasma synthesis and treatment](2) · [Exfoliation of layered materials](3)	[Ablación láser en líquido](1) · [Síntesis y tratamiento por plasma](2) · [Exfoliación de materiales laminares](3)
+7bd461	Modifying an already formed solid	Modificar un sólido ya formado
+1b530c	[Impregnation and deposition-precipitation on a support](1) · [Ion exchange](2) · [Post-synthetic modification](3)	[Impregnación y depósito-precipitación sobre soporte](1) · [Intercambio iónico](2) · [Modificación postsíntesis](3)
+a43e51	<b>The 45 measurement grids</b>	<b>Las 45 plantillas de medida</b>
+6e1c53	Structure and diffraction	Estructura y difracción
+2f3efe	[X-ray diffraction on powder and film](1) · [Neutron powder diffraction](2) · [Total scattering and pair distribution function](3) · [Small-angle X-ray scattering](4) · [Selected area electron diffraction](5)	[Difracción de rayos X en polvo y en película](1) · [Difracción de neutrones en polvo](2) · [Dispersión total y función de distribución de pares](3) · [Dispersión de rayos X a bajo ángulo](4) · [Difracción de electrones de área seleccionada](5)
+553754	Microscopy and surface	Microscopía y superficie
+95c683	[Scanning electron microscopy](1) · [Transmission electron microscopy](2) · [Atomic force microscopy](3) · [Optical microscopy](4) · [Surface profilometry](5)	[Microscopía electrónica de barrido](1) · [Microscopía electrónica de transmisión](2) · [Microscopía de fuerza atómica](3) · [Microscopía óptica](4) · [Perfilometría de superficie](5)
+ca5e00	Composition	Composición
+487a8b	[Energy-dispersive X-ray spectroscopy](1) · [X-ray photoelectron spectroscopy](2) · [Bulk elemental analysis](3) · [Total or dissolved organic carbon analysis](4) · [Chromatography and mass spectrometry](5)	[Espectroscopía de rayos X de energía dispersiva](1) · [Espectroscopía de fotoelectrones de rayos X](2) · [Análisis elemental en volumen](3) · [Análisis del carbono orgánico total o disuelto](4) · [Cromatografía y espectrometría de masas](5)
+789f14	Bonding and chemical environment	Enlaces y entorno químico
+d189ad	[Fourier transform infrared spectroscopy](1) · [Raman spectroscopy](2) · [Solution and solid-state nuclear magnetic resonance](3) · [Electron paramagnetic resonance](4) · [X-ray absorption spectroscopy](5)	[Espectroscopía infrarroja por transformada de Fourier](1) · [Espectroscopía Raman](2) · [Resonancia magnética nuclear en disolución y en estado sólido](3) · [Resonancia paramagnética electrónica](4) · [Espectroscopía de absorción de rayos X](5)
+0a81b5	Texture, colloids and surface reactivity	Textura, coloides y reactividad de superficie
+615538	[Gas physisorption](1) · [Density and porosity](2) · [Dynamic light scattering](3) · [Contact angle](4) · [Temperature-programmed desorption, reduction and oxidation](5)	[Fisisorción de gases](1) · [Densidad y porosidad](2) · [Dispersión dinámica de luz](3) · [Ángulo de contacto](4) · [Desorción, reducción y oxidación a temperatura programada](5)
+c00415	Thermal and mechanical	Térmica y mecánica
+5210e3	[Thermal analysis](1) · [Mechanical tests](2) · [Rotational and oscillatory rheometry](3)	[Análisis térmico](1) · [Ensayos mecánicos](2) · [Reometría rotacional y oscilatoria](3)
+2264c5	Optics	Óptica
+93a298	[UV-visible spectroscopy](1) · [Photoluminescence](2) · [Single-particle photoluminescence spectroscopy](3)	[Espectroscopía UV-visible](1) · [Fotoluminiscencia](2) · [Espectroscopía de fotoluminiscencia de partículas individuales](3)
+56b9bc	Electrical, electrochemical and magnetic	Eléctrica, electroquímica y magnética
+036b85	[Direct-current electrical measurements](1) · [Impedance spectroscopy of a solid between two contacts](2) · [Electrochemical measurements of electrodes](3) · [Magnetometry](4) · [Microwave measurement with a vector network analyzer](5)	[Medidas eléctricas en corriente continua](1) · [Espectroscopía de impedancia de un sólido entre dos contactos](2) · [Medidas electroquímicas de electrodos](3) · [Magnetometría](4) · [Medida de microondas con analizador vectorial de redes](5)
+e68a4a	Application tests	Ensayos de uso
+899ba2	[Adsorption test in solution](1) · [Gas or vapor adsorption test](2) · [Catalytic or photocatalytic test](3) · [Membrane filtration or permeation test](4) · [In vitro release test of a loaded molecule](5) · [Bioactivity test by immersion in simulated body fluid](6) · [In vitro biological tests](7) · [Test of a complete device](8)	[Ensayo de adsorción en disolución](1) · [Ensayo de adsorción de un gas o de un vapor](2) · [Ensayo catalítico o fotocatalítico](3) · [Ensayo de filtración o de permeación de una membrana](4) · [Ensayo de liberación in vitro de una molécula cargada](5) · [Ensayo de bioactividad por inmersión en fluido corporal simulado](6) · [Ensayos biológicos in vitro](7) · [Prueba de un dispositivo completo](8)
+c09764	Computation	Cálculo
+be6818	[Calculation and simulation](1)	[Cálculo y simulación](1)
+29cee0	Cite and licenses	Citar y licencias
+a10812	Citation: [`CITATION.cff`](1). Code under the MIT license, data under CC BY 4.0. The source articles are open access under Creative Commons licenses.	Cita: [`CITATION.cff`](1). Código con licencia MIT, datos con licencia CC BY 4.0. Los artículos fuente son de acceso abierto con licencias Creative Commons.
+f0e736	Print or share this page	Imprimir o compartir esta página
+c5eeca	[PDF of the README](1)	[PDF del README](1)

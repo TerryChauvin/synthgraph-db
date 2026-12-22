@@ -796,7 +796,7 @@
     },
     {
      "property": "SERS_methylene_blue_detection_limit",
-     "quote": "Due to their plasmonic properties, AuNPs are used as SERS substrates for the detection of a test molecule (methylene blue) up to a concentration of 10−7 M",
+     "quote": "Due to their plasmonic properties, AuNPs are used as SERS substrates for the detection of a test molecule (methylene blue) up to a concentration of 10^−7 M",
      "value_text": "detection of methylene blue up to a concentration of 10−7 M"
     },
     {

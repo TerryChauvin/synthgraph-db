@@ -502,7 +502,7 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.07,
      "unit": "×10^-3 s−1",
-     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10−3 | 1.17 × 10−3 | 1.33 × 10−3 | 1.46 × 10−3 | 1.73 × 10−3"
+     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10^−3 | 1.17 × 10^−3 | 1.33 × 10^−3 | 1.46 × 10^−3 | 1.73 × 10^−3"
     },
     {
      "property": "morphology_minor_fraction",
@@ -725,7 +725,7 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.17,
      "unit": "×10^-3 s−1",
-     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10−3 | 1.17 × 10−3 | 1.33 × 10−3 | 1.46 × 10−3 | 1.73 × 10−3"
+     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10^−3 | 1.17 × 10^−3 | 1.33 × 10^−3 | 1.46 × 10^−3 | 1.73 × 10^−3"
     },
     {
      "property": "morphology_minor_fraction",
@@ -867,7 +867,7 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.33,
      "unit": "×10^-3 s−1",
-     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10−3 | 1.17 × 10−3 | 1.33 × 10−3 | 1.46 × 10−3 | 1.73 × 10−3"
+     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10^−3 | 1.17 × 10^−3 | 1.33 × 10^−3 | 1.46 × 10^−3 | 1.73 × 10^−3"
     },
     {
      "property": "XRD_peak_position_(111)",
@@ -1025,7 +1025,7 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.46,
      "unit": "×10^-3 s−1",
-     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10−3 | 1.17 × 10−3 | 1.33 × 10−3 | 1.46 × 10−3 | 1.73 × 10−3"
+     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10^−3 | 1.17 × 10^−3 | 1.33 × 10^−3 | 1.46 × 10^−3 | 1.73 × 10^−3"
     },
     {
      "property": "morphology_minor_fraction",
@@ -1153,7 +1153,7 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.73,
      "unit": "×10^-3 s−1",
-     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10−3 | 1.17 × 10−3 | 1.33 × 10−3 | 1.46 × 10−3 | 1.73 × 10−3"
+     "quote": "Rate constant (sec−1) | AC-AuNPs | 1.07 × 10^−3 | 1.17 × 10^−3 | 1.33 × 10^−3 | 1.46 × 10^−3 | 1.73 × 10^−3"
     },
     {
      "property": "morphology_minor_fraction",
@@ -1236,19 +1236,19 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.44,
      "unit": "×10^-3 s−1",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "rate_constant_increase_compared_to_AC-AuNPs",
      "value_num": 34.6,
      "unit": "%",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "4NP_reduction_rate_constant_1st_recycle",
      "value_num": 0.038,
      "unit": "×10^-3 s−1",
-     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10−3 | 0.038 × 10−3 | 0.39 × 10−3 | 1.75 × 10−3 | 0.75 × 10−3"
+     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10^−3 | 0.038 × 10^−3 | 0.39 × 10^−3 | 1.75 × 10^−3 | 0.75 × 10^−3"
     },
     {
      "property": "4NP_reduction_completion_time",
@@ -1427,19 +1427,19 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.76,
      "unit": "×10^-3 s−1",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "rate_constant_increase_compared_to_AC-AuNPs",
      "value_num": 50.4,
      "unit": "%",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "4NP_reduction_rate_constant_1st_recycle",
      "value_num": 0.038,
      "unit": "×10^-3 s−1",
-     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10−3 | 0.038 × 10−3 | 0.39 × 10−3 | 1.75 × 10−3 | 0.75 × 10−3"
+     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10^−3 | 0.038 × 10^−3 | 0.39 × 10^−3 | 1.75 × 10^−3 | 0.75 × 10^−3"
     },
     {
      "property": "4NP_reduction_completion_time",
@@ -1543,19 +1543,19 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.84,
      "unit": "×10^-3 s−1",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "rate_constant_increase_compared_to_AC-AuNPs",
      "value_num": 38.3,
      "unit": "%",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "4NP_reduction_rate_constant_1st_recycle",
      "value_num": 0.39,
      "unit": "×10^-3 s−1",
-     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10−3 | 0.038 × 10−3 | 0.39 × 10−3 | 1.75 × 10−3 | 0.75 × 10−3"
+     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10^−3 | 0.038 × 10^−3 | 0.39 × 10^−3 | 1.75 × 10^−3 | 0.75 × 10^−3"
     },
     {
      "property": "4NP_reduction_completion_time",
@@ -1659,19 +1659,19 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 1.87,
      "unit": "×10^-3 s−1",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "rate_constant_increase_compared_to_AC-AuNPs",
      "value_num": 28.1,
      "unit": "%",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "4NP_reduction_rate_constant_1st_recycle",
      "value_num": 1.75,
      "unit": "×10^-3 s−1",
-     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10−3 | 0.038 × 10−3 | 0.39 × 10−3 | 1.75 × 10−3 | 0.75 × 10−3"
+     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10^−3 | 0.038 × 10^−3 | 0.39 × 10^−3 | 1.75 × 10^−3 | 0.75 × 10^−3"
     },
     {
      "property": "4NP_reduction_completion_time",
@@ -1775,19 +1775,19 @@
      "property": "4NP_reduction_rate_constant",
      "value_num": 2.21,
      "unit": "×10^-3 s−1",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "rate_constant_increase_compared_to_AC-AuNPs",
      "value_num": 27.7,
      "unit": "%",
-     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10−3 (34.6 %) | 1.76 × 10−3 (50.4 %) | 1.84 × 10−3 (38.3 %) | 1.87 × 10−3 (28.1 %) | 2.21 × 10−3 (27.7 %)"
+     "quote": "cf-AC-AuNPs (percentage of increase compared to AC-AuNPs) | 1.44 × 10^−3 (34.6 %) | 1.76 × 10^−3 (50.4 %) | 1.84 × 10^−3 (38.3 %) | 1.87 × 10^−3 (28.1 %) | 2.21 × 10^−3 (27.7 %)"
     },
     {
      "property": "4NP_reduction_rate_constant_1st_recycle",
      "value_num": 0.75,
      "unit": "×10^-3 s−1",
-     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10−3 | 0.038 × 10−3 | 0.39 × 10−3 | 1.75 × 10−3 | 0.75 × 10−3"
+     "quote": "1st recycle of cf-AC-AuNPs | 0.038 × 10^−3 | 0.038 × 10^−3 | 0.39 × 10^−3 | 1.75 × 10^−3 | 0.75 × 10^−3"
     },
     {
      "property": "4NP_reduction_completion_time",
@@ -2051,7 +2051,7 @@
    "type": "comparaison_branches",
    "route": null,
    "text": "Quand la concentration d'extrait passe de 0,015 à 0,055 %, la taille MET moyenne diminue de 29,93 à 16,88 nm, la bande SPR se décale de 543 à 534 nm, la taille hydrodynamique augmente de 26,9 à 41,3 nm et la constante de vitesse du 4-NP passe de 1,07 à 1,73 ×10-3 s-1. Après centrifugation, les constantes valent 1,44 à 2,21 ×10-3 s-1, soit +27,7 à +50,4 %, et le temps de réaction passe de 3000-1800 s à 2100-1500 s (lu sur la Fig. 8).",
-   "quote": "Under all extract concentrations, the rate constants of cf-AC-AuNPs (1.44 × 10−3~2.21 × 10−3 s−1) were higher than those of AC-AuNPs (1.07 × 10−3~1.73 × 10−3 s−1)."
+   "quote": "Under all extract concentrations, the rate constants of cf-AC-AuNPs (1.44 × 10^−3~2.21 × 10^−3 s−1) were higher than those of AC-AuNPs (1.07 × 10^−3~1.73 × 10^−3 s−1)."
   },
   {
    "type": "tendance_observee",

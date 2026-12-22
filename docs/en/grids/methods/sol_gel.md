@@ -1,0 +1,101 @@
+<!-- langues --><p align="center"><b>English</b> · <a href="../../../../grilles/methodes/sol_gel.md">Français</a> · <a href="../../../es/grids/methods/sol_gel.md">Español</a></p>
+
+# Sol-gel process (alkoxides, salts, Pechini and citrate routes)
+
+`sol_gel` · [Back to method grids](README.md)
+
+> Dissolved precursors hydrolyze and condense into a gel, which is then dried and often calcined.
+
+| Grid record | |
+|---|---|
+| **Status** | 🟡 To be validated |
+| **Validated by** | no one so far |
+| **Written by** | a Claude Opus agent, on 2026-11-03 |
+| **Common rules** | 36 decisions by the project author, applied on 2026-12-14 ([details](../decisions.md)) |
+| **Contents** | 14 essential, 12 recommended |
+| **Sources** | 10, of which 0 checked against Crossref |
+
+## Sources
+
+| N° | Source | Type | Link | Checked |
+|---|---|---|---|---|
+| R1 | Brinker C. J., Scherer G. W., Sol-Gel Science: The Physics and Chemistry of Sol-Gel Processing, Academic Press (Elsevier), 1990. | reference book | [DOI](https://doi.org/10.1016/C2009-0-22386-5) | not yet |
+| R2 | Hench L. L., West J. K., The sol-gel process, Chemical Reviews 90 (1990) 33–72. | review | [DOI](https://doi.org/10.1021/cr00099a003) | not yet |
+| R3 | Schubert U., Chemistry and Fundamentals of the Sol–Gel Process, chapitre 1 de Levy D., Zayat M. (dir.), The Sol-Gel Handbook, Wiley-VCH, 2015. | reference book | [link](https://application.wiley-vch.de/books/sample/3527334866_c01.pdf) | not yet |
+| R4 | Sanchez C., Livage J., Henry M., Babonneau F., Chemical modification of alkoxide precursors, Journal of Non-Crystalline Solids 100 (1988) 65–76. | seminal article | [DOI](https://doi.org/10.1016/0022-3093(88)90007-5) | not yet |
+| R5 | Livage J., Henry M., Sanchez C., Sol-gel chemistry of transition metal oxides, Progress in Solid State Chemistry 18 (1988) 259–341. | review | [DOI](https://doi.org/10.1016/0079-6786(88)90005-2) | not yet |
+| R6 | Brinker C. J., Hydrolysis and condensation of silicates: effects on structure, Journal of Non-Crystalline Solids 100 (1988) 31–50. | article on the effect of a parameter | [DOI](https://doi.org/10.1016/0022-3093(88)90005-1) | not yet |
+| R7 | Danks A. E., Hall S. R., Schnepp Z., The evolution of 'sol–gel' chemistry as a technique for materials synthesis, Materials Horizons 3 (2016) 91–112. | review | [DOI](https://doi.org/10.1039/C5MH00260E) | not yet |
+| R8 | Kakihana M., Synthesis of high-performance ceramics based on polymerizable complex method, Journal of the Ceramic Society of Japan 117 (2009) 857–862. | review | [DOI](https://doi.org/10.2109/jcersj2.117.857) | not yet |
+| R9 | Scherer G. W., Theory of Drying, Journal of the American Ceramic Society 73 (1990) 3–14. | seminal article | [DOI](https://doi.org/10.1111/j.1151-2916.1990.tb05082.x) | not yet |
+| R10 | Adachi T., Sakka S., The role of N,N-dimethylformamide, a DCCA, in the formation of silica gel monoliths by sol-gel method, Journal of Non-Crystalline Solids 99 (1988) 118–128. | article on the effect of a parameter | no link | not yet |
+
+## Explanation
+
+Molecular precursors (alkoxides M(OR)n, metal salts, chelated complexes) hydrolyze and then condense into oxo or hydroxo bridges to form a sol (oligomers or colloids in suspension), then a gel (three-dimensional network that freezes the whole volume). The gel is aged, dried (xerogel by evaporation, aerogel by supercritical drying) and then most often calcined into an oxide. The process takes place between room temperature and ≈ 80 °C, at atmospheric pressure, in alcoholic or aqueous medium; it gives powders, monoliths, films, glasses and organic-inorganic hybrids. The Pechini (citric acid-glycol polymerizable complex) and amorphous citrate variants form a polymeric or chelated gel containing the cations distributed at the molecular scale.
+
+**What the grid covers.** Included: alkoxide route (TEOS, TMOS, Ti(OiPr)4, Ti(OBu)4, Zr(OPr)4, Al(OsBu)3), inorganic salt route gelled by pH or by an epoxide, growth of particles without macroscopic gel of the Stöber type (same hydrolysis-condensation chemistry), Pechini (citric acid + ethylene glycol polyesterification) and amorphous citrate routes: Danks et al. (2016) classify them among chelated or polymeric gels, and they belong here as long as the gel is decomposed by controlled heating. Excluded: the same nitrate-citrate resin that ignites in a self-sustained way (auto-combustion) belongs to solution_combustion; a gel crystallized in an autoclave also carries hydrothermal; a gel structured by a subsequently removed surfactant also carries templating; film deposition (spin or dip coating) also carries solution_film_deposition. The final calcination is described with the thermal_treatment grid, to be applied in addition to this one; this grid stops at the dry gel.
+
+**Usual steps**: `dissolve`, then `mix`, then `add`, then `adjust_ph`, then `stir`, then `age`, then `wash`, then `dry`, then `calcine`.
+
+## Parameters
+
+### Essential (14)
+
+Every cell must be filled in: quoted value, "not stated" or "not applicable".
+
+| Parameter | Unit | Step | Why it matters | Sources |
+|---|---|---|---|---|
+| **Exact nature of the precursor (alkoxide and its R group, salt, complex)**<br/>`precursor_identity` |  | dissolve | The hydrolysis rate depends on the metal (partial charge, unsaturated coordination) and on the alkoxy group: a titanium or zirconium alkoxide hydrolyzes orders of magnitude faster than a silicon alkoxide, and TMOS faster than TEOS through steric and inductive effects. The same metal therefore gives different structures depending on the precursor (linear oligomers or dense particles, precipitate or gel). Articles often write "titanium alkoxide" or "TTIP" without specifying isopropoxide or butoxide, or the form (monomer, commercial partially hydrolyzed oligomer). | R2, R3, R4 |
+| **Precursor concentration in the sol**<br/>`molar_concentration` | mol/L | mix | Dilution controls the frequency of encounters between hydrolyzed species: a dilute sol gels more slowly and gives a more open network, a concentrated sol gels quickly and cracks more on drying; in the Stöber route, it partly sets the particle size. Orders of magnitude range from 0.05 to 2 mol/L. Many articles give reagent volumes without total volume, which forces the concentration to be recalculated; at minimum all the quantities and the final volume are needed. | R1, R6 |
+| **Water / precursor molar ratio (h or r)**<br/>`molar_ratio_h2o_precursor` | mol/mol | add | This is the master parameter of sol-gel chemistry: for Si(OR)4, r = 4 corresponds to complete hydrolysis. At low r (1–2) with acid catalysis one obtains weakly branched chains and spinnable sols; at high r with base catalysis, highly branched clusters and particles. An excess of water also dilutes the medium and lengthens the gel time. The water brought by hydrated salts, concentrated acid or 95% ethanol is almost always forgotten in the published calculation. | R6, R5, R1 |
+| **Solvent (nature) and solvent / precursor ratio**<br/>`solvent` |  | mix | The alcohol serves as a co-solvent to make the alkoxide and water miscible; if it differs from the precursor's alcohol, transesterification changes the actual precursor (TEOS in methanol partly becomes a more reactive methoxide). Its amount dilutes, and its volatility and surface tension govern drying. Citrate routes use water, whose volume controls the viscosity of the resin. The name of the solvent is generally given, its molar ratio rarely. | R1, R5 |
+| **Hydrolysis catalyst (acid or base): nature and amount**<br/>`hydrolysis_catalyst` | mol/mol | add | Acid and base do not catalyze the same steps: in acidic medium (pH < 5 for silica) hydrolysis is fast and condensation limiting, hence fine polymeric networks; in basic medium condensation on already condensed species dominates and gives particles (Stöber, basic aerogels). The minimum condensation rate of silica is around pH 4.5. The nature (HCl, HNO3, AcOH, NH3, NH4F) and molar ratio to the precursor are needed, not just "a few drops". | R6, R5, R2 |
+| **Chelating agent or modifier (acetylacetone, acetic acid…) and ratio to the metal**<br/>`molar_ratio_chelating_agent_metal` | mol/mol | mix | For overly reactive transition metal alkoxides, a chelating ligand replaces OR groups, saturates the coordination and slows hydrolysis, which avoids precipitation and directs condensation. An acac/Ti ratio from 0.5 to 2 goes from a precipitate to a stable sol and then to a transparent gel; these ligands remain partly in the gel and burn on calcination. The agent is often stated without a molar ratio, which is enough to make the route irreproducible. | R4, R3 |
+| **Pechini or citrate route: citric acid / total cations ratio**<br/>`molar_ratio_citric_acid_metal` | mol/mol | dissolve | In the Pechini route, citric acid complexes each cation; too low a citric acid / metal ratio (< 1) leaves free cations that segregate on drying, too high a ratio increases the organic mass to burn and the residual carbon. Usual values range from 1 to 3. Kakihana shows that it is the polymerization of the complex, and not only chelation, that keeps molecular homogeneity; the exact ratio is therefore needed, not "an excess of citric acid". | R7, R8, R1 |
+| **Pechini route: glycol (ethylene or propylene glycol) / citric acid ratio**<br/>`molar_ratio_glycol_chelating_agent` | mol/mol | mix | Polyesterification between citric acid and glycol forms the resin that immobilizes the complexes; the glycol/acid ratio (often 1 to 4 in moles, sometimes given as 60:40 by mass) controls chain length and crosslinking, hence viscosity and the amount of carbon to remove. Without glycol, one is in the amorphous citrate route, less homogeneous according to Kakihana. This ratio is often given by mass or volume without specifying the basis, which makes conversion uncertain. | R7, R8 |
+| **Order of addition of reagents (water into alkoxide, or the reverse; prehydrolysis)**<br/>`addition_order` |  | add | Pouring water into the alkoxide or the alkoxide into water does not create the same local supersaturation: titanium alkoxide poured into water precipitates immediately, whereas diluted water added slowly to the chelated precursor gives a clear sol. For mixed oxides (SiO2-TiO2), prehydrolysis of the slower precursor before adding the faster one determines the homogeneity of the Si-O-Ti bonds. The order is often implicit in the narrative; it must be explicit. | R3, R4 |
+| **Hydrolysis and condensation temperature**<br/>`temperature` | °C | stir | Hydrolysis and condensation are thermally activated: a few tens of degrees change the gel time by a large factor and the size of Stöber particles. "Room temperature" covers 18 to 30 °C depending on the laboratory, which is enough to explain gelation differences; a controlled temperature (bath) is preferable and must be given. In the Pechini route, polyesterification takes place around 80–150 °C and the temperature of this step sets the degree of polymerization of the resin. | R3, R7 |
+| **Gel aging temperature**<br/>`temperature` | °C | age | After the gel point, condensation continues (syneresis, liquid expulsion) and dissolution-reprecipitation strengthens the necks between particles: the network stiffens, which reduces shrinkage and cracking on drying and sets the pore size. Aging at 50–80 °C strongly accelerates these processes. Articles often omit the temperature, writing "aged for 24 h". | R9, R1, R2 |
+| **Gel aging time**<br/>`duration` | h | age | The mechanical strength and permeability of the gel increase with aging time, which determines the survival of a monolith on drying and the final specific surface area. Durations range from a few hours to several days. It is an often-stated parameter, but without its medium or temperature. | R9, R1 |
+| **Drying mode (evaporation, supercritical, freeze-drying, vacuum)**<br/>`drying_mode` |  | dry | The capillary pressure that develops when the meniscus enters the pores compresses the gel; according to Scherer, it is stronger the finer the pores, and the probability of cracking increases with the size of the object and the evaporation rate. Supercritical drying removes the interface and preserves porosity (aerogel, 500–1000 m²/g), oven drying gives a denser xerogel. The mode must be explicit, with the solvent and apparatus. | R9, R1, R2 |
+| **Gel drying temperature**<br/>`temperature` | °C | dry | Temperature sets the evaporation rate, hence stresses and cracking, and continues condensation; drying at 60 °C then 120 °C does not lead to the same xerogel as going directly to 120 °C. For the Pechini resin, the drying-carbonization step (250–400 °C) precedes calcination and must be kept separate from it in the description. | R9, R7 |
+
+### Recommended (12)
+
+Recorded only if the article gives them.
+
+| Parameter | Unit | Step | Why it matters | Sources |
+|---|---|---|---|---|
+| **Precursor purity, supplier and storage conditions**<br/>`reagent_purity` | % | dissolve | Alkoxides hydrolyze in atmospheric moisture: an opened bottle contains oxo oligomers, so that the amount of actually monomeric precursor and the effective water/metal ratio differ from the calculated ones. A purity of 97% versus 99.999% also changes the impurities (Cl, Na) that catalyze or dope. Specifying the handling (glovebox, syringe under argon, fresh bottle) is rarely done and explains part of the differences in gel time between laboratories. | R5, R3 |
+| **Sol pH (measured or adjusted)**<br/>`ph` |  | adjust_ph | In aqueous routes (salts, citrate, Pechini), the pH sets the speciation of cations and citrates: too low a pH lets separate citrates or hydroxides precipitate and destroys cationic homogeneity; it is often neutralized to pH 6–7 with ammonia. In alcoholic medium, the pH measured with an electrode is poorly defined: the amount of catalyst (previous parameter) then takes precedence, and pH is only a complement. | R7, R1 |
+| **Addition rate of water or catalyst**<br/>`addition_rate` | mL/min | add | Dropwise addition limits water-rich zones where runaway hydrolysis and condensation form particles or an opaque precipitate; rapid addition of ammonia in the Stöber route broadens the size distribution. "Dropwise" without a numerical rate remains ambiguous by a factor of ten; a syringe pump rate or a total addition time is enough. | R3, R1 |
+| **Sol stirring time before gelation or shaping**<br/>`duration` | h | stir | The mixing time before casting, deposition or addition of a second precursor sets the progress of hydrolysis: an acidic TEOS sol used after 10 min or after 24 h does not contain the same oligomers and does not give the same film. This duration is often replaced by "until a clear solution was obtained". | R6, R1 |
+| **Sol stirring speed**<br/>`stirring_speed` | rpm | stir | Stirring homogenizes the added water and, in particle routes (Stöber, colloidal sols), influences aggregation and size dispersity. Its effect is secondary to the water/precursor ratio and the catalyst, but it matters for fast routes (titanium, zirconium) where mixing is slower than reaction. | R1 |
+| **Observed gel time (and criterion: tilting the flask, viscosity)**<br/>`gelation_time` | h | age | The gel time integrates the effect of all the previous chemical parameters; reporting it lets a reader check that they have correctly reproduced the chemistry before going further. It ranges from a few minutes to several weeks depending on r, pH and dilution. The criterion (the gel no longer flows when the vessel is tilted) must be specified, as it varies from one author to another. | R1, R6 |
+| **Aging medium (mother liquor, alcohol, water, TEOS solution) and open or closed vessel**<br/>`aging_medium` |  | age | Aging in the mother liquor, in water or in a precursor solution does not strengthen the network in the same way (dissolution-reprecipitation depends on the solubility of the oxide in the medium). An open vessel lets the solvent evaporate and concentrates the sol: Brinker reports TEOS sols with r = 1–2 that become spinnable when aged in an open vessel. The vessel (glass, PTFE, polypropylene, surface/volume ratio) is almost always omitted. | R6, R9 |
+| **Solvent exchange before drying (solvent, number of exchanges)**<br/>`wash_solvent` |  | wash | Replacing the pore water with a low-surface-tension solvent (ethanol, hexane) or with liquid CO2 before drying reduces capillary pressure and hence network collapse; this is the step that distinguishes a dense xerogel from an aerogel or ambigel. The number and duration of exchanges determine the residual water. | R9, R1 |
+| **Drying time**<br/>`duration` | h | dry | Monoliths require slow drying (days) to avoid cracking; powders tolerate a few hours. The duration indicates whether the object has reached constant weight, which determines the mass weighed before calcination and hence the calculated yield. | R9 |
+| **Drying control additive (formamide, DMF, glycerol) and amount**<br/>`drying_control_additive` | mol/mol | mix | These additives broaden and even out the pore distribution and lower capillary pressure, which makes crack-free monoliths possible; Adachi and Sakka showed this for DMF in silica gels. They also modify hydrolysis kinetics. When present, their nature and ratio to the precursor are needed. | R10 |
+| **Gelation vessel (material, volume, open or covered)**<br/>`reactor_type` |  | age | The free surface/volume ratio controls evaporation and hence the actual concentration during aging; the material (glass, PTFE, polypropylene) determines gel adhesion, a frequent cause of cracking of monoliths on shrinkage. A parameter almost always omitted, although it weighs on the shape and integrity of the product. | R6, R9 |
+| **Ambient humidity during preparation and drying (open systems)**<br/>`humidity` | % | dry | In an open vessel or a film, atmospheric water adds to that of the protocol and accelerates the hydrolysis of reactive alkoxides; it also slows evaporation. The same recipe run in summer and in winter can give different gel times. A rarely measured parameter. | R3, R1 |
+
+## Results to record on the product
+
+- Mass of dry gel or product and yield `yield` (g)
+
+<details>
+<summary>What each source contributes (10)</summary>
+
+- **R1**: Reference book: hydrolysis and condensation of alkoxides and salts, sol growth, gelation, aging, drying, gel structure and sintering. Serves as background for the whole grid.
+- **R2**: Highly cited review describing the stages (mixing, gelation, aging, drying, dehydration, densification) and their effects on the texture of silica gels.
+- **R3**: Open-access chapter (publisher's excerpt): role of the water/alkoxy group ratio, catalyst and pH (hydrolysis minimum at pH 7, condensation minimum around pH 4.5), solvent, temperature, chelating ligands and differences between silicon and metals.
+- **R4**: Founding article on the modification of transition metal alkoxides by chelating additives (acetylacetone, acetic acid) and their effect on hydrolysis and condensation.
+- **R5**: Reference review on the sol-gel chemistry of transition metal oxides: partial charge model, comparative reactivity of precursors, alkoxide and aqueous routes.
+- **R6**: Shows the effect of the H2O/Si ratio and of the nature and concentration of the catalyst on silicate structure (spinnable linear chains at r = 1–2 in acidic medium, particles in basic medium), and the effect of aging in an open vessel.
+- **R7**: Open-access review (CC BY) that classifies gels (colloidal, alkoxide polymers, chelated complexes, organic polymer gels) and attaches the citrate, Pechini and epoxide routes to sol-gel; justifies the scope adopted here.
+- **R8**: Open-access review on the polymerizable complex method (Pechini): citric acid-glycol polyesterification, cationic homogeneity at the molecular scale, comparison with amorphous citrate.
+- **R9**: Theory of gel drying: capillary pressure, shrinkage, stresses and probability of cracking related to object size, evaporation rate and network strength; strategies to avoid it.
+- **R10**: Shows the effect of a drying control additive (DMF) on the formation of crack-free silica monoliths. Reference taken from the bibliography of a Springer chapter; DOI not recorded.
+
+</details>

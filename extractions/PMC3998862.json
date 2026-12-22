@@ -166,7 +166,7 @@
     {
      "property": "IC50_A549_24h",
      "value_text": "1.147 × 10^4 μg · mL−1",
-     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 104 μg · mL−1, respectively."
+     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 10^4 μg · mL−1, respectively."
     },
     {
      "property": "IC50_A549_24h_Fig10B",
@@ -486,7 +486,7 @@
      "property": "IC50_A549_24h",
      "value_num": 38.13,
      "unit": "μg · mL−1",
-     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 104 μg · mL−1, respectively."
+     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 10^4 μg · mL−1, respectively."
     },
     {
      "property": "cell_inhibition_rate_A549_24h_50ug_mL",
@@ -1826,7 +1826,7 @@
      "property": "IC50_A549_24h",
      "value_num": 184.87,
      "unit": "μg · mL−1",
-     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 104 μg · mL−1, respectively."
+     "quote": "The IC50 values of AH-AgNPs, bare AgNPs, and A. herba extract after coincubation with A549 cells for 24 hours were 38.13, 184.87, and 1.147 × 10^4 μg · mL−1, respectively."
     },
     {
      "property": "cell_inhibition_rate_A549_24h_50ug_mL",

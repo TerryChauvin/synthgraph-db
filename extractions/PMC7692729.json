@@ -1809,7 +1809,7 @@
      "name": "aluminium",
      "formula": "Al",
      "role": "electrode",
-     "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10−6 torr.",
+     "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10^−6 torr.",
      "not_stated": [
       "amount",
       "purity",
@@ -2041,7 +2041,7 @@
      "order": 10,
      "action": "deposit",
      "description": "Évaporer thermiquement l'électrode d'aluminium sous vide poussé.",
-     "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10−6 torr.",
+     "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10^−6 torr.",
      "parameters": [
       {
        "name": "thickness",
@@ -2056,7 +2056,7 @@
       },
       {
        "name": "pressure",
-       "quote": "under a high vacuum of ∼6 × 10−6 torr",
+       "quote": "under a high vacuum of ∼6 × 10^−6 torr",
        "value_text": "∼6 × 10−6 torr"
       }
      ],
@@ -2064,7 +2064,7 @@
       {
        "type": "thermal evaporator",
        "detail": null,
-       "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10−6 torr."
+       "quote": "Finally, an Al electrode (∼120 nm) was deposited at a deposition rate of 5–8 Å/s by a thermal evaporation process under a high vacuum of ∼6 × 10^−6 torr."
       }
      ]
     }

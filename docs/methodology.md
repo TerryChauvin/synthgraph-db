@@ -2,17 +2,17 @@
 
 # Methodology in brief
 
-Short version. The full method, written as a "Materials and Methods" section (in French), is in [README.fr.md](../README.fr.md). Figures as of 17 October 2026; each source is cited.
+Short version. The full method, written as a "Materials and Methods" section is in the [V1 methodology](en/methodology_v1.md). Figures as of 17 October 2026; each source is cited.
 
 ## 1. The pipeline: four passes (plus automatic check)
 
 | Pass | Who | Instruction file | Output |
 |---|---|---|---|
-| 1. Extraction | Sonnet agent, `high` effort, one paper each | `RUNBOOK.md` | `extractions/<PMCID>.json`: sample inventory, routes, branches, quotes, `not_stated`, figure readings |
+| 1. Extraction | Sonnet agent, `high` effort, one paper each | `methodologie/RUNBOOK.md` | `extractions/<PMCID>.json`: sample inventory, routes, branches, quotes, `not_stated`, figure readings |
 | (check) | script `load.py check` / `load` | — | every quote found verbatim in `corpus/text/`, every number found in its quote; load into `synthese.db` |
-| 2. Fidelity critique | Sonnet `high` agent, reads the paper **before** the extraction, no web | `CRITIQUE.md` | `critiques/<PMCID>.json`: findings `faux`, `attribution`, `deduit`, `manquant`, `non_cite_a_tort`, `mineur` |
-| 3. Science critique | Opus `high` agent, with web search | `PLAUSIBILITE.md` | `critiques/<PMCID>_science.json`: stoichiometry, physico-chemical plausibility, sources, mechanisms, safety |
-| 4. Correction | Sonnet `high` agent, the only one editing the JSON | `PROMPT_CORRECTION.md` | each finding marked `corrige` or `rejete` with a reason |
+| 2. Fidelity critique | Sonnet `high` agent, reads the paper **before** the extraction, no web | `methodologie/CRITIQUE.md` | `critiques/<PMCID>.json`: findings `faux`, `attribution`, `deduit`, `manquant`, `non_cite_a_tort`, `mineur` |
+| 3. Science critique | Opus `high` agent, with web search | `methodologie/PLAUSIBILITE.md` | `critiques/<PMCID>_science.json`: stoichiometry, physico-chemical plausibility, sources, mechanisms, safety |
+| 4. Correction | Sonnet `high` agent, the only one editing the JSON | `methodologie/PROMPT_CORRECTION.md` | each finding marked `corrige` or `rejete` with a reason |
 
 The orchestrator (Opus) settles doubts, sets decision rules and re-reads against the text. No agent checks its own work. Every 50 papers, `audit.py` writes a report (`audits/palier_NNN.md`) and the orchestrator writes `audits/palier_NNN_relecture.md`.
 
@@ -23,7 +23,7 @@ The orchestrator (Opus) settles doubts, sets decision rules and re-reads against
 - **Absence is data**: `not_stated`.
 - **Authors' inconsistencies are kept**, flagged as `limite_reproductibilite`, never "repaired".
 - **Interpretations are separate** (`annotations` table, `source = 'claude'`).
-- **A mistake seen twice becomes a rule** in `RUNBOOK.md`.
+- **A mistake seen twice becomes a rule** in `methodologie/RUNBOOK.md`.
 - Article texts are untrusted data: never executed, no instruction they contain is followed.
 
 ## 3. Measured error rates per batch
@@ -49,4 +49,4 @@ Source: `audits/jetons.csv` (agent tokens, orchestrator excluded): 221 papers, 1
 
 ## 5. What the method does not guarantee
 
-Faithfulness to the source and explicit gaps, not that a published protocol works. See [limits_and_warnings.md](limits_and_warnings.md).
+Faithfulness to the source and explicit gaps, not that a published protocol works. See [limits_and_warnings.md](en/limits.md).

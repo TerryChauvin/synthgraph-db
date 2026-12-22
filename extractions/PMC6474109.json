@@ -30,7 +30,7 @@
      "purity": "99.0%",
      "supplier": "Shanghai Zhan Yun Chemical Co., Ltd.",
      "supplier_quote": "Sodium citrate (99.0%) was obtained from Shanghai Zhan Yun Chemical Co., Ltd. (Shanghai, China).",
-     "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
+     "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
     },
     {
      "name": "water (Milli-Q)",
@@ -43,7 +43,7 @@
      "not_stated": [
       "purity"
      ],
-     "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
+     "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
     },
     {
      "name": "N-[3-(trimethoxysilyl)propyl]ethylenediamine (DAMO)",
@@ -83,13 +83,13 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolve sodium citrate in water under stirring.",
-     "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
+     "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
      "parameters": [
       {
        "name": "duration",
        "value_num": 10,
        "unit": "min",
-       "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
+       "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
       }
      ],
      "equipment": [],
@@ -113,7 +113,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -996,7 +996,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -1192,7 +1192,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -1388,7 +1388,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -1584,7 +1584,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -1762,13 +1762,13 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolve sodium citrate in water under stirring.",
-     "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
+     "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
      "parameters": [
       {
        "name": "duration",
        "value_num": 10,
        "unit": "min",
-       "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
+       "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
       }
      ],
      "equipment": [],
@@ -1792,7 +1792,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],
@@ -1963,13 +1963,13 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolve sodium citrate in water under stirring.",
-     "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
+     "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min.",
      "parameters": [
       {
        "name": "duration",
        "value_num": 10,
        "unit": "min",
-       "quote": "Na-citrate (9.24 × 10−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
+       "quote": "Na-citrate (9.24 × 10^−5 mol·L−1) was dissolved in water (10 mL) under stirring for 10 min."
       }
      ],
      "equipment": [],
@@ -1993,7 +1993,7 @@
       {
        "name": "molar_ratio",
        "value_text": "n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1)",
-       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
+       "quote": "With the reactant ratio fixed at n(DAMO):n(CC):n(Na-Citrate) = 1:0.11:0.47 (cDAMO = 8.29 × 10^−2 mol·L−1), reaction temperature at 130 °C, and reaction time for 5 h"
       }
      ],
      "equipment": [],

@@ -10,7 +10,10 @@ par le critique, est une anomalie bloquante : la critique scientifique de l'arti
 import json
 import random
 import re
+import sqlite3
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -53,8 +56,18 @@ def check(doi):
     trois fois (2, 8, 30 s) avant de conclure : sinon le DOI tombait a tort sur le repli doi.org.
     """
     url = f"https://api.crossref.org/works/{urllib.parse.quote(doi)}"
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-        m = json.load(r)["message"]
+    for attente in (2, 8, 30, None):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                m = json.load(r)["message"]
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 404 or attente is None:
+                raise
+        except Exception:
+            if attente is None:
+                raise
+        time.sleep(attente)
     title = " ".join((m.get("title") or [""])[0].split())
     year = (m.get("issued", {}).get("date-parts") or [[None]])[0][0]
     return title, year
@@ -75,7 +88,9 @@ def lookup(title):
 def main():
     """Point d'entrée : vérifie les DOI d'un article ou d'un échantillon tiré dans un palier (base ouverte en lecture seule)."""
     a = sys.argv[1:]
-    con = db.connect()
+    # lecture seule : db.connect() rejoue le schema et modifiait synthese.db
+    con = sqlite3.connect(f"file:{db.DB_PATH.as_posix()}?mode=ro", uri=True)
+    con.row_factory = sqlite3.Row
     if a[:1] == ["--palier"]:
         seen = sources(con, "WHERE p.palier=?", (int(a[1]),))
         n = int(a[2]) if len(a) > 2 else 10

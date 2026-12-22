@@ -500,14 +500,14 @@
      "result": "average glum of 6.8 × 10–2 at 25% (R)-2-octylamine, no CPL at x = 0%",
      "instrument": "quarter-wave plate (Thorlabs) and linear polarizer, spectrometer MAYA 2000pro (OceanOptics)",
      "conditions": "excitation by a linearly polarized laser at 405 nm; broadband quarter-wave plate (400–800 nm); systematic error of <0.2%",
-     "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10–2."
+     "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10^–2."
     }
    ],
    "outcomes": [
     {
      "property": "average_glum",
      "value_text": "6.8 × 10–2",
-     "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10–2."
+     "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10^–2."
     },
     {
      "property": "PLQE",
@@ -613,7 +613,7 @@
     {
      "property": "glum",
      "value_text": "2.8 × 10–2",
-     "quote": "increased glum from 2.8 × 10–2 to 6.8 × 10–2, measured at 520 ≤ λ ≤ 540 nm"
+     "quote": "increased glum from 2.8 × 10^–2 to 6.8 × 10^–2, measured at 520 ≤ λ ≤ 540 nm"
     },
     {
      "property": "max_CD_peak_intensity",
@@ -1448,7 +1448,7 @@
     {
      "property": "average_glum",
      "value_text": "±1.18 × 10–2",
-     "quote": "the treatment of the purified NCs with R-,S-MBA:Br ligands induces CPL responses with average glum = ±1.18 × 10–2 at 510 ≤ λ ≤ 550 nm at room temperature"
+     "quote": "the treatment of the purified NCs with R-,S-MBA:Br ligands induces CPL responses with average glum = ±1.18 × 10^–2 at 510 ≤ λ ≤ 550 nm at room temperature"
     }
    ],
    "missing_fields": [
@@ -1530,7 +1530,7 @@
     {
      "property": "average_glum",
      "value_text": "±1.18 × 10–2",
-     "quote": "the treatment of the purified NCs with R-,S-MBA:Br ligands induces CPL responses with average glum = ±1.18 × 10–2 at 510 ≤ λ ≤ 550 nm at room temperature"
+     "quote": "the treatment of the purified NCs with R-,S-MBA:Br ligands induces CPL responses with average glum = ±1.18 × 10^–2 at 510 ≤ λ ≤ 550 nm at room temperature"
     }
    ]
   }
@@ -1568,7 +1568,7 @@
    "type": "conclusion_auteurs",
    "route": "FAPbBr3_x25",
    "text": "Les auteurs retiennent 25 % de (R)-2-octylamine comme proportion qui maximise le CPL (glum moyen de 6,8 × 10–2, valeur la plus élevée rapportée pour une pérovskite à température ambiante selon eux). Pour des nanocristaux purifiés, ils retiennent le traitement postsynthétique au MBA:Br, qui restaure le CPL, améliore le PLQE en passivant les défauts de surface et laisse un ligand court favorable au transport de charge.",
-   "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10–2."
+   "quote": "A chiral (R)-2-octylamine concentration of 25% was shown to maximize the CPL and achieved an average glum of 6.8 × 10^–2."
   },
   {
    "type": "limite_reproductibilite",

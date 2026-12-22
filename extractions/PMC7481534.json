@@ -432,7 +432,7 @@
      "result": "pH = 5 given in the legend of Fig. 8 (and of Fig. 4); linear quenching in 10−7 to 10−6 M uranyl",
      "instrument": "Luminar fluorescence spectrometer (PerkinElmer)",
      "conditions": "c[aGQDs] = 0.05 mg mL−1, pH = 5; 20 μL 10−5 M uranyl solution added into 2 mL aGQDs solution successively from 1 to 10",
-     "quote": "(c[aGQDs] = 0.05 mg mL−1, pH = 5; 0 was the original FL intensity of aGQDs without any uranyl ions, and 20 μL 10−5 M uranyl solution was added into 2 mL aGQDs solution successively from 1 to 10)"
+     "quote": "(c[aGQDs] = 0.05 mg mL−1, pH = 5; 0 was the original FL intensity of aGQDs without any uranyl ions, and 20 μL 10^−5 M uranyl solution was added into 2 mL aGQDs solution successively from 1 to 10)"
     }
    ],
    "outcomes": [
@@ -489,12 +489,12 @@
     {
      "property": "uranyl_linear_range",
      "value_text": "10−7 to 10−6 M",
-     "quote": "A good linear relationship between the concentration of U(VI) and the fluorescence intensity was observed in the range of 10−7 to 10−6 M with the R2 of 0.9993 (Figure 8b)."
+     "quote": "A good linear relationship between the concentration of U(VI) and the fluorescence intensity was observed in the range of 10^−7 to 10^−6 M with the R2 of 0.9993 (Figure 8b)."
     },
     {
      "property": "uranyl_calibration_R2",
      "value_num": 0.9993,
-     "quote": "A good linear relationship between the concentration of U(VI) and the fluorescence intensity was observed in the range of 10−7 to 10−6 M with the R2 of 0.9993 (Figure 8b)."
+     "quote": "A good linear relationship between the concentration of U(VI) and the fluorescence intensity was observed in the range of 10^−7 to 10^−6 M with the R2 of 0.9993 (Figure 8b)."
     },
     {
      "property": "uranyl_calibration_slope_normalized_PL_per_1e-7M",
@@ -508,14 +508,14 @@
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_uranyl_1e-7M_selectivity_test",
      "value_num": 17000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "selectivity_uranyl_vs_other_ions",
@@ -532,84 +532,84 @@
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Na+_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Zn2+_1e-5M_selectivity_test",
      "value_num": 19000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Fe3+_1e-5M_selectivity_test",
      "value_num": 19000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Cd2+_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Fe2+_1e-5M_selectivity_test",
      "value_num": 19000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Co2+_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Ni2+_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Cu2+_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_Cl−_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_NO3−_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_intensity_with_SO42−_1e-5M_selectivity_test",
      "value_num": 20000,
      "unit": "a.u.",
      "from_figure": "Fig. 9",
-     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10−7 M, c[other ions] = 10−5 M)."
+     "quote": "Selectivity of aGQDs as chemosensors. (c[uranyl] = 10^−7 M, c[other ions] = 10^−5 M)."
     },
     {
      "property": "PL_normalized_peak_intensity_pH_1",

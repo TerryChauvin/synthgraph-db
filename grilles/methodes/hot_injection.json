@@ -1,0 +1,404 @@
+{
+  "nom": "hot_injection",
+  "nom_fr": "Injection à chaud (synthèse colloïdale)",
+  "famille": "Voies colloïdales en solvant organique chaud",
+  "definition": "Synthèse de nanocristaux colloïdaux par injection rapide d'un précurseur (souvent l'anion : chalcogène complexé par une phosphine, silylamide, oléate de césium) dans un solvant chaud (120–350 °C) contenant l'autre précurseur et des ligands (acides gras, amines, phosphines, oxydes de phosphine). L'injection crée une sursaturation brutale suivie d'une bouffée de nucléation ; la chute de température et la consommation des monomères arrêtent la nucléation, puis les germes croissent (séparation nucléation-croissance de LaMer). La taille se règle par la température, la concentration en ligand, le rapport des précurseurs et la durée de croissance. Produits : points quantiques II-VI, IV-VI, III-V, pérovskites halogénées, oxydes et métaux.",
+  "perimetre": "Inclus : toute voie colloïdale où un réactif est injecté d'un coup dans un milieu déjà chaud, y compris l'injection d'un précurseur de coquille (croissance de coquille par injection unique) et les synthèses en quelques secondes des pérovskites CsPbX3. Exclus : chauffage progressif de tous les réactifs depuis l'ambiante (heat_up) ; ajout lent et continu au pousse-seringue pendant la croissance (addition_rate dans une voie heat_up ou hot_injection selon l'article ; à signaler) ; injection à température ambiante ou reprécipitation par anti-solvant (room_temperature_solution) ; réacteur continu (flow_synthesis). Une voie peut porter aussi thermal_decomposition si le précurseur injecté est un précurseur moléculaire unique qui se décompose.",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "degas",
+    "heat",
+    "inject",
+    "react",
+    "quench",
+    "cool",
+    "add",
+    "centrifuge",
+    "wash",
+    "disperse",
+    "store",
+    "collect"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Nature exacte des deux précurseurs (source de cation et d'anion, forme chimique, préparation du précurseur complexé)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La réactivité des précurseurs fixe la vitesse de formation des monomères, donc le nombre de germes : remplacer le diméthylcadmium par CdO ou un carboxylate, ou TOPSe par une sélénourée, change la taille obtenue à température égale. La préparation du précurseur complexé (oléate de césium ou de plomb formé in situ, complexe phosphine-chalcogène) fait partie de la définition du réactif et doit être donnée.",
+      "sources": [
+        "R2",
+        "R6",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reagent_purity",
+      "libelle": "Pureté, grade, fournisseur et lot des solvants et ligands (TOPO, oléylamine, acide oléique, octadécène)",
+      "unite": "%",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "Les impuretés phosphorées du TOPO commercial (oxyde de di-n-octylphosphine, acides phosphiniques et phosphoniques) varient d'un lot à l'autre et décident de la forme : points, bâtonnets ou fils de CdSe ; d'où des synthèses irreproductibles d'un lot de TOPO à l'autre. L'oléylamine est souvent de grade technique (70 % ou 80–90 %) avec des isomères et des carbamates. Le grade et le fournisseur sont le minimum ; une purification déclarée est préférable.",
+      "sources": [
+        "R7",
+        "R8",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant de réaction (coordinant ou non) et volume",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Un solvant non coordinant comme l'octadécène permet de régler la réactivité des monomères par la seule concentration en ligand, alors qu'un solvant coordinant (TOPO, oléylamine) se lie aux précurseurs et aux surfaces. Le point d'ébullition limite la température d'injection et de croissance.",
+      "sources": [
+        "R6",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "ligand_concentration",
+      "libelle": "Nature et quantité des ligands (acide gras, amine, phosphine) et rapport ligand/métal",
+      "unite": "mol/mol",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Augmenter l'acide libre augmente la solubilité du soluté, diminue le nombre de germes et donne des nanocristaux plus gros et plus dispersés ; pour PbS, la position du premier pic excitonique varie linéairement avec la quantité d'acide oléique à température d'injection donnée, ce qui en fait le levier de taille le plus fin. Pour CsPbX3, le rapport acide oléique/oléylamine fixe la forme. Une quantité de ligand donnée en volume sans grade est ambiguë.",
+      "sources": [
+        "R9",
+        "R10",
+        "R6"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration des précurseurs dans le ballon et dans la solution injectée",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "La concentration fixe la sursaturation initiale, donc le nombre de germes et la taille finale à conversion complète ; une concentration plus élevée donne en général des cristaux plus petits mais plus nombreux, avec un risque de nucléation prolongée. Elle conditionne aussi la mise à l'échelle.",
+      "sources": [
+        "R4",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_ratio",
+      "libelle": "Rapport molaire cation/anion des précurseurs",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "mix",
+      "justification": "Le précurseur en défaut limite la taille finale et l'excès de l'autre reste en solution ou en surface ; pour les pérovskites et les chalcogénures, le rapport change aussi la composition de surface et la luminescence. Il est souvent calculable mais rarement écrit.",
+      "sources": [
+        "R9",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Dégazage : température, durée et vide (ou purge) avant l'injection",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "degas",
+      "justification": "Le chauffage sous vide (typiquement 100–120 °C pendant 30 min à 1 h) retire l'eau, l'oxygène et l'acide acétique ou l'eau formés par la complexation des oxydes et acétates ; un dégazage insuffisant laisse de l'eau qui hydrolyse les précurseurs ou oxyde les surfaces, et change la réactivité. Le protocole détaillé de CsPbBr3 en fait un facteur externe de reproductibilité.",
+      "sources": [
+        "R11",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère pendant la réaction (azote, argon, rampe de Schlenk, boîte à gants pour les précurseurs)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "inject",
+      "justification": "Les précurseurs phosphine-chalcogène, silylés ou organométalliques s'oxydent ou s'hydrolysent à l'air ; une fuite d'air pendant la croissance dégrade le rendement quantique et peut changer la phase. La préparation des précurseurs en boîte à gants ou non est une information utile.",
+      "sources": [
+        "R2",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température d'injection (température du ballon au moment de l'injection)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "inject",
+      "justification": "La température d'injection fixe la réactivité au moment de la nucléation : pour CsPbX3, la taille (4–15 nm) se règle par la température (140–200 °C) plutôt que par la durée, la croissance se faisant en 1–3 s ; pour PbS, chaque température d'injection (95 à 185 °C) donne sa propre droite taille/acide oléique. Elle n'est citée que dans une des trois étapes d'injection des extractions v2.",
+      "sources": [
+        "R10",
+        "R9",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_mode",
+      "libelle": "Mode d'injection (rapide d'un coup à la seringue, durée de l'injection, aiguille et diamètre)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "inject",
+      "justification": "La séparation nucléation-croissance suppose une injection en moins d'une seconde dans un milieu bien agité ; une injection lente prolonge la nucléation et élargit la distribution de tailles. C'est le point le plus difficile à reproduire et à mettre à l'échelle, d'où l'intérêt de seringues automatisées.",
+      "sources": [
+        "R4",
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "volume",
+      "libelle": "Volume et température de la solution injectée",
+      "unite": "mL",
+      "niveau": "recommande",
+      "etape": "inject",
+      "justification": "Une solution froide de quelques millilitres injectée dans quelques dizaines de millilitres fait chuter la température de plusieurs dizaines de degrés, ce qui fait partie du mécanisme d'arrêt de la nucléation ; le rapport des volumes fixe l'amplitude de cette chute. Rarement précisé, il se déduit souvent des quantités.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature_growth",
+      "libelle": "Température de croissance après l'injection (si différente de la température d'injection)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "La croissance se conduit souvent plus bas que l'injection (CdTe injecté vers 240 °C et crû à 190–220 °C) ; une croissance trop chaude déclenche un mûrissement d'Ostwald qui élargit la distribution, une croissance trop froide laisse des monomères non consommés. Les auteurs ajustent parfois cette température en cours de synthèse en suivant la largeur de la bande d'absorption.",
+      "sources": [
+        "R2",
+        "R4"
+      ],
+      "dans_vocabulaire": true,
+      "applicable_if": "si différente de la température d'injection"
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de croissance entre l'injection et l'arrêt",
+      "unite": "s",
+      "niveau": "essentiel",
+      "etape": "react",
+      "justification": "Pour les chalcogénures, la taille croît pendant des minutes à des heures et des aliquotes donnent une série de tailles ; pour CsPbX3, l'essentiel se joue en quelques secondes et l'arrêt doit suivre en moins de 5 s. La durée doit être donnée avec son point de départ (fin d'injection).",
+      "sources": [
+        "R10",
+        "R11",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "stirring_speed",
+      "libelle": "Agitation (vitesse, type d'agitateur, taille du ballon)",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "react",
+      "justification": "Le mélange de la solution injectée conditionne l'homogénéité de la sursaturation, donc la largeur de la distribution de tailles ; il dépend de la vitesse, de la géométrie du barreau et du ballon, ce qui explique une partie des difficultés de mise à l'échelle.",
+      "sources": [
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Arrêt de la réaction (bain de glace, retrait du chauffage, ajout de solvant froid) et délai",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "quench",
+      "justification": "Pour les synthèses rapides, la trempe immédiate dans l'eau glacée arrête la croissance et évite des phases parasites ; un refroidissement à l'air laisse la croissance continuer pendant des minutes. Le mode et le délai sont nécessaires pour reproduire la taille.",
+      "sources": [
+        "R11",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "antisolvent",
+      "libelle": "Purification : anti-solvant (nature, rapport de volume) et solvant de redispersion",
+      "unite": "v/v",
+      "niveau": "essentiel",
+      "etape": "add",
+      "justification": "L'anti-solvant polaire (acétone, méthanol, acétate de méthyle) précipite les nanocristaux mais retire aussi une partie des ligands de surface ; pour les pérovskites halogénées, un anti-solvant trop polaire les dégrade. La teneur en ligand après purification change le rendement quantique et la stabilité colloïdale.",
+      "sources": [
+        "R11",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "centrifuge_speed",
+      "libelle": "Centrifugation (vitesse ou accélération, durée) et sélection de taille éventuelle",
+      "unite": "rpm",
+      "niveau": "recommande",
+      "etape": "centrifuge",
+      "justification": "La centrifugation et la précipitation sélective en taille retirent les plus petites ou les plus grosses particules ; la distribution publiée peut dépendre autant de cette étape que de la synthèse. La précipitation sélective est explicitement utilisée dans la voie de référence de CdSe.",
+      "sources": [
+        "R2",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Nombre de cycles de précipitation et redispersion",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "wash",
+      "justification": "Chaque cycle retire des ligands libres et liés ; deux ou trois cycles sont courants, au-delà la stabilité colloïdale et le rendement quantique baissent. Donné dans environ la moitié des lavages des extractions v2.",
+      "sources": [
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "storage_conditions",
+      "libelle": "Conservation (solvant, concentration, atmosphère, lumière, température, durée avant mesure)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "store",
+      "justification": "Les nanocristaux évoluent après synthèse (oxydation, perte de ligands, transformation de phase des pérovskites) ; le délai et les conditions entre synthèse et mesure expliquent des écarts de rendement quantique. Le protocole de CsPbBr3 range ces conditions parmi les facteurs de reproductibilité.",
+      "sources": [
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "fondateur",
+      "citation": "LaMer V. K., Dinegar R. H., Theory, Production and Mechanism of Formation of Monodispersed Hydrosols, Journal of the American Chemical Society 72, 4847–4854, 1950.",
+      "doi": "10.1021/ja01167a001",
+      "url": "https://pubs.acs.org/doi/10.1021/ja01167a001",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Modèle de nucléation en bouffée suivie d'une croissance contrôlée, à la base de toutes les synthèses de nanocristaux monodisperses."
+    },
+    {
+      "id": "R2",
+      "type": "fondateur",
+      "citation": "Murray C. B., Norris D. J., Bawendi M. G., Synthesis and characterization of nearly monodisperse CdE (E = S, Se, Te) semiconductor nanocrystallites, Journal of the American Chemical Society 115, 8706–8715, 1993.",
+      "doi": "10.1021/ja00072a025",
+      "url": "https://pubs.acs.org/doi/10.1021/ja00072a025",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de l'injection à chaud : injection rapide d'organométalliques dans un solvant coordinant chaud, nucléation discrète, croissance contrôlée, réglage de la température de croissance, précipitation sélective en taille ; températures d'injection et de croissance par composition."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Park J., Joo J., Kwon S. G., Jang Y., Hyeon T., Synthesis of monodisperse spherical nanocrystals, Angewandte Chemie International Edition 46, 4630–4660, 2007.",
+      "doi": "10.1002/anie.200603148",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17525914",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence sur la synthèse de nanocristaux monodisperses (injection à chaud, chauffage progressif, décomposition thermique, polyol) et sur les mécanismes de nucléation et de focalisation de taille. Tient lieu de handbook."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Kwon S. G., Hyeon T., Formation mechanisms of uniform nanocrystals via hot-injection and heat-up methods, Small 7, 2685–2702, 2011.",
+      "doi": "10.1002/smll.201002022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21805623",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des mécanismes des deux méthodes (nucléation en bouffée, croissance limitée par la diffusion, focalisation) et explication théorique du rôle de la sursaturation, de la concentration et du mélange."
+    },
+    {
+      "id": "R5",
+      "type": "revue",
+      "citation": "Mourdikoudis S., Liz-Marzán L. M., Oleylamine in Nanoparticle Synthesis, Chemistry of Materials 25, 1465–1476, 2013.",
+      "doi": "10.1021/cm4000476",
+      "url": "https://pubs.acs.org/doi/10.1021/cm4000476",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Rôles de l'oléylamine (solvant, ligand, réducteur, complexant formant des précurseurs secondaires) ; qualité commerciale et impuretés. Citée pour reagent_purity."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Yu W. W., Peng X., Formation of high-quality CdS and other II–VI semiconductor nanocrystals in noncoordinating solvents: tunable reactivity of monomers, Angewandte Chemie International Edition 41, 2368–2371, 2002.",
+      "doi": "10.1002/1521-3773(20020703)41:13<2368::AID-ANIE2368>3.0.CO;2-G",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12203595",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Introduit l'octadécène non coordinant : la réactivité des monomères, donc la taille, se règle par la concentration en acide oléique (plus d'acide, cristaux plus gros)."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Wang F., Tang R., Buhro W. E., The trouble with TOPO; identification of adventitious impurities beneficial to the growth of cadmium selenide quantum dots, rods, and wires, Nano Letters 8, 3521–3524, 2008.",
+      "doi": "10.1021/nl801692g",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18754691",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Les impuretés phosphorées du TOPO commercial varient d'un lot à l'autre et décident de la croissance de points, bâtonnets ou fils de CdSe ; identification par RMN 31P et réajout contrôlé dans du TOPO purifié pour rendre les synthèses reproductibles."
+    },
+    {
+      "id": "R8",
+      "type": "article_effet",
+      "citation": "Purification of Oleylamine for Materials Synthesis and Spectroscopic Diagnostics for trans Isomers, Chemistry of Materials 31, 1223–1230, 2019 (auteurs non relevés sur la page consultée).",
+      "doi": "10.1021/acs.chemmater.8b04198",
+      "url": "https://pubs.acs.org/cmatex/article/31/4/1223/1287607/Purification-of-Oleylamine-for-Materials-Synthesis",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Compare l'oléylamine technique à 70 % à des qualités plus pures, identifie isomères trans et carbamates formés avec le CO2 de l'air, et propose une purification ; justifie de déclarer grade et lot. Auteurs à relever depuis le PC."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Zhang J., Crisp R. W., Gao J., Kroupa D. M., Beard M. C., Luther J. M., Synthetic Conditions for High-Accuracy Size Control of PbS Quantum Dots, Journal of Physical Chemistry Letters 6, 1830–1833, 2015.",
+      "doi": "10.1021/acs.jpclett.5b00689",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26263256",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Relation linéaire reproductible entre la quantité d'acide oléique et la position du pic excitonique de PbS pour des températures d'injection de 95 à 185 °C ; la taille est fixée par l'acide oléique à température d'injection donnée."
+    },
+    {
+      "id": "R10",
+      "type": "fondateur",
+      "citation": "Protesescu L., Yakunin S., Bodnarchuk M. I., Krieg F., Caputo R., Hendon C. H., Yang R. X., Walsh A., Kovalenko M. V., Nanocrystals of Cesium Lead Halide Perovskites (CsPbX3, X = Cl, Br, and I): Novel Optoelectronic Materials Showing Bright Emission with Wide Color Gamut, Nano Letters 15, 3692–3696, 2015.",
+      "doi": "10.1021/nl5048779",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4462997",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Voie de référence des CsPbX3 : oléate de césium injecté dans PbX2 solubilisé par oléylamine/acide oléique dans l'octadécène à 140–200 °C ; croissance en 1–3 s, taille réglée par la température plutôt que par la durée."
+    },
+    {
+      "id": "R11",
+      "type": "article_effet",
+      "citation": "Vighnesh K., Wang S., Liu H., Rogach A. L., Hot-Injection Synthesis Protocol for Green-Emitting Cesium Lead Bromide Perovskite Nanocrystals, ACS Nano, 2022.",
+      "doi": "10.1021/acsnano.2c11689",
+      "url": "https://pubs.acs.org/doi/10.1021/acsnano.2c11689",
+      "acces": "inconnu",
+      "verifie": false,
+      "apport": "Protocole détaillé et facteurs de reproductibilité intrinsèques et extrinsèques : préparation des précurseurs, trempe au bain de glace en moins de 5 s, purification et conservation."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement chimique (fraction du précurseur limitant convertie)",
+      "unite": "%",
+      "justification": "Le rendement distingue une taille limitée par l'épuisement des monomères d'une taille limitée par le temps. Rarement donné. Propriété du vocabulaire, pas paramètre d'étape.",
+      "sources": [
+        "R9",
+        "R3"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

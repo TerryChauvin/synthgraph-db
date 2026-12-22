@@ -2353,14 +2353,14 @@
       },
       {
        "name": "force_convergence",
-       "quote": "The convergence condition for the geometry optimization is that the maximal force on each atom is less than 0.02 eV/Å and the convergence condition for energy is 10-6 eV",
+       "quote": "The convergence condition for the geometry optimization is that the maximal force on each atom is less than 0.02 eV/Å and the convergence condition for energy is 10^-6 eV",
        "value_num": 0.02,
        "unit": "eV/Å",
        "value_text": "maximal force on each atom below 0.02 eV/Å"
       },
       {
        "name": "energy_convergence",
-       "quote": "The convergence condition for the geometry optimization is that the maximal force on each atom is less than 0.02 eV/Å and the convergence condition for energy is 10-6 eV",
+       "quote": "The convergence condition for the geometry optimization is that the maximal force on each atom is less than 0.02 eV/Å and the convergence condition for energy is 10^-6 eV",
        "value_text": "10-6 eV"
       }
      ],

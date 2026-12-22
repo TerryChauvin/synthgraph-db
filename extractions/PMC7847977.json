@@ -442,11 +442,11 @@
      "role": "polymer",
      "amount_text": "molar ratio PEO:LiTFSI 18:1",
      "supplier": "Sigma",
-     "supplier_quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
+     "supplier_quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
      "not_stated": [
       "purity"
      ],
-     "quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
+     "quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
     },
     {
      "name": "lithium bis(trifluoromethanesulfonyl)imide (LiTFSI)",
@@ -455,8 +455,8 @@
      "amount_text": "molar ratio PEO:LiTFSI 18:1",
      "purity": "99%",
      "supplier": "Sigma",
-     "supplier_quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
-     "quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
+     "supplier_quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
+     "quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
     },
     {
      "name": "acetonitrile (ACN)",
@@ -464,11 +464,11 @@
      "role": "solvent",
      "purity": "99%",
      "supplier": "Sigma",
-     "supplier_quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
+     "supplier_quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
      "not_stated": [
       "amount"
      ],
-     "quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
+     "quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1."
     },
     {
      "name": "ionic liquid Pyr1,3TFSI",
@@ -495,7 +495,7 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolution du PEO et du LiTFSI (rapport molaire 18:1) dans l'acétonitrile, en boîte à gants sous argon.",
-     "quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
+     "quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
      "parameters": [
       {
        "name": "atmosphere",
@@ -717,25 +717,25 @@
     },
     {
      "property": "ionic_conductivity_25C",
-     "quote": "The values of ionic conductivity of PL and PLL at 25°C were 2.24 × 10−5 and 3.02 × 10−5 S cm−1, respectively (Figure 3A).",
+     "quote": "The values of ionic conductivity of PL and PLL at 25°C were 2.24 × 10^−5 and 3.02 × 10^−5 S cm−1, respectively (Figure 3A).",
      "value_num": 3.02e-05,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_40C",
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4",
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4",
      "value_num": 8e-05,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_60C",
-     "quote": "When the temperature was increased to 60°C, the ionic conductivity of the SPEs increased to 1.2 × 10−4 and 2.0 × 10−4 S cm−1 for the PL and PLL electrolytes, respectively",
+     "quote": "When the temperature was increased to 60°C, the ionic conductivity of the SPEs increased to 1.2 × 10^−4 and 2.0 × 10^−4 S cm−1 for the PL and PLL electrolytes, respectively",
      "value_num": 0.0002,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_80C",
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4",
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4",
      "value_num": 0.000685,
      "unit": "S cm−1"
     },
@@ -818,22 +818,22 @@
     {
      "property": "electrolyte_resistance_25C_Table1",
      "value_num": 165.3,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_40C_Table1",
      "value_num": 62.5,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_60C_Table1",
      "value_num": 24.5,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_80C_Table1",
      "value_num": 7.3,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     }
    ],
    "missing_fields": [
@@ -872,7 +872,7 @@
      "order": 1,
      "action": "dissolve",
      "description": "Dissolution du PEO et du LiTFSI dans l'acétonitrile, en boîte à gants sous argon.",
-     "quote": "First, PEO (MW = 4 × 105 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
+     "quote": "First, PEO (MW = 4 × 10^5 g, Sigma) and LiTFSI (99%, Sigma) were dissolved in acetonitrile (ACN, 99%, Sigma) to obtain a homogeneous solution, where the molar ratio of PEO and LiTFSI was 18:1.",
      "parameters": [
       {
        "name": "atmosphere",
@@ -1070,31 +1070,31 @@
    "outcomes": [
     {
      "property": "membrane_thickness",
-     "quote": "PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4",
+     "quote": "PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4",
      "value_num": 90,
      "unit": "μm"
     },
     {
      "property": "ionic_conductivity_25C",
-     "quote": "The values of ionic conductivity of PL and PLL at 25°C were 2.24 × 10−5 and 3.02 × 10−5 S cm−1, respectively (Figure 3A).",
+     "quote": "The values of ionic conductivity of PL and PLL at 25°C were 2.24 × 10^−5 and 3.02 × 10^−5 S cm−1, respectively (Figure 3A).",
      "value_num": 2.24e-05,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_40C",
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4",
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4",
      "value_num": 3.74e-05,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_60C",
-     "quote": "When the temperature was increased to 60°C, the ionic conductivity of the SPEs increased to 1.2 × 10−4 and 2.0 × 10−4 S cm−1 for the PL and PLL electrolytes, respectively",
+     "quote": "When the temperature was increased to 60°C, the ionic conductivity of the SPEs increased to 1.2 × 10^−4 and 2.0 × 10^−4 S cm−1 for the PL and PLL electrolytes, respectively",
      "value_num": 0.00012,
      "unit": "S cm−1"
     },
     {
      "property": "ionic_conductivity_80C",
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4",
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4",
      "value_num": 0.000292,
      "unit": "S cm−1"
     },
@@ -1166,22 +1166,22 @@
     {
      "property": "electrolyte_resistance_25C_Table1",
      "value_num": 200.2,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_40C_Table1",
      "value_num": 120.2,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_60C_Table1",
      "value_num": 37,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     },
     {
      "property": "electrolyte_resistance_80C_Table1",
      "value_num": 15.4,
-     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10−5 | 120.2 | 3.74 × 10−5 | 37 | 1.21 × 10−4 | 15.4 | 2.92 × 10−4 PLL | 100 | 165.3 | 3.02 × 10−5 | 62.5 | 8 × 10−5 | 24.5 | 2.04 × 10−4 | 7.3 | 6.85 × 10−4"
+     "quote": "Temperature (°C) | 25 | 40 | 60 | 80 Electrolyte | Thickness (μm) | R | σ | R | σ | R | σ | R | σ PL | 90 | 200.2 | 2.25 × 10^−5 | 120.2 | 3.74 × 10^−5 | 37 | 1.21 × 10^−4 | 15.4 | 2.92 × 10^−4 PLL | 100 | 165.3 | 3.02 × 10^−5 | 62.5 | 8 × 10^−5 | 24.5 | 2.04 × 10^−4 | 7.3 | 6.85 × 10^−4"
     }
    ]
   },

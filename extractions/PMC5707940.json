@@ -535,7 +535,7 @@
     },
     {
      "property": "pseudo_second_order_k2",
-     "quote": "The corresponding k2 was 8.95 × 10−6 mg/(g·min).",
+     "quote": "The corresponding k2 was 8.95 × 10^−6 mg/(g·min).",
      "value_text": "8.95 × 10−6 mg/(g·min)"
     },
     {

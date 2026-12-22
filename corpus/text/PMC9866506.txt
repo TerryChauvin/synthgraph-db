@@ -39,9 +39,9 @@ FV600 | 6.679 | 8.024 | 9.299 | 460.085 | 14.373 | 1.16
 FV700 | 6.711 | 8.055 | 9.350 | 466.305 | 15.937 | 1.02
 [TABLE] Table 2 Summary of the physicochemical properties of FV500, FV600, and FV700, respectively.
 Temperature(°C) | Pore Volume(m3/g) | Pore Size(nm) | Tap Density(g/mL) | BET Area(m2/g)
-FV500 | 3.124 × 10-8 | 20.819 | 0.105 | 60.030
-FV600 | 4.681 × 10-8 | 5.472 | 0.218 | 34.222
-FV700 | 3.049 × 10-8 | 4.955 | 1.057 | 24.616
+FV500 | 3.124 × 10^-8 | 20.819 | 0.105 | 60.030
+FV600 | 4.681 × 10^-8 | 5.472 | 0.218 | 34.222
+FV700 | 3.049 × 10^-8 | 4.955 | 1.057 | 24.616
 ## Figure captions
 Scheme 1 Systematic illustration of synthesis mechanism scheme of FeVO4.
 Figure 1 (a) XRD Analysis, (b) Raman spectroscopy analysis, (c) XPS survey spectrum, (d) XPS spectrum of Fe2p, (e) XPS spectrum of V2p, and (f) XPS spectrum of O1s of FV500, FV600, and FV700, respectively.

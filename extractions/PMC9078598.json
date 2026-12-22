@@ -653,25 +653,25 @@
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "The optimal p-type Cu2InxZn1−xSnS4 (x = 0.4) film with a mobility of 3.35 cm2 V−1 s−1 and carrier concentration of 9.06 × 1016 cm−3 also was obtained at the optimized sulfurization condition of 580 °C for 60 min, respectively.",
+     "quote": "The optimal p-type Cu2InxZn1−xSnS4 (x = 0.4) film with a mobility of 3.35 cm2 V−1 s−1 and carrier concentration of 9.06 × 10^16 cm−3 also was obtained at the optimized sulfurization condition of 580 °C for 60 min, respectively.",
      "value_num": 9.06e+16,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "The optimal p-type Cu2InxZn1−xSnS4 (x = 0.4) film with a mobility of 3.35 cm2 V−1 s−1 and carrier concentration of 9.06 × 1016 cm−3 also was obtained at the optimized sulfurization condition of 580 °C for 60 min, respectively.",
+     "quote": "The optimal p-type Cu2InxZn1−xSnS4 (x = 0.4) film with a mobility of 3.35 cm2 V−1 s−1 and carrier concentration of 9.06 × 10^16 cm−3 also was obtained at the optimized sulfurization condition of 580 °C for 60 min, respectively.",
      "value_num": 3.35,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T580t60 | 580 | 60 | 6.81 × 10 2 | 9.06 × 10 16 | 3.35 | p",
+     "quote": "T580t60 | 580 | 60 | 6.81 × 10 ^ 2 | 9.06 × 10 ^ 16 | 3.35 | p",
      "value_text": "6.81 × 10 2",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T580t60 | 580 | 60 | 6.81 × 10 2 | 9.06 × 10 16 | 3.35 | p",
+     "quote": "T580t60 | 580 | 60 | 6.81 × 10 ^ 2 | 9.06 × 10 ^ 16 | 3.35 | p",
      "value_text": "p"
     },
     {
@@ -983,25 +983,25 @@
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T500t60 | 500 | 60 | 1.38 × 101 | 5.47 × 1017 | 0.76 | p",
+     "quote": "T500t60 | 500 | 60 | 1.38 × 10^1 | 5.47 × 10^17 | 0.76 | p",
      "value_text": "1.38 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "T500t60 | 500 | 60 | 1.38 × 101 | 5.47 × 1017 | 0.76 | p",
+     "quote": "T500t60 | 500 | 60 | 1.38 × 10^1 | 5.47 × 10^17 | 0.76 | p",
      "value_num": 5.47e+17,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "T500t60 | 500 | 60 | 1.38 × 101 | 5.47 × 1017 | 0.76 | p",
+     "quote": "T500t60 | 500 | 60 | 1.38 × 10^1 | 5.47 × 10^17 | 0.76 | p",
      "value_num": 0.76,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T500t60 | 500 | 60 | 1.38 × 101 | 5.47 × 1017 | 0.76 | p",
+     "quote": "T500t60 | 500 | 60 | 1.38 × 10^1 | 5.47 × 10^17 | 0.76 | p",
      "value_text": "p"
     },
     {
@@ -1107,25 +1107,25 @@
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T540t60 | 540 | 60 | 3.73 × 101 | 2.47 × 1017 | 0.77 | p",
+     "quote": "T540t60 | 540 | 60 | 3.73 × 10^1 | 2.47 × 10^17 | 0.77 | p",
      "value_text": "3.73 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "T540t60 | 540 | 60 | 3.73 × 101 | 2.47 × 1017 | 0.77 | p",
+     "quote": "T540t60 | 540 | 60 | 3.73 × 10^1 | 2.47 × 10^17 | 0.77 | p",
      "value_num": 2.47e+17,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "T540t60 | 540 | 60 | 3.73 × 101 | 2.47 × 1017 | 0.77 | p",
+     "quote": "T540t60 | 540 | 60 | 3.73 × 10^1 | 2.47 × 10^17 | 0.77 | p",
      "value_num": 0.77,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T540t60 | 540 | 60 | 3.73 × 101 | 2.47 × 1017 | 0.77 | p",
+     "quote": "T540t60 | 540 | 60 | 3.73 × 10^1 | 2.47 × 10^17 | 0.77 | p",
      "value_text": "p"
     },
     {
@@ -1353,25 +1353,25 @@
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T580t15 | 580 | 15 | 3.92 × 101 | 1.32 × 1017 | 1.22 | p",
+     "quote": "T580t15 | 580 | 15 | 3.92 × 10^1 | 1.32 × 10^17 | 1.22 | p",
      "value_text": "3.92 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "T580t15 | 580 | 15 | 3.92 × 101 | 1.32 × 1017 | 1.22 | p",
+     "quote": "T580t15 | 580 | 15 | 3.92 × 10^1 | 1.32 × 10^17 | 1.22 | p",
      "value_num": 1.32e+17,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "T580t15 | 580 | 15 | 3.92 × 101 | 1.32 × 1017 | 1.22 | p",
+     "quote": "T580t15 | 580 | 15 | 3.92 × 10^1 | 1.32 × 10^17 | 1.22 | p",
      "value_num": 1.22,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T580t15 | 580 | 15 | 3.92 × 101 | 1.32 × 1017 | 1.22 | p",
+     "quote": "T580t15 | 580 | 15 | 3.92 × 10^1 | 1.32 × 10^17 | 1.22 | p",
      "value_text": "p"
     },
     {
@@ -1472,25 +1472,25 @@
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T580t30 | 580 | 30 | 2.61 × 101 | 1.08 × 1017 | 2.24 | p",
+     "quote": "T580t30 | 580 | 30 | 2.61 × 10^1 | 1.08 × 10^17 | 2.24 | p",
      "value_text": "2.61 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "T580t30 | 580 | 30 | 2.61 × 101 | 1.08 × 1017 | 2.24 | p",
+     "quote": "T580t30 | 580 | 30 | 2.61 × 10^1 | 1.08 × 10^17 | 2.24 | p",
      "value_num": 1.08e+17,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "T580t30 | 580 | 30 | 2.61 × 101 | 1.08 × 1017 | 2.24 | p",
+     "quote": "T580t30 | 580 | 30 | 2.61 × 10^1 | 1.08 × 10^17 | 2.24 | p",
      "value_num": 2.24,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T580t30 | 580 | 30 | 2.61 × 101 | 1.08 × 1017 | 2.24 | p",
+     "quote": "T580t30 | 580 | 30 | 2.61 × 10^1 | 1.08 × 10^17 | 2.24 | p",
      "value_text": "p"
     },
     {
@@ -1586,25 +1586,25 @@
     },
     {
      "property": "Hall_resistivity",
-     "quote": "T580t45 | 580 | 45 | 9.59 × 101 | 0.98 × 1017 | 2.25 | p",
+     "quote": "T580t45 | 580 | 45 | 9.59 × 10^1 | 0.98 × 10^17 | 2.25 | p",
      "value_text": "9.59 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "T580t45 | 580 | 45 | 9.59 × 101 | 0.98 × 1017 | 2.25 | p",
+     "quote": "T580t45 | 580 | 45 | 9.59 × 10^1 | 0.98 × 10^17 | 2.25 | p",
      "value_text": "0.98 × 1017",
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "T580t45 | 580 | 45 | 9.59 × 101 | 0.98 × 1017 | 2.25 | p",
+     "quote": "T580t45 | 580 | 45 | 9.59 × 10^1 | 0.98 × 10^17 | 2.25 | p",
      "value_num": 2.25,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "T580t45 | 580 | 45 | 9.59 × 101 | 0.98 × 1017 | 2.25 | p",
+     "quote": "T580t45 | 580 | 45 | 9.59 × 10^1 | 0.98 × 10^17 | 2.25 | p",
      "value_text": "p"
     },
     {
@@ -1799,31 +1799,31 @@
    "outcomes": [
     {
      "property": "Hall_carrier_concentration",
-     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 1013 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 102 Ω cm, which are considerably weaker than that of pure CZTS.",
+     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 10^13 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 10^2 Ω cm, which are considerably weaker than that of pure CZTS.",
      "value_num": 94600000000000.0,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 1013 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 102 Ω cm, which are considerably weaker than that of pure CZTS.",
+     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 10^13 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 10^2 Ω cm, which are considerably weaker than that of pure CZTS.",
      "value_num": 0.91,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_resistivity",
-     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 1013 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 102 Ω cm, which are considerably weaker than that of pure CZTS.",
+     "quote": "With the incorporation of In, the as-grown Cu2InxZn1−xSnS4 (x = 0.4) thin film remained p-type behavior with a carrier concentration of 9.46 × 10^13 cm−3, a mobility of 0.91 cm2 V−1 s−1 and a resistivity of 8.99 × 10^2 Ω cm, which are considerably weaker than that of pure CZTS.",
      "value_text": "8.99 × 102",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_resistivity_Table2",
-     "quote": "Cu2InxZn1−xSnS4 | 300 | 5 | 8.99 × 101 | 9.46 × 1013 | 0.91 | p",
+     "quote": "Cu2InxZn1−xSnS4 | 300 | 5 | 8.99 × 10^1 | 9.46 × 10^13 | 0.91 | p",
      "value_text": "8.99 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "Cu2InxZn1−xSnS4 | 300 | 5 | 8.99 × 101 | 9.46 × 1013 | 0.91 | p",
+     "quote": "Cu2InxZn1−xSnS4 | 300 | 5 | 8.99 × 10^1 | 9.46 × 10^13 | 0.91 | p",
      "value_text": "p"
     }
    ],
@@ -2035,25 +2035,25 @@
    "outcomes": [
     {
      "property": "Hall_resistivity",
-     "quote": "CZTS | 300 | 5 | 9.29 × 101 | 2.09 × 1014 | 0.21 | p",
+     "quote": "CZTS | 300 | 5 | 9.29 × 10^1 | 2.09 × 10^14 | 0.21 | p",
      "value_text": "9.29 × 101",
      "unit": "Ω cm"
     },
     {
      "property": "Hall_carrier_concentration",
-     "quote": "CZTS | 300 | 5 | 9.29 × 101 | 2.09 × 1014 | 0.21 | p",
+     "quote": "CZTS | 300 | 5 | 9.29 × 10^1 | 2.09 × 10^14 | 0.21 | p",
      "value_num": 209000000000000.0,
      "unit": "cm−3"
     },
     {
      "property": "Hall_mobility",
-     "quote": "CZTS | 300 | 5 | 9.29 × 101 | 2.09 × 1014 | 0.21 | p",
+     "quote": "CZTS | 300 | 5 | 9.29 × 10^1 | 2.09 × 10^14 | 0.21 | p",
      "value_num": 0.21,
      "unit": "cm2 V−1 s−1"
     },
     {
      "property": "Hall_conduction_type",
-     "quote": "CZTS | 300 | 5 | 9.29 × 101 | 2.09 × 1014 | 0.21 | p",
+     "quote": "CZTS | 300 | 5 | 9.29 × 10^1 | 2.09 × 10^14 | 0.21 | p",
      "value_text": "p"
     }
    ],
@@ -2662,7 +2662,7 @@
    "type": "tendance_observee",
    "route": null,
    "text": "Quand la température monte de 500 à 580 °C, la concentration de trous baisse (5,47 × 1017 vers 9,06 × 1016 cm−3) tandis que la mobilité augmente, ce que les auteurs relient à moins de joints de grains.",
-   "quote": "It was observed that the carrier concentration decreased from 5.47 × 1017 to 9.06 × 1016 cm−3 as the sulfurization temperature increased from 500 to 580 °C."
+   "quote": "It was observed that the carrier concentration decreased from 5.47 × 10^17 to 9.06 × 10^16 cm−3 as the sulfurization temperature increased from 500 to 580 °C."
   },
   {
    "type": "tendance_observee",

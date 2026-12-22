@@ -693,7 +693,7 @@
      "result": "diagrammes de Nyquist à 0.1, 0.5, 1.0 et 2.0 M KOH ajustés avec NOVA",
      "instrument": "Autolab PGSTAT128N ; logiciel NOVA 2.1",
      "conditions": "amplitude AC 10 mV ; fréquences 104 Hz à 0.1 Hz",
-     "quote": "The electrochemical impedance spectroscopy measurements were adjusted to a consistent AC voltage value by utilizing an AC voltage amplitude of 10 mV and a frequency range spanning from 104 Hz to 0.1 Hz."
+     "quote": "The electrochemical impedance spectroscopy measurements were adjusted to a consistent AC voltage value by utilizing an AC voltage amplitude of 10 mV and a frequency range spanning from 10^4 Hz to 0.1 Hz."
     },
     {
      "technique": "cyclage galvanostatique",
@@ -713,25 +713,25 @@
    "outcomes": [
     {
      "property": "OH_diffusion_coefficient_0.1M_KOH",
-     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
+     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10^−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
      "value_num": 6.33e-06,
      "unit": "cm2 s−1"
     },
     {
      "property": "OH_diffusion_coefficient_0.5M_KOH",
-     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
+     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10^−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
      "value_num": 1.87e-05,
      "unit": "cm2 s−1"
     },
     {
      "property": "OH_diffusion_coefficient_1.0M_KOH",
-     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
+     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10^−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
      "value_num": 2.84e-05,
      "unit": "cm2 s−1"
     },
     {
      "property": "OH_diffusion_coefficient_2.0M_KOH",
-     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
+     "quote": "Since Randles–Sevcik relation should take the diffusion of OH− into account, the anticipated diffusion coefficients for modified GC/NFO electrodes are 6.33 × 10−6, 1.87 × 10^−5, 2.84 × 10−5, and 3.44 × 10−5 cm2 s−1 for 0.1, 0.5, 1.0, and 2.0 M, respectively.",
      "value_num": 3.44e-05,
      "unit": "cm2 s−1"
     },
@@ -1133,7 +1133,7 @@
      "result": "diagrammes de Nyquist à 0.1, 0.5, 1.0 et 2.0 M KOH ajustés avec NOVA",
      "instrument": "Autolab PGSTAT128N ; logiciel NOVA 2.1",
      "conditions": "amplitude AC 10 mV ; fréquences 104 Hz à 0.1 Hz",
-     "quote": "The electrochemical impedance spectroscopy measurements were adjusted to a consistent AC voltage value by utilizing an AC voltage amplitude of 10 mV and a frequency range spanning from 104 Hz to 0.1 Hz."
+     "quote": "The electrochemical impedance spectroscopy measurements were adjusted to a consistent AC voltage value by utilizing an AC voltage amplitude of 10 mV and a frequency range spanning from 10^4 Hz to 0.1 Hz."
     },
     {
      "technique": "cyclage galvanostatique",

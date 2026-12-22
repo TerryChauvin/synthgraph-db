@@ -405,19 +405,19 @@
      "property": "rate_solvent_free_RT",
      "value_text": "1.7 × 10−3 g mol−1 min−1",
      "unit": "g mol−1 min−1",
-     "quote": "The rate of reaction in solvent-free condition at room temperature was 1.7 × 10−3 g mol−1 min−1"
+     "quote": "The rate of reaction in solvent-free condition at room temperature was 1.7 × 10^−3 g mol−1 min−1"
     },
     {
      "property": "rate_ethanol_60C",
      "value_text": "1.7 × 10−2 g mol−1 min−1",
      "unit": "g mol−1 min−1",
-     "quote": "while at 60 °C the rate of reaction in ethanol is 1.7 × 10−2 g mol−1 min−1 and toluene 5.6 × 10−3 g mol−1 min−1 as shown in Fig. 7a–7c"
+     "quote": "while at 60 °C the rate of reaction in ethanol is 1.7 × 10^−2 g mol−1 min−1 and toluene 5.6 × 10^−3 g mol−1 min−1 as shown in Fig. 7a–7c"
     },
     {
      "property": "rate_toluene_60C",
      "value_text": "5.6 × 10−3 g mol−1 min−1",
      "unit": "g mol−1 min−1",
-     "quote": "while at 60 °C the rate of reaction in ethanol is 1.7 × 10−2 g mol−1 min−1 and toluene 5.6 × 10−3 g mol−1 min−1 as shown in Fig. 7a–7c"
+     "quote": "while at 60 °C the rate of reaction in ethanol is 1.7 × 10^−2 g mol−1 min−1 and toluene 5.6 × 10^−3 g mol−1 min−1 as shown in Fig. 7a–7c"
     },
     {
      "property": "coumarin_UV_lambda_max_ethanol",
@@ -1341,7 +1341,7 @@
    "type": "limite_reproductibilite",
    "route": null,
    "text": "Contradictions internes de l'article, laissées telles quelles : la composition EDS de ZrO2-ZnO (Zn 68 %, Zr 3 %, O 28 % en masse) est très éloignée de l'équimolarité annoncée pour les nitrates ; celle de ZrO2-TiO2 (Ti 22, Zr 23, O 54 %) donne beaucoup plus d'oxygène que ne l'expliquent TiO2 et ZrO2 purs, ce qui évoque des hydroxydes, de l'eau ou des carbonates (bande carbonate observée en IR) puisque rien n'est calciné ; et le texte annonce, à 60 °C, une vitesse plus grande dans l'éthanol que dans le toluène alors que les tableaux 3 et 4 et la figure 7c montrent la réaction plus rapide dans le toluène.",
-   "quote": "The rate of reaction in solvent-free condition at room temperature was 1.7 × 10−3 g mol−1 min−1, while at 60 °C the rate of reaction in ethanol is 1.7 × 10−2 g mol−1 min−1 and toluene 5.6 × 10−3 g mol−1 min−1 as shown in Fig. 7a–7c."
+   "quote": "The rate of reaction in solvent-free condition at room temperature was 1.7 × 10^−3 g mol−1 min−1, while at 60 °C the rate of reaction in ethanol is 1.7 × 10^−2 g mol−1 min−1 and toluene 5.6 × 10^−3 g mol−1 min−1 as shown in Fig. 7a–7c."
   },
   {
    "type": "mecanisme_auteurs",

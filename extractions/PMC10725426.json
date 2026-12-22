@@ -743,7 +743,7 @@
      "result": "n-type characteristics, on/off ratio of approximately 105 (superscript flattened in the text), electron mobility of approximately 8 cm2/V–s",
      "instrument": null,
      "conditions": null,
-     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 105 (Fig. 5c)."
+     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 10^5 (Fig. 5c)."
     }
    ],
    "outcomes": [
@@ -756,7 +756,7 @@
     {
      "property": "on_off_ratio",
      "value_text": "approximately 105",
-     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 105 (Fig. 5c)."
+     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 10^5 (Fig. 5c)."
     },
     {
      "property": "electron_mobility_row_1_TableT1",
@@ -845,7 +845,7 @@
     {
      "property": "on_off_ratio",
      "value_text": "approximately 105",
-     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 105 (Fig. 5c)."
+     "quote": "Both the FET devices of 2DPI-MoS2 vdWH and pristine MoS2 exhibited n-type characteristics with a high on/off ratio of approximately 10^5 (Fig. 5c)."
     },
     {
      "property": "threshold_voltage_shift_vs_pristine_MoS2",

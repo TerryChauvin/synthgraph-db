@@ -1544,7 +1544,7 @@
      "name": "molybdenum oxide",
      "formula": "MoO3",
      "role": "electrode",
-     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
      "amount": 30,
      "unit": "nm",
      "not_stated": [
@@ -1556,7 +1556,7 @@
      "name": "silver",
      "formula": "Ag",
      "role": "electrode",
-     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
      "amount": 100,
      "unit": "nm",
      "not_stated": [
@@ -1730,23 +1730,23 @@
      "order": 8,
      "action": "deposit",
      "description": "Thermally evaporate MoO3 (30 nm) and Ag (100 nm) electrodes under high vacuum.",
-     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+     "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
      "parameters": [
       {
        "name": "pressure",
-       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
        "value_num": 5e-06,
        "unit": "torr"
       },
       {
        "name": "thickness_moo3",
-       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
        "value_num": 30,
        "unit": "nm"
       },
       {
        "name": "thickness_ag",
-       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10−6 torr).",
+       "quote": "MoO3 (30 nm)/Ag (100 nm) electrodes were deposited onto the photoactive layers via thermal evaporation under a high vacuum (≈5 × 10^−6 torr).",
        "value_num": 100,
        "unit": "nm"
       }
@@ -1820,13 +1820,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 5.09e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "1.61 × 10−3",
      "unit": "A cm−2"
     },
@@ -1898,19 +1898,19 @@
     },
     {
      "property": "noise_equivalent_power",
-     "quote": "noise‐equivalent power (NEP) values (1.30 × 10−16 and 7.56 × 10−17 W Hz−0.5 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "noise‐equivalent power (NEP) values (1.30 × 10^−16 and 7.56 × 10^−17 W Hz−0.5 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 1.3e-16,
      "unit": "W Hz−0.5"
     },
     {
      "property": "peak_specific_detectivity",
-     "quote": "The calculated peak D* values for the optimized PM‐OPDs were 2.30 × 1015 and 3.97 × 1015 Jones for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded, respectively",
+     "quote": "The calculated peak D* values for the optimized PM‐OPDs were 2.30 × 10^15 and 3.97 × 10^15 Jones for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded, respectively",
      "value_text": "2.30 × 1015",
      "unit": "Jones"
     },
     {
      "property": "gain_bandwidth_product",
-     "quote": "The G–B product of the CsPbBr3‐NC‐embedded PM‐OPD (2.14 × 107 Hz) was larger than that of the CsPbBr3‐NC‐free PM‐OPD (1.76 × 107 Hz).",
+     "quote": "The G–B product of the CsPbBr3‐NC‐embedded PM‐OPD (2.14 × 10^7 Hz) was larger than that of the CsPbBr3‐NC‐free PM‐OPD (1.76 × 10^7 Hz).",
      "value_text": "1.76 × 107",
      "unit": "Hz"
     },
@@ -1934,13 +1934,13 @@
     },
     {
      "property": "P_NEP_power_density",
-     "quote": "P NEP values (1.45 × 10−15 and 8.40 × 10−16 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "P NEP values (1.45 × 10^−15 and 8.40 × 10^−16 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 1.45e-15,
      "unit": "W cm−2"
     },
     {
      "property": "P_max_maximum_measurable_power_density",
-     "quote": "P max values (1.24 × 10−4 and 1.24 × 10−5 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "P max values (1.24 × 10^−4 and 1.24 × 10^−5 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 0.000124,
      "unit": "W cm−2"
     }
@@ -2004,13 +2004,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 4.12e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "1.76 × 10−3",
      "unit": "A cm−2"
     },
@@ -2102,13 +2102,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 4.77e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "1.94 × 10−3",
      "unit": "A cm−2"
     },
@@ -2222,7 +2222,7 @@
      "result": "changes of dark current and photocurrent density observed over 25 h (Figure S8, values not in text)",
      "instrument": null,
      "conditions": "continuous 1 Hz light pulse, 520 nm, 4.89 × 10−7 W cm−2, 25 h",
-     "quote": "Operational stability test was conducted with the CsPbBr3‐NC‐embedded PM‐OPD by exposing it to a continuous light pulse of 1 Hz (520 nm, 4.89 × 10−7 W cm−2) for 25 h."
+     "quote": "Operational stability test was conducted with the CsPbBr3‐NC‐embedded PM‐OPD by exposing it to a continuous light pulse of 1 Hz (520 nm, 4.89 × 10^−7 W cm−2) for 25 h."
     },
     {
      "technique": "current spectral density (noise, NEP)",
@@ -2249,13 +2249,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 3.48e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "2.23 × 10−3",
      "unit": "A cm−2"
     },
@@ -2327,19 +2327,19 @@
     },
     {
      "property": "noise_equivalent_power",
-     "quote": "noise‐equivalent power (NEP) values (1.30 × 10−16 and 7.56 × 10−17 W Hz−0.5 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "noise‐equivalent power (NEP) values (1.30 × 10^−16 and 7.56 × 10^−17 W Hz−0.5 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 7.56e-17,
      "unit": "W Hz−0.5"
     },
     {
      "property": "peak_specific_detectivity",
-     "quote": "The calculated peak D* values for the optimized PM‐OPDs were 2.30 × 1015 and 3.97 × 1015 Jones for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded, respectively",
+     "quote": "The calculated peak D* values for the optimized PM‐OPDs were 2.30 × 10^15 and 3.97 × 10^15 Jones for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded, respectively",
      "value_text": "3.97 × 1015",
      "unit": "Jones"
     },
     {
      "property": "gain_bandwidth_product",
-     "quote": "The G–B product of the CsPbBr3‐NC‐embedded PM‐OPD (2.14 × 107 Hz) was larger than that of the CsPbBr3‐NC‐free PM‐OPD (1.76 × 107 Hz).",
+     "quote": "The G–B product of the CsPbBr3‐NC‐embedded PM‐OPD (2.14 × 10^7 Hz) was larger than that of the CsPbBr3‐NC‐free PM‐OPD (1.76 × 10^7 Hz).",
      "value_text": "2.14 × 107",
      "unit": "Hz"
     },
@@ -2363,13 +2363,13 @@
     },
     {
      "property": "P_NEP_power_density",
-     "quote": "P NEP values (1.45 × 10−15 and 8.40 × 10−16 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "P NEP values (1.45 × 10^−15 and 8.40 × 10^−16 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 8.4e-16,
      "unit": "W cm−2"
     },
     {
      "property": "P_max_maximum_measurable_power_density",
-     "quote": "P max values (1.24 × 10−4 and 1.24 × 10−5 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
+     "quote": "P max values (1.24 × 10^−4 and 1.24 × 10^−5 W cm−2 for the CsPbBr3‐NC‐free and CsPbBr3‐NC‐embedded PM‐OPDs, respectively)",
      "value_num": 1.24e-05,
      "unit": "W cm−2"
     }
@@ -2425,13 +2425,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 4.45e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "1.51 × 10−3",
      "unit": "A cm−2"
     },
@@ -2523,13 +2523,13 @@
    "outcomes": [
     {
      "property": "dark_current_density_reverse_bias_5_V",
-     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10−6, 4.12 × 10−6, 4.77 × 10−6, 3.48 × 10−6, 4.45 × 10−6, and 3.80 × 10−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
+     "quote": "Dark current density values of the PM‐OPDs measured under a reverse bias of 5 V were 5.09 × 10^−6, 4.12 × 10^−6, 4.77 × 10^−6, 3.48 × 10^−6, 4.45 × 10^−6, and 3.80 × 10^−6 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively",
      "value_num": 3.8e-06,
      "unit": "A cm−2"
     },
     {
      "property": "illuminated_current_density_520_nm_1.24e-5_W_cm-2",
-     "quote": "The extracted illuminated current density values were 1.61 × 10−3, 1.76 × 10−3, 1.94 × 10−3, 2.23 × 10−3, 1.51 × 10−3, and 1.15 × 10−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10−5 W cm−2",
+     "quote": "The extracted illuminated current density values were 1.61 × 10^−3, 1.76 × 10^−3, 1.94 × 10^−3, 2.23 × 10^−3, 1.51 × 10^−3, and 1.15 × 10^−3 A cm−2 for P3HT:PC71BM:CsPbBr3 NC concentration ratios of 100:1:0, 100:1:2, 100:1:4, 100:1:6, 100:1:8, and 100:1:10, respectively, under a 520‐nm illumination with a power density of 1.24 × 10^−5 W cm−2",
      "value_text": "1.15 × 10−3",
      "unit": "A cm−2"
     },

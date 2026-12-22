@@ -1,0 +1,469 @@
+{
+  "nom": "chemical_vapor_deposition",
+  "nom_fr": "Dépôt chimique en phase vapeur (CVD, PECVD, MOCVD, CVD catalytique)",
+  "famille": "Voies gazeuses : croissance d'un solide à partir de précurseurs en phase vapeur",
+  "definition": "Des précurseurs gazeux, ou vaporisés à partir d'un liquide ou d'un solide, sont transportés par un gaz vecteur jusqu'à un substrat chauffé (ou un catalyseur) où ils se décomposent ou réagissent en surface ; le solide formé croît en film, en feuillets 2D (graphène, MoS2, h-BN), en nanotubes ou en nanofils, et les sous-produits gazeux sont évacués. Les températures vont d'environ 300 °C (PECVD, MOCVD) à plus de 1000 °C (graphène sur cuivre), les pressions du vide primaire (LPCVD, 0,1 à 10 Torr) à la pression atmosphérique (APCVD). Le résultat dépend de la chimie de surface (catalyse, solubilité du carbone dans le métal) autant que du transport de masse dans le réacteur.",
+  "perimetre": "Inclus : CVD thermique à paroi chaude ou froide, APCVD et LPCVD, CVD assistée par plasma (PECVD, plasma RF ou micro-ondes en amont du substrat), MOCVD (précurseurs organométalliques en bulleur), CVD catalytique de nanotubes et de nanofibres (lit fixe, catalyseur flottant au ferrocène), croissance de graphène, de h-BN et de dichalcogénures (sulfuration ou sélénisation d'un oxyde par vapeur de S ou de Se en four tubulaire), et les étapes amont et aval qui conditionnent le résultat (préparation du substrat, recuit sous H2, transfert du graphène). Exclus : l'ALD, où les précurseurs sont introduits par impulsions séparées et autolimitées (atomic_layer_deposition) ; la PVD, où la vapeur vient d'une source solide évaporée ou pulvérisée sans réaction chimique (physical_vapor_deposition) ; la pulvérisation de gouttelettes liquides sur substrat chaud (spray_pyrolysis) ; la pyrolyse d'un solide organique ou d'un MOF sans phase gazeuse réactive (pyrolysis_carbonization) ; la synthèse de particules en volume dans un plasma sans substrat (plasma_synthesis). Un traitement thermique sous NH3 ou H2S d'un solide déjà formé relève de thermal_treatment, sauf si le gaz apporte la matière du dépôt.",
+  "etapes_types": [
+    "etch",
+    "wash",
+    "anneal",
+    "cvd_growth",
+    "cool",
+    "transfer",
+    "dry"
+  ],
+  "parametres": [
+    {
+      "nom": "substrate",
+      "libelle": "Substrat ou catalyseur de croissance (nature, épaisseur, pureté, orientation)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "Pour le graphène, la solubilité du carbone dans le métal fixe le mécanisme : sur le cuivre (solubilité très faible) la croissance est surfacique et quasi autolimitée à une monocouche, sur le nickel ou les alliages Cu-Ni le carbone se dissout puis ségrège au refroidissement en multicouches. L'épaisseur de la feuille (25 µm typiquement), sa pureté (99,8 % contre 99,999 %), sa texture et sa taille de grain changent la densité de nucléation et la taille des domaines. Pour un film ou une couche épitaxiale, la nature et l'orientation cristalline du substrat fixent l'accord de maille. Les articles citent souvent « feuille de cuivre » sans épaisseur, pureté ni fournisseur.",
+      "sources": [
+        "R3",
+        "R4",
+        "R6",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate_cleaning",
+      "libelle": "Nettoyage et préparation du substrat avant croissance",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "etch",
+      "justification": "Les feuilles de cuivre laminées portent un oxyde natif, des résidus de laminage et parfois un revêtement passivant (oxyde de chrome) qui doivent être retirés par attaque acide (acide acétique, HCl, FeCl3 dilué), électropolissage ou traitement thermique ; ces impuretés et la rugosité sont des sites de nucléation qui multiplient les domaines et les multicouches. Pour un substrat isolant ou semi-conducteur, le nettoyage (solvants, piranha, plasma O2) conditionne l'adhérence et la nucléation. L'étape est souvent réduite à « nettoyé » sans réactif ni durée.",
+      "sources": [
+        "R1",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "catalyst_composition_loading",
+      "libelle": "Catalyseur de croissance : nature, épaisseur de film ou charge, support",
+      "unite": "nm ou % massique",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "Pour les nanotubes et nanofibres, la nature du métal (Fe, Co, Ni, alliages Fe-Mo ou Co-Mo), la taille des particules (fixée par l'épaisseur du film déposé, de l'ordre du nanomètre, ou par la charge sur un support MgO ou Al2O3) et la couche tampon déterminent le diamètre, le nombre de parois et le rendement. Un film plus épais donne des particules plus grosses et des nanotubes multiparois ; le support règle le mouillage et la durée de vie du catalyseur. Les articles donnent souvent le métal sans l'épaisseur ni le mode de dépôt du catalyseur.",
+      "sources": [
+        "R8",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_identity",
+      "libelle": "Précurseurs et gaz réactifs : nature et pureté",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "La source de carbone (CH4, C2H4, C2H2, éthanol, ferrocène), d'élément métallique (organométallique en MOCVD, MoO3 ou MoCl5 sublimé) ou de chalcogène (S, Se, H2S) fixe l'énergie de décomposition, donc la température utile et la vitesse de croissance : l'acétylène se décompose bien plus bas que le méthane. La pureté compte, des traces d'O2 ou d'H2O modifiant fortement la nucléation et la gravure. Le gaz vecteur et le gaz réducteur (Ar, N2, H2) font partie de la recette. Les articles omettent fréquemment la pureté et le fournisseur des gaz.",
+      "sources": [
+        "R1",
+        "R2",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "reactor_type",
+      "libelle": "Type de réacteur (paroi chaude ou froide, tube horizontal, lit fixe ou fluidisé, plasma)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "La géométrie du réacteur fixe le profil de température, le régime d'écoulement (laminaire ou moléculaire selon le nombre de Knudsen), le temps de séjour et donc la conversion du précurseur ; à paroi chaude, la phase gazeuse réagit en volume, à paroi froide la réaction reste confinée au substrat chauffé. Le diamètre et la nature du tube (quartz), la position de l'échantillon dans la zone isotherme et l'orientation du porte-substrat changent l'uniformité. Sans ces données, une recette de débits et de pression ne se transpose pas d'un four à l'autre ; elles sont rarement données au-delà de « four tubulaire ».",
+      "sources": [
+        "R1",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dimension",
+      "libelle": "Dimensions du réacteur (diamètre et longueur du tube, taille du substrat)",
+      "unite": "mm",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "À débit égal, la vitesse linéaire du gaz et le temps de séjour varient comme l'inverse de la section du tube : un débit de 10 sccm n'a pas le même effet dans un tube de 25 mm et dans un tube de 100 mm. La taille du substrat et sa position par rapport à l'entrée du gaz déterminent les gradients d'épaisseur ou de couverture. Le diamètre du tube est l'information la plus souvent manquante pour convertir une recette.",
+      "sources": [
+        "R1",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "base_pressure",
+      "libelle": "Pression de base (vide résiduel) avant introduction des gaz",
+      "unite": "Pa ou Torr",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "Le vide résiduel et le taux de fuite fixent la quantité d'oxygène et d'eau présente pendant la croissance ; en LPCVD de graphène, ces traces oxydent le cuivre, modifient la densité de nucléation et peuvent graver le graphène formé. Un vide primaire de quelques mTorr et un vide secondaire ne donnent pas les mêmes résultats avec la même consigne. Le paramètre est presque toujours omis.",
+      "sources": [
+        "R2",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de recuit préalable du substrat ou du catalyseur",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "anneal",
+      "justification": "Le recuit sous H2 ou H2/Ar avant croissance réduit l'oxyde de surface, fait croître les grains du cuivre (domaines plus grands, moins de joints) et, pour un film de catalyseur, le fractionne en nanoparticules dont la taille dépend de la température et de la durée. Pour les nanotubes, une température de réduction plus basse ou une durée plus courte donne des diamètres plus petits. Le recuit est souvent décrit sans température distincte de celle de croissance.",
+      "sources": [
+        "R4",
+        "R10"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée du recuit préalable",
+      "unite": "min",
+      "niveau": "recommande",
+      "etape": "anneal",
+      "justification": "La durée du recuit gouverne la croissance des grains du substrat et la coalescence des particules de catalyseur (mûrissement d'Ostwald) ; quelques minutes contre une heure changent la densité de nucléation et la distribution de diamètres. Elle est souvent omise ou confondue avec la montée en température.",
+      "sources": [
+        "R4",
+        "R10"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Atmosphère du recuit préalable (gaz et débits)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "anneal",
+      "justification": "Un recuit sous H2 réduit l'oxyde et nettoie le cuivre, un recuit sous Ar seul laisse un oxyde résiduel qui abaisse la densité de nucléation : les deux voies sont utilisées volontairement pour régler la taille des domaines. L'hydrogène joue aussi sur la forme des domaines et peut graver le graphène. Préciser le gaz, le débit et la pression.",
+      "sources": [
+        "R5",
+        "R10"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "heating_rate",
+      "libelle": "Vitesse de montée en température jusqu'à la croissance",
+      "unite": "°C/min",
+      "niveau": "recommande",
+      "etape": "anneal",
+      "justification": "La rampe et le gaz présent pendant la montée déterminent l'état du substrat au moment où le précurseur arrive (réduction, reconstruction de surface, démouillage d'un film mince de catalyseur). Une montée rapide limite le frittage du catalyseur. Elle est rarement donnée.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true,
+      "note_v2_1": "si l'étape suit la synthèse, la décrire par thermal_treatment (décision 4)"
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température de croissance (consigne et lieu de mesure)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "La température commande la vitesse de décomposition du précurseur et la mobilité des espèces de surface : environ 1000 à 1050 °C pour le graphène sur cuivre à partir de CH4, 600 à 900 °C pour les nanotubes, 650 à 850 °C pour MoS2 ; sur Cu-Ni, une température plus haute dissout plus de carbone et donne plus de couches. Préciser s'il s'agit de la consigne du four ou d'une mesure par thermocouple près de l'échantillon, l'écart pouvant dépasser plusieurs dizaines de degrés.",
+      "sources": [
+        "R1",
+        "R3",
+        "R6",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pressure",
+      "libelle": "Pression totale pendant la croissance",
+      "unite": "Pa ou Torr",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "La pression fixe le régime de transport (diffusion en phase gazeuse ou réaction de surface limitante) et la pression partielle du précurseur : la LPCVD sur cuivre donne une monocouche autolimitée en quelques minutes, l'APCVD favorise des îlots multicouches si la dilution n'est pas ajustée. Elle intervient aussi dans la sécurité (gaz inflammables). Indiquer si la pression est régulée ou résulte des débits et du pompage.",
+      "sources": [
+        "R3",
+        "R4",
+        "R7"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit de chaque gaz (précurseur, H2, gaz vecteur)",
+      "unite": "sccm",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "Les débits fixent la sursaturation en espèces carbonées ou métalliques et le temps de séjour ; pour les nanotubes, le débit change même la morphologie (serpentins ou segments droits). Un très faible débit de CH4 (quelques sccm) dans un fort débit d'H2 (centaines de sccm) réduit la nucléation et donne des domaines de graphène millimétriques. Donner chaque débit séparément, pas seulement un mélange.",
+      "sources": [
+        "R7",
+        "R11",
+        "R8"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_partial_pressure",
+      "libelle": "Pression partielle ou rapport des gaz réactifs (ex. P(CH4)/P(H2))",
+      "unite": "Pa ou sans unité",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "Le rapport CH4/H2 règle l'équilibre entre apport de carbone et gravure par l'hydrogène atomique : trop d'H2 laisse des îlots qui ne coalescent pas, trop peu d'H2 donne des multicouches et des défauts. L'hydrogène est à la fois cocatalyseur et agent de gravure, ce qui rend la croissance très sensible à ce rapport. C'est le paramètre le plus transposable d'un réacteur à l'autre, plus que les débits bruts.",
+      "sources": [
+        "R5",
+        "R7",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "precursor_source_temperature",
+      "libelle": "Température de la source de précurseur (bulleur, zone de sublimation)",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "Quand le précurseur est un liquide (éthanol, organométallique) ou un solide (S, Se, MoO3, ferrocène), sa pression de vapeur, donc le flux réellement transporté, dépend exponentiellement de la température du bulleur ou de la zone de sublimation ; le débit du gaz vecteur à travers le bulleur ne suffit pas. Un écart de 10 °C sur la zone du soufre change la stœchiométrie et la taille des domaines de MoS2. Souvent seul le débit de gaz vecteur est donné.",
+      "sources": [
+        "R11",
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "mass",
+      "libelle": "Masse de précurseur solide chargée (poudres MoO3, S, ferrocène)",
+      "unite": "mg",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "En CVD à partir de poudres, la quantité chargée dans la nacelle borne la quantité de vapeur disponible et l'évolution du flux au cours de la croissance (épuisement de la source) ; c'est elle, avec la température de la source, qui remplace le débit d'un gaz. Sans elle, la recette n'est pas reproductible.",
+      "sources": [
+        "R1",
+        "R11"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "distance",
+      "libelle": "Distance entre la source de précurseur et le substrat, position dans le four",
+      "unite": "cm",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "Dans un four tubulaire, la distance source-substrat fixe la concentration de vapeur reçue et la température locale (gradient du four) ; pour les dichalcogénures et les nanofils, quelques centimètres font passer de domaines isolés à un film continu ou à des dépôts épais. Elle est souvent seulement visible sur un schéma.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "duration",
+      "libelle": "Durée de croissance",
+      "unite": "min",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "En LPCVD sur cuivre, la couverture complète est atteinte en quelques minutes, après quoi la croissance s'arrête ; sur nickel ou pour des films épais, l'épaisseur croît avec le temps. Pour les forêts de nanotubes, la hauteur augmente jusqu'à la désactivation du catalyseur, que l'ajout d'eau retarde. La durée doit être comptée depuis l'introduction du précurseur, pas depuis le début du chauffage.",
+      "sources": [
+        "R4",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "additive_gas_concentration",
+      "libelle": "Additif gazeux de croissance (H2O, O2, NH3) et sa concentration",
+      "unite": "ppm",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "Quelques dizaines à centaines de ppm d'eau prolongent la vie du catalyseur en gravant le carbone amorphe et donnent des forêts de nanotubes millimétriques très pures ; l'oxygène en traces abaisse la densité de nucléation du graphène ; l'ammoniac sert au dopage azote. Ces ajouts, volontaires ou non, changent fortement le résultat et sont parfois mentionnés sans concentration.",
+      "sources": [
+        "R9",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "power",
+      "libelle": "Puissance du plasma (PECVD)",
+      "unite": "W",
+      "niveau": "essentiel",
+      "etape": "cvd_growth",
+      "justification": "En PECVD, le plasma dissocie le précurseur et permet de travailler à plus basse température, mais l'énergie des ions crée des défauts dans le graphène ou les nanotubes ; la puissance, la position de l'échantillon par rapport à la décharge et le mode (direct ou déporté) fixent ce compromis. Indiquer aussi la fréquence (RF 13,56 MHz ou micro-ondes 2,45 GHz).",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "frequency",
+      "libelle": "Fréquence et mode d'excitation du plasma (PECVD)",
+      "unite": "MHz",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "Un plasma micro-ondes est plus dense qu'un plasma RF capacitif à puissance égale, avec des distributions d'énergie ionique différentes ; le couplage inductif ou capacitif change aussi le bombardement du substrat. Sans la fréquence et le mode, la puissance seule ne décrit pas le plasma.",
+      "sources": [
+        "R1",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "cooling",
+      "libelle": "Refroidissement après croissance (vitesse, gaz présent)",
+      "unite": "°C/min ou °C/s",
+      "niveau": "essentiel",
+      "etape": "cool",
+      "justification": "Sur nickel et Cu-Ni, le carbone dissous précipite au refroidissement : à 100 °C/s on obtient une monocouche ou une bicouche, à 5 °C/s du graphite épais à partir du même dépôt. Sur cuivre, le refroidissement sous H2 avec ou sans maintien du précurseur peut graver ou compléter le film, et un refroidissement lent favorise les rides. La vitesse et l'atmosphère de refroidissement sont souvent résumées par « refroidi à l'ambiante ».",
+      "sources": [
+        "R6",
+        "R10"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "deposition_rate",
+      "libelle": "Vitesse de croissance ou de dépôt mesurée",
+      "unite": "nm/min ou µm/h",
+      "niveau": "recommande",
+      "etape": "cvd_growth",
+      "justification": "Pour les revêtements, la vitesse de dépôt renseigne sur le régime (contrôle cinétique à basse température, contrôle diffusionnel à haute température) et permet de vérifier qu'une recette transposée fonctionne ; pour les forêts de nanotubes, la hauteur en fonction du temps décrit l'activité du catalyseur. C'est un contrôle de reproductibilité plus qu'une consigne.",
+      "sources": [
+        "R2",
+        "R9"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "transfer_method",
+      "libelle": "Méthode de transfert du film (support polymère, attaque du métal, délamination électrochimique)",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "transfer",
+      "justification": "Les propriétés mesurées du graphène dépendent du transfert : résidus de PMMA, contamination métallique par l'attaquant (FeCl3, persulfate d'ammonium), fissures et rides. La délamination par bullage électrochimique évite de dissoudre le métal et permet de le réutiliser. Le transfert est souvent décrit en une phrase sans solvant de retrait du polymère ni recuit de nettoyage.",
+      "sources": [
+        "R7",
+        "R4"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Sun L., Yuan G., Gao L., Yang J., Chhowalla M., Gharahcheshmeh M. H., Gleason K. K., Choi Y. S., Hong B. H., Liu Z., Chemical vapour deposition, Nature Reviews Methods Primers 1, 5, 2021.",
+      "doi": "10.1038/s43586-020-00005-y",
+      "url": "https://dspace.mit.edu/bitstream/handle/1721.1/131818/43586_2020_5_ReferencePDF.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Fiche de méthode générale : principe, configurations de réacteurs, paramètres à optimiser (débit total, composition, température, pression, porte-substrat), préparation des feuilles de cuivre (oxyde à retirer), PECVD et défauts, procédés en rouleau ; référence de fond pour la méthode (manuscrit auteur en libre accès au MIT)."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Choy K. L., Chemical vapour deposition of coatings, Progress in Materials Science 48(2), 57-170, 2003.",
+      "doi": "10.1016/S0079-6425(01)00009-3",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0079642501000093",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence des revêtements CVD : thermodynamique, cinétique, transport de masse, paramètres principaux (température, pression, concentration des réactifs, débit total) qui exigent un contrôle précis, relations procédé-microstructure-propriétés."
+    },
+    {
+      "id": "R3",
+      "type": "fondateur",
+      "citation": "Li X., Cai W., An J., Kim S., Nah J., Yang D., et al., Large-area synthesis of high-quality and uniform graphene films on copper foils, Science 324, 1312-1314, 2009.",
+      "doi": "10.1126/science.1171245",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Article fondateur de la LPCVD de graphène monocouche sur feuille de cuivre ; établit le rôle de la faible solubilité du carbone dans le cuivre (croissance surfacique autolimitée)."
+    },
+    {
+      "id": "R4",
+      "type": "revue",
+      "citation": "Saeed M., Alshammari Y., Majeed S. A., Al-Nasrallah E., Chemical vapour deposition of graphene - synthesis, characterisation, and applications: a review, Molecules 25(17), 3856, 2020.",
+      "doi": "10.3390/molecules25173856",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7503287/",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Revue en libre accès des variantes de CVD du graphène (paroi chaude ou froide, LPCVD, APCVD, PECVD) et de l'effet des paramètres : rapport P(CH4)/P(H2), température, substrat, couverture complète en moins de trois minutes en LPCVD."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Vlassiouk I., Regmi M., Fulvio P., Dai S., Datskos P., Eres G., Smirnov S., Role of hydrogen in chemical vapor deposition growth of large single-crystal graphene, ACS Nano 5, 6069-6076, 2011.",
+      "doi": "10.1021/nn201978y",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre le double rôle de l'hydrogène (activateur de la liaison au carbone de surface et agent de gravure) et l'effet de la pression partielle d'H2 sur la forme et la taille des domaines."
+    },
+    {
+      "id": "R6",
+      "type": "article_effet",
+      "citation": "Chen S., Cai W., et al. (groupe de R. S. Ruoff), Synthesis and characterization of large-area graphene and graphite films on commercial Cu-Ni alloy foils, Nano Letters 11, 3519-3525, 2011.",
+      "doi": "10.1021/nl201699j",
+      "url": "https://utw10193.utweb.utexas.edu/Archive/RuoffsPDFs/263.pdf",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Étude de l'effet de la température de dépôt (930 à 1030 °C) et de la vitesse de refroidissement (100 °C/s contre 5 °C/s) sur le nombre de couches obtenu par ségrégation sur Cu-Ni ; liste complète des auteurs à reprendre depuis l'article."
+    },
+    {
+      "id": "R7",
+      "type": "article_effet",
+      "citation": "Gao L., Ren W., et al., Repeated growth and bubbling transfer of graphene with millimetre-size single-crystal grains using platinum, Nature Communications 3, 699, 2012.",
+      "doi": "10.1038/ncomms1702",
+      "url": "https://www.nature.com/articles/ncomms1702",
+      "acces": "libre",
+      "verifie": false,
+      "apport": "Montre qu'un faible rapport de débits CH4/H2 (4 et 700 sccm à 1040 °C, pression ambiante) réduit la nucléation et donne des domaines millimétriques ; introduit le transfert par bullage électrochimique sans dissolution du métal."
+    },
+    {
+      "id": "R8",
+      "type": "revue",
+      "citation": "Kumar M., Ando Y., Chemical vapor deposition of carbon nanotubes: a review on growth mechanism and mass production, Journal of Nanoscience and Nanotechnology 10(6), 3739-3758, 2010.",
+      "doi": "10.1166/jnn.2010.2939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20355365",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue très citée de la CVD de nanotubes : rôle de l'hydrocarbure, du catalyseur et du support, effets de la température, de la pression de vapeur et de la concentration en catalyseur sur le diamètre et le nombre de parois."
+    },
+    {
+      "id": "R9",
+      "type": "article_effet",
+      "citation": "Hata K., Futaba D. N., Mizuno K., Namai T., Yumura M., Iijima S., Water-assisted highly efficient synthesis of impurity-free single-walled carbon nanotubes, Science 306, 1362-1364, 2004.",
+      "doi": "10.1126/science.1104962",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Montre qu'une faible quantité d'eau ajoutée au gaz prolonge l'activité du catalyseur et donne des forêts de nanotubes jusqu'à 2,5 mm de haut, d'une pureté en carbone supérieure à 99,98 %."
+    },
+    {
+      "id": "R10",
+      "type": "revue",
+      "citation": "Li X., Colombo L., Ruoff R. S., Synthesis of graphene films on copper foils by chemical vapor deposition, Advanced Materials 28(29), 6247-6252, 2016.",
+      "doi": "10.1002/adma.201504760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26991960",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des techniques de CVD sur cuivre, des mécanismes et de la cinétique de croissance, des stratégies pour obtenir de grands monocristaux et des méthodes de transfert."
+    },
+    {
+      "id": "R11",
+      "type": "handbook",
+      "citation": "Choy K.-L. (éd.), Chemical Vapour Deposition (CVD): Advances, Technology and Applications, CRC Press (Series in Materials Science and Engineering), 2019, ISBN 9781466597761.",
+      "doi": null,
+      "url": "https://www.routledge.com/Chemical-Vapour-Deposition-CVD-Advances-Technology-and-Applications/Choy/p/book/9781466597761",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Ouvrage de référence (chapitre 1 consulté en aperçu) : principes, nombre de Knudsen et régimes d'écoulement, effet du débit sur la morphologie des nanotubes, réglage de la pression de vapeur d'un précurseur liquide par la température du bulleur ou le débit du gaz vecteur, CVD de nanotubes, de matériaux 2D et de revêtements."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "decisions": "v2.1 du 2026-12-14"
+}

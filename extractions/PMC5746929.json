@@ -186,7 +186,7 @@
      "purity": "99.9%",
      "supplier": "SC CHIMREACHIV SRL",
      "supplier_quote": "2-propanol (99.9%, SC CHIMREACHIV SRL, Bucharest, Romania)",
-     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
+     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
     },
     {
      "name": "(3-glycidyloxypropyl)trimethoxysilane (GPTMS)",
@@ -196,7 +196,7 @@
      "purity": "97%",
      "supplier": "Fluka",
      "supplier_quote": "(3-glycidyloxypropyl)trimethoxysilane (GPTMS, 97%, Fluka, Philadelphia, PA, USA)",
-     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
+     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
     },
     {
      "name": "nitric acid solution pH 0.5 (organic sol)",
@@ -207,7 +207,7 @@
      "purity": "100%",
      "supplier": "Merck",
      "supplier_quote": "nitric acid (HNO3 100%, Merck, Darmstadt, Germany)",
-     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
+     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C"
     },
     {
      "name": "commercial ZnO nanopowder dispersion in 2-propanol (0.5% w/w)",
@@ -347,7 +347,7 @@
      "order": 6,
      "action": "mix",
      "description": "Préparation du sol organique : 2-propanol, silane et solution d'acide nitrique, sous agitation magnétique à 40 °C.",
-     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C",
+     "quote": "the organic sol was prepared by mixing 2.5 mL of 2-propanol and silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES) with 0.325 mL of HNO3 solution (pH = 0.5) and magnetically stirred for 60 min at 40 °C",
      "parameters": [
       {
        "name": "duration",
@@ -608,7 +608,7 @@
     "phase": "amorphous sol–gel matrix (no XRD peaks) with embedded commercial ZnO particles",
     "morphology": "ZnO particles embedded in a sol–gel matrix"
    },
-   "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)",
+   "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)",
    "variations": [
     {
      "parameter": "(3-glycidyloxypropyl)trimethoxysilane (GPTMS)",
@@ -626,7 +626,7 @@
      "purity": "98%",
      "supplier": "Fluka",
      "supplier_quote": "phenyltriethoxysilane (PhTES, 98%, Fluka, Philadelphia, PA, USA)",
-     "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)"
+     "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)"
     }
    ],
    "characterizations": [
@@ -758,7 +758,7 @@
     "phase": "amorphous sol–gel matrix (no XRD peaks) with embedded commercial ZnO particles",
     "morphology": "ZnO particles embedded in a sol–gel matrix"
    },
-   "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)",
+   "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)",
    "variations": [
     {
      "parameter": "(3-glycidyloxypropyl)trimethoxysilane (GPTMS)",
@@ -776,7 +776,7 @@
      "purity": "97.5%",
      "supplier": "Sigma-Aldrich",
      "supplier_quote": "octyltriethoxysilane (OTES, 97.5%, Sigma-Aldrich, Philadelphia, PA, USA)",
-     "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)"
+     "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)"
     }
    ],
    "characterizations": [
@@ -914,7 +914,7 @@
     "phase": "amorphous sol–gel matrix (no XRD peaks) with embedded commercial ZnO particles",
     "morphology": "ZnO particles embedded in a sol–gel matrix"
    },
-   "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)",
+   "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)",
    "variations": [
     {
      "parameter": "(3-glycidyloxypropyl)trimethoxysilane (GPTMS)",
@@ -932,7 +932,7 @@
      "purity": "98%",
      "supplier": "Alfa Aesar",
      "supplier_quote": "octadecyltriethoxysilane (ODTES, 98%, Alfa Aesar, Karlsruhe, Germany)",
-     "quote": "silane precursor (1.1 × 10−2 moles GPTMS, PhTES, OTES, or ODTES)"
+     "quote": "silane precursor (1.1 × 10^−2 moles GPTMS, PhTES, OTES, or ODTES)"
     }
    ],
    "characterizations": [

@@ -67,7 +67,7 @@ Jw (LMH) | 13.2 | 29.4 | 6.88 | 20.1 | 33.5 | 19 | 26.6
 Selectivity (g/L) | 0.25 | 0.12 | 6.86 | 0.21 | 0.44 | 0.45 | 0.13
 Jw improvement (%) | NO | 126 | 91.1 | 70.3 | 83.5 | 216 | 63.19
 Modifiers | NO | ZIF-67 | LiCl | LDH | ZnO | ZnO | Sodium bicarbonate
-Template washing agent | NO | Water | Water | HCl (1.0 M) | HCl (1.0 M) | HCl (1.0 M) | HCl (10–3 M)
+Template washing agent | NO | Water | Water | HCl (1.0 M) | HCl (1.0 M) | HCl (1.0 M) | HCl (10^–3 M)
 Test condition DS/FS | 1.0 M NaCl/DI-water | 1.0 M NaCl/DI-water | 1.0 M NaCl/DI-water | 1.0 M NaCl/DI-water | 1.0 M NaCl/DI-water | 2.0 M NaCl/DI-water | 1.0 M NaCl/DI-water
 Reference | This work | This work | [[CR39]] | [[CR20]] | [[CR18]] | [[CR40]] | [[CR35]]
 ## Conclusion

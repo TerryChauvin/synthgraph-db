@@ -2,6 +2,9 @@
 
 Un palier = 50 publications closes et auditées. Sources : `audits/palier_00N_relecture.md`, `state.py status`, `synthese.db` (lecture seule). État au 28 octobre 2026 : cible de 500 publications atteinte.
 
+## Nouvelle page d'accueil en trois langues (22 décembre 2026)
+Hors palier. README réécrit avec l'auteur (but, règles, versions V1 / V2 / V2.1, qualité, audit, pipeline), en anglais (`README.md`, page par défaut), français (`README.fr.md`) et espagnol (`README.es.md`). Pages secondaires dans `docs/`, `docs/en/` et `docs/es/` : règles du graphe et de l'extraction, qualité, sources, audit, pipeline, versions, structure, limites. L'ancien README devient `docs/methodologie_v1.md`. Une page par grille avec statut et sources en tête, deux index, paramètres communs à plusieurs grilles. Historique des décisions : `audits/DECISIONS.md`. Traductions générées par `docs/traduction/traduire.py`, non relues par un humain. Grilles : 94 conditions « seulement si » reprises de la branche du test V2.1. Ajout de `LICENSE`, `LICENSE-DATA.md` et `CITATION.cff`. Correction : la V1 avait 0,07 valeur fausse par publication sur les 15 publications comparées, et non 1,0.
+
 ## Version anglaise de la méthodologie v1 (1er novembre 2026)
 Hors palier. `README.md` traduit intégralement depuis `README.fr.md` (mêmes sections 1 à 14, mêmes tableaux et chiffres) ; blocs générés repris tels quels ; titre anglais de la section 7 fixé dans `analyses/build_site.py`.
 

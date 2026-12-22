@@ -14,16 +14,19 @@ GROUPS = [
  ("2. Contrôler et charger", ["load.py", "critic_load.py", "canon.py", "reload_all.py", "relabel.py", "diff_valeurs.py"]),
  ("3. Piloter et auditer", ["state.py", "audit.py", "sources_check.py"]),
  ("4. Lire et comparer", ["review.py", "fiche.py", "compare.py", "echantillon.py", "graphe.py"]),
- ("5. Vocabulaire v2 et vitrine (dépôt privé)", ["vocab.py", "publier_vitrine.py"]),
+ ("5. Vocabulaire et grilles (V2, V2.1)", ["vocab.py", "vocab_v2_1.py", "grilles/rendre.py", "docs/traduction/traduire.py", "publier_vitrine.py"]),
 ]
 BRIEF = {
  "analyses/build_architecture.py": "Génère ARCHITECTURE.md : schémas du pipeline et explication de chaque programme.",
- "graphe.py": "Schémas Mermaid d'une publication : chaque voie et ses branches (dépôt privé).",
- "vocab.py": "Vocabulaire contrôlé de la v2 : recherche, ajout de noms par les agents, fusion (dépôt privé).",
+ "graphe.py": "Schémas Mermaid d'une publication : chaque voie et ses branches.",
+ "vocab.py": "Vocabulaire contrôlé de la v2 : recherche, ajout de noms par les agents, fusion.",
+ "vocab_v2_1.py": "Intègre les grilles V2.1 au vocabulaire contrôlé.",
+ "grilles/rendre.py": "Pages lisibles des 88 grilles, index et paramètres communs.",
+ "docs/traduction/traduire.py": "Génère les pages anglaises et espagnoles depuis le français.",
  "publier_vitrine.py": "Construit la vitrine publique à partir du dépôt privé (dépôt privé).",
- "analyses/compare_v1_v2.py": "Compare les extractions v1 et v2 (dépôt privé).",
- "analyses/compare_critiques_v1_v2.py": "Compare les critiques de fidélité v1 et v2 (dépôt privé).",
- "analyses/grilles_v2.py": "Remplissage des grilles de la v2 (dépôt privé).",
+ "analyses/compare_v1_v2.py": "Compare les extractions v1 et v2.",
+ "analyses/compare_critiques_v1_v2.py": "Compare les critiques de fidélité v1 et v2.",
+ "analyses/grilles_v2.py": "Remplissage des grilles de la v2.",
  "db.py": "Chemins du projet, connexion SQLite (crée le schéma), normalisation du texte commune aux articles et aux citations.",
  "fetch.py": "Cherche les articles open access sur Europe PMC (requêtes de queries.txt) et télécharge leur XML.",
  "sections.py": "Convertit le XML JATS en texte plat (corpus/text), note l'article et le met en file.",
@@ -51,7 +54,7 @@ BRIEF = {
  "analyses/sonde_manques.py": "Termes de procédé présents dans le texte sans rien d'extrait.",
  "analyses/delta_complement.py": "Vérifie qu'une passe de complément n'a fait qu'ajouter.",
  "analyses/chiffres_accueil.py": "Chiffres clés de la page d'accueil.",
- "analyses/build_site.py": "Graphiques SVG, page docs/index.html et blocs « Analyse » des README.",
+ "analyses/build_site.py": "Graphiques SVG, page docs/index.html et blocs « Analyse » de la méthodologie V1.",
  "analyses/build_visuels.py": "Visuels d'accueil : pipeline, chiffres, modèle de données, exemple.",
 }
 FOLDERS = [
@@ -401,7 +404,7 @@ def main():
           "jaune = agent (LLM), gris = document ou donnée.", ""]
     if VITRINE:
         md += ["Ce document décrit la **v1** : le pipeline qui a produit les 500 publications de cette base. "
-               "Une v2 (vocabulaire contrôlé, grilles par action et par technique) est en évaluation dans le dépôt de travail.", ""]
+               "La suite (vocabulaire contrôlé, grilles) est décrite dans [la méthodologie V2.1](docs/methodologie_v2_1.md).", ""]
     else:
         md += ["Deux architectures coexistent. La **v1** (sections 1 à 3) est le pipeline qui a produit les 500 publications de la base publiée. "
                "La **v2** (section 4) a été évaluée sur 50 de ces publications, dans le dépôt de travail ; elle n'est pas encore généralisée.", ""]

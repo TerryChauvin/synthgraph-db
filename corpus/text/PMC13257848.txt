@@ -56,9 +56,9 @@ In this research, a novel core–shell ZIF-8@TPPa was successfully synthesized f
 [TABLE] Table 1 Parameters of adsorption kinetics.
 Herbicide | qe,exp (mg/g) | Pseudo-First-Order Model | Pseudo-Second-Order Model
 K1 (min−1) | qe,cal (mg/g) | R2 | K2 (g/(mg min)) | qe,cal (mg/g) | R2
-butachlor | 184.4 ± 2.15 | 0.0385 | 73.05 ± 1.36 | 0.8928 | 4.13 × 10−4 | 185.2 ± 1.82 | 0.9999
-anilofos | 173.2 ± 1.98 | 0.0391 | 18.84 ± 0.75 | 0.8578 | 2.60 × 10−4 | 172.4 ± 1.56 | 0.9999
-pendimethalin | 197.0 ± 2.32 | 0.0335 | 79.24 ± 1.41 | 0.7719 | 4.49 × 10−4 | 201.1 ± 2.05 | 0.9995
+butachlor | 184.4 ± 2.15 | 0.0385 | 73.05 ± 1.36 | 0.8928 | 4.13 × 10^−4 | 185.2 ± 1.82 | 0.9999
+anilofos | 173.2 ± 1.98 | 0.0391 | 18.84 ± 0.75 | 0.8578 | 2.60 × 10^−4 | 172.4 ± 1.56 | 0.9999
+pendimethalin | 197.0 ± 2.32 | 0.0335 | 79.24 ± 1.41 | 0.7719 | 4.49 × 10^−4 | 201.1 ± 2.05 | 0.9995
 ## Figure captions
 Figure 1 Schematic illustration of ZIF-8@TPPa synthesis (a); TEM and SEM images of ZIF-8 (b,e), TPPa (c,f), and ZIF-8@TPPa (d,g), respectively.
 Figure 2 XRD patterns of ZIF-8, TPPa, and ZIF-8@TPPa (black rhombus: characteristic peaks of ZIF-8; yellow rhombus: characteristic peaks of TPPa) (a); FT-IR spectra of ZIF-8, TPPa, and ZIF-8@TPPa (b); XPS survey spectra of ZIF-8, TPPa, and ZIF-8@TPPa (c); fine spectra of C 1s (d), O 1s (e), and N 1s (f).

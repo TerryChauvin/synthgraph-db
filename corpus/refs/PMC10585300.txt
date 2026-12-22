@@ -39,26 +39,26 @@ IPA + MEA 15 ml | 8.04 | | |
 IPA + MEA 15 ml | 500 °C for 2 h | 34.26 | | |
 IPA + MEA 7.2 ml | 36.14 | | |
 IPA + MEA 3.6 ml | 38.18 | | |
-UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10−3 | |
-IPA + MEA 15 ml | 7.8 | −4.45 × 10−4 | |
-IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10−3 | |
-IPA + MEA 7.2 ml | 47.08 | 9.67 × 10−4 | |
-IPA + MEA 3.6 ml | 50.54 | 9.63 × 10−4 | |
-USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10−3 | 135.33 |
-IPA + MEA 15 ml | 7.86 | 1.76 × 10−2 | 44.6 |
-IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10−3 | 138.19 |
-IPA + MEA 7.2 ml | 46.4 | 9.36 × 10−4 | 117 |
-IPA + MEA 3.6 ml | 49.43 | 9.23 × 10−4 | 115.34 |
-UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10−3 | 137 | 7.50 × 104
-IPA + MEA 15 ml | 7.83 | 1.77 × 10−2 | 51.2 | 1.05 × 104
-IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10−3 | 141.24 | 7.96 × 104
-IPA + MEA 7.2 ml | 46.9 | 9.56 × 10−4 | 120 | 5.72 × 104
-IPA + MEA 3.6 ml | 49.52 | 9.47 × 10−4 | 119 | 5.61 × 104
-SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10−3 | |
-IPA + MEA | 6.17 | 1.86 × 10−2 | |
-IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10−3 | |
-IPA + MEA 7.2 ml | 30.8 | 4.19 × 10−3 | |
-IPA + MEA 3.6 ml | 35.91 | 5.27 × 10−3 | |
+UDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.24 | 1.09 × 10^−3 | |
+IPA + MEA 15 ml | 7.8 | −4.45 × 10^−4 | |
+IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.14 × 10^−3 | |
+IPA + MEA 7.2 ml | 47.08 | 9.67 × 10^−4 | |
+IPA + MEA 3.6 ml | 50.54 | 9.63 × 10^−4 | |
+USDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.23 | 8.04 × 10^−3 | 135.33 |
+IPA + MEA 15 ml | 7.86 | 1.76 × 10^−2 | 44.6 |
+IPA + MEA 15 ml | 500 °C for 2 h | 45.5 | 1.11 × 10^−3 | 138.19 |
+IPA + MEA 7.2 ml | 46.4 | 9.36 × 10^−4 | 117 |
+IPA + MEA 3.6 ml | 49.43 | 9.23 × 10^−4 | 115.34 |
+UDEDM | DI water + MEA 15 ml | 120 °C for 1 h | 17.33 | 8.00 × 10^−3 | 137 | 7.50 × 10^4
+IPA + MEA 15 ml | 7.83 | 1.77 × 10^−2 | 51.2 | 1.05 × 10^4
+IPA + MEA 15 ml | 500 °C for 2 h | 46.22 | 1.1 × 10^−3 | 141.24 | 7.96 × 10^4
+IPA + MEA 7.2 ml | 46.9 | 9.56 × 10^−4 | 120 | 5.72 × 10^4
+IPA + MEA 3.6 ml | 49.52 | 9.47 × 10^−4 | 119 | 5.61 × 10^4
+SSP | DI water + MEA | 120 °C for 1 h | 12.89 | 8.96 × 10^−3 | |
+IPA + MEA | 6.17 | 1.86 × 10^−2 | |
+IPA + MEA 15 ml | 500 °C for 2 h | 35.4 | 5.6 × 10^−3 | |
+IPA + MEA 7.2 ml | 30.8 | 4.19 × 10^−3 | |
+IPA + MEA 3.6 ml | 35.91 | 5.27 × 10^−3 | |
 The values of average crystallite size obtained from three models of Williamson Hall (W–H) models (i.e. UDM, UDSM, and UDEDM) are almost the same. However, large variations were found in crystallite size calculated from the Scherrer formula and the W–H method. This is due to the difference in averaging the particle size distribution. From all these models, it is seen that ZnO NPs synthesized by using deionized water exhibit increased crystalline size, stress, strain energy, and decreased strain than those synthesized by using IPA as shown in Fig. 5(a).
 In the case of MEA concentration variation, the crystalline size of ZnO NPs was found to increase with decreasing the concentration of MEA from 15 ml to 3.6 ml while keeping the concentration of ‘IPA’ constant as shown in Fig. 5(b). At the same time, the deformation energy of NPs was also increased. The strain was found to be increased and the stress was decreased with a decrease in MEA concentration which is consistent with previously reported results [[[bib41]]]. From Tables 2 and it can also be seen that enhanced heating increased the average crystallite size of ZnO NPs and the crystallite size did not seem to change remarkably with the variation of MEA concentration.
 ## Fourier-transform infrared spectroscopy analysis

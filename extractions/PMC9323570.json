@@ -441,7 +441,7 @@
      "result": "carbon content 16.85% (Table 1)",
      "instrument": "NETZSCH, STA 449C integrated thermal analyzer",
      "conditions": "air atmosphere, heating rate 10 °C·min−1",
-     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10−14"
+     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10^−14"
     },
     {
      "technique": "SEM",
@@ -484,25 +484,25 @@
      "property": "carbon_content",
      "value_num": 16.85,
      "unit": "%",
-     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10−14"
+     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10^−14"
     },
     {
      "property": "ohmic_resistance_Rs",
      "value_num": 2.09,
      "unit": "Ω",
-     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10−14"
+     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10^−14"
     },
     {
      "property": "charge_transfer_resistance_Rct",
      "value_num": 83.1,
      "unit": "Ω",
-     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10−14"
+     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10^−14"
     },
     {
      "property": "Li_diffusion_coefficient",
      "value_num": 6.35e-14,
      "unit": "cm2 s−1",
-     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10−14"
+     "quote": "LFP/C-N | 0.3 | 0.1 | 16.85 | 2.09 | 83.1 | 6.35 × 10^−14"
     },
     {
      "property": "LiFePO4_primary_particle_size",
@@ -653,7 +653,7 @@
      "result": "carbon content 18.46% (Table 1)",
      "instrument": "NETZSCH, STA 449C integrated thermal analyzer",
      "conditions": "air atmosphere, heating rate 10 °C·min−1",
-     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10−14"
+     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10^−14"
     },
     {
      "technique": "SEM",
@@ -689,25 +689,25 @@
      "property": "carbon_content",
      "value_num": 18.46,
      "unit": "%",
-     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10−14"
+     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10^−14"
     },
     {
      "property": "ohmic_resistance_Rs",
      "value_num": 1.84,
      "unit": "Ω",
-     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10−14"
+     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10^−14"
     },
     {
      "property": "charge_transfer_resistance_Rct",
      "value_num": 137,
      "unit": "Ω",
-     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10−14"
+     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10^−14"
     },
     {
      "property": "Li_diffusion_coefficient",
      "value_num": 4.9e-14,
      "unit": "cm2 s−1",
-     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10−14"
+     "quote": "LFP/C | 0.3 | 0 | 18.46 | 1.84 | 137 | 4.90 × 10^−14"
     },
     {
      "property": "LiFePO4_primary_particle_size",
@@ -1137,7 +1137,7 @@
      "result": "carbon content 6.71% (Table 1)",
      "instrument": "NETZSCH, STA 449C integrated thermal analyzer",
      "conditions": "air atmosphere, heating rate 10 °C·min−1",
-     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10−14"
+     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10^−14"
     },
     {
      "technique": "SEM",
@@ -1152,25 +1152,25 @@
      "property": "carbon_content",
      "value_num": 6.71,
      "unit": "%",
-     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10−14"
+     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10^−14"
     },
     {
      "property": "ohmic_resistance_Rs",
      "value_num": 1.29,
      "unit": "Ω",
-     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10−14"
+     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10^−14"
     },
     {
      "property": "charge_transfer_resistance_Rct",
      "value_num": 438,
      "unit": "Ω",
-     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10−14"
+     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10^−14"
     },
     {
      "property": "Li_diffusion_coefficient",
      "value_num": 5.95e-14,
      "unit": "cm2 s−1",
-     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10−14"
+     "quote": "LFP-N | 0 | 0.1 | 6.71 | 1.29 | 438 | 5.95 × 10^−14"
     },
     {
      "property": "LiFePO4_particle_size",
@@ -1262,7 +1262,7 @@
      "result": "carbon content 4.71% (Table 1)",
      "instrument": "NETZSCH, STA 449C integrated thermal analyzer",
      "conditions": "air atmosphere, heating rate 10 °C·min−1",
-     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10−14"
+     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10^−14"
     },
     {
      "technique": "SEM",
@@ -1277,25 +1277,25 @@
      "property": "carbon_content",
      "value_num": 4.71,
      "unit": "%",
-     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10−14"
+     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10^−14"
     },
     {
      "property": "ohmic_resistance_Rs",
      "value_num": 1.32,
      "unit": "Ω",
-     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10−14"
+     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10^−14"
     },
     {
      "property": "charge_transfer_resistance_Rct",
      "value_num": 269,
      "unit": "Ω",
-     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10−14"
+     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10^−14"
     },
     {
      "property": "Li_diffusion_coefficient",
      "value_num": 7.28e-14,
      "unit": "cm2 s−1",
-     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10−14"
+     "quote": "LFP | 0 | 0 | 4.71 | 1.32 | 269 | 7.28 × 10^−14"
     },
     {
      "property": "LiFePO4_particle_size",

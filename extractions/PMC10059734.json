@@ -1065,7 +1065,7 @@
    "type": "tendance_observee",
    "route": null,
    "text": "Mesure du coefficient de diffusion apparent (ADC) sur la silicone étudiée : il est très inférieur à la limite basse de 10−12 m2 s−1 de la configuration du scanner, donc non mesurable ; la phrase ne désigne pas un fantôme précis.",
-   "quote": "The value of ADC for the studied silicone is well below the lower limit of 10−12 m2s−1 in the MRI scanner configuration."
+   "quote": "The value of ADC for the studied silicone is well below the lower limit of 10^−12 m2s−1 in the MRI scanner configuration."
   },
   {
    "type": "mecanisme_auteurs",

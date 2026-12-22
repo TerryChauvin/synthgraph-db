@@ -1,0 +1,300 @@
+{
+  "nom": "spray_pyrolysis",
+  "nom_fr": "Pyrolyse d'aérosol (four, substrat chaud, flamme)",
+  "famille": "Voies en aérosol à haute température",
+  "definition": "Une solution de précurseurs est atomisée en gouttelettes (nébuliseur ultrasonore, buse bi-fluide, électrospray) qui sont transportées par un gaz dans un four tubulaire, projetées sur un substrat chauffé, ou brûlées dans une flamme. Chaque gouttelette s'évapore, le soluté précipite, se décompose et se densifie en une particule (une gouttelette donne une particule dans la pyrolyse classique) ou se vaporise et renuclée en nanoparticules (pyrolyse en flamme). On obtient des poudres sphériques de 10 nm à quelques micromètres, pleines, creuses ou poreuses, ou des films minces et des revêtements, en continu et en quelques secondes de séjour.",
+  "perimetre": "Inclus : pyrolyse d'aérosol en four (poudres), dépôt par pulvérisation sur substrat chaud (films), pyrolyse en flamme (FSP) et pyrolyse assistée par flamme, pyrolyse assistée par sel. Exclus ou à cumuler : un séchage par atomisation à basse température sans décomposition (spray drying) n'en relève pas ; la pulvérisation d'une encre à froid relève de solution_film_deposition ; le recuit des poudres ou films après dépôt se décrit avec thermal_treatment ; une combustion en volume d'une solution nitrate-combustible relève de solution_combustion.",
+  "etapes_types": [
+    "dissolve",
+    "mix",
+    "spray",
+    "collect",
+    "anneal",
+    "calcine"
+  ],
+  "parametres": [
+    {
+      "nom": "precursor_identity",
+      "libelle": "Précurseurs (nitrates, chlorures, acétates, alcoxydes, organométalliques) et additifs",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "La solubilité, la température de fusion et de décomposition du précurseur décident si la gouttelette sèche en particule pleine ou en croûte creuse : un sel peu soluble précipite tôt en surface et donne des sphères creuses. En flamme, Jossen et al. établissent des critères : des précurseurs et solvants de faible enthalpie ou de point d'ébullition bas favorisent des particules creuses ou inhomogènes. La forme chimique exacte et les additifs (urée, acide citrique, sels) sont indispensables.",
+      "sources": [
+        "R1",
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "molar_concentration",
+      "libelle": "Concentration de la solution",
+      "unite": "mol/L",
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "En pyrolyse classique, chaque gouttelette donne une particule : le diamètre final varie comme la racine cubique de la concentration multipliée par le diamètre de la gouttelette. Messing et al. montrent qu'une concentration proche de la sursaturation critique, avec un séchage lent, donne des particules pleines. En flamme, la concentration règle la taille des nanoparticules par coalescence.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "solvent",
+      "libelle": "Solvant (eau, éthanol, xylène, acide 2-éthylhexanoïque) et proportions",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "dissolve",
+      "justification": "En four, le solvant fixe la vitesse d'évaporation de la gouttelette et donc la morphologie ; en flamme, il est aussi combustible : son enthalpie de combustion et son point d'ébullition comparés à ceux du précurseur décident d'une conversion homogène en phase gaz (nanoparticules uniformes) ou d'une conversion dans la gouttelette (grosses particules creuses). Jossen et al. en donnent les critères.",
+      "sources": [
+        "R4",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atomizer_type",
+      "libelle": "Atomiseur (ultrasonore et sa fréquence, buse bi-fluide, électrospray) et diamètre de gouttelettes",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "L'atomiseur fixe la taille et la dispersion des gouttelettes, donc celles des particules : un nébuliseur ultrasonore à 1,7 MHz donne des gouttelettes de quelques micromètres, une buse bi-fluide des gouttelettes plus grosses et plus dispersées. Messing et al. identifient l'atomisation comme le principal facteur de la distribution de tailles. Le type et la fréquence sont souvent donnés, le diamètre de gouttelettes rarement.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "addition_rate",
+      "libelle": "Débit de solution",
+      "unite": "mL/min",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "En flamme, le débit de liquide et celui du gaz de dispersion fixent la hauteur et la température de la flamme et le temps de séjour à haute température, donc la taille des particules (quelques nanomètres à quelques dizaines). Pour les films, le débit règle le refroidissement du substrat par les gouttelettes et la vitesse de dépôt.",
+      "sources": [
+        "R2",
+        "R3",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "atmosphere",
+      "libelle": "Gaz porteur (air, N2, Ar, O2, mélange réducteur)",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "Le gaz porteur fixe l'atmosphère de décomposition : air ou O2 pour les oxydes, N2/H2 pour des métaux ou des phases réduites. Il change l'état d'oxydation et le carbone résiduel des précurseurs organiques.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "gas_flow",
+      "libelle": "Débit du gaz porteur",
+      "unite": "L/min",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "Avec le volume du réacteur, le débit fixe le temps de séjour des gouttelettes dans la zone chaude (quelques secondes en four) et donc l'avancement de la décomposition et la cristallinité ; il agit aussi sur la concentration de gouttelettes et leur coalescence.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dispersion_gas_flow",
+      "libelle": "Pyrolyse en flamme : débit d'O2 de dispersion et perte de charge à la buse",
+      "unite": "L/min",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "En FSP, le gaz de dispersion atomise le liquide et alimente la combustion ; son débit et la perte de charge à la buse fixent la taille des gouttelettes, la hauteur de flamme et le temps de séjour. Teoh et al. et Mueller et al. montrent que le rapport des débits liquide et gaz est un levier principal de la taille et de la surface des particules.",
+      "sources": [
+        "R2",
+        "R5"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "pilot_flame",
+      "libelle": "Pyrolyse en flamme : flamme pilote (débits CH4 et O2), gaz de gainage",
+      "unite": "L/min",
+      "niveau": "recommande",
+      "etape": "spray",
+      "justification": "La flamme pilote allume et stabilise le jet ; le gaz de gainage règle l'entraînement d'air et le refroidissement. Ces débits modifient le profil thermique de la flamme et doivent être donnés pour reproduire la taille des particules.",
+      "sources": [
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Température du four (zones) ou du réacteur",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "La température de paroi du four fixe le séchage, la décomposition et la densification des particules pendant leur bref séjour ; plusieurs zones à températures différentes séparent séchage lent et décomposition. Messing et al. montrent qu'un séchage trop rapide donne des particules creuses ou éclatées. La consigne de chaque zone est nécessaire.",
+      "sources": [
+        "R1",
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "residence_time",
+      "libelle": "Temps de séjour dans la zone chaude (calculé ou mesuré)",
+      "unite": "s",
+      "niveau": "recommande",
+      "etape": "spray",
+      "justification": "Le temps de séjour, calculable à partir du débit, de la température et de la géométrie du réacteur, conditionne la cristallinité et la pureté de phase à la sortie ; le rapporter rend comparables des montages différents. Rarement donné.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "dimension",
+      "libelle": "Dimensions du réacteur (diamètre et longueur du tube, longueur chauffée)",
+      "unite": "mm",
+      "niveau": "recommande",
+      "etape": "spray",
+      "justification": "La géométrie du tube et la longueur chauffée, avec le débit, fixent le temps de séjour et les gradients thermiques ; sans elles, une température et un débit ne se transposent pas d'un montage à l'autre.",
+      "sources": [
+        "R1"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "temperature",
+      "libelle": "Dépôt de film : température de surface du substrat",
+      "unite": "°C",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "Perednis et Gauckler la désignent comme le paramètre le plus critique du dépôt par pulvérisation : elle décide si les gouttelettes s'étalent et se décomposent sur le substrat (film dense) ou sèchent avant l'impact (film poudreux), et règle la rugosité, la fissuration et la cristallinité. La température affichée de la plaque chauffante dépasse souvent celle de la surface ; il faut préciser laquelle.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "distance",
+      "libelle": "Dépôt de film : distance buse-substrat",
+      "unite": "cm",
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "La distance fixe le temps de vol et donc l'état de la gouttelette à l'impact (liquide, sèche, déjà décomposée) et la surface couverte ; elle interagit avec la température du substrat et le débit. Elle est souvent donnée, mais pas toujours.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "substrate",
+      "libelle": "Dépôt de film : substrat et sa préparation",
+      "unite": null,
+      "niveau": "essentiel",
+      "etape": "spray",
+      "justification": "La conductivité thermique et la nature du substrat (verre, FTO, silicium, acier) règlent la température de surface et l'adhérence ; un substrat mal nettoyé donne un film discontinu. Le substrat fixe aussi l'orientation cristalline possible.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "repetitions",
+      "libelle": "Dépôt de film : nombre de passes ou de cycles de pulvérisation et pause entre cycles",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "spray",
+      "justification": "La pulvérisation intermittente laisse le substrat revenir en température entre deux passes ; le nombre de passes fixe l'épaisseur. Une pulvérisation continue refroidit le substrat et change la microstructure. Durée totale et pauses sont souvent omises.",
+      "sources": [
+        "R3"
+      ],
+      "dans_vocabulaire": true
+    },
+    {
+      "nom": "collection_method",
+      "libelle": "Collecte des poudres (filtre, précipitateur électrostatique, cyclone) et fraction récupérée",
+      "unite": null,
+      "niveau": "recommande",
+      "etape": "collect",
+      "justification": "Le collecteur sélectionne une partie de la distribution : un cyclone perd les plus fines, un filtre les retient toutes ; la poudre analysée n'est donc pas forcément représentative de tout l'aérosol. Le mode de collecte et le rendement de collecte sont à donner.",
+      "sources": [
+        "R1",
+        "R2"
+      ],
+      "dans_vocabulaire": true
+    }
+  ],
+  "references": [
+    {
+      "id": "R1",
+      "type": "revue",
+      "citation": "Messing G. L., Zhang S.-C., Jayanthi G. V., Ceramic powder synthesis by spray pyrolysis, Journal of the American Ceramic Society 76 (1993) 2707–2726.",
+      "doi": "10.1111/j.1151-2916.1993.tb04007.x",
+      "url": "https://ceramics.onlinelibrary.wiley.com/doi/abs/10.1111/j.1151-2916.1993.tb04007.x",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence de la pyrolyse d'aérosol pour les poudres : paramètres de procédé (atomisation, concentration, température, temps de séjour), formation de particules pleines ou creuses selon la sursaturation et le séchage. Sert de fond pour la grille."
+    },
+    {
+      "id": "R2",
+      "type": "revue",
+      "citation": "Teoh W. Y., Amal R., Mädler L., Flame spray pyrolysis: an enabling technology for nanoparticles design and fabrication, Nanoscale 2 (2010) 1324–1347.",
+      "doi": "10.1039/c0nr00017e",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20820719",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue de référence de la pyrolyse en flamme : conception du réacteur, chimie des précurseurs et solvants, débits, produits (oxydes mixtes, métaux, cœur-coquille)."
+    },
+    {
+      "id": "R3",
+      "type": "revue",
+      "citation": "Perednis D., Gauckler L. J., Thin film deposition using spray pyrolysis, Journal of Electroceramics 14 (2005) 103–111.",
+      "doi": null,
+      "url": "https://www.ovid.com/journals/jelec/abstract/00124137-200514020-00002~thin-film-deposition-using-spray-pyrolysis",
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Revue des effets des paramètres de pulvérisation sur la qualité des films : la température de surface du substrat est le paramètre le plus critique (rugosité, fissuration, cristallinité). DOI non relevé sur la page consultée."
+    },
+    {
+      "id": "R4",
+      "type": "article_effet",
+      "citation": "Jossen R., Pratsinis S. E., Stark W. J., Mädler L., Criteria for flame-spray synthesis of hollow, shell-like, or inhomogeneous oxides, Journal of the American Ceramic Society 88 (2005) 1388–1393.",
+      "doi": "10.1111/j.1551-2916.2005.00249.x",
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Critères (enthalpie de combustion, points d'ébullition et de décomposition du précurseur et du solvant) qui décident entre nanoparticules homogènes et particules creuses ou inhomogènes en flamme. DOI relevé dans la bibliographie d'un article en accès libre (Teoh, Materials 2013)."
+    },
+    {
+      "id": "R5",
+      "type": "article_effet",
+      "citation": "Mueller R., Mädler L., Pratsinis S. E., Nanoparticle synthesis at high production rates by flame spray pyrolysis, Chemical Engineering Science 58 (2003) 1969–1976.",
+      "doi": null,
+      "url": null,
+      "acces": "payant",
+      "verifie": false,
+      "apport": "Effet des débits de liquide et de gaz de dispersion et de la concentration sur la taille et la surface des particules à forte production. Référence relevée dans la bibliographie d'un article en accès libre (PMC3568747) ; DOI non relevé."
+    }
+  ],
+  "effets_parametres": [],
+  "statut": "propose",
+  "valide_par": null,
+  "resultats_attendus": [
+    {
+      "nom": "yield",
+      "libelle": "Rendement de collecte ou vitesse de production",
+      "unite": "g/h",
+      "justification": "Les pertes aux parois et au collecteur peuvent être importantes ; la vitesse de production renseigne aussi sur l'échelle (Mueller et al. étudient la FSP à forte production). Enregistré comme résultat `yield`.",
+      "sources": [
+        "R5",
+        "R1"
+      ]
+    }
+  ],
+  "decisions": "v2.1 du 2026-12-14"
+}

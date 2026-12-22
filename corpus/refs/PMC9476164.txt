@@ -23,7 +23,7 @@ In Figure 2, the alteration of FWHM and average crystal size for all the samples
 Sharp peaks in the spectrum are the indication of a high degree of crystallization in all the samples. The missing secondary phase linked to magnetic precipitate revealed the intrinsic ferromagnetic behavior.[[ref16]] For Co above 2%, the possession of the secondary phase in the X-ray diffraction pattern depicts the solubility limit of Co in the Cu-doped ZnO lattice. No variation in the hexagonal wurtzite structure with Co doping has been noticed as the c/a ratio is persistent for all the samples.[[ref26]],[[ref27]]Table 1 shows different parameters obtained from XRD data.
 The deviation in the calculated lattice strain and crystallite sizes of all the prepared pure ZnO and Cu/Co co-doped ZnO nanoparticle samples with compositions is given in Table 2. The estimated average crystallite sizes were found to be in the 32.16–45.42 nm range.
 [TABLE] Table 2 Calculated Average Crystallite Size (D), Microstrain (ε), Dislocation Density(δ), and Lattice Strain (η) of ZnO, Zn0.96Cu0.04O, Zn0.94Cu0.04Co0.02O, and Zn0.91Cu0.04Co0.05O
-composition | D (nm) | ε (×10–3) | δ (×10–3 nm–2) | η (×10–3)
+composition | D (nm) | ε (×10^–3) | δ (×10^–3 nm–2) | η (×10^–3)
 ZnO | 38.43 | 1.307 | 6.7711 | 0.8221
 Zn0.96Cu0.04O | 32.16 | 3.375 | 9.6687 | 2.0524
 Zn0.94Cu0.04Co0.02O | 45.42 | 1.455 | 4.8474 | 1.0488

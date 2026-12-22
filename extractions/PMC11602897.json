@@ -641,25 +641,25 @@
      "property": "trap_density_hole",
      "value_num": 3.65e+18,
      "unit": "cm−3",
-     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 1018, 3.22 × 1018, and 3.08 × 1018 cm−3, respectively"
+     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 10^18, 3.22 × 10^18, and 3.08 × 10^18 cm−3, respectively"
     },
     {
      "property": "trap_density_electron",
      "value_num": 2.68e+18,
      "unit": "cm−3",
-     "quote": "The electron ntrap values are reduced from 2.68 × 1018 to 2.05 × 1018 and 1.87 × 1018 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
+     "quote": "The electron ntrap values are reduced from 2.68 × 10^18 to 2.05 × 10^18 and 1.87 × 10^18 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
     },
     {
      "property": "hole_mobility",
      "value_num": 6.54e-07,
      "unit": "cm2 V−1 s−1",
-     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10–7 (pristine NCs), 7.21 × 10–6 (PEA NCs), and 9.35 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10^–7 (pristine NCs), 7.21 × 10^–6 (PEA NCs), and 9.35 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "electron_mobility",
      "value_num": 4.08e-07,
      "unit": "cm2 V−1 s−1",
-     "quote": "the electron mobilities are 4.08 × 10–7 (pristine NCs), 3.85 × 10–6 (PEA NCs), and 6.94 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "the electron mobilities are 4.08 × 10^–7 (pristine NCs), 3.85 × 10^–6 (PEA NCs), and 6.94 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "AFM_RMS_roughness",
@@ -901,25 +901,25 @@
      "property": "trap_density_hole",
      "value_num": 3.22e+18,
      "unit": "cm−3",
-     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 1018, 3.22 × 1018, and 3.08 × 1018 cm−3, respectively"
+     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 10^18, 3.22 × 10^18, and 3.08 × 10^18 cm−3, respectively"
     },
     {
      "property": "trap_density_electron",
      "value_num": 2.05e+18,
      "unit": "cm−3",
-     "quote": "The electron ntrap values are reduced from 2.68 × 1018 to 2.05 × 1018 and 1.87 × 1018 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
+     "quote": "The electron ntrap values are reduced from 2.68 × 10^18 to 2.05 × 10^18 and 1.87 × 10^18 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
     },
     {
      "property": "hole_mobility",
      "value_num": 7.21e-06,
      "unit": "cm2 V−1 s−1",
-     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10–7 (pristine NCs), 7.21 × 10–6 (PEA NCs), and 9.35 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10^–7 (pristine NCs), 7.21 × 10^–6 (PEA NCs), and 9.35 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "electron_mobility",
      "value_num": 3.85e-06,
      "unit": "cm2 V−1 s−1",
-     "quote": "the electron mobilities are 4.08 × 10–7 (pristine NCs), 3.85 × 10–6 (PEA NCs), and 6.94 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "the electron mobilities are 4.08 × 10^–7 (pristine NCs), 3.85 × 10^–6 (PEA NCs), and 6.94 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "AFM_RMS_roughness",
@@ -1138,25 +1138,25 @@
      "property": "trap_density_hole",
      "value_num": 3.08e+18,
      "unit": "cm−3",
-     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 1018, 3.22 × 1018, and 3.08 × 1018 cm−3, respectively"
+     "quote": "the hole ntrap values in the films of pristine NCs, PEA NCs and 3-F-PEA NCs are determined to be 3.65 × 10^18, 3.22 × 10^18, and 3.08 × 10^18 cm−3, respectively"
     },
     {
      "property": "trap_density_electron",
      "value_num": 1.87e+18,
      "unit": "cm−3",
-     "quote": "The electron ntrap values are reduced from 2.68 × 1018 to 2.05 × 1018 and 1.87 × 1018 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
+     "quote": "The electron ntrap values are reduced from 2.68 × 10^18 to 2.05 × 10^18 and 1.87 × 10^18 cm−3 after the introduction of PEA and 3-F-PEA, respectively."
     },
     {
      "property": "hole_mobility",
      "value_num": 9.35e-06,
      "unit": "cm2 V−1 s−1",
-     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10–7 (pristine NCs), 7.21 × 10–6 (PEA NCs), and 9.35 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "The hole mobilities in these films are calculated to be 6.54 × 10^–7 (pristine NCs), 7.21 × 10^–6 (PEA NCs), and 9.35 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "electron_mobility",
      "value_num": 6.94e-06,
      "unit": "cm2 V−1 s−1",
-     "quote": "the electron mobilities are 4.08 × 10–7 (pristine NCs), 3.85 × 10–6 (PEA NCs), and 6.94 × 10–6 (3-F-PEA NCs) cm2 V−1 s−1"
+     "quote": "the electron mobilities are 4.08 × 10^–7 (pristine NCs), 3.85 × 10^–6 (PEA NCs), and 6.94 × 10^–6 (3-F-PEA NCs) cm2 V−1 s−1"
     },
     {
      "property": "AFM_RMS_roughness",
@@ -1547,12 +1547,12 @@
      "order": 9,
      "action": "deposit",
      "description": "Thermally evaporate TPBi, LiF and Al consecutively onto the perovskite film under high vacuum.",
-     "quote": "the samples were transferred into a thermal evaporator, and TPBi (40 nm), LiF (1 nm) and Al cathode (120 nm) were deposited consecutively onto the perovskite film under high vacuum of less than 4 × 10–4 Pa",
+     "quote": "the samples were transferred into a thermal evaporator, and TPBi (40 nm), LiF (1 nm) and Al cathode (120 nm) were deposited consecutively onto the perovskite film under high vacuum of less than 4 × 10^–4 Pa",
      "parameters": [
       {
        "name": "pressure",
        "value_text": "high vacuum of less than 4 × 10–4 Pa",
-       "quote": "under high vacuum of less than 4 × 10–4 Pa"
+       "quote": "under high vacuum of less than 4 × 10^–4 Pa"
       }
      ],
      "equipment": [

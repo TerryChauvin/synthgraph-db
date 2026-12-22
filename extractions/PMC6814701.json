@@ -324,7 +324,7 @@
      "result": "50% degradation at 190 s",
      "instrument": "UV-Vis spectrometer, absorbance at 660 nm",
      "conditions": "MB 3.33 × 10−5 M, 90 μL of NPs (2 mg/mL), 200 μL of NaBH4 100 mM, magnetic stirring, 25 °C",
-     "quote": "Catalytic activity on MB, at a concentration of 3.33 × 10−5 M, was analyzed by UV-Vis spectroscopy. In homogeneous catalysis, 90 μL of NPs (2 mg/mL) was added directly in the quartz cell that contains MB and 200 μL of NaBH4 at a concentration of 100 mM."
+     "quote": "Catalytic activity on MB, at a concentration of 3.33 × 10^−5 M, was analyzed by UV-Vis spectroscopy. In homogeneous catalysis, 90 μL of NPs (2 mg/mL) was added directly in the quartz cell that contains MB and 200 μL of NaBH4 at a concentration of 100 mM."
     },
     {
      "technique": "MTT cytotoxicity assay (HUVEC)",
@@ -436,12 +436,12 @@
      "property": "MB_degradation_time_to_50_percent",
      "value_num": 190,
      "unit": "s",
-     "quote": "Homogeneous catalysis reaches a 50% MB degradation at 190 s Fig. 12b, while the degradation ratio K for the total process is 8.24 × 10−3s to AuMt1"
+     "quote": "Homogeneous catalysis reaches a 50% MB degradation at 190 s Fig. 12b, while the degradation ratio K for the total process is 8.24 × 10^−3s to AuMt1"
     },
     {
      "property": "MB_degradation_rate_constant_K",
      "value_text": "8.24 × 10−3",
-     "quote": "Homogeneous catalysis reaches a 50% MB degradation at 190 s Fig. 12b, while the degradation ratio K for the total process is 8.24 × 10−3s to AuMt1"
+     "quote": "Homogeneous catalysis reaches a 50% MB degradation at 190 s Fig. 12b, while the degradation ratio K for the total process is 8.24 × 10^−3s to AuMt1"
     },
     {
      "property": "MB_degradation_at_360_s",
@@ -665,7 +665,7 @@
      "result": "50% degradation at 400 s",
      "instrument": "UV-Vis spectrometer, absorbance at 660 nm",
      "conditions": "MB 3.33 × 10−5 M, 90 μL of NPs (2 mg/mL), 200 μL of NaBH4 100 mM, magnetic stirring, 25 °C",
-     "quote": "Catalytic activity on MB, at a concentration of 3.33 × 10−5 M, was analyzed by UV-Vis spectroscopy. In homogeneous catalysis, 90 μL of NPs (2 mg/mL) was added directly in the quartz cell that contains MB and 200 μL of NaBH4 at a concentration of 100 mM."
+     "quote": "Catalytic activity on MB, at a concentration of 3.33 × 10^−5 M, was analyzed by UV-Vis spectroscopy. In homogeneous catalysis, 90 μL of NPs (2 mg/mL) was added directly in the quartz cell that contains MB and 200 μL of NaBH4 at a concentration of 100 mM."
     },
     {
      "technique": "MTT cytotoxicity assay (HUVEC)",
@@ -770,12 +770,12 @@
      "property": "MB_degradation_time_to_50_percent",
      "value_num": 400,
      "unit": "s",
-     "quote": "AuMt2 reaches a 50% of MB degradation in 400 s, Fig. 12e, and K takes the value of 3.54 × 10−3/s, Fig. 12f."
+     "quote": "AuMt2 reaches a 50% of MB degradation in 400 s, Fig. 12e, and K takes the value of 3.54 × 10^−3/s, Fig. 12f."
     },
     {
      "property": "MB_degradation_rate_constant_K",
      "value_text": "3.54 × 10−3/s",
-     "quote": "AuMt2 reaches a 50% of MB degradation in 400 s, Fig. 12e, and K takes the value of 3.54 × 10−3/s, Fig. 12f."
+     "quote": "AuMt2 reaches a 50% of MB degradation in 400 s, Fig. 12e, and K takes the value of 3.54 × 10^−3/s, Fig. 12f."
     },
     {
      "property": "MB_degradation_at_720_s",
